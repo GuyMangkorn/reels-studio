@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C125**), with the pitch and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C143**), with the pitch and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -85,5 +85,23 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C122 | สวนสัตว์ที่นกแก้วด่าคนทั้งฝูง (CAT01) | dropped | - | R21 | [C122.md](C122.md) |
 | C123 | ปลาทองความจำสามวินาที แต่ขับรถเป็น (CAT01) | dropped | - | R21 | [C123.md](C123.md) |
 | C124 | จัดงานศพให้ทารันทูล่า แต่มันยังไม่ตาย (wild card) (CAT01) | dropped | - | R21 | [C124.md](C124.md) |
+| C125 | แมวปลุกตีห้า ด้วยเสียงเด็กร้องที่ซ่อนในเสียงคราง (CAT04) | pitched | - | R22 | [C125.md](C125.md) |
+| C126 | เตียงแมวสามพัน แพ้กล่องที่มันมาด้วย (CAT01) | pitched | - | R22 | [C126.md](C126.md) |
+| C127 | ไดเอทวันที่สาม พังเพราะเท้าหมาหอมเหมือนข้าวโพดอบ (CAT01) | pitched | - | R22 | [C127.md](C127.md) |
+| C128 | ถั่วงอกหกสิบโล ยังคิดว่าตัวเองนั่งตักได้ (CAT01) | pitched | - | R22 | [C128.md](C128.md) |
+| C129 | เต่าญี่ปุ่นตัวเท่าเหรียญสิบ อยู่กับคุณจนคุณมีลูก (CAT03) | pitched | - | R22 | [C129.md](C129.md) |
+| C130 | เทพเจ้าที่หนีความตาย ด้วยการกลายเป็นแอกโซลอเติล (wild card) (CAT06) | pitched | - | R22 | [C130.md](C130.md) |
+| C131 | เมืองที่แก้โรคเต้นไม่หยุด ด้วยการจ้างวงดนตรีมาเล่นเพิ่ม (CAT02) | pitched | - | R23 | [C131.md](C131.md) |
+| C132 | เป๊ปซี่ขายน้ำอัดลมให้โซเวียต แล้วได้เรือดำน้ำมาเป็นค่าของ (CAT05) | pitched | - | R23 | [C132.md](C132.md) |
+| C133 | ม้าที่คิดเลขเก่งที่สุดในเบอร์ลิน แต่คิดเลขไม่เป็นสักข้อ (CAT04) | pitched | - | R23 | [C133.md](C133.md) |
+| C134 | นักว่ายน้ำโอลิมปิกที่เพิ่งหัดว่ายแปดเดือน แล้วชนะฮีตเพราะคู่แข่งโดนตัดสิทธิ์หมด (CAT07) | pitched | - | R23 | [C134.md](C134.md) |
+| C135 | โมนาลิซ่าหายไปทั้งวันไม่มีใครรู้ตัว แล้วดังที่สุดในโลกเพราะโดนขโมย (CAT08) | pitched | - | R23 | [C135.md](C135.md) |
+| C136 | เอาระเบิดครึ่งตันกำจัดวาฬเกยตื้น แล้วฝนวาฬก็ตกใส่รถ (wild card) (CAT01) | pitched | - | R23 | [C136.md](C136.md) |
+| C137 | ใบลางานอายุสามพันปี: "ไม่มาทำงาน เพราะต้มเบียร์" (wild card) (CAT02) | picked | EDU-EP35-SHORT | R24 | [C137.md](C137.md) |
+| C138 | ทูตก้มกราบจักรพรรดิ เงยหน้ามา บัลลังก์ลอยไปติดเพดานแล้ว (CAT02) | pitched | - | R24 | [C138.md](C138.md) |
+| C139 | หมู่บ้านฟ้องแมลงขึ้นศาล แล้วแมลงได้ทนาย (CAT02) | pitched | - | R24 | [C139.md](C139.md) |
+| C140 | ญี่ปุ่นเก็บภาษีคน ไปสร้างบ้านให้หมาเกือบแสนตัว (CAT02) | picked | EDU-EP36-SHORT | R24 | [C140.md](C140.md) |
+| C141 | สยามจะส่งช้างไปให้อเมริกา แล้วลินคอล์นต้องเขียนจดหมายปฏิเสธ (CAT02) | picked | EDU-EP37-SHORT | R24 | [C141.md](C141.md) |
+| C142 | ฝรั่งเศสจ่ายเงินซื้อหางหนู แล้วฮานอยก็มีฟาร์มหนู (CAT02) | picked | EDU-EP38-SHORT | R24 | [C142.md](C142.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md).
