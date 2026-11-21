@@ -39,7 +39,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C76 | ทำไมนกเกาะสายไฟแล้วไม่ถูกไฟช็อต | pitched | - | R14 | [C76.md](C76.md) |
 | C77 | ทำไมใบไม้แก่กลายเป็นสีเหลือง | pitched | - | R14 | [C77.md](C77.md) |
 | C78 | ทำไมหน้าต่างเครื่องบินไม่มีมุมเหลี่ยม (wild card) | pitched | - | R14 | [C78.md](C78.md) |
-| C79 | ทำไมแมวตกจากที่สูงแล้วลงสี่ขาได้ทุกที (animal) | pitched | - | R14 | [C79.md](C79.md) |
+| C79 | ทำไมแมวตกจากที่สูงแล้วลงสี่ขาได้ทุกที (animal) | picked | EDU-EP34-SHORT | R14 | [C79.md](C79.md) |
 | C80 | ทำไมยีราฟก้มหัวกินน้ำแล้วไม่เป็นลม (animal) | pitched | - | R14 | [C80.md](C80.md) |
 | C81 | ทำไมวัวกระทิงพุ่งใส่ผ้าแดง ทั้งที่มันไม่ได้เกลียดสีแดง (animal) | pitched | - | R14 | [C81.md](C81.md) |
 | C82 | รถเร่งแล้ว ทำไมลูกโป่งฮีเลียมเอนไปหน้ารถ | picked | EP20 | R15 | [C82.md](C82.md) |
