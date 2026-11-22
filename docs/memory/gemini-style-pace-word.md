@@ -9,4 +9,4 @@ When tuning a Gemini TTS style prompt: a style with no pace word reads far too s
 
 **Why:** on 11 Nov 2026 the user compared nine short reads of the EP16 opening by ear before picking the warm edu style now in `channels/edu/channel.md#voice`. Samples: store `projects/edu/EDU/samples/send/`.
 
-**How to apply:** any new Gemini voice sample, every channel: put exactly one pace word in the style, and pair Kore with a warm tone word. The edu channel does not take Achernar ([[voice-achernar-narrator]]) or the generic +5% ([[narrator-pace-plus5]]); its voice is in the channel file.
+**How to apply:** any new Gemini voice sample, every channel: put exactly one pace word in the style, and pair Kore with a warm tone word. The edu channel does not take Achernar ([[voice-achernar-narrator]]) or the old generic +5%; its audition paces are in [[narrator-audition-paces]]; its voice is in the channel file.
