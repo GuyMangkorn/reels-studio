@@ -132,8 +132,12 @@ export type FlakeOpts = {
   /** Draw the stone's thickness edge (insert and case); off for tiny insets. */
   edge?: boolean;
   id?: number;
+  /** W5.2 B01-SH03 (Boss): the last shown row's BLACK writing drawn to `blackU` 0..1, right to left (its first write-on); absent = whole. */
+  blackU?: number;
+  /** Insert cues indexed by zero-based row. */
+  register?: {ticks: number; dimmed: readonly number[]; red: readonly number[]};
 };
-export type FlakeOut = {box: [number, number, number, number]; redTips: Pt[]; rowsY: number[]};
+export type FlakeOut = {box: [number, number, number, number]; redTips: Pt[]; rowsY: number[]; blackTip?: Pt};
 
 /** Paint the flake (stone, speckle, writing). Ink weights scale with `w` (900 px insert: strokes about 4.5 px). */
 export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
@@ -154,13 +158,20 @@ export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
   const nRows = side === 'front' ? 8 : 7, pitch = side === 'front' ? 0.077 : 0.084, top = -0.27 + (side === 'front' ? 0.035 : 0.04);
   const shown = o.rows ?? nRows, u = o.u ?? 1, sz = o.w * 0.043, inset = 0.055;
   const reasons: readonly number[] = REASON_ROWS[side];
-  const blackW = Math.max(1.6, o.w * 0.0068), redW = Math.max(1.6, o.w * 0.0072);
+  const register = o.register;
+  // Lay out the original strokes, then inset the entire ink field uniformly. This keeps glyph proportions
+  // and spacing and clears the tapered bottom and chipped sides, including the reed's smoothed edges.
+  const inkScale = 0.87;
+  const inkY = (y: number) => o.cy + (y - o.cy) * inkScale - o.w * 0.018;
+  const fit = (stroke: Pt[]): Pt[] => stroke.map(([x, y]) => [o.cx + (x - o.cx) * inkScale, inkY(y)]);
+  const blackW = Math.max(1.6, o.w * 0.0068) * inkScale, redW = Math.max(1.6, o.w * 0.0072) * inkScale;
   const redTips: Pt[] = [], rowsY: number[] = [];
+  let blackTip: Pt | undefined;
   for (let r = 0; r < (o.allRows ? nRows : Math.min(shown, nRows)); r++) {
     const uy = top + r * pitch + 0.02;
     const [lo, hi] = spanAt(out, uy);
     const xr = (hi - inset) * o.w + o.cx, xl = (lo + inset) * o.w + o.cx, y = o.cy + uy * o.w;
-    rowsY.push(Math.round(y));
+    rowsY.push(Math.round(inkY(y)));
     const seed = (side === 'front' ? 100 : 500) + r * 31;
     // Check tick at the right end, then the name group, then the date strokes.
     // The check mark by each name: a short heavy wedge with a hooked foot (a two-arm tick read as a Latin v, v4).
@@ -169,17 +180,26 @@ export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
     const dateX = name.end - sz * 0.5;
     const date = group(seed + 7, 3, dateX, y, sz * 0.92);
     const more = group(seed + 11, 14, date.end - sz * 0.5, y, sz);
-    const black = [tick, ...name.strokes, ...date.strokes, ...more.strokes].filter((st) => st.every(([x]) => x > xl));
-    black.forEach((st) => reedStroke(p, st, blackW, EG.ink.black));
-    if (reasons.includes(r) && r < Math.min(shown, nRows)) {
-      // Red reason ABOVE the dates (26 px above at the 900 px insert), smaller, starting over the date group.
+    const ink = register?.dimmed.includes(r) ? EG.limestoneEdge : EG.ink.black;
+    const black = [...(!register || r < register.ticks ? [tick] : []), ...name.strokes, ...date.strokes, ...more.strokes].filter((st) => st.every(([x]) => x > xl));
+    if (o.blackU !== undefined && !o.allRows && r === Math.min(shown, nRows) - 1) {
+      black.forEach((st, i) => {
+        const su = Math.max(0, Math.min(1, o.blackU! * black.length - i)), ps = fit(partial(st, su));
+        if (ps.length < 2) return;
+        reedStroke(p, ps, blackW, EG.ink.black);
+        if (su > 0) blackTip = ps[ps.length - 1];
+      });
+    } else black.forEach((st) => reedStroke(p, fit(st), blackW, ink));
+    const progress = register ? (register.red[r] ?? 0) : reasons.includes(r) && r < Math.min(shown, nRows) ? (r === Math.min(shown, nRows) - 1 ? u : 1) : 0;
+    if (progress > 0) {
+      // Red reason above the dates, smaller and starting over the date group.
       const ry = y - o.w * 0.035;
       const red = group(seed + 13, 4 + Math.floor(hash(seed + 5) * 2), dateX + sz * 0.3, ry, sz * 0.86);
       const last = r === Math.min(shown, nRows) - 1;
       const total = red.strokes.length;
       red.strokes.forEach((st, i) => {
-        const su = last ? Math.max(0, Math.min(1, u * total - i)) : 1;
-        const ps = partial(st, su);
+        const su = Math.max(0, Math.min(1, progress * total - i));
+        const ps = fit(partial(st, su));
         if (ps.length < 2) return;
         reedStroke(p, ps, redW, EG.ink.red);
         if (last && su > 0 && su < 1) redTips.push(ps[ps.length - 1]);
@@ -187,5 +207,5 @@ export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
     }
   }
   const xs = poly.map((q) => q[0]), ys = poly.map((q) => q[1]);
-  return {box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], redTips, rowsY};
+  return {box: [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)], redTips, rowsY, blackTip};
 };

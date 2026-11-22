@@ -6,12 +6,12 @@ import type {V3} from '../kit/space';
 import {type YCam} from '../kit/ycam';
 import {paintFigureAt} from '../kit/figure-at';
 import {CREW, makeFigure, penProp, POSES, SCALE, SCRIBE} from './cast';
-import {drawFigure, type Placed} from './cutout';
+import {drawFigure, type Placed, type Pose} from './cutout';
 import {awning, flakeStand, longShadow, paintAnimals, paintDM1Back} from './dm1';
-import {paintFlake} from './flake';
+import {paintFlake, partial} from './flake';
 import {MEASURE} from './measure';
 import {BASE, EG, lineW, paintWall, wallXf, type Xf} from './style';
-import {CREW3D, dryAnchors, paintHeadBand, paintScribe, SCRIBE3D, SEBA_BAND} from './village-cast';
+import {CREW3D, dryAnchors, LINEN, paintHeadBand, paintScribe, SCRIBE3D, SEBA_BAND} from './village-cast';
 
 // EDU-EP35-SHORT B02-SH03 "the wall opens" (VD35-19; Film W3.1 group 2a LF-TR, 2026-11-22; brief R2 transition). ONE canvas: the SET-DM1 village
 // is painted first through the village camera, then the wall's plaster pieces are drawn over it as opaque flat polygons (no alpha blend:
@@ -21,26 +21,26 @@ import {CREW3D, dryAnchors, paintHeadBand, paintScribe, SCRIBE3D, SEBA_BAND} fro
 
 /** Wall camera at the break (phase A ends f14 at s 1.36, held through phase B). */
 export const WALL_CAM = {s: 1.36, view: [1260, 450] as Pt};
-const FLAT_HIPS: Pt = [1320, BASE.r1];
-const PEN_LEN = 120;
+export const FLAT_HIPS: Pt = [1320, BASE.r1];
+export const PEN_LEN = 120;
 
 /** The flat scribe of B02-SH02's held vow pose (pen raised, smug), as drawn by group 1 (cast.ts / cutout.ts). */
-const flatScribe = () => makeFigure(SCRIBE, {seated: true, face: 'smug', hands: {F: {kind: 'fist', shows: 'back'}}, props: [penProp('handF', 58, PEN_LEN)]});
+export const flatScribe = () => makeFigure(SCRIBE, {seated: true, face: 'smug', hands: {F: {kind: 'fist', shows: 'back'}}, props: [penProp('handF', 58, PEN_LEN)]});
 /** `vowHold` (new flat key for the B02-SH02 hold and B02-SH03 phase A): the penUp torso and head with the arm folded so the reed pen stands up in
  *  front of his face like a pointer. Angles found by a dry-run search so the flat pen tip lands on the four-head 3D scribe's natural raised pen
  *  (hand 0.3 m forward and 0.36 m above the shoulder, pen tilted 21 deg forward of vertical): the group 1 `penUp` (arm straight up) put the
  *  flat tip 0.68 m above the 3D head, past a four-head arm's reach (0.52 m + pen), so its pen could not be matched without stretching the arm. */
 export const VOW_PEN_ANG = -1.2;
-const FLAT_POSE = {...POSES.penUp, a: {...POSES.penUp.a, armF: 56, foreF: 131, handF: 20}, lift: 10};
+export const FLAT_POSE = {...POSES.penUp, a: {...POSES.penUp.a, armF: 56, foreF: 131, handF: 20}, lift: 10};
 
 /** Reed mat on the wall (wall px), as `looks.ts` group 1. */
-const wallMat = (p: Painter, xf: Xf, x0: number, x1: number, y: number) => {
+export const wallMat = (p: Painter, xf: Xf, x0: number, x1: number, y: number) => {
   p.flat(EG.yellowOchre, [xf.pt([x0, y - 10]), xf.pt([x1, y - 10]), xf.pt([x1 + 6, y]), xf.pt([x0 - 6, y])]);
   for (let x = x0 + 14; x < x1; x += 22) { p.inkStill(3600 + x, 'rotring', '#a87a2a', lineW(1.6 * xf.k)); p.brush.spline([xf.pt([x, y - 9]), xf.pt([x + 4, y - 1])], 0); }
   p.inkStill(3599, 'rotring', EG.black, lineW(2.2 * xf.k)); p.brush.spline([xf.pt([x0 - 6, y]), xf.pt([x0, y - 10]), xf.pt([x1, y - 10]), xf.pt([x1 + 6, y]), xf.pt([x0 - 6, y])], 0.2);
 };
 /** Flake on its low stand (wall px), as `looks.ts` group 1 `standWithFlake`. */
-const wallStand = (p: Painter, xf: Xf, x: number, base: number, w: number, topH = 52) => {
+export const wallStand = (p: Painter, xf: Xf, x: number, base: number, w: number, topH = 52) => {
   const top = base - topH, half = w * 0.55;
   for (const [a, b] of [[x - half + 8, x - half + 18], [x + half - 18, x + half - 8]]) p.flat(EG.wood, [xf.pt([a, top]), xf.pt([b, top]), xf.pt([b, base]), xf.pt([a, base])]);
   p.flat(EG.wood, [xf.pt([x - half, top - 8]), xf.pt([x + half, top - 8]), xf.pt([x + half, top]), xf.pt([x - half, top])]);
@@ -52,12 +52,13 @@ const wallStand = (p: Painter, xf: Xf, x: number, base: number, w: number, topH 
 
 /** The whole wall at the break as one picture through `xf` (wall camera, optionally moved): plaster, rulings, band, W5/W6 at the left edge, the
  *  scribe on his mat with the flake on its stand. Returns the flat scribe's placement. */
-const paintWallPicture = (p: Painter, xf: Xf): Placed => {
+export const paintWallPicture = (p: Painter, xf: Xf, scribe?: {rig: ReturnType<typeof makeFigure>; pose: Pose}): Placed => {
   paintWall(p, xf, {x0: 760, x1: 1760, top: 20, bottom: 1600, seed: 35});
   [4, 5].forEach((i) => drawFigure(p, xf, makeFigure(CREW[i]), POSES.stand, {foot: [120 + i * 140, BASE.r1], facing: 1, id: 10 + i}));
   wallMat(p, xf, 1180, 1460, BASE.r1);
   wallStand(p, xf, 1120, BASE.r1, 130);
-  return drawFigure(p, xf, flatScribe(), FLAT_POSE, {foot: FLAT_HIPS, s: SCALE.scribe, facing: -1, id: 20});
+  // W5.2 (Boss): B02-SH02 paints this same picture with its own scribe pose (the vow), so its last frame equals B02-SH03 frame 0
+  return drawFigure(p, xf, scribe?.rig ?? flatScribe(), scribe?.pose ?? FLAT_POSE, {foot: FLAT_HIPS, s: SCALE.scribe, facing: -1, id: 20});
 };
 
 // ---- Voronoi pieces (wall px) ----
@@ -130,20 +131,24 @@ export const matchCam = (t: number): {cam: YCam; flatHead: Pt; flatTip: Pt; flat
  * `f` on top. `mode`: 'frame' = the look frame; 'wall' = phase A only (no piece moved: f14); 'village' = no pieces (the 3D side alone);
  * 'match' = the village with the flat scribe's outline and the four match marks (QA).
  */
-export const paintTransition = (p: Painter, o: {f: number; t: number; mode?: 'frame' | 'wall' | 'village' | 'match'}) => {
+export const paintTransition = (p: Painter, o: {f: number; t: number; mode?: 'frame' | 'wall' | 'village' | 'match'; wallS?: number; crack?: number; cam?: YCam}) => {
+  // W5.2 (Boss, B02-SH03 shot): `wallS` the wall camera scale of phase A (default the break scale 1.36), `crack` 0..1 the hairline growth of
+  // phase A (default 1, the look frames), `cam` the village camera of phase C (default the match camera). Defaults give the look frames.
   const mode = o.mode ?? 'frame';
   const {cam, flatHead, flatTip, flatH} = matchCam(o.t);
-  const c = cam;
+  const c = o.cam ?? cam;
   if (mode !== 'wall') {
     paintDM1Back(p, c, {t: o.t});
     // crew line W3..W6 at their marks (W1, W2 out of frame left), the scribe, the stand
-    const crew: [keyof typeof CREW3D, V3][] = [['W3', [-3.6, 0, 0.3]], ['W4', [-2.9, 0, 0.3]], ['W5', [-2.2, 0, 0.3]], ['W6', [-1.5, 0, 0.3]]];
+    // W5.2: W1 and W2 join (off frame at the match camera, in frame when phase C pulls back); W4 wears his linen eye band (B03-SH01 continuity)
+    const crew: [keyof typeof CREW3D, V3][] = [['W1', [-5.0, 0, 0.3]], ['W2', [-4.3, 0, 0.3]], ['W3', [-3.6, 0, 0.3]], ['W4', [-2.9, 0, 0.3]], ['W5', [-2.2, 0, 0.3]], ['W6', [-1.5, 0, 0.3]]];
     crew.forEach(([, at], i) => longShadow(p, c, 35960 + i, at, 1.72, 0.2, 45));
     longShadow(p, c, 35966, [0.15, 0, -0.05], 1.07, 0.3, 45);
     paintAnimals(p, c, o.t);
     crew.forEach(([id, at], i) => {
       const a = paintFigureAtSafe(p, c, id, at, o.t, i);
       if (a && id === 'W5') paintHeadBand(p, a, 0, 'right', SEBA_BAND, 35975);
+      if (a && id === 'W4') paintHeadBand(p, a, 0, 'right', LINEN, 35976, {eye: true});
     });
     const s = paintScribe(p, c, {at: [0.15, 0, -0.05], view: 'left', act: 'penUp', face: 'smug', t: o.t, seed: 35980, penAng: VOW_PEN_ANG});
     flakeStand(p, c, {rows: 3, u: 0.5});
@@ -160,7 +165,7 @@ export const paintTransition = (p: Painter, o: {f: number; t: number; mode?: 'fr
     }
   }
   if (mode === 'village') return;
-  const xf0 = wallXf(WALL_CAM.s, ...WALL_CAM.view);
+  const xf0 = wallXf(o.wallS ?? WALL_CAM.s, ...WALL_CAM.view);
   if (mode === 'match') {
     // flat scribe outline over the village + the match marks (head centres: circles; pen tips: crosses; flat = red, 3D = blue)
     const NOINK = {...p, flat: () => undefined} as Painter;
@@ -176,8 +181,10 @@ export const paintTransition = (p: Painter, o: {f: number; t: number; mode?: 'fr
   }
   // Pieces: Voronoi cells over the visible wall (wall px), seeded round the pen tip; start frames by distance from the tip (the four at the pen
   // go at about f6, the outer ring f11-f15; estimate, brief phase B f14-34); pieces past the bottom of the frame are skipped.
-  const rect: [number, number, number, number] = [860, 85, 1660, 1505];
+  // W5.2: the cell rectangle reaches past the frame at phase A's s 1.32 (was 860, 85, 1660, 1505: exactly the frame at s 1.36)
+  const rect: [number, number, number, number] = [840, 60, 1680, 1540];
   const tipWall: Pt = [WALL_CAM.view[0] + (flatTip[0] - 540) / WALL_CAM.s, WALL_CAM.view[1] + (flatTip[1] - 490) / WALL_CAM.s];
+  const crack = o.crack ?? 1;
   const seeds = pieceSeeds(tipWall);
   const cells = voronoi(seeds, rect);
   const order = cells.map((cell, i) => ({cell, i, d: Math.hypot(centroid(cell)[0] - tipWall[0], centroid(cell)[1] - tipWall[1])}));
@@ -205,12 +212,18 @@ export const paintTransition = (p: Painter, o: {f: number; t: number; mode?: 'fr
     const xf: Xf = {pt: (q) => move(xf0.pt(q)), k: xf0.k * Math.sqrt(st.tip)};
     const cp = clipPolyPainter(p, poly);
     paintWallPicture(cp, xf);
-    // crack ribbon round the piece (black hairline, DF-20261121-flat-ink-lines)
-    p.inkStill(36200 + i, 'rotring', EG.black, lineW(st.tau > 0 ? 2.2 : 1.8));
-    p.brush.spline([...poly, poly[0]], 0);
+    // crack ribbon round the piece (black hairline, DF-20261121-flat-ink-lines); W5.2: a still piece's ribbon grows with `crack`, nearest the
+    // pen tip first, from the outline point nearest the tip
+    const ci = st.tau > 0 ? 1 : Math.max(0, Math.min(1, (crack - 0.45 * Math.min(1, d / 700)) / 0.55));
+    if (ci > 0) {
+      const tipS = xf0.pt(tipWall), k0 = poly.reduce((b, q, j) => (Math.hypot(q[0] - tipS[0], q[1] - tipS[1]) < Math.hypot(poly[b][0] - tipS[0], poly[b][1] - tipS[1]) ? j : b), 0);
+      const ring = [...poly.slice(k0), ...poly.slice(0, k0), poly[k0]];
+      const line = ci < 1 ? partial(ring, ci) : ring;
+      if (line.length >= 2) { p.inkStill(36200 + i, 'rotring', EG.black, lineW(st.tau > 0 ? 2.2 : 1.8)); p.brush.spline(line, 0); }
+    }
   });
   // a few plaster grains falling
-  if (mode === 'frame') for (let k = 0; k < 26; k++) {
+  if (mode === 'frame' && crack > 0) for (let k = 0; k < 26; k++) {
     const x = 380 + hash(k * 3.7) * 600, y0 = 420 + hash(k * 5.1) * 700, fall = 0.5 * 9000 * Math.pow(Math.max(0, (o.f - 6 - hash(k) * 4) / 30), 2);
     const y = y0 + fall, r = 2 + hash(k * 1.3) * 4;
     if (y < 1920) hardFill(p, 36300 + k, hash(k * 2.2) > 0.5 ? '#e6d3ad' : '#cdb894', [[x - r, y], [x, y - r], [x + r, y], [x, y + r]]);

@@ -15,6 +15,10 @@
     "store": "library/sound/ambience/creature/creature_mosquito-whine-circling_01.wav",
     "sha256": "1c7e717a5745b7cd0168a518039c608093a220f903b4b30e192f8840bcb1e4b1"
   },
+  "public/audio/edu/EDU-EP35-SHORT-draft-stem-v2.wav": {
+    "store": "projects/edu/EDU/draft/EDU-EP35-SHORT_draft2_stem.wav",
+    "sha256": "cb104b1345817ef6dee6cbf3ff8da18a53d83616675ae2877b4a31d4f9fa0e04"
+  },
   "public/audio/nature/nature_courtyard-hearth-sparrow_01.wav": {
     "store": "library/sound/ambience/nature/nature_courtyard-hearth-sparrow_01.wav",
     "sha256": "f5a6033001e31e91347fa736b67de9235745ba773e190777874aeb17a8cdac3e"
@@ -47,9 +51,17 @@
     "store": "library/sound/ambience/room/room_wall-cavity-air_01.wav",
     "sha256": "66a9725347613ee148744915fbbe477584134f2afc8e4c68b926bb740ef98835"
   },
+  "public/audio/stinger/stinger_clerk-ending-harp-resolve_01.wav": {
+    "store": "library/sound/music/stinger/stinger_clerk-ending-harp-resolve_01.wav",
+    "sha256": "285256db2b2b92787d502a1f4f185f526b9e7f5415840a67c234dcc49a6d6108"
+  },
   "public/audio/weather/weather_night-wind-rock_01.wav": {
     "store": "library/sound/ambience/weather/weather_night-wind-rock_01.wav",
     "sha256": "3042c9fe913bd120a3b64e4e765733f03362c796e78db9e3e8e17144fe4c14d3"
+  },
+  "public/narration/EDU-EP35-SHORT-narration-v1.wav": {
+    "store": "projects/edu/EDU/narration/ep35-voice-r31/narration.wav",
+    "sha256": "14321f16e646a36539290366761a3914f4f99c97466eecad5e87c46bd0081a99"
   },
   "public/sfx/comedy/comedy_pot-blorps-round_01.wav": {
     "store": "library/sound/sfx/comedy/comedy_pot-blorps-round_01.wav",
@@ -58,6 +70,18 @@
   "public/sfx/creature/creature_scorpion-scuttle-light_01.wav": {
     "store": "library/sound/sfx/creature/creature_scorpion-scuttle-light_01.wav",
     "sha256": "431970724f6add9107853a9f22ecc31d6ca95f0e36d9d35d86f04a4f3b15a317"
+  },
+  "public/sfx/creature/creature_scorpion-scuttle-light_02.wav": {
+    "store": "library/sound/sfx/creature/creature_scorpion-scuttle-light_02.wav",
+    "sha256": "df1ed14238f90c9b81500ed30c2ec86a8189be86547a04c0b1552f4329f5a4c4"
+  },
+  "public/sfx/creature/creature_scorpion-scuttle-light_03.wav": {
+    "store": "library/sound/sfx/creature/creature_scorpion-scuttle-light_03.wav",
+    "sha256": "ac6b9dc11b73b548bad60c4190a3b9f43ad93e6a6b687ff877968799b2f53508"
+  },
+  "public/sfx/creature/creature_scorpion-scuttle-light_04.wav": {
+    "store": "library/sound/sfx/creature/creature_scorpion-scuttle-light_04.wav",
+    "sha256": "e72e557038b937e6c2e7b77161add1462464df8831a37cf22658490d134965cb"
   },
   "public/sfx/foley/foley_bare-steps-earth_01.wav": {
     "store": "library/sound/sfx/foley/foley_bare-steps-earth_01.wav",
@@ -70,6 +94,10 @@
   "public/sfx/foley/foley_grain-pour-sack_01.wav": {
     "store": "library/sound/sfx/foley/foley_grain-pour-sack_01.wav",
     "sha256": "14c067c6dc7d1df6fcd3d0167fa6d7ef7b7d720e1d297e04adbe09b7e9a71699"
+  },
+  "public/sfx/foley/foley_hand-pat-sand_01.wav": {
+    "store": "library/sound/sfx/foley/foley_hand-pat-sand_01.wav",
+    "sha256": "66f80eba6caa8b6367aa903174c38b9ec1060dc6f770576018dd4fa915b32bee"
   },
   "public/sfx/foley/foley_limestone-flake-cascade_01.wav": {
     "store": "library/sound/sfx/foley/foley_limestone-flake-cascade_01.wav",
@@ -94,6 +122,10 @@
   "public/sfx/foley/foley_plaster-crumble-fall_01.wav": {
     "store": "library/sound/sfx/foley/foley_plaster-crumble-fall_01.wav",
     "sha256": "2f4245a2604f4dc40cdfd12795706269aa1efc75e5225f1aef451302d47c133a"
+  },
+  "public/sfx/foley/foley_plaster-crumble-fall_02.wav": {
+    "store": "library/sound/sfx/foley/foley_plaster-crumble-fall_02.wav",
+    "sha256": "7cff1452dfdba9cedff104ff045355b24bbc7341a35521272f75b9ffa8a6754d"
   },
   "public/sfx/foley/foley_plaster-grains-patter_01.wav": {
     "store": "library/sound/sfx/foley/foley_plaster-grains-patter_01.wav",
@@ -122,6 +154,10 @@
   "public/sfx/foley/foley_rice-sack-thud_01.wav": {
     "store": "library/sound/sfx/foley/foley_rice-sack-thud_01.wav",
     "sha256": "fdf01c8dcc5541cd6d739972d71aff0f90dcbd07d63ed08aaa72ab366b5450a3"
+  },
+  "public/sfx/foley/foley_sack-shoulder-thud_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sack-shoulder-thud_01.wav",
+    "sha256": "ab2b1a940436dd88e9d89217ee0de48fda4f36b58a7e4c8d73e24462c93e0ecf"
   },
   "public/sfx/foley/foley_small-stone-tick_01.wav": {
     "store": "library/sound/sfx/foley/foley_small-stone-tick_01.wav",
@@ -162,6 +198,10 @@
   "public/sfx/whoosh/whoosh_plaster-dust-shimmer_01.wav": {
     "store": "library/sound/sfx/whoosh/whoosh_plaster-dust-shimmer_01.wav",
     "sha256": "f626a6f7cbc515d066b5ee51af5d2bcf03a8b2ec989aedf5597dde24e435890e"
+  },
+  "public/sfx/whoosh/whoosh_plaster-dust-shimmer_02.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_plaster-dust-shimmer_02.wav",
+    "sha256": "3446e6ced8fd79c7d6e0500e71575bf0e377a5a1eaef66ba85592b885420cf9f"
   },
   "public/sfx/whoosh/whoosh_wind-lift-dust_01.wav": {
     "store": "library/sound/sfx/whoosh/whoosh_wind-lift-dust_01.wav",
