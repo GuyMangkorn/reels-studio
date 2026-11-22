@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Reels Hub</title>
+<!-- Served by `python3 -I scripts/hub/serve.py`. Read-only over /api/channels, /api/episodes/<ch>, /api/episode/<ch>/<ep>, /media/...; the Route tab frames /route. -->
+<style>
+:root {
+  --bg: #f6f5f1; --card: #ffffff; --ink: #1d1f1e; --dim: #666b68; --line: #dedcd4;
+  --accent: #0b6e63; --accent-ink: #ffffff; --accent-soft: #e0f0ed; --warn: #a1420b; --mark: #fff1b8;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #151716; --card: #1e2120; --ink: #ecebe6; --dim: #9aa09c; --line: #333836;
+    --accent: #4fc4b4; --accent-ink: #08211d; --accent-soft: #17332f; --warn: #f0a070; --mark: #4a4114;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", "Sukhumvit Set", sans-serif; }
+nav { position: sticky; top: 0; z-index: 2; background: var(--bg); border-bottom: 1px solid var(--line); }
+nav .in { max-width: 1180px; margin: 0 auto; padding: 10px 16px; display: flex; align-items: center; gap: 6px; }
+nav b { font-size: 17px; margin-right: 14px; letter-spacing: -0.01em; }
+nav a { color: var(--dim); text-decoration: none; padding: 6px 12px; border-radius: 8px; font-weight: 600; }
+nav a.on { background: var(--accent-soft); color: var(--accent); }
+nav a.off { opacity: .5; }
+main { max-width: 1180px; margin: 0 auto; padding: 20px 16px 56px; }
+a { color: var(--accent); }
+.dim { color: var(--dim); }
+input[type=search] { width: 100%; font: inherit; padding: 10px 14px; border-radius: 10px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); margin-bottom: 16px; }
+.ep { display: grid; grid-template-columns: 64px minmax(0, 1fr) auto; gap: 4px 14px; align-items: start;
+  background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 12px 14px; margin-bottom: 8px;
+  color: inherit; text-decoration: none; }
+.ep:hover { border-color: var(--accent); }
+.ep .n { font-weight: 700; font-size: 18px; color: var(--accent); }
+.ep .t { font-weight: 600; }
+.ep .s { grid-column: 2 / 4; font-size: 13px; color: var(--dim); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.tags { display: flex; gap: 4px; flex-wrap: wrap; justify-content: flex-end; }
+.tag { font-size: 12px; padding: 1px 8px; border-radius: 99px; border: 1px solid var(--line); color: var(--dim); white-space: nowrap; }
+.tag.yes { background: var(--accent-soft); border-color: transparent; color: var(--accent); font-weight: 600; }
+.hit { display: grid; grid-template-columns: 110px minmax(0, 1fr); gap: 10px; padding: 8px 12px; border-bottom: 1px solid var(--line);
+  color: inherit; text-decoration: none; }
+.hit:hover { background: var(--card); }
+.hit code, .line code { font: 600 13px ui-monospace, Menlo, monospace; color: var(--accent); }
+mark { background: var(--mark); color: inherit; border-radius: 3px; }
+.head { display: flex; flex-wrap: wrap; gap: 6px 14px; align-items: baseline; margin-bottom: 4px; }
+.head h1 { font-size: 22px; margin: 0; }
+.cols { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 24px; margin-top: 16px; }
+@media (max-width: 860px) { .cols { grid-template-columns: 1fr; } }
+.line { display: grid; grid-template-columns: 52px minmax(0, 1fr); gap: 10px; padding: 7px 10px; border-radius: 8px; scroll-margin-top: 70px; }
+.line:nth-child(odd) { background: var(--card); }
+.line:target { outline: 2px solid var(--accent); }
+.line a { text-decoration: none; }
+h2 { font-size: 13px; text-transform: uppercase; letter-spacing: .06em; color: var(--dim); margin: 22px 0 8px; }
+.media video, .media img { width: 100%; border-radius: 10px; background: #000; display: block; }
+.media .box { background: var(--card); border: 1px dashed var(--line); border-radius: 10px; padding: 14px; color: var(--dim); font-size: 14px; }
+details { margin-top: 22px; }
+summary { cursor: pointer; font-weight: 600; color: var(--accent); }
+.md { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 4px 18px 14px; margin-top: 10px; overflow-x: auto; font-size: 14px; }
+.md table { border-collapse: collapse; margin: 8px 0; }
+.md td, .md th { border: 1px solid var(--line); padding: 4px 8px; vertical-align: top; text-align: left; }
+.md h1 { font-size: 19px; } .md h2 { font-size: 15px; text-transform: none; letter-spacing: 0; color: var(--ink); }
+.banner { max-width: 980px; margin: 12px auto 0; padding: 8px 14px; border-radius: 8px; background: var(--accent-soft); color: var(--accent); font-size: 14px; font-weight: 600; }
+iframe { width: 100%; height: calc(100vh - 100px); border: 0; display: block; }
+.status { margin-top: 4px; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; cursor: pointer; }
+.status.open { -webkit-line-clamp: unset; }
+.spk { font-size: 12px; font-weight: 600; color: var(--dim); margin-right: 8px; }
+.note { background: var(--card); border: 1px solid var(--line); border-radius: 10px; padding: 16px; }
+</style>
+</head>
+<body>
+<nav><div class="in"><b>Reels Hub</b><span id="tabs"></span></div></nav>
+<div id="view"></div>
+<script>
+const $view = document.getElementById('view');
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;'}[c]));
+const get = async url => { const r = await fetch(url); if (!r.ok) throw new Error(url + ' ' + r.status); return r.json(); };
+let channels = [], cache = {};
+
+function tabs(active) {
+  const items = channels.map(c => [c.id, c.label, c.enabled]).concat([['route', 'Route model', true]]);
+  document.getElementById('tabs').innerHTML = items.map(([id, label, on]) =>
+    `<a href="#${id}" class="${id === active ? 'on' : ''} ${on ? '' : 'off'}">${esc(label)}</a>`).join('');
+}
+
+function tag(on, label) { return `<span class="tag ${on ? 'yes' : ''}">${label}</span>`; }
+
+async function episodesOf(ch) { return cache[ch] ??= await get(`/api/episodes/${ch}?lines=1`); }
+
+function highlight(text, q) {
+  if (!q) return esc(text);
+  const i = text.toLowerCase().indexOf(q.toLowerCase());
+  return i < 0 ? esc(text) : esc(text.slice(0, i)) + '<mark>' + esc(text.slice(i, i + q.length)) + '</mark>' + esc(text.slice(i + q.length));
+}
+
+async function listView(ch) {
+  $view.innerHTML = `<main><input type="search" id="q" placeholder="ค้นบท ทุกตอน (เช่น คำในบท, L07, EP30)" autofocus><div id="out" class="dim">กำลังโหลด…</div></main>`;
+  const eps = await episodesOf(ch), q = document.getElementById('q'), out = document.getElementById('out');
+  const render = () => {
+    const term = q.value.trim();
+    if (!term) {
+      out.className = '';
+      out.innerHTML = eps.map(e => `<a class="ep" href="#${ch}/${e.ep}">
+        <span class="n">EP${String(e.n).padStart(2, '0')}</span>
+        <span class="t">${esc(e.publish_title || e.title)}</span>
+        <span class="tags">${tag(e.script, 'บท')}${tag(e.draft, 'draft')}${tag(e.final, 'final')}${tag(e.cover, 'ปก')}${e.review ? tag(true, 'รีวิว') : ''}</span>
+        <span class="s">${esc(e.status) || '&nbsp;'}</span></a>`).join('');
+      return;
+    }
+    const epMatch = term.match(/^ep\s*0*(\d+)$/i);
+    const idMatch = term.match(/^([lv])\s*0*(\d+)$/i);
+    const hits = [];
+    for (const e of eps) {
+      if (epMatch && e.n !== +epMatch[1]) continue;
+      for (const l of e.lines || []) {
+        if (epMatch || (idMatch ? l.id.toLowerCase() === (idMatch[1] + String(idMatch[2]).padStart(2, '0')).toLowerCase()
+                                : l.text.toLowerCase().includes(term.toLowerCase()))) hits.push([e, l]);
+      }
+    }
+    out.className = '';
+    out.innerHTML = hits.length ? `<div class="dim" style="margin-bottom:6px">${hits.length} บรรทัด</div>` + hits.slice(0, 300).map(([e, l]) =>
+      `<a class="hit" href="#${ch}/${e.ep}/${l.id}"><span><code>EP${String(e.n).padStart(2, '0')} ${l.id}</code></span>
+       <span>${highlight(l.text, epMatch || idMatch ? '' : term)}</span></a>`).join('') : '<p class="dim">ไม่เจอ</p>';
+  };
+  q.addEventListener('input', render);
+  render();
+}
+
+function markdown(src) {
+  // Enough Markdown for script files: headings, tables, bullets, bold, code, links (relative links become plain text).
+  const inline = s => esc(s).replace(/`([^`]+)`/g, '<code>$1</code>').replace(/\*\*([^*]+)\*\*/g, '<b>$1</b>')
+    .replace(/\[([^\]]+)\]\((https?:[^)]+)\)/g, '<a href="$2" target="_blank" rel="noopener">$1</a>').replace(/\[([^\]]+)\]\([^)]*\)/g, '$1');
+  const out = [], lines = src.split('\n');
+  for (let i = 0; i < lines.length; i++) {
+    const l = lines[i];
+    if (/^\s*\|/.test(l)) {
+      const rows = [];
+      while (i < lines.length && /^\s*\|/.test(lines[i])) rows.push(lines[i++]);
+      i--;
+      const cells = r => r.trim().replace(/^\||\|$/g, '').split('|').map(c => c.trim());
+      out.push('<table>' + rows.filter(r => !/^\s*\|[\s:|-]+\|\s*$/.test(r)).map((r, k) =>
+        '<tr>' + cells(r).map(c => k ? `<td>${inline(c)}</td>` : `<th>${inline(c)}</th>`).join('') + '</tr>').join('') + '</table>');
+    } else if (/^#{1,6}\s/.test(l)) {
+      const n = l.match(/^#+/)[0].length;
+      out.push(`<h${n}>${inline(l.replace(/^#+\s*/, ''))}</h${n}>`);
+    } else if (/^\s*[-*]\s/.test(l)) {
+      out.push(`<div style="padding-left:${l.search(/\S/) * 6 + 14}px;text-indent:-12px">• ${inline(l.replace(/^\s*[-*]\s/, ''))}</div>`);
+    } else if (l.trim()) out.push(`<p>${inline(l)}</p>`);
+  }
+  return out.join('\n');
+}
+
+async function episodeView(ch, ep, lineId) {
+  $view.innerHTML = '<main class="dim">กำลังโหลด…</main>';
+  const e = await get(`/api/episode/${ch}/${ep}`);
+  const media = (kind, label) => {
+    const on = e[kind];
+    if (!on) return `<h2>${label}</h2><div class="box">ยังไม่มี${kind === 'draft' ? ' (draft cut อยู่ใน worktree ที่ยังเปิดอยู่เท่านั้น ดูใน Draft tab ของหน้ารีวิวได้)' : ''}</div>`;
+    const src = `/media/${ch}/${ep}/${kind}`;
+    return `<h2>${label}</h2>` + (kind === 'cover' ? `<a href="${src}" target="_blank"><img src="${src}" alt="cover"></a>`
+                                                    : `<video src="${src}" controls preload="metadata" playsinline></video>`);
+  };
+  $view.innerHTML = `<main>
+    <div class="head"><a href="#${ch}">← ทุกตอน</a><h1>EP${String(e.n).padStart(2, '0')} · ${esc(e.title)}</h1></div>
+    <div class="dim"><code>${esc(e.id)}</code>${e.revision ? ` · บท <code>${esc(e.revision)}</code>` : ''} · checkout <code>${esc(e.checkout)}</code>${e.review ? ` · <a href="${esc(e.review)}" target="_blank" rel="noopener">หน้ารีวิว ↗</a>` : ''}</div>
+    <div class="dim status" title="${esc(e.status)}">${esc(e.status)}</div>
+    <div class="cols">
+      <section>
+        <h2>บท · ${e.lines.length} บรรทัด</h2>
+        ${e.lines.length ? '<div>' + e.lines.map(l => `<div class="line" id="${l.id}"><a href="#${ch}/${ep}/${l.id}"><code>${l.id}</code></a><span>${l.speaker ? `<span class="spk">${esc(l.speaker)}</span>` : ''}${esc(l.text)}</span></div>`).join('') + '</div>'
+                         : '<p class="dim">ยังไม่มีบรรทัด L ในบท</p>'}
+        ${e.markdown ? `<details><summary>บทเต็ม (script.md)</summary><div class="md">${markdown(e.markdown)}</div></details>` : ''}
+      </section>
+      <aside class="media">
+        ${e.publish_title ? `<h2>ชื่อคลิป</h2><div>${esc(e.publish_title)}</div>` : ''}
+        ${media('final', 'Final')}${media('cover', 'ปก')}${media('draft', 'Draft ล่าสุด')}
+      </aside>
+    </div></main>`;
+  document.querySelector('.status')?.addEventListener('click', ev => ev.currentTarget.classList.toggle('open'));
+  if (lineId) document.getElementById(lineId)?.scrollIntoView({block: 'center'});
+  if (lineId) document.getElementById(lineId)?.setAttribute('style', 'outline:2px solid var(--accent)');
+}
+
+async function route() {
+  const [first, ep, line] = (location.hash.slice(1) || channels.find(c => c.enabled)?.id || 'route').split('/');
+  tabs(first);
+  try {
+    if (first === 'route') { $view.innerHTML = '<div class="banner">ใช้กับ edu (reels-creator) เท่านั้น: reels-fiction ยังไม่มี hook ที่อ่านไฟล์นี้</div><iframe src="/route" title="Route model"></iframe>'; return; }
+    const ch = channels.find(c => c.id === first);
+    if (!ch) { $view.innerHTML = '<main class="dim">ไม่มีแท็บนี้</main>'; return; }
+    if (!ch.enabled) { $view.innerHTML = `<main><div class="note"><b>${esc(ch.label)}</b> ยังไม่เปิดใช้<br><span class="dim">${esc(ch.note)} (scripts/hub/channels.json)</span></div></main>`; return; }
+    ep ? await episodeView(first, ep, line) : await listView(first);
+  } catch (err) { $view.innerHTML = `<main><div class="note">โหลดไม่ได้: ${esc(err.message)}</div></main>`; }
+}
+
+(async () => {
+  channels = await get('/api/channels');
+  addEventListener('hashchange', route);
+  route();
+})();
+</script>
+</body>
+</html>
