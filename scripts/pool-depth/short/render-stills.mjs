@@ -1,7 +1,7 @@
 // Usage: node scripts/pool-depth/short/render-stills.mjs <outDir> name=frame [name=frame ...]
 // Renders composition-global stills of POOLDEPTH-SHORT with the same bundle/render path as scripts/render.mjs.
 // Used for the scene samples and QA frames; outputs go under ignored out/.
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../../bundle-temp.mjs';
 import {openBrowser, selectComposition, renderStill} from '@remotion/renderer';
 import path from 'node:path';
 import {mkdir} from 'node:fs/promises';

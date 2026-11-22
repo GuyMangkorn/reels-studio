@@ -1,5 +1,5 @@
 // Render the kit catalog still. Usage: node scripts/painted-kit/catalog.mjs --out=DIR  -> DIR/KIT-CATALOG.png (1600x2870)
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';

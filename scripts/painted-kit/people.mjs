@@ -2,7 +2,7 @@
 // one bundle, one Chrome.
 // Usage: node scripts/painted-kit/people.mjs --out=DIR [--only=<id,id>]  -> DIR/KIT-PEOPLE-LINEUP.png, DIR/KIT-PERSON-<id>.png,
 //        DIR/KIT-EXPRESSIONS.png, DIR/KIT-WARDROBE.png   (--only takes PEOPLE ids or composition ids, e.g. --only=KIT-WARDROBE,KIT-EXPRESSIONS)
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {getCompositions, openBrowser} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';

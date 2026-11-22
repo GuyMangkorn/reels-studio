@@ -11,7 +11,7 @@
 // A/B props: paintSeedEager (eager seeding), paintFlatOff (opaque washes and ink lines back through p5.brush, src/painted/flatFill.ts),
 // paintFlatLinesOff (only the ink lines back through p5.brush).
 // A shot can label its sections with globalThis.__paintMark?.('name'): the profile's byLabel is [ms in polygon + spline, calls].
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from './bundle-temp.mjs';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import fs from 'node:fs';
 import path from 'node:path';

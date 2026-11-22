@@ -2,7 +2,7 @@
 // p5.brush painting (`soundOnly`, as scripts/segments.mjs does) and no loudness normalization, so the measured mix is the
 // raw runtime mix. Not a review render: picture is not produced. Output stays under out/ (ignored).
 // Usage: node scripts/hanako/short/render-sound-range.mjs <CompositionId> <fromFrame> <toFrame> <out.wav>
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../../bundle-temp.mjs';
 import {openBrowser, selectComposition, renderMedia} from '@remotion/renderer';
 import path from 'node:path';
 import {mkdir} from 'node:fs/promises';

@@ -2,7 +2,7 @@
 // Usage: node scripts/world-fog/stills.mjs --out=DIR [--entry=src/index.ts] [--id=WFOG-EP01-SHORT] [--frames=0,40,108-110,G-G:step]
 // Files are named <shot ID>_G<frame>.png (shot from the SS-R3.2 G ranges in src/painted/worldfog/space.ts SHOT_ROWS).
 // Labelled previews: --entry=src/painted/worldfog/qa.tsx --id=WFOG-QA (burned-in shot ID, TH time, G and f).
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {mkdir, readFile} from 'node:fs/promises';
 import path from 'node:path';

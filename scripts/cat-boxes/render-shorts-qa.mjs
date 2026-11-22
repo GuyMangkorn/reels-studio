@@ -1,4 +1,4 @@
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, renderMedia, renderStill, selectComposition} from '@remotion/renderer';
 import {execFile} from 'node:child_process';
 import {createHash} from 'node:crypto';

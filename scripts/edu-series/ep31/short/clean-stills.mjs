@@ -5,7 +5,7 @@
 //   MODE raw    = as shaded, and the shade off too (input prop shade:false)     -> the raw plate band
 //   MODE f<n>   = the cut as rendered (captions, label, mark) with every plate's shade peak set to <n> (f0.35): the phone-size legibility sweep
 //   MODE s<n>   = as shaded with every plate's shade peak set to <n> (s0.35): the strength sweep
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../../../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';
 import {renderStills} from '../../../stills.mjs';
 import path from 'node:path';

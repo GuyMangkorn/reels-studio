@@ -22,7 +22,7 @@
 // --shots / --missing render single shots ±1 s (360x640 proxies, <shot>_<draft|final>.mp4), e.g. to re-check one fix.
 // Prints one line per shot, then the build command.
 // Defaults to --gl=angle; per-run timings and cache counts are written to out/logs/render-clips-*.jsonl.
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';

@@ -1,7 +1,7 @@
 // Spike SPK-ZC2-01: renders the ZC2-ANIM test (src/painted/zcondo2/anim-index.ts) to out/<ID>/<ID>.mp4 at full size, --gl=angle.
 // render.mjs is hard-wired to src/index.ts and timeline compositions (scene cache), so this one-off bundles the spike entry itself.
 // usage: node scripts/zombie-condo2/render-anim.mjs ZC2-ANIM [--stills=0,60,64]
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition, renderMedia} from '@remotion/renderer';
 import {renderStills} from '../stills.mjs';
 import {mkdir} from 'node:fs/promises';

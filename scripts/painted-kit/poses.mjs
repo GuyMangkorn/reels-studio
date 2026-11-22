@@ -1,7 +1,7 @@
 // Render the pose library sheets (src/painted/kit/poses-sheet.tsx): KIT-POSES (all poses) and the pages KIT-POSES-A/B/C, one bundle, one Chrome.
 // Usage: node scripts/painted-kit/poses.mjs --out=DIR [--only=KIT-POSES,KIT-POSES-C]  -> DIR/<COMPOSITION>.png
 //        node scripts/painted-kit/poses.mjs --out=DIR --close=P13,P14 [--unit=500] [--cols=1] [--name=close-a]  -> DIR/<name>.png (the chosen poses, larger)
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {getCompositions, openBrowser, selectComposition} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';
