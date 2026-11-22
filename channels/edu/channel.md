@@ -16,7 +16,8 @@
 
 ## Rules of this channel
 
-- **Script:** [script.md](script.md) (the fun bar and ER01–ER14: one story with a victim, bits, gossiping narrator, escalation, punchline ending, hook, wow facts, bold true lines, pitch check).
+- **Script:** [script.md](script.md) (the fun bar and ER01–ER16: one story with a victim, bits, gossiping narrator, escalation, punchline ending, hook, wow facts, bold true lines, pitch check).
+- **Opening (trial; Film, Editor):** the first shot and the first caption cards follow [ER15](script.md#er15): picture change and the odd word within 1.5 s, the odd thing large and bright in frame 0 (user, 22 Nov 2026; reviewed after three episodes).
 - **Categories:** [categories.md](categories.md) (CAT01–CAT10, the category index); the user picks categories before Preaw pitches ([category pick](categories.md#category-pick); user, 17 Nov 2026).
 - **Numbers:** [performance.md](performance.md); the coordinator adds a row per posted video ([performance record](../../docs/delivery-workflow.md#performance-record)).
 - **Look:** the [project defaults](../../docs/delivery-workflow.md#project-defaults) (painted 3D camera, the four-head cast) with the [retention camera](../../docs/cinematography-principles.md#retention-camera). No `look.md` yet.
