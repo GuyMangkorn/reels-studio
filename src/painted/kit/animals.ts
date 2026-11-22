@@ -65,6 +65,10 @@ export type AnimalPose = {
    * the near side to the front paws. Absent or 0 = the lie drawing before.
    */
   loaf?: number;
+  /** Cat, front view, sitting (EDU-EP33 B01-SH02 paw-lick): 0..1 raises the screen-left forepaw to the chin. Two-bone arm: the shoulder stays, the elbow folds out and down against the ribs, the forearm comes up to the paw, and the paw is drawn after the head so it sits in front of the muzzle. Absent or 0 = the plain pose. */
+  pawUp?: number;
+  /** With `pawUp`: the picture point (px) the raised paw reaches for instead of the chin, e.g. a push on a vase (EDU-EP33 B07-SH02). The elbow folds out and the arm stops at its full length if the point is out of reach. */
+  pawTo?: [number, number];
   /**
    * Cat front-view head acting (EDU-EP32 B02-SH03; opt-in, absent = unchanged). `catLook` -1..1: the head turns toward screen left (-) or right (+)
    * with the dogs' `look` geometry (skull 0.07 head sizes, face 0.1 further, far eye narrowed); cats ignore `look` so existing cat frames stay as
@@ -813,6 +817,19 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     const loafK = isCat && state === 'lie' ? 1 + 0.14 * clamp(pose.loaf ?? 0) : 1; // the loaf body is a little rounder
     const wR = (isCat ? 0.4 : 0.44) * def.build * breathe * loafK, wC = (isCat ? 0.38 : 0.5) * def.build * breathe * loafK;
     const R = lerpRig(profRig(from), profRig(state), u);
+    const reachK = isCat && state === 'stand' && pose.pawTo ? ease01(clamp(pose.pawUp ?? 0)) : 0;
+    if (reachK > 0.01 && pose.pawTo) {
+      // Cat profile (EDU-EP33 B07-SH01 scratch): the near foreleg reaches for `pawTo` (picture px), paw tip on it. Two bones to the wrist, elbow folded back
+      // (the smaller u); the foot keeps its length and hangs from the wrist.
+      const [top, elbow0, wrist0, foot0] = R.nf, len = (a: UV, b: UV) => Math.hypot(b[0] - a[0], b[1] - a[1]);
+      const l1 = len(top, elbow0), l2 = len(elbow0, wrist0), l3 = len(wrist0, foot0);
+      const goal: UV = [(dir * (pose.pawTo[0] - g[0])) / s, (g[1] - pose.pawTo[1]) / s], wg: UV = [goal[0] - 0.02, goal[1] + l3];
+      const dx = wg[0] - top[0], dy = wg[1] - top[1], dl = Math.hypot(dx, dy) || 1, d = Math.min(dl, l1 + l2 - 0.01);
+      const a = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - a * a)), ux = dx / dl, uy = dy / dl;
+      const c1: UV = [top[0] + a * ux - h * uy, top[1] + a * uy + h * ux], c2: UV = [top[0] + a * ux + h * uy, top[1] + a * uy - h * ux];
+      const elbow = c1[0] < c2[0] ? c1 : c2, wrist: UV = [top[0] + ux * d, top[1] + uy * d];
+      R.nf = [top, lerpUV(elbow0, elbow, reachK), lerpUV(wrist0, wrist, reachK), lerpUV(foot0, [wrist[0] + 0.02, wrist[1] - l3], reachK)];
+    }
     if (sniff) R.H = lerpUV(R.H, [R.sh[0] + 0.42, 0.2], sniff * 0.9);
     if (pose.headDown) R.H = lerpUV(R.H, [R.sh[0] + 0.3, 0.38], ease01(pose.headDown)); // K3: held at bowl height, no sniff dips
     const tiltA = (-(pose.tilt ?? 0) * Math.PI) / 180, leanK = ease01(pose.lean ?? 0);
@@ -1050,8 +1067,22 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     }
   }
   if (!seatedFinish) tail(R.tail);
-  const frontLegs = () => {
+  const pawUp = isCat && state === 'sit' ? clamp(pose.pawUp ?? 0) : 0;
+  if (pawUp > 0.01) {
+    const [top, mid0, foot0] = R.fl, e = ease01(pawUp);
+    const l1 = Math.hypot(mid0[0] - top[0], mid0[1] - top[1]), l2 = Math.hypot(foot0[0] - mid0[0], foot0[1] - mid0[1]);
+    const goal: UV = pose.pawTo ? [(pose.pawTo[0] - g[0]) / s, (g[1] - pose.pawTo[1]) / s] : [-0.075, R.H[1] - 0.17];
+    const dx = goal[0] - top[0], dy = goal[1] - top[1], d = Math.min(Math.hypot(dx, dy), l1 + l2 - 0.01);
+    const a = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - a * a));
+    const ux = dx / Math.hypot(dx, dy), uy = dy / Math.hypot(dx, dy);
+    // The elbow bends out and away from the body centre (the smaller x of the two circle crossings).
+    const c1: UV = [top[0] + a * ux - h * uy, top[1] + a * uy + h * ux], c2: UV = [top[0] + a * ux + h * uy, top[1] + a * uy - h * ux];
+    const elbow = c1[0] < c2[0] ? c1 : c2;
+    R.fl = [top, lerpUV(mid0, elbow, e), lerpUV(foot0, [top[0] + ux * d, top[1] + uy * d], e)];
+  }
+  const frontLegs = (only?: number) => {
   for (const [k, pts] of [R.fl, R.fr].entries()) {
+    if (only !== undefined ? k !== only : pawUp > 0.01 && k === 0) continue;
     if (def.feathered) {
       // Close-shot legs: a heavier elbow tapering to a slim pastern, a small bend at the wrist, a feathered fringe down the back (outer side) and a round paw.
       const sd = k === 0 ? -1 : 1, line = resample(pts, 6);
@@ -1063,7 +1094,8 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
       // Soft cat foreleg: a smooth column, fuller at the elbow, a round paw with two toe creases.
       const line = smoothLine(pts, 4), lw = line.map((_, i) => 0.14 - 0.05 * Math.sin((Math.PI / 2) * Math.min(1, (i / (line.length - 1)) * 1.3)));
       const col = tube(line, lw), m = line.length;
-      fill(limbC, col, 4);
+      // A paw reaching out toward something (`pawTo`) is nearer the lens: lighter, so it reads against the body under an IR camera.
+      fill(only !== undefined && pose.pawTo ? mixColor(limbC, '#ffffff', 0.22) : limbC, col, 4);
       ink(col.slice(2, m), limbC, 1.0, false, 0.15, true); ink(col.slice(m, 2 * m - 2), limbC, 1.0, false, 0.15, true); // sides only: the leg grows out of the chest
       const pc = add(pts[2], [0, 0.032]);
       leg(def.pattern === 'tuxedo' ? light : limbC, ellUV(pc, 0.078, 0.046, 0, 18));
@@ -1122,4 +1154,5 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
   if (pose.roll) { headRot.c = H; headRot.a = -(pose.roll * Math.PI) / 180; }
   headFront(H, lowFront ? ease01(sniff) : 0);
   headRot.a = 0;
+  if (pawUp > 0.01) frontLegs(0); // the raised paw in front of the muzzle
 };

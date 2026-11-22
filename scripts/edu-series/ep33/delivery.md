@@ -50,3 +50,9 @@
 - 2026-11-22, user (draft review, pasted): draft 19/25 ok, 6 change (B01-SH01 and B02-SH01 caption crowded; B03-SH02 researcher arms anatomy; B03-SH04 brown blob behind the dog; B06-SH01 owner arms on walk-out; B07-SH04 owner arm anatomy); mirrored to `short/reviews.json`. B06-SH02 and B04-SH01 passed as is. Fix round 1 sent to Boss (codex, brief `out/briefs/ep33-boss-w5-fix1.md`); Editor rebuilds the draft cut after.
 - 2026-11-22, Boss (W5.3 fix round 1, codex, [notes](build-notes.md#ep33-w53-boss-fix-r1)): six shots fixed and still-checked (B03-SH02 arms, B03-SH04 blob = the biscuit passing through the dog, B06-SH01 arm swing, B07-SH04 duplicate phone removed). Captions B01-SH01 (C01-C02) and B02-SH01 (C05-C06) moved to the empty wall at the top (y273-379, y181-287) instead of split; text and timing unchanged. Open: B06-SH01 foot slide about 0.20 m/frame at the peak of the measured span; caption at the top is outside the usual bottom zone (user to accept). Editor rebuilds the draft cut next; not yet.
 - 2026-11-22, user (chat): declined the top-wall caption move for B01-SH01 and B02-SH01: "ขอกลับล่าง แยก 2 ท่อน" (back to the bottom zone, split into shorter chunks, no cut or reword). Boss fix round 2 (captions only, `out/briefs/ep33-boss-w5-fix2.md`) started.
+
+## Cover and title (22 Nov 2026)
+
+- Picture P3 (EDU33-B01-SH01, local frame 30), cover C4 "หน้าฟ้อง?" (comp frame 105, `EDU-EP33-SHORT` covers), scores 26/26; notes `scripts/edu-series/ep33/cover/notes.md`.
+- Title T5 "ขนมหาย ดูออกไหมว่าหมากินจริง?" (formula: myth / mistake), 29 characters, 10/10; picked by the user. Published with `store.py publish` to `publish/edu/EDU/EDU-EP33-SHORT/`.
+

@@ -1,4 +1,9 @@
+import {createElement} from 'react';
 import {BONE, shoulderPoint, type Arm} from '../../kit/cast';
+import {Hands3D} from '../../kit/hand3d';
+import {dot3, LANDMARKS, norm3} from '../../kit/hand-place';
+import {bodyAt, bodyDir, bodyFor, bodyShoulder, placeMidHand} from '../../kit/mid-hands';
+import {sub3, type V3} from '../../kit/space';
 import {mittenThumbSide} from '../../kit/hand-gestures';
 import {tintPainter, type Painter, type Pt} from '../../kit/painter';
 import {paintCctvShelf} from '../cctv-plate';
@@ -11,14 +16,44 @@ import {paintEvidence, paintRoom} from '../room';
 import {OWNER, paintOwner} from '../room-acting';
 import {paintPhone} from '../room-props';
 
-export default defineEp33Plate('B07-SH04', {paint(p, frame) {
-  const c = shotCamera({x: -.05, y: 1, z: 2.60, yaw: radians(-8), pitch: radians(4), f: 900, hy: 740},
-    {x: 0, y: .98, z: 2.40, yaw: radians(-6), pitch: radians(4), f: 900, hy: 740}, frame, 0, 28);
+const SPOT: V3 = [-.55, 0, .75];
+const camAt = (frame: number) => shotCamera({x: -.05, y: 1, z: 2.60, yaw: radians(-8), pitch: radians(4), f: 900, hy: 740},
+  {x: 0, y: .98, z: 2.40, yaw: radians(-6), pitch: radians(4), f: 900, hy: 740}, frame, 0, 28);
+
+// The pointing right hand is a five-finger Three.js hand (user, 22 Nov 2026: the painted mitten read as a blob, no finger). It rises from the
+// phone grip (the right fingers at the phone's left edge, about 1.06 m) to an aim at Som, index tip 0.62 m from the shoulder so the wrist sits
+// inside the arm's reach (about 1.8 bones). The painted rig arm runs to that wrist hand-less (`noHand`), the 3D hand lies over it.
+const pointRig = (c: ReturnType<typeof camAt>, frame: number) => {
+  const k = ease(frame, 3, 8);
+  const body = bodyFor(c, OWNER, SPOT, 'front');
+  const shoulder = bodyShoulder(body, 'right');
+  const aim = norm3(sub3([S[0], .32, S[2]], shoulder));
+  const rest = bodyAt(body, [-.024, 1.06, .12]);
+  const tip: V3 = [0, 1, 2].map((i) => rest[i] + (shoulder[i] + aim[i] * .62 - rest[i]) * k) as V3;
+  const inBody = (d: V3): V3 => [dot3(d, body.x), dot3(d, body.y), dot3(d, body.z)];
+  const mix = (a: V3, b: V3): V3 => norm3([0, 1, 2].map((i) => a[i] + (b[i] - a[i]) * k) as V3);
+  const placed = placeMidHand(body, 'right', {gesture: 'point', put: {landmark: LANDMARKS.indexTip, at: tip},
+    f: mix([0, 1, .2], inBody(aim)), b: mix([.85, 0, .5], [.5, .8, .3])}, 33004);
+  return placed;
+};
+
+export default defineEp33Plate('B07-SH04', {
+  Overlay: ({frame}) => {
+    if (frame <= 3) return null;
+    const c = camAt(frame), q = pointRig(c, frame);
+    return createElement(Hands3D, {cam: c, arms: [{hand: q.hand, elbow: q.E, handOnly: true}]});
+  },
+  paint(p, frame) {
+  const c = camAt(frame);
   paintRoom(p, c, {light: 'morning', vase: 'replacement', counter: 'fish'});
   paintEvidence(p, c, {replacement: true, chalk: 0, tag: 0});
   paintPet(p, c, 'khaotu', {guilt: .6});
   paintPet(p, c, 'som');
-  const spot: [number, number, number] = [-.55, 0, .75];
+  const spot = SPOT;
+  const pointArm = (cam: typeof c, f: number): Arm => {
+    const q = pointRig(cam, f), to = camPoint(cam, q.hand.wrist), via = camPoint(cam, q.E);
+    return to && via ? {to, via, exact: true, noHand: true} : {to: wrist, exact: true, out: 1};
+  };
   const feet = camPoint(c, spot);
   if (!feet) return;
   const target = camPoint(c, [S[0], .32, S[2]]) ?? feet;
@@ -47,7 +82,7 @@ export default defineEp33Plate('B07-SH04', {paint(p, frame) {
     ...body,
     face: {...EXPRESSIONS.angry, look: [.45, .5], mouth: frame >= 6 && frame <= 25 && frame % 8 < 6 ? 'shout' : 'flat'},
     lArm: grip('left', [phone[0] + .048 * unit, phone[1] + .045 * unit]),
-    rArm: frame <= 3 ? grip('right', wrist) : {to: wrist, exact: true, out: 1, toCam: .12 * pointing, finger: pointing > .6},
+    rArm: frame <= 3 ? grip('right', wrist) : pointArm(c, frame),
   });
   const [x, y] = phone;
   paintPhone(p, [x, y], unit, 0, false);

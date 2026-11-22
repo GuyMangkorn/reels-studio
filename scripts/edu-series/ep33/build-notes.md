@@ -176,3 +176,62 @@ Only change since cut 2: captions centred on the frame (`chrome.tsx` `CAPTION_MI
 - **Seek parity:** 5 frames re-rendered in a different order: PSNR 79.0-81.7 dB (not byte-equal, no visible difference).
 - **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft3_normalized.mp4`, `EDU-EP33-SHORT_draft3_cut_page.mp4`, `sheet-cut3.png` (local only: `cut3_G*.png` also filed), cut 1 and 2 files kept. Local `out/samples/edu-ep33/EDU-EP33-SHORT/SS-R1-draft3/`.
 - Not done: Studio playback, listening, continuous full-rate review.
+
+<a id="ep33-w53-editor-cut4"></a>
+## W5.3 Editor draft cut 4 (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+Only change since cut 3: the cat's paw-lick arm (user, 22 Nov 2026). New cat pose `pawUp` in `src/painted/kit/animals.ts` (front, sit): two-bone arm from the shoulder, elbow folded out against the ribs, forearm up to the paw, the raised leg drawn after the head so the paw sits in front of the muzzle, the standing foreleg on that side omitted; `paintCatAction` (`pet-actions.ts`) passes `lick` as `pawUp` and draws only a short tongue tip; B01-SH02 holds the paw at the chin through the three licks (L0–L65) and lowers it L66–L76. B07-SH05 and B03-SH03 use the same pose. Sound unchanged.
+
+- **Render:** `render.mjs EDU-EP33-SHORT --draft --gl=angle --timeout=180000` (25 of 25 repainted, shared code; 152 s), `clips.mjs ... --full --draft --gl=angle` (25 reused, 38 s). Logs `out/logs/ep33-cut4-{render,clips}.log`. Master loudness -14.0 LUFS, LRA 3.3 (cut 3: -14.1).
+- **Anatomy check:** B01-SH02 Som: reads as sitting, L foreleg shoulder → elbow out and down at the chest side → forearm up → paw at the chin, R foreleg planted; AN02/AN03/AN05 were open on the first overlay version (tube from the haunch, no elbow, three forelegs) and are fixed. Sheets `out/qa/ep33-cut3/cat-seq-v2.png` (stills), `out/qa/ep33-cut4/sheet-cut4-lick.png` (cut frames G130, 152, 178, 200, 858, 2316). B07-SH05 G2319 viewed (paw up). Not viewed: B03-SH03 lick frame at full size, AN12 between-frame step.
+- **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft4_normalized.mp4`, `EDU-EP33-SHORT_draft4_cut_page.mp4`, `sheet-cut4-lick.png`.
+- Not done: Studio playback, listening, continuous full-rate review.
+
+<a id="ep33-w53-editor-cut5"></a>
+## W5.3 Editor draft cut 5 (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+Only change since cut 4: the cat's two CCTV arm actions (user, 22 Nov 2026). `AnimalPose.pawTo` (picture px) with `pawUp` now also reaches for a point: front sit (B07-SH02, push on the vase: the screen-left foreleg, elbow out, paw at the vase shoulder, arm drawn 22 % lighter as nearer the IR lens; the white ink-line "swipe" is gone) and profile stand (B07-SH01, scratch: near foreleg to the cushion at L50–58, raked back and up three times; the ink line is gone). Both use a two-bone solve with the elbow folded away from the body and the arm capped at its full length. Sound unchanged.
+
+- **Render:** `render.mjs EDU-EP33-SHORT --draft --gl=angle --timeout=180000` (25 of 25 repainted, shared code; 156 s), `clips.mjs ... --full --draft --gl=angle` (25 reused, 42 s). Logs `out/logs/ep33-cut5-{render,clips}.log`. Master loudness -14.0 LUFS, LRA 3.3.
+- **Anatomy check:** B07-SH01 Som: reads as standing profile, head down, near foreleg shoulder → elbow back → wrist → paw on the cushion, far foreleg and both hind legs planted; B07-SH02 Som: sitting front, screen-left foreleg shoulder → elbow out → paw at the vase, right foreleg planted. AN12 (between frames) not checked frame by frame; in the IR blur the vase-push arm is faint (open, `AN07` paw contact on the vase not confirmed). Sheets `out/qa/ep33-cctv/b07sh01-final.png`, `b07sh02-after3.png`, cut frames `out/qa/ep33-cut5/sheet-cut5.png` (G178, 1970, 2090, 2098, 2104).
+- **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft5_normalized.mp4`, `EDU-EP33-SHORT_draft5_cut_page.mp4`, `sheet-cut5.png`.
+- Not done: Studio playback, listening, continuous full-rate review, B07-SH03 not viewed.
+
+<a id="ep33-w53-editor-cut6"></a>
+## W5.3 Editor draft cut 6 (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+Only change since cut 5: caption fit in `src/videos/edu-ep33/chrome.tsx` (user, 22 Nov 2026: "ทำไมตัวหนังสือซับตอนต้นโดนบีบอีกแล้ว").
+
+- **Problem (recorded, user asked to note it):** `Caption` fitted a card wider than the 648 px glyph width with `scaleX(sx)`, so glyphs got narrower but not shorter (squeezed). In cut 5 about 14 cards sat at the 636-642 px clamp, in the opening f161 "นั่งเลียเท้าอยู่ข้าง ๆ นี่ไง" (640 px), then f407, f497, f587, f688, f886, f1210, f1370, f1593, f1690, f1763, f1918, f2029, f2076, f2131 (ink widths measured from the cut 5 draft; the clamp hides the natural width). The same squeeze came back because the fit was a sideways scale, so every new long card hit it again.
+- **Fix:** `scale(sx)` on both axes with `transformOrigin: 50% 100%` (bottom edge stays at y1344): a long card shrinks as a whole, glyph shapes unchanged. Stills f185 and f430 viewed after the change: proportional.
+- **Open:** the shrink per card is not measured; the lasting fix is a shorter card (split, as the EP26 default asks) instead of a smaller one. Cards at the clamp are candidates to split if the user finds them small.
+- **Render:** `render.mjs EDU-EP33-SHORT --draft --gl=angle --timeout=180000` (25 of 25 repainted, shared code; 151 s; -14.1 LUFS, -1.3 dBTP, LRA 3.4), `clips.mjs ... --full --draft --gl=angle` (38 s). Logs `out/logs/ep33-cut6-render.log`, `ep33-cut6-clips.log`.
+- **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft6_normalized.mp4`, `EDU-EP33-SHORT_draft6_cut_page.mp4`.
+- Not done: Studio playback, listening, whole-cut frame review of cut 6.
+
+<a id="ep33-b07sh04-hand3d"></a>
+## B07-SH04 owner pointing hand in Three.js (2026-11-22, after draft cut 6; not yet in a draft cut)
+
+User, 22 Nov 2026: fix the owner's fingers at the ending where he calls Som, draw them with Three. The painted mitten pointing at Som read as a blob with no finger.
+
+- **Change:** `src/painted/edu33/shots/B07-SH04.ts`: the owner's right hand from frame 4 is a `Hands3D` five-finger hand (`point`) in the shot's `Overlay`, placed with `placeMidHand` (index tip on a path from the phone grip, about 1.06 m up, to 0.62 m from the shoulder along the line to Som, so the wrist stays inside the reach); the painted rig arm runs to that wrist and elbow with `noHand`. Frames 0-3 (phone held in both mittens) are unchanged. The left hand and phone are unchanged.
+- **Anatomy check:** B07-SH04 owner: reads as standing front, left mitten keeps the phone at the chest, right arm shoulder -> elbow out and down -> forearm across the chest -> five-finger hand, index out toward Som, other fingers curled; weight on both feet. AN01-AN11 ok on G2218, 2221, 2224, 2232 stills. AN12 not checked frame by frame; the 2D mitten (L3) to 3D hand (L4) swap is a one-frame change of hand style. Not measured: forearm length against 1.05 x bone.
+- **Open:** the forearm lies flat across the chest (cross-body reach to Som on the screen-right); if the user wants the arm to swing out sideways instead, the aim point needs moving. Stills only, no draft cut yet (cut 7).
+
+<a id="ep33-w53-editor-cut7"></a>
+## W5.3 Editor draft cut 7 (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+Only change since cut 6: the owner's Three.js pointing hand in B07-SH04 ([notes](#ep33-b07sh04-hand3d)).
+
+- **Render:** `render.mjs EDU-EP33-SHORT --draft --gl=angle --timeout=180000` (repaint 1 of 25, shot file B07-SH04, scene 23; 57 s; -14.1 LUFS, -1.3 dBTP, LRA 3.4), `clips.mjs ... --full --draft --gl=angle` (41 s). Logs `out/logs/ep33-cut7-render.log`, `ep33-cut7-clips.log`.
+- **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft7_normalized.mp4`, `EDU-EP33-SHORT_draft7_cut_page.mp4`.
+- Not done: Studio playback, listening, whole-cut frame review, AN12 between frames on B07-SH04.
+
+<a id="ep33-w6-final-render"></a>
+## W6 final delivery render (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+- **Gate:** the first run stopped ("drafts not passed: 25 of 25"): the user passed draft cut 7 in chat ("ผ่านหมด"), not on the review page. The user chose to skip the gate; rerun with `--unreviewed="user said 'ผ่านหมด' on draft cut 7 in chat, 22 Nov 2026; page verdicts not marked; user chose to skip the gate"`.
+- **Render:** `render.mjs EDU-EP33-SHORT --rows=scripts/edu-series/ep33/short/review-rows.json --unreviewed=... --gl=angle --timeout=180000` (repaint 25 of 25, first full-size render; 158 s; -14.1 LUFS, -1.3 dBTP, LRA 3.4; 1080x1920, 79.3 s, 24.2 MB). `finalCut` written into the rows; scenes archived (41 new). Log `out/logs/ep33-final-render.log`. The log ends with a Chrome "No target found for targetId" message after "Render done"; the file is complete.
+- **Frames viewed:** `out/qa/ep33-final/sheet-final.png` (0.3 s, 5.9 s, 14 s, 30 s, 74.4 s, 78 s): captions centred, owner's pointing hand at 74.4 s. The 78 s frame is the dog torso with no caption (the open B07-SH06 finding).
+- **Not done:** the user's verdict on the Final tab (W6), pinning (W7), cover (W6c), `store.py publish` (W8.2), listening, measured numbers (`caption-zone.py`).
+

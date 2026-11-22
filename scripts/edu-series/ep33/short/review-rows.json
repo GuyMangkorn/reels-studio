@@ -94,7 +94,7 @@
      "in": 0,
      "out": 4.133,
      "cut": true,
-     "key": "27477f193c0e63c9"
+     "key": "61724d89393ef967"
     }
    }
   },
@@ -121,7 +121,7 @@
      "in": 4.133,
      "out": 7,
      "cut": true,
-     "key": "e32c2c3b63856c49"
+     "key": "0d0954c1541b3aea"
     }
    }
   },
@@ -148,7 +148,7 @@
      "in": 7,
      "out": 10.6,
      "cut": true,
-     "key": "2510a98847fa039b"
+     "key": "1e344fdee0816c21"
     }
    }
   },
@@ -175,7 +175,7 @@
      "in": 10.6,
      "out": 13.433,
      "cut": true,
-     "key": "d0af75acf3897833"
+     "key": "15560b0cb8dc23b1"
     }
    }
   },
@@ -202,7 +202,7 @@
      "in": 13.433,
      "out": 15.633,
      "cut": true,
-     "key": "d54f44040e72aeb1"
+     "key": "d3e25df2bfc3dcf5"
     }
    }
   },
@@ -229,7 +229,7 @@
      "in": 15.633,
      "out": 18.667,
      "cut": true,
-     "key": "47dc29b1c683afb0"
+     "key": "f4d82ad8bfaa27ac"
     }
    }
   },
@@ -257,7 +257,7 @@
      "in": 18.667,
      "out": 22.733,
      "cut": true,
-     "key": "87db8b0f0c8c7cce"
+     "key": "62ba7564ece557c3"
     }
    }
   },
@@ -284,7 +284,7 @@
      "in": 22.733,
      "out": 27.067,
      "cut": true,
-     "key": "91bb9d6958f00e01"
+     "key": "6d61ca73a3d888ee"
     }
    }
   },
@@ -311,7 +311,7 @@
      "in": 27.067,
      "out": 31.433,
      "cut": true,
-     "key": "b95d68a23cd18b1a"
+     "key": "a22534e4d31842f9"
     }
    }
   },
@@ -338,7 +338,7 @@
      "in": 31.433,
      "out": 35.333,
      "cut": true,
-     "key": "fbdc74bd2b91c91c"
+     "key": "a1b1fcb532671579"
     }
    }
   },
@@ -366,7 +366,7 @@
      "in": 35.333,
      "out": 39.3,
      "cut": true,
-     "key": "ced024efe49a4c8d"
+     "key": "9ce14b253fb9d169"
     }
    }
   },
@@ -394,7 +394,7 @@
      "in": 39.3,
      "out": 41.933,
      "cut": true,
-     "key": "e24b6e01ad48c575"
+     "key": "777208983c16eb68"
     }
    }
   },
@@ -421,7 +421,7 @@
      "in": 41.933,
      "out": 45.533,
      "cut": true,
-     "key": "6e2c4dfc07ea9133"
+     "key": "ee037016a348b440"
     }
    }
   },
@@ -448,7 +448,7 @@
      "in": 45.533,
      "out": 49.9,
      "cut": true,
-     "key": "dccee597a2ec0996"
+     "key": "6eece96dfeddb197"
     }
    }
   },
@@ -475,7 +475,7 @@
      "in": 49.9,
      "out": 52,
      "cut": true,
-     "key": "170c5f02167e6d21"
+     "key": "3012ca44c1fdf989"
     }
    }
   },
@@ -502,7 +502,7 @@
      "in": 52,
      "out": 54.833,
      "cut": true,
-     "key": "ce1668de29b5b32d"
+     "key": "4948d324f8c89efe"
     }
    }
   },
@@ -529,7 +529,7 @@
      "in": 54.833,
      "out": 58.567,
      "cut": true,
-     "key": "4cd6ac7199798c41"
+     "key": "28edf30fb4ac8778"
     }
    }
   },
@@ -557,7 +557,7 @@
      "in": 58.567,
      "out": 61.067,
      "cut": true,
-     "key": "dcddd793a24f2943"
+     "key": "843ee9166b9a3f9e"
     }
    }
   },
@@ -585,7 +585,7 @@
      "in": 61.067,
      "out": 63.6,
      "cut": true,
-     "key": "4f8d9e08c7930647"
+     "key": "0c792206fd9d9e15"
     }
    }
   },
@@ -612,7 +612,7 @@
      "in": 63.6,
      "out": 67.4,
      "cut": true,
-     "key": "7997ae5050937120"
+     "key": "fe1d59b28e13b06e"
     }
    }
   },
@@ -639,7 +639,7 @@
      "in": 67.4,
      "out": 70.8,
      "cut": true,
-     "key": "75ff1a067fd759ad"
+     "key": "9e29a48e18a14279"
     }
    }
   },
@@ -667,7 +667,7 @@
      "in": 70.8,
      "out": 73.867,
      "cut": true,
-     "key": "bf6690adfb64b218"
+     "key": "85c33334c697053f"
     }
    }
   },
@@ -694,7 +694,7 @@
      "in": 73.867,
      "out": 74.833,
      "cut": true,
-     "key": "fb94758c69023ca9"
+     "key": "1a10f0a6720890a5"
     }
    }
   },
@@ -721,7 +721,7 @@
      "in": 74.833,
      "out": 77.333,
      "cut": true,
-     "key": "e6cad17a306c5137"
+     "key": "a40e9f5d4d2b4412"
     }
    }
   },
@@ -741,7 +741,7 @@
      "in": 77.333,
      "out": 79.333,
      "cut": true,
-     "key": "94460c4d938126ff"
+     "key": "08410e02e4efe8bb"
     }
    }
   }
@@ -768,5 +768,8 @@
  "draftCut": {
   "src": "out/EDU-EP33-SHORT/clips/_draft_cut.mp4",
   "frames": 2380
+ },
+ "finalCut": {
+  "src": "out/EDU-EP33-SHORT/EDU-EP33-SHORT.mp4"
  }
 }

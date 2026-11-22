@@ -19,10 +19,11 @@ export const paintWhiskerTufts = (p: Painter, mouth: Pt, unit: number, count: nu
   }
 };
 
-type CatAction = {at?: V3; pose?: Partial<AnimalPose>; frame: number; lick?: number; lipLick?: number; tufts?: number; fall?: number};
+type CatAction = {at?: V3; pose?: Partial<AnimalPose>; frame: number; lick?: number; tongue?: number; lipLick?: number; tufts?: number; fall?: number};
 
-export const paintCatAction = (p: Painter, c: YCam, {at = S, pose, frame, lick = 0, lipLick = 0, tufts = 0, fall = 0}: CatAction) => {
-  const anchors = paintPet(p, c, 'som', pose, at, frame / 30);
+export const paintCatAction = (p: Painter, c: YCam, {at = S, pose, frame, lick = 0, tongue = lick, lipLick = 0, tufts = 0, fall = 0}: CatAction) => {
+  // `lick` raises the screen-left forepaw to the chin through the rig (`pawUp`): shoulder, elbow, forearm, paw in front of the muzzle.
+  const anchors = paintPet(p, c, 'som', {...pose, pawUp: lick}, at, frame / 30);
   if (!anchors?.mouth) return anchors;
   const [x, y] = anchors.mouth;
   const unit = camUnit(c, at);
@@ -32,19 +33,11 @@ export const paintCatAction = (p: Painter, c: YCam, {at = S, pose, frame, lick =
     inkLine(p, 35038, [[x, y], [x + r * lipLick, y + r * .4], [x + 2 * r * lipLick, y - r * lipLick]],
       {color: '#d78387', weight: r, closed: false, still: true});
   }
-  const feet = camPoint(c, at);
-  if (!feet || lick <= .02) return anchors;
-  const h = unit * SOM.height * 1.6;
-  // The bent foreleg stays attached to the near shoulder as the wrist rises to the mouth.
-  const shoulder: Pt = [feet[0] - .15 * h, feet[1] - .56 * h];
-  const elbow: Pt = [shoulder[0] - .05 * h * lick, shoulder[1] + .22 * h];
-  const wrist: Pt = [lerp(elbow[0], x - .11 * h, lick), lerp(elbow[1] + .11 * h, y + .06 * h, lick)];
-  const fur = '#d69654';
-  washAt(p, 35041, fur, 255, limb(shoulder, elbow, h * .115, h * .095), .1, .1);
-  washAt(p, 35042, fur, 255, limb(elbow, wrist, h * .096, h * .063), .1, .1);
-  washAt(p, 35043, fur, 255, ring(wrist[0], wrist[1], h * .065, h * .043, 12), .13, .13);
-  if (lick > .45) washAt(p, 35044, '#d78387', 255,
-    limb([x, y], wrist, h * .032, h * .023), .12, .12);
+  // A short tongue tip over the top edge of the raised paw.
+  if (lick > .45 && tongue > .45) {
+    const h = unit * SOM.height * 1.6;
+    washAt(p, 35044, '#d78387', 255, limb([x - .01 * h, y + .004 * h], [x - .03 * h, y + .026 * h], h * .026, h * .02), .12, .12);
+  }
   return anchors;
 };
 

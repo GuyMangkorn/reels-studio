@@ -38,8 +38,9 @@ const Caption = ({text}: {text: (typeof EP33_CAPTION_CARDS)[number][2]}) => {
     };
   }, [cancelRender, continueRender, delayRender, widths]);
   if (!widths) return null;
+  // A card wider than the safe box shrinks as a whole (same x and y scale), so glyph shapes stay undistorted; it never squeezes sideways.
   const sx = widths.get(text) ?? 1;
-  return <div lang="th" style={{position: 'absolute', bottom: 576, left: CAPTION_MID_X, transform: `translateX(-50%) scaleX(${sx})`,
+  return <div lang="th" style={{position: 'absolute', bottom: 576, left: CAPTION_MID_X, transform: `translateX(-50%) scale(${sx})`, transformOrigin: '50% 100%',
     whiteSpace: 'nowrap', width: 'max-content', fontSize: FONT_SIZE, fontWeight: 700, lineHeight: CAPTION_LINE_HEIGHT, color: '#fff'}}>
     <span style={outlineLook()}>{text}</span>
   </div>;
