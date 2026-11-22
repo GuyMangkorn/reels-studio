@@ -2,10 +2,10 @@
   "version": "0.0.1",
   "configurations": [
     {
-      "name": "role-routing",
+      "name": "hub",
       "runtimeExecutable": "python3",
-      "runtimeArgs": ["-I", "scripts/agent-route.py", "serve", "--port", "8791"],
-      "port": 8791
+      "runtimeArgs": ["-I", "scripts/hub/serve.py", "--port", "4310"],
+      "port": 4310
     }
   ]
 }
