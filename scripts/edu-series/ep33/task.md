@@ -1,0 +1,43 @@
+# Tasks — EP33
+
+Record [delivery.md](delivery.md) · Updated 2026-11-21, coordinator (created)
+
+## EDU-EP33-SHORT
+
+**Now:** W5.3 draft cut 1 built (EDU-EP33-SHORT, SS-R1, half size, 2380 f, 76 cues baked); frame, audio-number and seek checks done, not listened; W5.3 stays open for the user's draft passes. Defects for Boss: B06-SH02 dog sliver, B04-SH01 sign 2; for Ton: S06 peak, level offset. **Next:** User watches the Draft tab and marks shots; Boss and Ton fix the listed items; then W5.3 tick and W6 final.
+
+- [ ] W0 Ideation
+  - [x] W0.1 Preaw concepts — [C120 R21](../concepts/C120.md)
+  - [x] W0.2 Film annotation
+  - [x] W0.3 User picked C120 (after C119), 2026-11-21
+- [x] W1 Script lock
+  - [x] W1.1 Boat research
+  - [x] W1.1b Hook pick — H1 (HK01), user, 2026-11-21 (short/hook-options.md)
+  - [x] W1.2 Preaw script — EDU-EP33-SCRIPT-R1 (short/script.md, script-notes.md), ~59.6 s estimated
+  - [x] W1.3 Boat fact-check
+  - [x] W1.4 Length check — about 82 s projected (target up to 90 s), estimated, no read-aloud
+  - [x] W1.5 User approval — SCRIPT-R2 approved, 2026-11-21 (target about 82 s, ceiling 90 s)
+- [x] W2 Brief and storyboard
+  - [x] W2.1 Film brief — EDU-EP33-BRIEF-R2 (short/film-brief.md), VD33-01–24, Q1–Q2 answered
+  - [x] W2.2 Film storyboard rows — EDU-EP33-BOARD-R1 / ROWS-R1, 27 shots untimed (hard 15, easy 12); local build ok, review page: pending
+  - [x] W2.3 Storyboard page published, artifact https://claude.ai/artifact/U883DwPhhYBZoKkBtxyjBi (ROWS-R2, v1795273887-644d)
+- [x] W3 Look frames and storyboard pass
+  - [x] W3.1 Look frames on the page
+  - [x] W3.2 Look frames approved
+  - [x] W3.3 Storyboard passed
+- [ ] W4 Voice lock
+  - [x] W4.1 Voice chosen
+  - [x] W4.2 Narration generated and measured
+  - [x] W4.3 User approves the voice
+- [ ] W5 Draft
+  - [x] W5.1 Film timed scene sheets — EDU-EP33-SS-R1 (short/timed-sheet.md), 25 shots, 2380 f, ready-for-dev; ROWS-R3, review page pending
+  - [ ] W5.2 Boss assets and plates
+  - [x] W5.2s Ton sounds and cue sheet
+  - [ ] W5.3 Draft passed
+- [ ] W6 Final passed (0/N shots)
+- [ ] W7 Pinned (0/N shots)
+- [ ] W8 Deliver
+  - [ ] W8.1 Assembled from the cache, picture lock
+  - [ ] W8.2 Delivery render and cover published
+  - [ ] W8.3 Posted to the channel
+  - [ ] W8.4 Kit intake: new people, outfits, animals, poses, sets filed

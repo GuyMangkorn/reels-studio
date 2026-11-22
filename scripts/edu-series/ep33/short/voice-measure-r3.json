@@ -1,0 +1,472 @@
+{
+ "tempo": 1.0,
+ "speech_end_s": 77.28,
+ "speech_end_frame": 2318,
+ "total_s": 79.35,
+ "total_frames": 2380,
+ "lines": [
+  {
+   "line": "L01",
+   "who": "NARR",
+   "file_start": 0.0,
+   "file_end": 3.98,
+   "speech_on": 0.18,
+   "speech_off": 3.9,
+   "frame_on": 5,
+   "frame_off": 117,
+   "dur": 3.72,
+   "pauses": [],
+   "text": "หมาที่ทำหน้ารู้สึกผิดที่สุดในบ้าน… อาจเป็นตัวเดียวที่ไม่ได้ทำอะไรเลยนะ",
+   "r2_frame_on": 5,
+   "r2_frame_off": 117,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L02",
+   "who": "NARR",
+   "file_start": 4.18,
+   "file_end": 6.84,
+   "speech_on": 4.37,
+   "speech_off": 6.77,
+   "frame_on": 131,
+   "frame_off": 203,
+   "dur": 2.4,
+   "pauses": [],
+   "text": "ส่วนตัวที่ทำ… นั่งเลียเท้าอยู่ข้าง ๆ นี่ไง",
+   "r2_frame_on": 131,
+   "r2_frame_off": 203,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L03",
+   "who": "NARR",
+   "file_start": 7.04,
+   "file_end": 10.61,
+   "speech_on": 7.25,
+   "speech_off": 10.45,
+   "frame_on": 218,
+   "frame_off": 314,
+   "dur": 3.2,
+   "pauses": [
+    [
+     8.86,
+     0.29
+    ],
+    [
+     9.62,
+     0.27
+    ]
+   ],
+   "text": "ข้าวตูอยากเป็นเด็กดีที่สุดในบ้าน… วันแรก หมอนขาด",
+   "r2_frame_on": 218,
+   "r2_frame_off": 314,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L04",
+   "who": "OWNER",
+   "file_start": 10.81,
+   "file_end": 13.26,
+   "speech_on": 10.81,
+   "speech_off": 13.25,
+   "frame_on": 324,
+   "frame_off": 398,
+   "dur": 2.44,
+   "pauses": [
+    [
+     11.4,
+     0.48
+    ],
+    [
+     12.12,
+     0.28
+    ]
+   ],
+   "text": "ใครทำ!… เห็นมั้ย หน้าฟ้องเลย",
+   "r2_frame_on": 324,
+   "r2_frame_off": 398,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L05",
+   "who": "NARR",
+   "file_start": 13.46,
+   "file_end": 15.57,
+   "speech_on": 13.58,
+   "speech_off": 15.47,
+   "frame_on": 407,
+   "frame_off": 464,
+   "dur": 1.89,
+   "pauses": [],
+   "text": "ซึ่งตอนนั้น ข้าวตูหลับอยู่อีกห้องนะ",
+   "r2_frame_on": 407,
+   "r2_frame_off": 464,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L19",
+   "who": "NARR",
+   "file_start": 15.77,
+   "file_end": 18.52,
+   "speech_on": 15.8,
+   "speech_off": 18.36,
+   "frame_on": 474,
+   "frame_off": 551,
+   "dur": 2.56,
+   "pauses": [
+    [
+     16.43,
+     0.25
+    ]
+   ],
+   "text": "ส่วนเจ้าส้ม… มีนุ่นติดหนวดเต็มหน้าเลย",
+   "r2_frame_on": 474,
+   "r2_frame_off": 551,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L06",
+   "who": "NARR",
+   "file_start": 18.72,
+   "file_end": 22.72,
+   "speech_on": 18.9,
+   "speech_off": 22.4,
+   "frame_on": 567,
+   "frame_off": 672,
+   "dur": 3.5,
+   "pauses": [],
+   "text": "ในการทดลองหนึ่ง… เจ้าของสั่งหมาห้ามกินขนม แล้วออกจากห้อง",
+   "r2_frame_on": 567,
+   "r2_frame_off": 672,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L20",
+   "who": "NARR",
+   "file_start": 22.92,
+   "file_end": 26.81,
+   "speech_on": 22.94,
+   "speech_off": 26.72,
+   "frame_on": 688,
+   "frame_off": 802,
+   "dur": 3.78,
+   "pauses": [
+    [
+     24.49,
+     0.28
+    ]
+   ],
+   "text": "นักวิจัยแอบเก็บขนมไป… แล้วหลอกเจ้าของว่า \"มันกินแล้ว\"",
+   "r2_frame_on": 688,
+   "r2_frame_off": 802,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L07",
+   "who": "NARR",
+   "file_start": 27.01,
+   "file_end": 31.41,
+   "speech_on": 27.25,
+   "speech_off": 31.11,
+   "frame_on": 818,
+   "frame_off": 933,
+   "dur": 3.86,
+   "pauses": [],
+   "text": "หมาที่โดนดุฟรี ๆ… ทำหน้ารู้สึกผิดหนักกว่าตัวที่กินจริงซะอีก",
+   "r2_frame_on": 818,
+   "r2_frame_off": 933,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L08",
+   "who": "NARR",
+   "file_start": 31.61,
+   "file_end": 35.12,
+   "speech_on": 31.63,
+   "speech_off": 34.99,
+   "frame_on": 949,
+   "frame_off": 1050,
+   "dur": 3.36,
+   "pauses": [],
+   "text": "ในการทดลองนั้น หมาทำหน้าผิดตอนโดนดุ… ไม่ใช่ตอนที่ไปทำผิด",
+   "r2_frame_on": 949,
+   "r2_frame_off": 1050,
+   "delta_frames_on": 0
+  },
+  {
+   "line": "L21",
+   "who": "NARR",
+   "file_start": 35.32,
+   "file_end": 39.18,
+   "speech_on": 35.57,
+   "speech_off": 39.1,
+   "frame_on": 1067,
+   "frame_off": 1173,
+   "dur": 3.53,
+   "pauses": [
+    [
+     37.35,
+     0.26
+    ]
+   ],
+   "text": "นักวิจัยมองว่า หน้านั้นคือ \"ใจเย็นนะพี่… อย่าดุผมเลย\"",
+   "r2_frame_on": null,
+   "r2_frame_off": null,
+   "delta_frames_on": null
+  },
+  {
+   "line": "L09",
+   "who": "NARR",
+   "file_start": 39.38,
+   "file_end": 41.86,
+   "speech_on": 39.48,
+   "speech_off": 41.78,
+   "frame_on": 1184,
+   "frame_off": 1253,
+   "dur": 2.3,
+   "pauses": [
+    [
+     40.14,
+     0.32
+    ]
+   ],
+   "text": "แต่วันที่สอง ปลาทูบนเคาน์เตอร์หาย",
+   "r2_frame_on": 1063,
+   "r2_frame_off": 1132,
+   "delta_frames_on": 121
+  },
+  {
+   "line": "L10",
+   "who": "NARR",
+   "file_start": 42.06,
+   "file_end": 45.47,
+   "speech_on": 42.11,
+   "speech_off": 45.32,
+   "frame_on": 1263,
+   "frame_off": 1360,
+   "dur": 3.21,
+   "pauses": [
+    [
+     42.97,
+     0.35
+    ],
+    [
+     44.0,
+     0.52
+    ]
+   ],
+   "text": "เจ้าของหน้าโกรธ ข้าวตูหน้าผิด… เจ้าส้มหน้าอิ่ม",
+   "r2_frame_on": 1142,
+   "r2_frame_off": 1238,
+   "delta_frames_on": 121
+  },
+  {
+   "line": "L11",
+   "who": "KHAOTU",
+   "file_start": 45.67,
+   "file_end": 49.77,
+   "speech_on": 45.67,
+   "speech_off": 49.74,
+   "frame_on": 1370,
+   "frame_off": 1492,
+   "dur": 4.07,
+   "pauses": [
+    [
+     47.36,
+     0.92
+    ],
+    [
+     48.51,
+     0.53
+    ]
+   ],
+   "text": "ผมยังไม่ได้ทำอะไรเลยนะ… แต่ขอโทษครับ",
+   "r2_frame_on": 1249,
+   "r2_frame_off": 1370,
+   "delta_frames_on": 121
+  },
+  {
+   "line": "L12",
+   "who": "NARR",
+   "file_start": 49.97,
+   "file_end": 54.75,
+   "speech_on": 50.03,
+   "speech_off": 54.68,
+   "frame_on": 1501,
+   "frame_off": 1640,
+   "dur": 4.65,
+   "pauses": [
+    [
+     50.72,
+     0.29
+    ],
+    [
+     51.74,
+     0.5
+    ]
+   ],
+   "text": "แล้ววันที่สาม แจกันแตก… ประตูยังไม่ทันเปิด ข้าวตูทำหน้าผิดรอแล้ว",
+   "r2_frame_on": 1379,
+   "r2_frame_off": 1519,
+   "delta_frames_on": 122
+  },
+  {
+   "line": "L22",
+   "who": "NARR",
+   "file_start": 54.95,
+   "file_end": 58.55,
+   "speech_on": 54.99,
+   "speech_off": 58.38,
+   "frame_on": 1650,
+   "frame_off": 1751,
+   "dur": 3.39,
+   "pauses": [],
+   "text": "ส่วนเจ้าส้ม… นั่งอยู่บนชั้น ตรงที่แจกันเคยตั้งพอดีเป๊ะ",
+   "r2_frame_on": 1528,
+   "r2_frame_off": 1630,
+   "delta_frames_on": 122
+  },
+  {
+   "line": "L23",
+   "who": "NARR",
+   "file_start": 58.75,
+   "file_end": 60.97,
+   "speech_on": 58.76,
+   "speech_off": 60.98,
+   "frame_on": 1763,
+   "frame_off": 1829,
+   "dur": 2.22,
+   "pauses": [
+    [
+     59.99,
+     0.3
+    ]
+   ],
+   "text": "เจ้าของเลยทำป้ายประกาศจับ… แปะรูปข้าวตู",
+   "r2_frame_on": 1641,
+   "r2_frame_off": 1708,
+   "delta_frames_on": 122
+  },
+  {
+   "line": "L14",
+   "who": "NARR",
+   "file_start": 61.17,
+   "file_end": 63.42,
+   "speech_on": 61.17,
+   "speech_off": 63.34,
+   "frame_on": 1835,
+   "frame_off": 1900,
+   "dur": 2.17,
+   "pauses": [
+    [
+     61.84,
+     0.25
+    ]
+   ],
+   "text": "แล้วติดกล้อง… จับให้คาหนังคาเขา",
+   "r2_frame_on": 1713,
+   "r2_frame_off": 1778,
+   "delta_frames_on": 122
+  },
+  {
+   "line": "L16",
+   "who": "NARR",
+   "file_start": 63.92,
+   "file_end": 67.37,
+   "speech_on": 63.93,
+   "speech_off": 67.16,
+   "frame_on": 1918,
+   "frame_off": 2015,
+   "dur": 3.23,
+   "pauses": [],
+   "text": "คืนแรก กล้องก็เฉลย… เจ้าส้มข่วนหมอน คาบปลาทู",
+   "r2_frame_on": 2036,
+   "r2_frame_off": 2133,
+   "delta_frames_on": -118
+  },
+  {
+   "line": "L24",
+   "who": "NARR",
+   "file_start": 67.57,
+   "file_end": 70.8,
+   "speech_on": 67.62,
+   "speech_off": 70.53,
+   "frame_on": 2029,
+   "frame_off": 2116,
+   "dur": 2.91,
+   "pauses": [
+    [
+     68.62,
+     0.59
+    ]
+   ],
+   "text": "แล้วหันมามองกล้อง… ค่อย ๆ เขี่ยแจกันใบใหม่ตก",
+   "r2_frame_on": 2147,
+   "r2_frame_off": 2234,
+   "delta_frames_on": -118
+  },
+  {
+   "line": "L25",
+   "who": "NARR",
+   "file_start": 71.0,
+   "file_end": 73.86,
+   "speech_on": 71.02,
+   "speech_off": 73.61,
+   "frame_on": 2131,
+   "frame_off": 2208,
+   "dur": 2.59,
+   "pauses": [],
+   "text": "ข้าวตูก็นั่งอยู่ในคลิปด้วย… ทำหน้าผิดแทนให้",
+   "r2_frame_on": 2249,
+   "r2_frame_off": 2327,
+   "delta_frames_on": -118
+  },
+  {
+   "line": "L17",
+   "who": "OWNER",
+   "file_start": 74.06,
+   "file_end": 74.7,
+   "speech_on": 74.06,
+   "speech_off": 74.69,
+   "frame_on": 2222,
+   "frame_off": 2241,
+   "dur": 0.63,
+   "pauses": [],
+   "text": "เจ้าส้ม!",
+   "r2_frame_on": 2340,
+   "r2_frame_off": 2359,
+   "delta_frames_on": -118
+  },
+  {
+   "line": "L18",
+   "who": "NARR",
+   "file_start": 74.9,
+   "file_end": 77.35,
+   "speech_on": 74.94,
+   "speech_off": 77.28,
+   "frame_on": 2248,
+   "frame_off": 2318,
+   "dur": 2.34,
+   "pauses": [],
+   "text": "ส่วนเจ้าส้ม… ไม่ทำหน้าผิดหรอก เพราะมันไม่แคร์",
+   "r2_frame_on": 2366,
+   "r2_frame_off": 2437,
+   "delta_frames_on": -118
+  }
+ ],
+ "vs_r2": {
+  "r2_total_s": 83.3,
+  "r2_speech_end_frame": 2437,
+  "delta_total_s": -3.95,
+  "removed": [
+   "L15"
+  ],
+  "restored": [
+   "L21"
+  ],
+  "l14_l16_gap_s": 0.5,
+  "hold_s": 2.0
+ },
+ "revision": "EDU-EP33-VOICE-R3",
+ "script": "EDU-EP33-SCRIPT-R3"
+}

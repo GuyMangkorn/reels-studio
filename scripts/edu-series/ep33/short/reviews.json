@@ -1,0 +1,537 @@
+{
+ "B01-SH01@board": {
+  "clip": "",
+  "hash": "421f45389dd1",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B01-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B01-SH01@draft": {
+  "clip": "7347feef0503f7cc",
+  "hash": "7347feef0503f7cc",
+  "note": "ซับเบียดไปหน่อย",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B01-SH01",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B01-SH02@board": {
+  "clip": "",
+  "hash": "5b7a6bd1cc36",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B01-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B01-SH02@draft": {
+  "clip": "29825f5900e3701e",
+  "hash": "29825f5900e3701e",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B01-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B02-SH01@board": {
+  "clip": "",
+  "hash": "52a14d48266d",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B02-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B02-SH01@draft": {
+  "clip": "8757b9a6e1eab96f",
+  "hash": "8757b9a6e1eab96f",
+  "note": "ซับเบียดเกินไปหน่อย",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B02-SH01",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B02-SH02@board": {
+  "clip": "",
+  "hash": "7c18abb85dcc",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B02-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B02-SH02@draft": {
+  "clip": "9c458d13f0fc7199",
+  "hash": "9c458d13f0fc7199",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B02-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B02-SH03@board": {
+  "clip": "",
+  "hash": "65a14241570b",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B02-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B02-SH03@draft": {
+  "clip": "03dd824bcac55ceb",
+  "hash": "03dd824bcac55ceb",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B02-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B02-SH04@board": {
+  "clip": "",
+  "hash": "3be05b8310dd",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B02-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B02-SH04@draft": {
+  "clip": "60774caf793a5da4",
+  "hash": "60774caf793a5da4",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B02-SH04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B03-SH01@board": {
+  "clip": "",
+  "hash": "5fb18b13534f",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B03-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B03-SH01@draft": {
+  "clip": "ce37322d81fdb606",
+  "hash": "ce37322d81fdb606",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B03-SH02@board": {
+  "clip": "",
+  "hash": "e4b07c6660f3",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B03-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B03-SH02@draft": {
+  "clip": "ca8f0d08dca849bb",
+  "hash": "ca8f0d08dca849bb",
+  "note": "เช็คแขนนักวิจัยจน 2 มือจับเอกสารเช็ค anatomy",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH02",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B03-SH03@board": {
+  "clip": "",
+  "hash": "da7a2f51ff27",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B03-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B03-SH03@draft": {
+  "clip": "2efc5321b7a37b00",
+  "hash": "2efc5321b7a37b00",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B03-SH04@board": {
+  "clip": "",
+  "hash": "5e9daf2325ca",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B03-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B03-SH04@draft": {
+  "clip": "1e0dfe182054c72d",
+  "hash": "1e0dfe182054c72d",
+  "note": "เห็นก้อนสีน้ำตาลลอยขึ้นหลังสุนัข คืออะไรหว่า",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH04",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B03-SH05@board": {
+  "clip": "",
+  "hash": "cffd3764b38a",
+  "note": "",
+  "prev": {
+   "note": "",
+   "rev": "EDU-EP33-ROWS-R2",
+   "status": "ok"
+  },
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH05",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T18:07:25.476Z"
+ },
+ "B03-SH05@draft": {
+  "clip": "ac50c25f8482dc48",
+  "hash": "ac50c25f8482dc48",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B03-SH05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B04-SH01@board": {
+  "clip": "",
+  "hash": "9cdffd5f4061",
+  "note": "",
+  "prev": {
+   "note": "",
+   "rev": "EDU-EP33-ROWS-R2",
+   "status": "ok"
+  },
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B04-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T18:07:25.478Z"
+ },
+ "B04-SH01@draft": {
+  "clip": "985369347f533d61",
+  "hash": "985369347f533d61",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B04-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B04-SH02@board": {
+  "clip": "",
+  "hash": "ee161d1f6452",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B04-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B04-SH02@draft": {
+  "clip": "aa3c2fb2e567f302",
+  "hash": "aa3c2fb2e567f302",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B04-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B04-SH03@board": {
+  "clip": "",
+  "hash": "2101919ff28c",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B04-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B04-SH03@draft": {
+  "clip": "f8763041175e5461",
+  "hash": "f8763041175e5461",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B04-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B05-SH01@board": {
+  "clip": "",
+  "hash": "beebd163053d",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B05-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B05-SH01@draft": {
+  "clip": "b6b47cddfd1f2743",
+  "hash": "b6b47cddfd1f2743",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B05-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B05-SH02@board": {
+  "clip": "",
+  "hash": "6a8fa40e661c",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B05-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B05-SH02@draft": {
+  "clip": "2842b18204c22218",
+  "hash": "2842b18204c22218",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B05-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B05-SH03@board": {
+  "clip": "",
+  "hash": "0dd91da75381",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B05-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B05-SH03@draft": {
+  "clip": "be7a3e84fde7f105",
+  "hash": "be7a3e84fde7f105",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B05-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B06-SH01@board": {
+  "clip": "",
+  "hash": "02144bc5fb69",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B06-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B06-SH01@draft": {
+  "clip": "fb8cbdd7a46b6595",
+  "hash": "fb8cbdd7a46b6595",
+  "note": "แขนเจ้าของตอนเดินออกจากฉากดูไม่เป็นธรรมชาติ",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B06-SH01",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B06-SH02@board": {
+  "clip": "",
+  "hash": "6a918f82695d",
+  "note": "",
+  "prev": {
+   "note": "",
+   "rev": "EDU-EP33-ROWS-R2",
+   "status": "ok"
+  },
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B06-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T18:07:25.478Z"
+ },
+ "B06-SH02@draft": {
+  "clip": "4fd864414927a352",
+  "hash": "4fd864414927a352",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B06-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B06-SH03@board": {
+  "clip": "",
+  "hash": "90fc391604dd",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B06-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B06-SH04@board": {
+  "clip": "",
+  "hash": "595a72abc361",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B06-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH01@board": {
+  "clip": "",
+  "hash": "4f524ab41f9c",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH01@draft": {
+  "clip": "43409c52559b9f2b",
+  "hash": "43409c52559b9f2b",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B07-SH02@board": {
+  "clip": "",
+  "hash": "689937c884dd",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH02@draft": {
+  "clip": "e3e7512b8aff9ffe",
+  "hash": "e3e7512b8aff9ffe",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B07-SH03@board": {
+  "clip": "",
+  "hash": "7e969c3ae0d4",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH03@draft": {
+  "clip": "cbeaa46b22dcbdb7",
+  "hash": "cbeaa46b22dcbdb7",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B07-SH04@board": {
+  "clip": "",
+  "hash": "2740d74fb6fb",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH04@draft": {
+  "clip": "27e57a3af598328c",
+  "hash": "27e57a3af598328c",
+  "note": "แขนเจ้าของ เช็ค anatomy",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH04",
+  "stage": "draft",
+  "status": "change",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B07-SH05@board": {
+  "clip": "",
+  "hash": "4ed6ae151358",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH05",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH05@draft": {
+  "clip": "6d23b27969cafa2e",
+  "hash": "6d23b27969cafa2e",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ },
+ "B07-SH06@board": {
+  "clip": "",
+  "hash": "9e11e518620f",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R2",
+  "shot": "B07-SH06",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-21T15:47:46.3Z"
+ },
+ "B07-SH06@draft": {
+  "clip": "c99af1d87e0dc64b",
+  "hash": "c99af1d87e0dc64b",
+  "note": "",
+  "rev": "EDU-EP33-ROWS-R3",
+  "shot": "B07-SH06",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-22T03:22:00.000Z"
+ }
+}
