@@ -1,0 +1,112 @@
+{
+ "tempo": 1.0,
+ "hold": 2.0,
+ "lines": [
+  {
+   "line": "L01",
+   "who": "NARR",
+   "start": 0.0,
+   "end": 2.79,
+   "dur": 2.79
+  },
+  {
+   "line": "L02",
+   "who": "NARR",
+   "start": 2.99,
+   "end": 8.64,
+   "dur": 5.65
+  },
+  {
+   "line": "L03",
+   "who": "NARR",
+   "start": 8.84,
+   "end": 12.81,
+   "dur": 3.97
+  },
+  {
+   "line": "L04",
+   "who": "SCRIBE",
+   "start": 13.01,
+   "end": 16.12,
+   "dur": 3.11
+  },
+  {
+   "line": "L05",
+   "who": "NARR",
+   "start": 16.32,
+   "end": 19.09,
+   "dur": 2.77
+  },
+  {
+   "line": "L06",
+   "who": "SCRIBE",
+   "start": 19.29,
+   "end": 20.9,
+   "dur": 1.61
+  },
+  {
+   "line": "L07",
+   "who": "NARR",
+   "start": 21.1,
+   "end": 25.27,
+   "dur": 4.17
+  },
+  {
+   "line": "L08",
+   "who": "NARR",
+   "start": 25.47,
+   "end": 27.89,
+   "dur": 2.42
+  },
+  {
+   "line": "L09",
+   "who": "SCRIBE",
+   "start": 28.09,
+   "end": 29.77,
+   "dur": 1.68
+  },
+  {
+   "line": "L11",
+   "who": "NARR",
+   "start": 29.97,
+   "end": 34.15,
+   "dur": 4.18
+  },
+  {
+   "line": "L12",
+   "who": "NARR",
+   "start": 34.35,
+   "end": 38.03,
+   "dur": 3.68
+  },
+  {
+   "line": "L13",
+   "who": "NARR",
+   "start": 38.23,
+   "end": 41.28,
+   "dur": 3.05
+  },
+  {
+   "line": "L15",
+   "who": "NARR",
+   "start": 41.48,
+   "end": 45.32,
+   "dur": 3.84
+  },
+  {
+   "line": "L16",
+   "who": "NARR",
+   "start": 45.52,
+   "end": 47.71,
+   "dur": 2.19
+  },
+  {
+   "line": "L17",
+   "who": "NARR",
+   "start": 47.91,
+   "end": 53.83,
+   "dur": 5.92
+  }
+ ],
+ "total": 55.83
+}
