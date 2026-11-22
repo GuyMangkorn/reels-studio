@@ -8,9 +8,9 @@ import {EP33_CAPTION_CARDS} from './captions';
 
 const FONT = 'Noto Sans Thai';
 const FONT_SIZE = CAPTION_FONT_PORTRAIT * 1.4;
-// The portrait safe box is x120–888. Reserve 24 px on either side for the stroke and halo.
-const CAPTION_MID_X = 504;
-const CAPTION_GLYPH_WIDTH = 720;
+// Captions centre on the frame (x540; user, 22 Nov 2026). The right edge stays inside the safe box (x888) with 24 px for stroke and halo: half width 324.
+const CAPTION_MID_X = 540;
+const CAPTION_GLYPH_WIDTH = 648;
 const fontReady = loadFont({family: FONT, url: staticFile('fonts/NotoSansThai.ttf'), weight: '100 900'});
 const fitWidths = () => new Map(EP33_CAPTION_CARDS.map(([, , text]) => [
   text, Math.min(1, CAPTION_GLYPH_WIDTH / measureText({text, fontFamily: FONT, fontWeight: 700, fontSize: FONT_SIZE}).width),

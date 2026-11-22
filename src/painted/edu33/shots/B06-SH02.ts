@@ -6,7 +6,8 @@ import {paintRoom} from '../room';
 import {CAMERA_M, STOOL_AT, paintHomeCamera, paintStepStool} from '../room-props';
 
 export default defineEp33Plate('B06-SH02', {paper: '#2c3a52', paint(p, frame) {
-  const c = shotCamera({x: -1.45, y: .45, z: 1.65, yaw: radians(-140), pitch: radians(49), f: 950, hy: 960},
+  // Keep Khaotu below frame until the tilt starts, without moving his floor mark.
+  const c = shotCamera({x: -1.45, y: .45, z: 1.65, yaw: radians(-140), pitch: radians(49), f: 950, hy: 1024},
     {x: -1.50, y: .45, z: 1.72, yaw: radians(-145), pitch: radians(-2), f: 1050, hy: 960}, frame, 28, 56);
   paintRoom(p, c, {light: 'night', front: true});
   paintStepStool(p, c);

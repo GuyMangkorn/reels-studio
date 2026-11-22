@@ -40,9 +40,20 @@ const DIGIT_STROKES: Record<1 | 2 | 3, Pt[]> = {
   3: [[0.34, 0.25], [0.65, 0.25], [0.51, 0.48], [0.65, 0.50], [0.68, 0.65], [0.61, 0.77], [0.36, 0.78]],
 };
 
-export const paintEvidenceTag = (p: Painter, c: YCam, id: number, [x, y, z]: V3, number: 1 | 2 | 3, scale: number) => {
+export const paintEvidenceTag = (p: Painter, c: YCam, id: number, [x, y, z]: V3, number: 1 | 2 | 3, scale: number, flat = true) => {
   const s = clamp01(scale);
   if (s === 0) return;
+  if (flat) {
+    // The same 8 × 5.5 cm card lies on the floor, with its top away from the camera (yaw snapped to a quarter turn so it never swims).
+    const quarter = Math.round(c.yaw / (Math.PI / 2)) * (Math.PI / 2), sin = Math.round(Math.sin(quarter)), cos = Math.round(Math.cos(quarter));
+    const point = (u: number, v: number): V3 => {
+      const along = (0.5 - v) * 0.055 * s, across = (u - 0.5) * 0.08 * s;
+      return [x + along * sin + across * cos, y + 0.005, z - along * cos + across * sin];
+    };
+    wFill(p, c, id + 2, '#d8c383', [point(0, 0), point(1, 0), point(1, 1), point(0, 1)]);
+    wInk(p, c, id + 3, DIGIT_STROKES[number].map(([u, v]) => point(u, v)), {color: '#322b24', weight: 1.25 * s, closed: false});
+    return;
+  }
   // Folded card. At scale 1 the 8 cm face is 5.5 cm tall, centred at the supplied floor mark.
   const tagPoint = (u: number, v: number): V3 => [x + (u - 0.5) * 0.08 * s, y + (0.06 - v * 0.055) * s, z + (-0.035 + v * 0.04) * s];
   const tl = tagPoint(0, 0), tr = tagPoint(1, 0), br = tagPoint(1, 1), bl = tagPoint(0, 1);
@@ -112,14 +123,14 @@ const paintFloorFish = (p: Painter, c: YCam, at: V3, angle: number, variant: 'wh
   }, variant);
 };
 
-export const paintFishTailEvidence = (p: Painter, c: YCam, {chalk = 1, tag = 1, flop = 0} = {}) => {
+export const paintFishTailEvidence = (p: Painter, c: YCam, {chalk = 1, tag = 1, flop = 0, flatTag = true} = {}) => {
   const [x, y, z] = TAIL_AT;
   const trace: V3[] = [[x - 0.16, y, z - 0.06], [x - 0.09, y, z - 0.12], [x + 0.12, y, z - 0.11],
     [x + 0.16, y, z], [x + 0.1, y, z + 0.10], [x - 0.15, y, z + 0.08]];
   paintChalk(p, c, 35131, trace, chalk);
   washAt(p, 35132, '#312e2b', 100, flatCircle(c, TAIL_AT, 0.064), 0.1, 0.1);
   paintFloorFish(p, c, TAIL_AT, -0.24 + 0.25 * flop, 'tail', 0.045 * flop);
-  paintEvidenceTag(p, c, 35133, [1.2, 0.021, 0.7], 2, tag);
+  paintEvidenceTag(p, c, 35133, [1.2, 0.021, 0.7], 2, tag, flatTag);
 };
 
 export const paintVaseEvidence = (p: Painter, c: YCam, {chalk = 1, tag = 1} = {}) => {
@@ -141,7 +152,7 @@ export const paintVaseEvidence = (p: Painter, c: YCam, {chalk = 1, tag = 1} = {}
     wWash(p, c, 35165 + i, shardColors[i % shardColors.length], 255, shard);
     wInk(p, c, 35180 + i, shard, {color: '#506a62', weight: 0.8});
   }
-  paintEvidenceTag(p, c, 35199, [0.85, 0.021, -0.25], 3, tag);
+  paintEvidenceTag(p, c, 35199, [0.85, 0.021, -0.25], 3, tag, true);
 };
 
 export const paintDustRing = (p: Painter, c: YCam) => {
