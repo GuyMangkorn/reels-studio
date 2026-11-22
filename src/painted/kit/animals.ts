@@ -24,6 +24,11 @@ export type AnimalState = 'stand' | 'sit' | 'lie';
  * stop). `sniff` 0..1 lowers the head to the ground. `wag` 0..1 wags a dog's tail. `mouth: 'open'` pants, barks or meows.
  */
 export type AnimalPose = {
+  /** Front sitting dogs: 0..1 lowers the body and folds the ears, tucks the tail and slides the gaze aside.
+   * The strongest display lifts one forepaw and adds a lip lick. Zero keeps the plain pose. */
+  guilt?: number;
+  /** Opt in to a seated tail rooted in the haunch and a rounded retriever seat. Blends with the other rig states. */
+  seatedFinish?: boolean;
   view: AnimalView; state?: AnimalState; from?: AnimalState; blend?: number;
   walk?: number; gait?: AnimalGait; stride?: number; sniff?: number; wag?: number; mouth?: 'closed' | 'open';
   /** Opt-in (EDU-EP03 `dog-front-sniff-low`): front view with `sniff` > 0 draws the head-low sniff (head down between splayed forelegs, rump raised behind, eyes high in a foreshortened head) instead of the head sliding down the chest. */
@@ -338,6 +343,7 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
   const state = pose.state ?? 'stand';
   const dir = pose.view === 'left' ? -1 : 1;
   const front = pose.view === 'front';
+  const guilt = front && state === 'sit' && !isCat ? clamp(pose.guilt ?? 0) : 0;
   /** Head tilt (K4/K5): while `a` is non-zero, every point drawn is rotated about `c` (the skull centre) by `a` radians. */
   const headRot: {c: UV; a: number} = {c: [0, 0], a: 0};
   const Q = (pts: UV[]): Pt[] => pts.map(([u0, v0]): Pt => {
@@ -506,12 +512,16 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     for (const sd of [-1, 1]) {
       if (def.ears === 'flop') {
         const e = el * (1 - 0.35 * Math.max(0, sd * lk)), ex = -lk * 0.03 * hs;
-        const E = (u: number, v: number, u1: number, v1: number): UV => [H[0] + ex + sd * (u + (u1 - u) * e) * hs, H[1] + (v + (v1 - v) * e) * hs];
+        const E = (u: number, v: number, u1: number, v1: number): UV => {
+          const x = u + (u1 - u) * e, y = v + (v1 - v) * e;
+          return [H[0] + ex + sd * (guilt ? x + 0.38 * Math.max(0, -y) * guilt : x) * hs,
+            H[1] + (guilt ? y * (1 - 0.49 * guilt) - 0.085 * guilt : y) * hs];
+        };
         part(mixColor(coat, INK, 0.08), [E(0.12, 0.15, 0.12, 0.17), E(0.25, 0.08, 0.29, 0.17), E(0.27, -0.12, 0.36, 0.05), E(0.2, -0.16, 0.3, -0.02), E(0.15, -0.02, 0.17, 0.07)], true);
         continue;
       }
       const k = def.ears === 'big' ? 1.6 : isCat ? 0.9 : 1, spread = def.ears === 'big' ? 0.12 : 0.04;
-      const e = isCat ? clamp(pose.ears ?? 0) : 0, tipU = lerpUV([(0.18 + spread), 0.14 + 0.22 * k], [0.42, 0.1], e), tipI = lerpUV([(0.17 + spread), 0.13 + 0.16 * k], [0.34, 0.105], e); // K2
+      const e = isCat ? clamp(pose.ears ?? 0) : guilt, tipU = lerpUV([(0.18 + spread), 0.14 + 0.22 * k], [0.42, 0.1], e), tipI = lerpUV([(0.17 + spread), 0.13 + 0.16 * k], [0.34, 0.105], e); // K2
       const ear: UV[] = [[H[0] + sd * 0.04 * hs, H[1] + 0.15 * hs], [H[0] + sd * tipU[0] * hs, H[1] + tipU[1] * hs], [H[0] + sd * 0.21 * hs, H[1] + 0.06 * hs]];
       part(earC, catEar(ear));
       if (e < 0.9) fill(mixColor(earC, '#e8a0a0', 0.45 * (1 - 0.6 * e)), catEar([[H[0] + sd * 0.08 * hs, H[1] + 0.14 * hs], [H[0] + sd * tipI[0] * hs, H[1] + tipI[1] * hs], [H[0] + sd * 0.18 * hs, H[1] + 0.09 * hs]]), 3);
@@ -548,6 +558,23 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
         const fx0 = M[0] + sd * 0.62 * rx, fy0 = cy + up * 0.93 * ry, fl = 0.028 * yw * hs;
         fill('#f6f1e6', [[fx0 - 0.012 * hs, fy0], [fx0 + 0.012 * hs, fy0], [fx0, fy0 - up * fl]], 3);
       }
+    } else if (guilt) {
+      const mouth: UV = add(M, [0.006 * hs, -0.052 * hs]);
+      for (const sd of [-1, 1]) {
+        const plainStart = add(nose, [0, -0.02 * hs]);
+        const plainMid = add(nose, [sd * 0.01 * hs, -0.05 * hs]);
+        const plainEnd = add(nose, [sd * 0.05 * hs, -0.05 * hs]);
+        ink([lerpUV(plainStart, mouth, guilt),
+          lerpUV(plainMid, add(mouth, [sd * 0.024 * hs, 0.006 * hs]), guilt),
+          lerpUV(plainEnd, add(mouth, [sd * 0.068 * hs, -0.018 * guilt * hs]), guilt)],
+        mixColor(INK, coat, 0.20 * guilt), 1 + 0.35 * guilt, false, 0.4);
+      }
+      const lick = Math.max(0, (guilt - 0.75) / 0.25);
+      if (lick) {
+        const tip = add(mouth, [0.051 * hs, -0.014 * hs]);
+        fill('#b76b69', ellUV(tip, 0.027 * hs * lick, 0.013 * hs * lick, 0.42, 16), 4);
+        fill('#dc9590', ellUV(add(tip, [0.006 * hs * lick, 0.002 * hs * lick]), 0.017 * hs * lick, 0.006 * hs * lick, 0.42, 12), 4);
+      }
     } else if (pose.mouth === 'open') {
       fill('#5a2a2a', ellUV([M[0], M[1] - 0.05 * hs], 0.05 * hs, 0.035 * hs, 0, 10), 4);
       if (smooth) { const b = 0.008 * Math.sin(t * 2 * Math.PI * 3); softTongue([[M[0], M[1] - 0.045 * hs], [M[0] + 0.006 * hs, M[1] - 0.1 * hs], [M[0], M[1] - (0.155 - b) * hs]], 0.08 * hs); }
@@ -566,6 +593,20 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
         fill(def.eye, eye, 4);
         fill(INK, ellUV(E, 0.012 * hs, 0.032 * hs, 0, 8), 4);
         ink(eye, INK, 1.0);
+      } else if (guilt) {
+        const eyeX = (0.032 + 0.016 * guilt) * hs;
+        const eyeY = (0.032 - 0.004 * guilt) * hs;
+        const irisX = (0.032 - 0.003 * guilt) * hs;
+        const pupil: UV = add(E, [eyeX - irisX, 0]);
+        fill(mixColor(INK, '#fff0db', guilt), ellUV(E, eyeX, eyeY, 0, 18), 5);
+        fill(INK, ellUV(pupil, irisX, eyeY, 0, 16), 5);
+        fill('#fbf7ee', ellUV(add(pupil, [0.008 * hs, 0.01 * hs]), 0.008 * hs, 0.008 * hs, 0, 8), 3);
+        const brow = (x: number, y: number): UV => add(E, [sd * x * hs, y * hs]);
+        fill(mixColor(coat, INK, 0.71 * guilt), [
+          brow(-0.041, 0.061 + 0.047 * guilt), brow(-0.018, 0.063 + 0.053 * guilt),
+          brow(0.012, 0.06 + 0.036 * guilt), brow(0.046, 0.051),
+          brow(0.009, 0.054 + 0.021 * guilt), brow(-0.02, 0.059 + 0.035 * guilt),
+        ], 4);
       } else {
         fill(INK, ellUV(E, 0.032 * hs, 0.032 * hs, 0, 10), 5);
         fill('#fbf7ee', ellUV([E[0] + 0.01 * hs, E[1] + 0.01 * hs], 0.009 * hs, 0.009 * hs, 0, 6), 3);
@@ -576,6 +617,19 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
   const tailLine = (root: UV, st: AnimalState): UV[] => {
     const k = isCat ? 1 : def.tail === 'curl' ? 0.8 : 1;
     return resample(TAILS[def.tail][st].map(([u, v]): UV => [root[0] + u * k, root[1] + v * k]), 7);
+  };
+  const seatedTail = (legacyRoot: UV, root: UV, frontView: boolean): UV[] => {
+    const legacy = tailLine(legacyRoot, 'sit');
+    if (!pose.seatedFinish) return legacy;
+    if (isCat && frontView) {
+      // Ease out of the rump and settle on the surface in one curved sweep.
+      return resample([root, [0.37, 0.12], [0.51, 0.063], [0.65, 0.052], [0.78, 0.056]], legacy.length);
+    }
+    return legacy.map(([x, y], i): UV => {
+      const atRoot = (1 - i / (legacy.length - 1)) ** 2;
+      return [frontView ? root[0] + legacyRoot[0] - x : x + (root[0] - legacyRoot[0]) * atRoot,
+        y + (root[1] - legacyRoot[1]) * atRoot];
+    });
   };
   const gait = pose.gait ?? 'walk', amp = clamp(pose.stride ?? 1), moving = pose.walk !== undefined;
   const ph = moving ? (pose.walk as number) / animalGaitPeriod(def, gait) : 0;
@@ -601,7 +655,7 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
       // Cat: elbow tucked back, wrist a touch forward, so the sitting foreleg reads as a bent, tapering limb (EDU-EP06 LF01, user 7 Nov 2026).
       const fore: UV[] = isCat ? [add(sh, [0.02, -0.12]), [sh[0] - 0.02, 0.5], [sh[0] + 0.05, 0.2], [sh[0] + 0.1, 0]] : [add(sh, [0.04, -0.12]), [sh[0] + 0.06, 0.4], [sh[0] + 0.07, 0.1], [sh[0] + 0.07, 0]];
       const hind: UV[] = [hip, [hip[0] + 0.2, 0.2], [hip[0] - 0.08, 0.05], [hip[0] + 0.2, 0]];
-      return {hip, sh, H: add(sh, [0.2, isCat ? 0.34 : 0.4]), tail: tailLine(add(hip, [-0.2, -0.22]), 'sit'), fb: hind, ff: fore, nb: hind, nf: fore, haunch: 1};
+      return {hip, sh, H: add(sh, [0.2, isCat ? 0.34 : 0.4]), tail: seatedTail(add(hip, [-0.2, -0.22]), hip, false), fb: hind, ff: fore, nb: hind, nf: fore, haunch: 1};
     }
     const lf = isCat ? clamp(pose.loaf ?? 0) : 0;
     if (lf > 0) {
@@ -631,15 +685,21 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     }
     if (st === 'sit') {
       const [fl, fr] = legs(0.55, 0.3, 0.12, 0.12);
-      return {chest: [0, 0.6], chestR: [0.3 * def.build, 0.34], H: [0, isCat ? 1.06 : 1.12], tail: tailLine([0.28, 0.05], 'sit'), fl, fr, back: 0, haunch: 1};
+      return {chest: [0, 0.6], chestR: [0.3 * def.build, 0.34], H: [0, isCat ? 1.06 : 1.12], tail: seatedTail([0.28, 0.05], [0.26, 0.2], true), fl, fr, back: 0, haunch: 1};
     }
     const [fl, fr] = legs(0.14, 0.09, 0.13, 0.14);
     return {chest: [0, 0.26], chestR: [0.42 * def.build, 0.26], H: [0, 0.6], tail: tailLine([0.3, 0.06], 'lie'), fl, fr, back: 0, haunch: 0};
   };
+  const from = pose.from ?? state, u = pose.from ? ease01(pose.blend ?? 1) : 1;
+  const seatedFinish = !!pose.seatedFinish && ((from === 'sit' && u < 1) || (state === 'sit' && u > 0));
   const tail = (line0: UV[], sway = true) => {
     const T = TAILS[def.tail];
-    const line = line0.map(rotAbout(line0[0], sway ? -wagA : 0)).map(([u, v]): UV => [u, Math.max(0.04, v)]); // a tail never dips under the ground
-    const sline = polish && isCat ? smoothLine(smoothLine(line, 3), 3) : line;
+    const rotated = line0.map(rotAbout(line0[0], sway ? (guilt ? -wagA * (1 - guilt) : -wagA) : 0));
+    const line = rotated.map(([u, v]): UV => [u, Math.max(0.04, v)]); // a tail never dips under the ground
+    const easedFloor = (v: number) => v < 0.02 ? 0.04 : v > 0.06 ? v : 0.04 + (v - 0.02) ** 2 / 0.08;
+    const sline = seatedFinish
+      ? smoothLine(rotated, 8).map(([u, v]): UV => [u, easedFloor(v)])
+      : polish && isCat ? smoothLine(smoothLine(line, 3), 3) : line;
     const w = def.fluffy ? [T.w[0] * 1.5, T.w[1] * 1.6] : T.w;
     if (catSoft) {
       // Soft cat tail: one round-ended outline, fuller just past the root and tapering to a rounded tip; tabby rings are soft curved bands of the
@@ -662,9 +722,10 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
       ink(body, tc, 1.0);
       return;
     }
-    const poly = tube(sline, taper(sline.length, w[0], w[1]));
-    part(points ? dark : def.pattern === 'tuxedo' || def.pattern === 'solid' ? def.coat : def.pattern === 'calico' ? def.coat : coat, poly, true);
-    if (sline !== line) { // rounded root and tip instead of the tube's flat cut ends
+    const widths = taper(sline.length, w[0], w[1]);
+    const poly = seatedFinish ? roundTube(sline, widths) : tube(sline, widths);
+    part(points ? dark : def.pattern === 'tuxedo' || def.pattern === 'solid' ? def.coat : def.pattern === 'calico' ? def.coat : coat, poly, !seatedFinish);
+    if (sline !== line && !seatedFinish) { // rounded root and tip instead of the tube's flat cut ends
       const cp = (pt: UV, r: number) => part(points ? dark : def.pattern === 'tuxedo' || def.pattern === 'solid' || def.pattern === 'calico' ? def.coat : coat, ellUV(pt, r, r, 0, 12), true);
       cp(sline[0], w[0] * 0.55); cp(sline[sline.length - 1], w[1] * 0.55);
     }
@@ -674,7 +735,6 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
       ink([[a[0] - ((b[1] - a[1]) / d) * wv, a[1] + ((b[0] - a[0]) / d) * wv], [a[0] + ((b[1] - a[1]) / d) * wv, a[1] - ((b[0] - a[0]) / d) * wv]], dark, 1.4, false, 0);
     }
   };
-  const from = pose.from ?? state, u = pose.from ? ease01(pose.blend ?? 1) : 1;
   const sniff = clamp(pose.sniff ?? 0);
   const paw = (c: string, at: UV, isFar: boolean) => leg(isFar ? far : def.pattern === 'tuxedo' ? light : c, ellUV(add(at, [0.04, 0.03]), 0.075, 0.04, 0, 12));
 
@@ -948,6 +1008,17 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     R.fr = R.fr.map(([x, y], i): UV => lerpUV([x, y], [x * (i === 0 ? 1.25 : 1.9), y * (i === 0 ? 0.8 : 0.9)], k));
   } else if (sniff) R.H = lerpUV(R.H, [0, 0.5], sniff * 0.85);
   if (pose.headDown) R.H = lerpUV(R.H, [0, 0.64], ease01(pose.headDown)); // K3 (front)
+  if (guilt) {
+    R.H = add(R.H, [-0.025 * guilt, -0.16 * guilt]);
+    R.chest = add(R.chest, [-0.025 * guilt, -0.07 * guilt]);
+    const pawLift = Math.max(0, (guilt - 0.65) / 0.35) * 0.2;
+    R.fl = R.fl.map(([x, y], i): UV => [x, y - (i < 2 ? 0.04 * guilt : 0)]);
+    R.fr = R.fr.map(([x, y], i): UV => [x - (i === 2 ? 0.22 * pawLift : 0),
+      y + (i === 2 ? pawLift : i === 1 ? pawLift * 0.5 - 0.035 * guilt : -0.04 * guilt)]);
+    const tuckRoot: UV = seatedFinish ? [0.26, 0.2] : [0.29, 0.09];
+    const tucked = resample([tuckRoot, [0.19, 0.065], [0.06, 0.048], [-0.04, 0.045]], R.tail.length);
+    R.tail = R.tail.map((pt, i) => lerpUV(pt, tucked[i], guilt));
+  }
   const {chest, H} = R;
   if (lowFront) {
     const k = ease01(sniff);
@@ -955,6 +1026,7 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
     part(coat, rump, true);
   }
   const [crx, cry] = R.chestR;
+  if (seatedFinish) tail(R.tail);
   for (const sd of [-1, 1]) {
     if (R.back > 0.05 && def.feathered) {
       leg(far, ellUV([sd * 0.235, 0.4], 0.105, 0.19, sd * 0.12, 18));
@@ -968,17 +1040,24 @@ export const drawAnimal = (p: Painter, seed: number, def: AnimalDef, g: Pt, unit
       ink(ring.filter((q) => sd * (q[0] - hc[0]) > -0.02 && q[1] > 0.06), coat, 1.0, false, 0.15);
       if (R.haunch > 0.4) leg(def.pattern === 'tuxedo' ? light : limbC, ellUV([sd * 0.32, 0.04], 0.08, 0.04, 0, 18));
     } else if (R.haunch > 0.05) {
-      part(coat, ellUV([sd * 0.26, 0.2], 0.18 * R.haunch, 0.2 * R.haunch, 0, 16), true);
+      if (seatedFinish && def.feathered) {
+        const hip: UV = [sd * 0.26, 0.2];
+        const thigh = ellUV(hip, 0.17 * R.haunch, 0.2 * R.haunch, 0, 40);
+        fill(coat, thigh);
+        ink(thigh.filter(([x]) => sd * (x - hip[0]) >= 0), coat, 0.9, false);
+      } else part(coat, ellUV([sd * 0.26, 0.2], 0.18 * R.haunch, 0.2 * R.haunch, 0, 16), true);
       if (R.haunch > 0.4) leg(def.pattern === 'tuxedo' ? light : limbC, ellUV([sd * 0.32, 0.04], 0.08, 0.04, 0, 12));
     }
   }
-  tail(R.tail);
+  if (!seatedFinish) tail(R.tail);
   const frontLegs = () => {
   for (const [k, pts] of [R.fl, R.fr].entries()) {
     if (def.feathered) {
       // Close-shot legs: a heavier elbow tapering to a slim pastern, a small bend at the wrist, a feathered fringe down the back (outer side) and a round paw.
       const sd = k === 0 ? -1 : 1, line = resample(pts, 6);
-      leg(limbC, tube(line, [0.15, 0.12, 0.098, 0.082, 0.078, 0.088]));
+      const widths = [0.15, 0.12, 0.098, 0.082, 0.078, 0.088];
+      const contour = seatedFinish ? chaikin(chaikin(tube(line, widths))) : tube(line, widths);
+      leg(limbC, contour);
       leg(def.pattern === 'tuxedo' ? light : limbC, ellUV(add(pts[2], [sd * 0.008, 0.032]), 0.082, 0.05, 0, 14));
     } else if (catSoft) {
       // Soft cat foreleg: a smooth column, fuller at the elbow, a round paw with two toe creases.
