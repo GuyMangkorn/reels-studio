@@ -19,10 +19,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 124,
-   "volume": 0.098,
-   "volumeDb": -20.2,
+   "volume": 0.131,
+   "volumeDb": -17.7,
    "dVTarget": 18.2,
-   "note": "Plays 0-124 (124 f exact), CUT DEAD at G124 (file ends; 8 ms de-click only). Attack on the first frame. L02 is dry (music out). Not listened.",
+   "note": "Plays 0-124 (124 f exact), CUT DEAD at G124 (file ends; 8 ms de-click only). Attack on the first frame. L02 is dry (music out). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-sly-intro_01.wav"
   },
   {
@@ -34,10 +34,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 188,
-   "volume": 0.099,
-   "volumeDb": -20.0,
+   "volume": 0.132,
+   "volumeDb": -17.6,
    "dVTarget": 18.2,
-   "note": "Plays 210-398 (188 f exact), cut dead at G398 (L04 end, dead air G398-G402). S03 tiptoe plucks are the bass line inside this section, no separate file. Not listened.",
+   "note": "Plays 210-398 (188 f exact), cut dead at G398 (L04 end, dead air G398-G402). S03 tiptoe plucks are the bass line inside this section, no separate file. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-sly-bright_01.wav"
   },
   {
@@ -49,10 +49,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 91,
-   "volume": 0.107,
-   "volumeDb": -19.4,
+   "volume": 0.143,
+   "volumeDb": -16.9,
    "dVTarget": 18.2,
-   "note": "Plays 469-560 (91 f exact), cut dead at the B03 cut. Not listened.",
+   "note": "Plays 469-560 (91 f exact), cut dead at the B03 cut. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-thin-bass-brush_01.wav"
   },
   {
@@ -64,10 +64,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 290,
-   "volume": 0.098,
-   "volumeDb": -20.2,
+   "volume": 0.131,
+   "volumeDb": -17.7,
    "dVTarget": 18.2,
-   "note": "Plays 560-850 (290 f exact); stops for the L20 \"...\" drop-out G850-G856. Not listened.",
+   "note": "Plays 560-850 (290 f exact); stops for the L20 \"...\" drop-out G850-G856. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_lab-pizz-marimba_01.wav"
   },
   {
@@ -79,10 +79,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 323,
-   "volume": 0.105,
-   "volumeDb": -19.6,
+   "volume": 0.14,
+   "volumeDb": -17.1,
    "dVTarget": 18.2,
-   "note": "Plays 856-1179 (323 f exact). The final chord is struck 9.6 s into the file = G1144 and rings to the cut at G1179 (sheet asked G1170: 26 f early; moving the start later would lengthen the drop-out). Cut dead at G1179. Not listened.",
+   "note": "Plays 856-1179 (323 f exact). The final chord is struck 9.6 s into the file = G1144 and rings to the cut at G1179 (sheet asked G1170: 26 f early; moving the start later would lengthen the drop-out). Cut dead at G1179. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_lab-pizz-marimba-cadence_01.wav"
   },
   {
@@ -94,10 +94,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 187,
-   "volume": 0.086,
-   "volumeDb": -21.3,
+   "volume": 0.115,
+   "volumeDb": -18.8,
    "dVTarget": 19.6,
-   "note": "Plays 1179-1366 (187 f exact), cut dead at the B04-SH03 cut. Not listened.",
+   "note": "Plays 1179-1366 (187 f exact), cut dead at the B04-SH03 cut. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-brisk-escalation_01.wav"
   },
   {
@@ -109,10 +109,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 131,
-   "volume": 0.139,
-   "volumeDb": -17.2,
+   "volume": 0.185,
+   "volumeDb": -14.7,
    "dVTarget": 19.6,
-   "note": "Plays 1366-1497 (131 f exact), cut dead at the B05 cut. Not listened.",
+   "note": "Plays 1366-1497 (131 f exact), cut dead at the B05 cut. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-bass-alone_01.wav"
   },
   {
@@ -124,10 +124,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 55,
-   "volume": 0.145,
-   "volumeDb": -16.8,
+   "volume": 0.193,
+   "volumeDb": -14.3,
    "dVTarget": 16.9,
-   "note": "Plays 1497-1552 (55 f exact); music stops at G1552 (L12 envelope), the beat of music-free air runs G1552-G1567. Not listened.",
+   "note": "Plays 1497-1552 (55 f exact); music stops at G1552 (L12 envelope), the beat of music-free air runs G1552-G1567. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-brisk-tight_01.wav"
   },
   {
@@ -139,10 +139,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 112,
-   "volume": 0.127,
-   "volumeDb": -17.9,
+   "volume": 0.169,
+   "volumeDb": -15.4,
    "dVTarget": 16.9,
-   "note": "Plays 1645-1757 (112 f exact), cut dead at the B06 cut. Not listened.",
+   "note": "Plays 1645-1757 (112 f exact), cut dead at the B06 cut. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-thin-bass-brush_02.wav"
   },
   {
@@ -154,10 +154,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 143,
-   "volume": 0.098,
-   "volumeDb": -20.1,
+   "volume": 0.131,
+   "volumeDb": -17.7,
    "dVTarget": 18.2,
-   "note": "Plays 1757-1900 (143 f exact) and ends on the speech end; the record scratch S33 lands on G1900. No ducking duck/coin/ting (retired). Not listened.",
+   "note": "Plays 1757-1900 (143 f exact) and ends on the speech end; the record scratch S33 lands on G1900. No ducking duck/coin/ting (retired). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-pompous-build_01.wav"
   },
   {
@@ -169,10 +169,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 141,
-   "volume": 0.101,
-   "volumeDb": -20.0,
+   "volume": 0.135,
+   "volumeDb": -17.4,
    "dVTarget": 18.2,
-   "note": "Plays 1918-2059: trim the file to 141 f (endSec 4.7), cut dead at G2059. Drop-out G2059-G2076 for the \"...\" on L24. Not listened.",
+   "note": "Plays 1918-2059: trim the file to 141 f (endSec 4.7), cut dead at G2059. Drop-out G2059-G2076 for the \"...\" on L24. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-creeping-pulse_01.wav"
   },
   {
@@ -184,10 +184,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 146,
-   "volume": 0.101,
-   "volumeDb": -20.0,
+   "volume": 0.135,
+   "volumeDb": -17.4,
    "dVTarget": 18.2,
-   "note": "Plays 2076-2222 (146 f = whole file), cut dead at G2222 (the shout L17). Not listened.",
+   "note": "Plays 2076-2222 (146 f = whole file), cut dead at G2222 (the shout L17). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/bed/bed_noir-creeping-pulse_01.wav"
   },
   {
@@ -199,10 +199,10 @@
    "origin": "generated",
    "layer": "music",
    "durationFrames": 66,
-   "volume": 0.103,
-   "volumeDb": -19.8,
+   "volume": 0.137,
+   "volumeDb": -17.3,
    "dVTarget": 20.0,
-   "note": "Plays 403-469: file is 69 f; trim to 66 f (durationSec 2.2) with the file fade-out. Film shot line only; not in the cue index, ask Film if wanted (open question 3). Not listened.",
+   "note": "Plays 403-469: file is 69 f; trim to 66 f (durationSec 2.2) with the file fade-out. Film shot line only; not in the cue index, ask Film if wanted (open question 3). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/sfx/stinger/stinger_piano-note-soft-sustained_01.wav"
   },
   {
@@ -214,11 +214,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 403,
-   "volume": 0.09,
-   "volumeDb": -20.9,
+   "volume": 0.12,
+   "volumeDb": -18.4,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "Loop 12.5 s file from G0, crossfade out at G403 (B02-SH03 starts the muffled bed). Starts on the cut: no fade-in. Not listened.",
+   "note": "Loop 12.5 s file from G0, crossfade out at G403 (B02-SH03 starts the muffled bed). Starts on the cut: no fade-in. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_living-afternoon-fan-birds_01.wav"
   },
   {
@@ -230,11 +230,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 66,
-   "volume": 0.339,
-   "volumeDb": -9.4,
+   "volume": 0.452,
+   "volumeDb": -6.9,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "Plays 403-469; 8.4 s file, trim to 66 f; 10 f crossfades each end. Not listened.",
+   "note": "Plays 403-469; 8.4 s file, trim to 66 f; 10 f crossfades each end. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_bedroom-muffled-memory_01.wav"
   },
   {
@@ -246,11 +246,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 91,
-   "volume": 0.09,
-   "volumeDb": -20.9,
+   "volume": 0.12,
+   "volumeDb": -18.4,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "469-560, then the B03 cut brings A3. Not listened.",
+   "note": "469-560, then the B03 cut brings A3. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_living-afternoon-fan-birds_01.wav"
   },
   {
@@ -262,11 +262,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 619,
-   "volume": 0.089,
-   "volumeDb": -21.0,
+   "volume": 0.119,
+   "volumeDb": -18.5,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "560-1179 (the 12.5 s loop plays 1.65 times; the seam is crossfaded in the file). Not listened.",
+   "note": "560-1179 (the 12.5 s loop plays 1.65 times; the seam is crossfaded in the file). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_study-hvac-clean_01.wav"
   },
   {
@@ -278,11 +278,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 578,
-   "volume": 0.09,
-   "volumeDb": -20.9,
+   "volume": 0.12,
+   "volumeDb": -18.4,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "1179-1757. Continues through the G1552-G1567 music-free beat. Not listened.",
+   "note": "1179-1757. Continues through the G1552-G1567 music-free beat. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_living-afternoon-fan-birds_01.wav"
   },
   {
@@ -294,11 +294,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 151,
-   "volume": 0.092,
-   "volumeDb": -20.8,
+   "volume": 0.123,
+   "volumeDb": -18.2,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "1757-1908; the B07 silence G1908-G1917 starts at the cut (A4 stops on the cut). Not listened.",
+   "note": "1757-1908; the B07 silence G1908-G1917 starts at the cut (A4 stops on the cut). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/room/room_night-fridge-hum_01.wav"
   },
   {
@@ -310,11 +310,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 298,
-   "volume": 0.09,
-   "volumeDb": -20.9,
+   "volume": 0.12,
+   "volumeDb": -18.4,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "1918-2216 (from L10 of B07-SH01 to the B07-SH04 cut). Nothing before G1918: silence G1908-G1917. Not listened.",
+   "note": "1918-2216 (from L10 of B07-SH01 to the B07-SH04 cut). Nothing before G1918: silence G1908-G1917. Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/electric/electric_cctv-camera-hum-hiss_01.wav"
   },
   {
@@ -326,11 +326,11 @@
    "origin": "generated",
    "layer": "ambience",
    "durationFrames": 164,
-   "volume": 0.099,
-   "volumeDb": -20.1,
+   "volume": 0.132,
+   "volumeDb": -17.6,
    "dVTarget": 19.0,
    "loop": true,
-   "note": "2216-2380 (to the end of the hold). Not listened.",
+   "note": "2216-2380 (to the end of the hold). Not listened. Fix pass 1 (22 Nov 2026): volume +2.5 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/audio/nature/nature_morning-birds-window_01.wav"
   },
   {
@@ -437,10 +437,10 @@
    "origin": "generated",
    "layer": "accent",
    "durationFrames": 35,
-   "volume": 0.565,
-   "volumeDb": -5.0,
+   "volume": 0.817,
+   "volumeDb": -1.8,
    "dVTarget": 3.0,
-   "note": "Hit, loud on purpose (peak row). Starts 6 f before the OWNER shout (G324); peak row below (hit). Not listened.",
+   "note": "Hit, loud on purpose (peak row). Starts 6 f before the OWNER shout (G324); peak row below (hit). Not listened. Fix pass 1 (22 Nov 2026): volume +3.2 dB (mono-voice offset, mix-levels).",
    "publicPath": "public/sfx/foley/foley_front-door-bang_01.wav"
   },
   {

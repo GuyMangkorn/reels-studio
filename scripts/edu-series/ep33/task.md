@@ -4,7 +4,7 @@ Record [delivery.md](delivery.md) · Updated 2026-11-21, coordinator (created)
 
 ## EDU-EP33-SHORT
 
-**Now:** W5.3 draft cut 1 built (EDU-EP33-SHORT, SS-R1, half size, 2380 f, 76 cues baked); frame, audio-number and seek checks done, not listened; W5.3 stays open for the user's draft passes. Defects for Boss: B06-SH02 dog sliver, B04-SH01 sign 2; for Ton: S06 peak, level offset. **Next:** User watches the Draft tab and marks shots; Boss and Ton fix the listed items; then W5.3 tick and W6 final.
+**Now:** W5.3 draft cut 3 built (22 Nov 2026: captions centred on x540 only, sound unchanged, master -14.1 LUFS / -1.3 dBTP, store `projects/edu/EDU/draft/EDU-EP33-SHORT_draft3_*`, notes `build-notes.md#ep33-w53-editor-cut3`, not listened); before it, draft cut 2 built (22 Nov 2026: Ton volumes, B06-SH02 sliver fix, flat tags; store `projects/edu/EDU/draft/EDU-EP33-SHORT_draft2_*`, notes `build-notes.md#ep33-w53-editor-cut2`, master -14.1 LUFS / -1.3 dBTP, not listened); before it, draft cut 1 built (EDU-EP33-SHORT, SS-R1, half size, 2380 f, 76 cues baked); frame, audio-number and seek checks done, not listened; W5.3 stays open for the user's draft passes. Defects for Boss: B06-SH02 dog sliver, B04-SH01 sign 2; for Ton: S06 peak, level offset. **Next:** User watches the Draft tab and marks shots; Boss and Ton fix the listed items; then W5.3 tick and W6 final.
 
 - [ ] W0 Ideation
   - [x] W0.1 Preaw concepts — [C120 R21](../concepts/C120.md)

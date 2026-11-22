@@ -14,6 +14,6 @@ export default defineEp33Plate('B04-SH01', {
     const c = shotCamera(from, to, f, 20, 64);
     const rock = .19 * (ease(f, 6, 9) - 1.5 * ease(f, 9, 12) + .5 * ease(f, 12, 14));
     paintRoom(p, c, {light: 'cool-day', counter: 'empty', plateRock: rock});
-    paintFishTailEvidence(p, c, {chalk: 1, tag: 1, flop: ease(f, 64, 67) - ease(f, 67, 72)});
+    paintFishTailEvidence(p, c, {chalk: 1, tag: 1, flop: ease(f, 64, 67) - ease(f, 67, 72), flatTag: true});
   },
 });
