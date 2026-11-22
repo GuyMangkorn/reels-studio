@@ -768,5 +768,8 @@
  "draftCut": {
   "src": "out/EDU-EP33-SHORT/clips/_draft_cut.mp4",
   "frames": 2380
+ },
+ "finalCut": {
+  "src": "out/EDU-EP33-SHORT/EDU-EP33-SHORT.mp4"
  }
 }

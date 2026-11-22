@@ -227,3 +227,11 @@ Only change since cut 6: the owner's Three.js pointing hand in B07-SH04 ([notes]
 - **Store:** `projects/edu/EDU/draft/EDU-EP33-SHORT_draft7_normalized.mp4`, `EDU-EP33-SHORT_draft7_cut_page.mp4`.
 - Not done: Studio playback, listening, whole-cut frame review, AN12 between frames on B07-SH04.
 
+<a id="ep33-w6-final-render"></a>
+## W6 final delivery render (2026-11-22, SS-R1, composition `EDU-EP33-SHORT`)
+
+- **Gate:** the first run stopped ("drafts not passed: 25 of 25"): the user passed draft cut 7 in chat ("ผ่านหมด"), not on the review page. The user chose to skip the gate; rerun with `--unreviewed="user said 'ผ่านหมด' on draft cut 7 in chat, 22 Nov 2026; page verdicts not marked; user chose to skip the gate"`.
+- **Render:** `render.mjs EDU-EP33-SHORT --rows=scripts/edu-series/ep33/short/review-rows.json --unreviewed=... --gl=angle --timeout=180000` (repaint 25 of 25, first full-size render; 158 s; -14.1 LUFS, -1.3 dBTP, LRA 3.4; 1080x1920, 79.3 s, 24.2 MB). `finalCut` written into the rows; scenes archived (41 new). Log `out/logs/ep33-final-render.log`. The log ends with a Chrome "No target found for targetId" message after "Render done"; the file is complete.
+- **Frames viewed:** `out/qa/ep33-final/sheet-final.png` (0.3 s, 5.9 s, 14 s, 30 s, 74.4 s, 78 s): captions centred, owner's pointing hand at 74.4 s. The 78 s frame is the dog torso with no caption (the open B07-SH06 finding).
+- **Not done:** the user's verdict on the Final tab (W6), pinning (W7), cover (W6c), `store.py publish` (W8.2), listening, measured numbers (`caption-zone.py`).
+
