@@ -1,10 +1,10 @@
 # Tasks — EP34
 
-Record [delivery.md](delivery.md) · Updated 2026-11-21, Film (W3.1 group 2)
+Record [delivery.md](delivery.md) · Updated 2026-11-22, coordinator (W3.2)
 
 ## EDU-EP34-SHORT
 
-**Now:** W3 group 2 LF01–LF05 painted (Film-checked). **Next:** W3.2 viewer check (fresh `film-apply` on the bundle), then the coordinator publishes the page with looks
+**Now:** W3.2 done: viewer check 5/5 pass, page republished with looks (artifact v4). **Next:** W3.3 user look lock on the page
 
 - [x] W0 Ideation
   - [x] W0.1 Preaw concepts — [C79 R14](../concepts/C79.md)
@@ -24,5 +24,5 @@ Record [delivery.md](delivery.md) · Updated 2026-11-21, Film (W3.1 group 2)
 - [ ] W3 Look frames
   - [x] W3.1 Film look frames, group 1 — CK01, TT01, PR01 in [ROWS-R2](short/review-rows.json), [BRIEF-R1.1](short/film-brief.md#w3-group-1-element-stills); store `projects/edu/EDU/previews/ep34-w3-g1/`
   - [x] W3.1 Film look frames, group 2 — LF01–LF05 in [ROWS-R3](short/review-rows.json), [BRIEF-R1.2](short/film-brief.md#w3-group-2-location-looks); store `projects/edu/EDU/previews/ep34-w3-g2/`
-  - [ ] W3.2 Viewer check and page publish (coordinator) — bundle `out/EDU-EP34-SHORT/viewer-check/look/bundle.md` (5 looks)
+  - [x] W3.2 Viewer check and page publish (coordinator), 2026-11-22 — LF01–LF05 5 pass, no C; [record](short/viewer-check-look.json); page https://claude.ai/artifact/3iZen3LzeCPgiYagBiYckz
   - [ ] W3.3 User look lock (R2 round)
