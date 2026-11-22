@@ -1,7 +1,7 @@
 // EDU-EP26-SHORT W5 measurement stills (Editor, 2026-11-19): composition frames with the caption text and the channel mark switched off (props
 // captionStyle.preset 'none', chrome.channelLabel false), the story label and the plate caption shade kept, so scripts/caption-zone.py reads the
 // shaded background of the caption band without glyph ink. Usage (Node 22): node scripts/edu-series/ep26/short/clean-stills.mjs OUTDIR FRAME,FRAME...
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../../../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';
 import {renderStills} from '../../../stills.mjs';
 import path from 'node:path';

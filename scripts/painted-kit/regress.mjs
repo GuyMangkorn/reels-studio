@@ -1,6 +1,6 @@
 // Kit regression stills: fixed frames from four painted episodes and a standalone paper-card fixture.
 // Usage: node scripts/painted-kit/regress.mjs --out=DIR   -> DIR/<COMP>_F<frame>.png
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, renderStill, selectComposition} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';

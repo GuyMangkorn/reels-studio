@@ -1,5 +1,5 @@
 // Standalone SCENE-R3 Group 1 evidence. No episode/video registration.
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition, renderStill, renderMedia} from '@remotion/renderer';
 import fs from 'node:fs/promises';
 import path from 'node:path';

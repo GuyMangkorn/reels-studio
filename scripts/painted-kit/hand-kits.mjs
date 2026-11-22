@@ -2,7 +2,7 @@
 // mid-hands.ts). One 1080x1920 PNG per action, one bundle, one Chrome.
 // Usage: node scripts/painted-kit/hand-kits.mjs --kit=pov|mid --out=DIR [--only=wave,stop] [--engine=three|svg|painted (pov; mid: three|painted; default three: Three.js toon hands and props, user 18 Nov 2026)] [--look=pianist (pov: the macro's fuller hand look)]   -> DIR/<action>.png (no --only: every action)
 // Tile with `scripts/qa-sheet.sh OUT.png --cols 5 DIR/*.png` (270 px tiles).
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';

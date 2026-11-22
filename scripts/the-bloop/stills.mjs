@@ -3,7 +3,7 @@
 // Usage: node scripts/the-bloop/stills.mjs <outDir> <ID>@<f1,f2,...> [<ID>@<frames> ...] [--entry=src/painted/spike/bloop-plates-index.ts]
 //        node scripts/the-bloop/stills.mjs <outDir> --seq=<ID>@<start>-<end>   (sequential PNG run, for seek parity)
 // Logs and frames stay under out/ (git-ignored). Set BROWSER_EXECUTABLE to use an installed Chromium.
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, renderFrames, renderStill, selectComposition} from '@remotion/renderer';
 import {mkdir} from 'node:fs/promises';
 import path from 'node:path';

@@ -28,7 +28,7 @@
 // (src/videos/covers/), as stills into out/<id>/covers/ (scene frame 15 of each 1 s scene, named <id>_cover-A.png ...),
 // so they are archived beside the MP4. --covers renders only those stills, for a deliverable rendered earlier.
 // Set BROWSER_EXECUTABLE to use an installed Chromium instead of Remotion's download.
-import {bundle} from '@remotion/bundler';
+import {bundleTemp as bundle} from './bundle-temp.mjs';
 import {openBrowser, selectComposition, renderMedia} from '@remotion/renderer';
 import {renderStills} from './stills.mjs';
 import path from 'node:path';

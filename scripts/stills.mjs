@@ -46,7 +46,7 @@ export const renderStills = async ({frames, outputFor, concurrency = 1, inputPro
 // Prints each output path as it is written.
 const isMain = process.argv[1] && import.meta.url === (await import('node:url')).pathToFileURL(process.argv[1]).href;
 if (isMain) {
-  const {bundle} = await import('@remotion/bundler');
+  const {bundleTemp: bundle} = await import('./bundle-temp.mjs');
   const {openBrowser, selectComposition} = await import('@remotion/renderer');
   const path = await import('node:path');
   const fs = await import('node:fs');
