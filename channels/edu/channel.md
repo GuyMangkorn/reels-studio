@@ -21,8 +21,8 @@
 - **Categories:** [categories.md](categories.md) (CAT01–CAT10, the category index); the user picks categories before Preaw pitches ([category pick](categories.md#category-pick); user, 17 Nov 2026).
 - **Numbers:** [performance.md](performance.md); the coordinator adds a row per posted video ([performance record](../../docs/delivery-workflow.md#performance-record)).
 - **Look:** the [project defaults](../../docs/delivery-workflow.md#project-defaults) (painted 3D camera, the four-head cast) with the [retention camera](../../docs/cinematography-principles.md#retention-camera). No `look.md` yet.
-- **Captions:** the shared [caption look](../../docs/production-requirements.md#caption-look), which came from EDU-EP02/EP03. No channel override.
-- **Edit and cover:** the shared [editor principles](../../docs/editor-principles.md) and [cover principles](../../docs/cover-principles.md). No `edit.md` or `cover.md` yet.
+- **Captions:** [edit.md](edit.md#caption-style) (EC01–EC05: stroke first, an overlay only when needed and then a caption-sized box as faint as reads (0.6, 0.5 …), 71.4 px text, a short pop-in; user, 23 Nov 2026) on top of the shared [caption look](../../docs/production-requirements.md#caption-look).
+- **Edit and cover:** the shared [editor principles](../../docs/editor-principles.md) plus [edit.md](edit.md), and the shared [cover principles](../../docs/cover-principles.md). No `cover.md` yet.
 
 ## Voice
 
