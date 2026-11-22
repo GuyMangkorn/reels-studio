@@ -54,7 +54,8 @@ const HEAP_AT: V3 = [-0.4, 0, 1.5];
 const skinned = (d: CastDef, seed: number, skin: string, hair: string): CastDef => ({...d, seed, head: {...d.head, skin, hair}, outfit: {...d.outfit, pants: skin, shoes: skin}});
 const WOMAN_A = skinned(VILLAGE_WOMAN, 38000, '#b07a52', '#161210');
 const WOMAN_B: CastDef = skinned({...PEOPLE['woman-long'], outfit: {...VILLAGE_WOMAN.outfit}}, 38010, '#9c6844', '#141110');
-const CHILD = skinned(VILLAGE_BOY, 38020, '#a8724a', '#161210');
+// R2.4.1: the small boy in a short linen tunic (sleeved, to the knee), no longer bare-chested
+const CHILD: CastDef = (() => { const b = skinned(VILLAGE_BOY, 38020, '#a8724a', '#161210'); return {...b, outfit: {...b.outfit, shirt: LINEN, sleeve: LINEN, skirt: LINEN, skirtHem: 0.5}}; })();
 /** Two house doorways cut into the wall run for this shot only (Film deviation G3B-1): x centres on the wall, chosen in the gaps between the
  *  crew's heads at the B06 camera so no woman's face sits on a workman's. */
 const DOORS = [-3.62, -2.3];
@@ -292,16 +293,24 @@ const w1Stagger = (p: Painter, c: YCam, key: string, t: number, at: V3, seed: nu
   if (!d) return;
   const u = camUnit(c, at), R = d.rShoulder, L = d.lShoulder;
   // the sack lies across both shoulders behind the neck (painted first: the head and the near arm come over it), its neck forward
-  const sackC: Pt = [R[0] - 0.05 * u, R[1] - 0.07 * u];
-  const sw = 0.3 * u, sh = 0.12 * u;
-  const pts: Pt[] = [[sackC[0] - sw, sackC[1] + sh * 0.3], [sackC[0] - sw * 0.7, sackC[1] - sh], [sackC[0] + sw * 0.6, sackC[1] - sh * 0.95], [sackC[0] + sw, sackC[1] - sh * 0.2], [sackC[0] + sw * 0.75, sackC[1] + sh], [sackC[0] - sw * 0.75, sackC[1] + sh]];
+  const sackC: Pt = [R[0] - 0.02 * u, R[1] + 0.0 * u];
+  const sw = 0.46 * u, sh = 0.17 * u;
+  const pts: Pt[] = [[sackC[0] - sw, sackC[1] + sh * 0.5], [sackC[0] - sw * 0.75, sackC[1] - sh], [sackC[0] + sw * 0.6, sackC[1] - sh * 0.95], [sackC[0] + sw, sackC[1] - sh * 0.1], [sackC[0] + sw * 0.8, sackC[1] + sh * 1.1], [sackC[0] - sw * 0.8, sackC[1] + sh * 1.1]];
   hardFill(p, seed + 30, SACK_FULL, pts);
   hardFill(p, seed + 31, mixColor(SACK_FULL, '#3a2a1c', 0.14), [pts[3], pts[4], pts[5], [sackC[0], sackC[1] + sh * 0.3]]);
   inkLine(p, seed + 32, pts, {color: SACK_LINE, weight: 0.45, still: true, closed: true});
-  const rArm = {to: [sackC[0] + sw * 0.7, sackC[1] + 0.01 * u] as Pt, via: [R[0] + 0.2 * u, R[1] + 0.12 * u] as Pt, exact: true, fist: mittenThumbSide('right', 'back'), flatFist: true};
-  const lArm = {to: [L[0] - 0.34 * u, L[1] + 0.2 * u] as Pt, via: [L[0] - 0.18 * u, L[1] + 0.12 * u] as Pt, exact: true, open: mittenThumbSide('left', 'palm')};
+  // R2.4.1: near RIGHT hand grips the sack's front end on the shoulder; the far LEFT arm hangs (the old arm held out read as a wave)
+  const grip: Pt = [sackC[0] + sw * 0.62, sackC[1] - sh * 0.35];
+  const redraws: ((q: Painter) => void)[] = [];
+  const rArm = {to: grip, via: [R[0] + 0.16 * u, R[1] + 0.1 * u] as Pt, exact: true, fist: mittenThumbSide('right', 'back'), flatFist: true, onFlatFist: (f: (q: Painter) => void) => { redraws.push(f); }};
+  const lArm = {to: [L[0] - 0.05 * u, L[1] + 0.46 * u] as Pt, via: [L[0] - 0.02 * u, L[1] + 0.24 * u] as Pt, exact: true, open: mittenThumbSide('left', 'palm')};
   const a = paintFigureAt(p, c, CREW3D.W1, {...base, fig: {...base.fig, rArm, lArm}});
   if (!a) return;
+  // the sack's front end over the near shoulder (a lump the fist grips), then the fist again on top
+  const fl: Pt[] = Array.from({length: 14}, (_, i): Pt => [grip[0] - 0.07 * u + 0.24 * u * Math.cos(i / 14 * 6.283) * 0.55, grip[1] + 0.13 * u + 0.1 * u * Math.sin(i / 14 * 6.283)]);
+  hardFill(p, seed + 33, SACK_FULL, fl);
+  inkLine(p, seed + 34, fl, {color: SACK_LINE, weight: 0.45, still: true, closed: true});
+  redraws.forEach((f) => f(p));
   figRec(`${key}-W1`, a);
   MEASURE[`${key}-W1-arm`] = {rReach: reach(a, 'r', u), lReach: reach(a, 'l', u), sackTop: rnd(sackC[1] - sh), headTop: rnd(a.headTop)};
 };
@@ -380,7 +389,7 @@ const otherFlake = (p: Painter, seed: number, cx: number, cy: number, w: number,
 /** The hero flake on the mat (one drawing, `flake.ts`) with its contact shadow. */
 const heroOnMat = (p: Painter, side: 'front' | 'back', cx: number, cy: number, w: number, rows?: number, u?: number) => {
   flakeShadow(p, flakeOutline(side).map(([x, y]) => [cx + x * w, cy + y * w] as Pt), w);
-  return paintFlake(p, {cx, cy, w, side, rows, u, edge: true, id: 41});
+  return paintFlake(p, {cx, cy, w, side, rows, u, allRows: true, edge: true, id: 41});
 };
 
 /** LF-VOW-FRONT / LF-VOW-BACK: B07-SH01 insert (Space F R2, s 1.00 -> 1.04 over f1363-1395): the full front at f1365 (before the flip, no card
@@ -400,7 +409,7 @@ const lfVowInsert = (side: 'front' | 'back') => (): LookDef => {
  *  right in y 520-820 (the last at f961). */
 const lfPile = (): LookDef => ({shot: 'B05-SH01', t: 32.03, paper: MAT.reed, caption: 'ยังมีอีกนะ…', label: false, paint: (p) => {
   reedMat(p);
-  const fl = heroOnMat(p, 'back', 410, 470, 580, 4);
+  const fl = heroOnMat(p, 'back', 410, 470, 580, 7);
   const spots: [number, number, number, number][] = [[850, 600, 250, -0.25], [960, 690, 230, 0.35], [800, 735, 210, 0.1], [940, 590, 210, 0.6], [995, 760, 190, -0.4], [870, 680, 215, -0.05]];
   const boxes = spots.map(([x, y, w, a], i) => otherFlake(p, 39700 + i * 37, x, y, w, a));
   MEASURE['LF-PILE'] = {heroL: rnd(fl.box[0]), heroR: rnd(fl.box[2]), heroW: rnd(fl.box[2] - fl.box[0]), heroTop: rnd(fl.box[1]), heroBottom: rnd(fl.box[3]), rows: fl.rowsY.length,

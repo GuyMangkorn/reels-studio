@@ -47,7 +47,7 @@ const standWithFlake = (p: Painter, xf: Xf, x: number, base: number, w: number, 
   p.inkStill(3700, 'rotring', EG.black, lineW(2.2 * xf.k));
   p.brush.spline([xf.pt([x - half, top - 8]), xf.pt([x + half, top - 8]), xf.pt([x + half, top]), xf.pt([x - half, top]), xf.pt([x - half, top - 8])], 0);
   const c = xf.pt([x, top - 8 - w * 0.36]);
-  return paintFlake(p, {cx: c[0], cy: c[1], w: w * xf.k, rows: 5, id: 9, edge: true});
+  return paintFlake(p, {cx: c[0], cy: c[1], w: w * xf.k, rows: 5, allRows: true, id: 9, edge: true});
 };
 
 type Slot = {pose: Pose; opts?: FigureOpts; dress?: Dress; label: string; after?: (p: Painter, f: Placed) => void};

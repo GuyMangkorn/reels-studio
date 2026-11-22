@@ -64,7 +64,9 @@ export const paintDM3Back = (p: Painter, c: YCam, t: number) => {
     fill(p, c, 36075 + i, i % 3 ? DM3.groundShade : '#ddcba6', Array.from({length: 6}, (_, k): V3 => [x + r * Math.cos(k * 1.05 + i), 0.003, z + r * 0.6 * Math.sin(k * 1.05 + i)]));
   }
   // beehive bread oven (1.4, 0, -0.8), mouth facing +z, a thin smoke from its top
-  cyl(p, c, 36100, [1.4, 0, -0.8], 0.45, 0.9, DM3.wall, {rTop: 0.12, bulge: 0.92});
+  // R2.4.1: a domed beehive (rounded crown, wide shoulder), not a straight-sided cone
+  cyl(p, c, 36100, [1.4, 0, -0.8], 0.45, 0.9, DM3.wall, {profile: [[0, 1], [0.22, 1.08], [0.45, 1.06], [0.62, 0.94], [0.78, 0.72], [0.9, 0.46], [0.97, 0.26], [1, 0.16]]});
+  cyl(p, c, 36101, [1.4, 0.9, -0.8], 0.17, 0.05, mixColor(DM3.wall, '#5a4632', 0.35), {rTop: 0.12, bulge: 0.9});
   fill(p, c, 36104, '#3a2418', Array.from({length: 10}, (_, i): V3 => [1.4 + 0.17 * Math.cos(Math.PI * i / 9), 0.04 + 0.3 * Math.sin(Math.PI * i / 9), -0.36]));
   fill(p, c, 36105, DM3.fire, Array.from({length: 8}, (_, i): V3 => [1.4 + 0.1 * Math.cos(Math.PI * i / 7), 0.05 + 0.08 * Math.sin(Math.PI * i / 7), -0.355]));
   [0, 1, 2].forEach((i) => { const s = sphereAt(c, [1.42 + i * 0.08 + 0.03 * Math.sin(t * 2 + i), 1.0 + i * 0.32, -0.82], 0.08 + i * 0.05); if (s) hardFill(p, 36108 + i, DM.smoke, ell(s.x, s.y, s.r, s.r * 0.8, 14)); });
