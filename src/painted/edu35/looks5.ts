@@ -1,13 +1,16 @@
 import type {CastDef, FigAnchors, FigPose} from '../kit/cast';
-import {ell, hardFill, inkLine, INK} from '../kit/draw';
+import {ell, hardFill, inkLine} from '../kit/draw';
+import {EXPRESSIONS} from '../kit/expressions';
 import {paintFigureAt, type FigureAtOpts} from '../kit/figure-at';
 import {mittenThumbSide} from '../kit/hand-gestures';
 import {hash} from '../kit/hash';
-import {mixColor, type Painter, type Pt} from '../kit/painter';
+import {paintHeadSide} from '../kit/head';
+import {lerp, mixColor, type Painter, type Pt} from '../kit/painter';
 import {PEOPLE} from '../kit/people';
 import type {V3} from '../kit/space';
 import {camPoint, camUnit, type YCam} from '../kit/ycam';
 import {wp as camPolyClip} from '../kit/world';
+import {gap} from './action35';
 import {cyl, DM, flakeStand, longShadow} from './dm1';
 import {flakeOutline, group, paintFlake, reedStroke} from './flake';
 import {VILLAGE_BOY, VILLAGE_WOMAN} from './looks2';
@@ -37,8 +40,8 @@ const wfill = (p: Painter, c: YCam, seed: number, col: string, pts: V3[]) => { c
 // ---------------------------------------------------------------- B06-SH01: payday in grain ---------------------------------------------------
 
 /** B06-SH01 camera (scene sheet: pos (-6.3, 1.15, 3.40) -> (-6.0, 1.15, 3.45), yaw 40 -> 41, f 950, hy 700 over f1244-1363, 119 f). */
-export const payCam = (local: number): YCam => {
-  const k = local / 119;
+export const payCam = (local: number, frames = 119): YCam => {
+  const k = local / frames;
   return {x: -6.3 + 0.3 * k, y: 1.15, z: 3.4 + 0.05 * k, yaw: (40 + k) * DEG, f: 950, hy: 700};
 };
 const SACK_FULL = '#c9a463', SACK = '#cdb88e', SACK_SHADE = '#ad9a70', SACK_LINE = '#7a6a48', GRAIN = '#d6aa5a', GRAIN_DARK = '#b88a3e';
@@ -48,8 +51,8 @@ export const GRANARY3D: CastDef = (() => {
   return {...b, height: 1.7, seed: 38100, head: {...b.head, skin, hair: '#1a1512', brows: '#1a1512'},
     outfit: {...b.outfit, shirt: skin, sleeve: skin, longSleeves: false, pants: skin, shoes: skin, skirt: LINEN, skirtHem: KILT_SCRIBE_HEM, jacket: undefined, gear: undefined}};
 })();
-const GRANARY_AT: V3 = [-0.9, 0, 1.0];
-const HEAP_AT: V3 = [-0.4, 0, 1.5];
+export const GRANARY_AT: V3 = [-0.9, 0, 1.0];
+export const HEAP_AT: V3 = [-0.4, 0, 1.5];
 /** Women of the village (VD35-13 care set: dressed, full linen dress with sleeves, no bare torso), a step under the crew's value (UT12a). */
 const skinned = (d: CastDef, seed: number, skin: string, hair: string): CastDef => ({...d, seed, head: {...d.head, skin, hair}, outfit: {...d.outfit, pants: skin, shoes: skin}});
 const WOMAN_A = skinned(VILLAGE_WOMAN, 38000, '#b07a52', '#161210');
@@ -70,7 +73,7 @@ const doorway = (p: Painter, c: YCam, seed: number, xc: number) => {
 };
 
 /** Doorways, the women and the child (drawn after the wall, before the animals and the crew). */
-const doorwayWatchers = (p: Painter, c: YCam, t: number, key: string) => {
+export const doorwayWatchers = (p: Painter, c: YCam, t: number, key: string) => {
   DOORS.forEach((x, i) => doorway(p, c, 38030 + i * 10, x));
   const tint = {to: '#b8a283', u: 0.12};
   const a = paintFigureAt(p, c, WOMAN_A, {at: [DOORS[0] - 0.08, 0, -1.92], view: 'front', pose: 'P01', face: 'happy', t, seed: 38001, tint, shadow: {op: 30}});
@@ -104,14 +107,14 @@ const fullSack = (p: Painter, c: YCam, seed: number, at: V3) => {
   }
 };
 /** Three full sacks beside a man: two standing, one on top (`new: grain-sacks`). `n` lets W1's stack keep two while he carries the third. */
-const sackStack = (p: Painter, c: YCam, seed: number, at: V3, n = 3) => {
-  longShadow(p, c, seed, at, 0.7, 0.28, 40);
-  const pos: V3[] = [[at[0] - 0.14, 0, at[2] - 0.02], [at[0] + 0.14, 0, at[2] + 0.02], [at[0], 0.4, at[2]]];
+export const sackStack = (p: Painter, c: YCam, seed: number, at: V3, n = 3, shadowAt = at) => {
+  longShadow(p, c, seed, shadowAt, 0.7, 0.28, 40);
+  const pos: V3[] = [[at[0] - 0.14, at[1], at[2] - 0.02], [at[0] + 0.14, at[1], at[2] + 0.02], [at[0], at[1] + 0.4, at[2]]];
   pos.slice(0, n).forEach((q, i) => fullSack(p, c, seed + 10 + i * 8, q));
 };
 
 /** The grain heap (1.0 m wide, 0.5 m high) with a lit left flank and grains. */
-const heap = (p: Painter, c: YCam, seed: number) => {
+export const heap = (p: Painter, c: YCam, seed: number) => {
   longShadow(p, c, seed, HEAP_AT, 0.5, 0.55, 45);
   cyl(p, c, seed + 1, HEAP_AT, 0.5, 0.5, GRAIN, {bulge: 0.7, rTop: 0.08});
   for (let i = 0; i < 26; i++) {
@@ -124,7 +127,7 @@ const heap = (p: Painter, c: YCam, seed: number) => {
 type Holder = 'hang' | 'front' | 'open';
 /** A workman at his mark in profile right with an empty sack: `hang` from the near RIGHT fist at the hip, `front` both fists at the waist
  *  holding the sack's mouth, `open` both hands holding the mouth open forward for the scoop (W6). Returns the open mouth (for the pour). */
-const crewWithSack = (p: Painter, c: YCam, key: string, id: keyof typeof CREW3D, at: V3, t: number, seed: number, hold: Holder, face: FigureAtOpts['face'] = 'neutral'): Pt | null => {
+export const crewWithSack = (p: Painter, c: YCam, key: string, id: keyof typeof CREW3D, at: V3, t: number, seed: number, hold: Holder, face: FigureAtOpts['face'] = 'neutral'): Pt | null => {
   const base: FigureAtOpts = {at, view: 'right', pose: 'P01', face, t, seed};
   const d = dryAnchors(c, CREW3D[id], base);
   if (!d) return null;
@@ -166,13 +169,14 @@ const crewWithSack = (p: Painter, c: YCam, key: string, id: keyof typeof CREW3D,
 };
 
 /** The granary man at his mark facing -x (view left) pouring a wooden scoop of grain into `mouth` (W6's open sack); both fists on the scoop. */
-const granaryPour = (p: Painter, c: YCam, key: string, t: number, mouth: Pt | null) => {
+export const granaryPour = (p: Painter, c: YCam, key: string, t: number, mouth: Pt | null, reachMix = 1) => {
   const base: FigureAtOpts = {at: GRANARY_AT, view: 'left', pose: 'P01', face: 'happy', t, seed: 38101};
   const d = dryAnchors(c, GRANARY3D, base);
   if (!d) return;
   const u = camUnit(c, GRANARY_AT), R = d.rShoulder, L = d.lShoulder;
   // the scoop's lip sits 0.16 m above the sack mouth; the near LEFT fist holds the handle end, the far RIGHT the bowl's rim
-  const lip: Pt = mouth ? [mouth[0] + 0.06 * u, mouth[1] - 0.16 * u] : [L[0] - 0.4 * u, L[1] + 0.3 * u];
+  const rest: Pt = [L[0] - 0.4 * u, L[1] + 0.3 * u];
+  const lip: Pt = mouth ? [rest[0] + (mouth[0] + 0.06 * u - rest[0]) * reachMix, rest[1] + (mouth[1] - 0.16 * u - rest[1]) * reachMix] : rest;
   const bowl: Pt = [lip[0] + 0.11 * u, lip[1] - 0.01 * u];
   const lTo: Pt = [bowl[0] + 0.16 * u, bowl[1] + 0.02 * u], rTo: Pt = [bowl[0] + 0.05 * u, bowl[1] - 0.06 * u];
   const backL = mittenThumbSide('left', 'back'), palmR = mittenThumbSide('right', 'palm');
@@ -193,18 +197,19 @@ const granaryPour = (p: Painter, c: YCam, key: string, t: number, mouth: Pt | nu
   redraw?.(p);
   figRec(`${key}-GRANARY`, a);
   MEASURE[`${key}-GRANARY-arm`] = {rReach: reach(a, 'r', u), lReach: reach(a, 'l', u), lipX: rnd(lip[0]), lipY: rnd(lip[1])};
-  if (mouth) MEASURE[`${key}-pour`] = {lipX: rnd(lip[0]), lipY: rnd(lip[1]), mouthX: rnd(mouth[0]), mouthY: rnd(mouth[1]), fall: rnd(mouth[1] - lip[1])};
+  if (!mouth) return;
+  const stream = {lipX: rnd(lip[0]), lipY: rnd(lip[1]), mouthX: rnd(mouth[0]), mouthY: rnd(mouth[1]), fall: rnd(mouth[1] - lip[1])};
+  MEASURE[`${key}-pour`] = stream;
+  return stream;
 };
 
 /** The grain stream from the scoop's lip into the sack mouth (painted over W6 and the granary man). */
-const pour = (p: Painter, c: YCam) => {
-  const m = MEASURE['LF-PAY-pour'];
-  if (!m) return;
+export const pour = (p: Painter, c: YCam, m: NonNullable<ReturnType<typeof granaryPour>>, phase = 0) => {
   const u = camUnit(c, [-1.2, 0, 0.6]);
   const lx = m.lipX as number, ly = m.lipY as number, mx = m.mouthX as number, my = m.mouthY as number;
   hardFill(p, 38160, GRAIN, [[lx - 0.012 * u, ly], [lx + 0.012 * u, ly], [mx + 0.018 * u, my], [mx - 0.018 * u, my]]);
   for (let i = 0; i < 14; i++) {
-    const k = hash(38170 + i), x = lx + (mx - lx) * k + (hash(38190 + i) - 0.5) * 0.05 * u, y = ly + (my - ly) * k;
+    const k = (hash(38170 + i) + phase) % 1, x = lx + (mx - lx) * k + (hash(38190 + i) - 0.5) * 0.05 * u, y = ly + (my - ly) * k;
     hardFill(p, 38200 + i, i % 2 ? GRAIN_DARK : GRAIN, ell(x, y, 1.8, 2.4, 6));
   }
   void c;
@@ -213,9 +218,9 @@ const pour = (p: Painter, c: YCam) => {
 /** Film deviation G3B-4: the scribe sits out B06. Seated at (0.15, -0.05) he is on the camera's sightline through the W6 / granary-man
  *  exchange (W6 at x 801, the scribe at x 889, the pour at x 863: his head sat behind the scoop on the first render). His mat, stand and the
  *  hero flake (front, full) stay; B07-SH01 cuts back to him on the mat. */
-const standOnly = (p: Painter, c: YCam): Placement => ({at: [-0.45, 0, 0.1], draw: () => { flakeStand(p, c, {rows: 8, u: 1}); }});
+export const standOnly = (p: Painter, c: YCam): Placement => ({at: [-0.45, 0, 0.1], draw: () => { flakeStand(p, c, {rows: 8, u: 1}); }});
 
-const CREW_MARKS: [keyof typeof CREW3D, number][] = [['W1', -5.0], ['W2', -4.3], ['W3', -3.6], ['W4', -2.9], ['W5', -2.2], ['W6', -1.5]];
+export const CREW_MARKS: [keyof typeof CREW3D, number][] = [['W1', -5.0], ['W2', -4.3], ['W3', -3.6], ['W4', -2.9], ['W5', -2.2], ['W6', -1.5]];
 
 /** LF-PAY: B06-SH01 f1300 (local 56), "จ่ายเป็นธัญพืช": all six back with empty sacks, the granary man pours into W6's sack. */
 const lfPay = (): LookDef => ({shot: 'B06-SH01', t: 43.33, paper: DM.ground, caption: 'จ่ายเป็นธัญพืช', label: false, paint: (p) => {
@@ -229,8 +234,8 @@ const lfPay = (): LookDef => ({shot: 'B06-SH01', t: 43.33, paper: DM.ground, cap
   items.push({at: HEAP_AT, draw: () => heap(p, c, 38250)}, standOnly(p, c));
   lineSet(p, c, t, key, items, [...CREW_MARKS.map(([, x]) => [x, 0, 0.3] as V3), GRANARY_AT], {ground: () => doorwayWatchers(p, c, t, key), scribe: false});
   // the granary man stands 0.1 m in front of the awning's front pole (-0.9, 0.9): painted after the awning, then the pour over W6's sack
-  granaryPour(p, c, key, t, mouth);
-  pour(p, c);
+  const stream = granaryPour(p, c, key, t, mouth);
+  if (stream) pour(p, c, stream);
 }});
 
 /** LF-PAY-END: B06-SH01 f1354 (local 110), "เป็นกระสอบ": three sacks beside each man, Seba hugging his stack, W1 staggering under one. */
@@ -266,8 +271,8 @@ const lfPayEnd = (): LookDef => ({shot: 'B06-SH01', t: 45.13, paper: DM.ground, 
 }});
 
 /** W5 Seba (walking fine) hugs his stack: leans in, both arms round the top sack, happy (`P26` hold at the chest, CP-P10 elbows back). */
-const sebaHug = (p: Painter, c: YCam, key: string, t: number, at: V3, stackAt: V3, seed: number) => {
-  const base: FigureAtOpts = {at, view: 'right', pose: 'P01', face: 'happy', t, seed, fig: {lean: 0.1}};
+export const sebaHug = (p: Painter, c: YCam, key: string, t: number, at: V3, stackAt: V3, seed: number, progress = 1) => {
+  const base: FigureAtOpts = {at, view: 'right', pose: 'P01', face: 'happy', t, seed, fig: {lean: 0.1 * progress}};
   const d = dryAnchors(c, CREW3D.W5, base);
   if (!d) return;
   const u = camUnit(c, at), R = d.rShoulder, L = d.lShoulder;
@@ -276,8 +281,16 @@ const sebaHug = (p: Painter, c: YCam, key: string, t: number, at: V3, stackAt: V
   const clamp = (s0: Pt, q: Pt, k = 0.44 * u): Pt => { const dx = q[0] - s0[0], dy = q[1] - s0[1], l = Math.hypot(dx, dy); return l > k ? [s0[0] + (dx * k) / l, s0[1] + (dy * k) / l] : q; };
   const near = clamp(R, top ? [top[0] - 0.04 * u, top[1] + 0.06 * u] : [R[0] + 0.38 * u, R[1] + 0.3 * u]);
   const far = clamp(L, top ? [top[0] + 0.08 * u, top[1] - 0.02 * u] : [L[0] + 0.42 * u, L[1] + 0.28 * u]);
-  const rArm = {to: near, via: [R[0] + 0.14 * u, R[1] + 0.24 * u] as Pt, exact: true, open: mittenThumbSide('right', 'back')};
-  const lArm = {to: far, via: [L[0] + 0.16 * u, L[1] + 0.2 * u] as Pt, exact: true};
+  const blend = (shoulder: Pt, upper: Pt, hand: Pt, to: Pt, via: Pt) => {
+    const start = clamp(shoulder, hand, 0.49 * u);
+    return {
+      to: [lerp(start[0], to[0], progress), lerp(start[1], to[1], progress)] as Pt,
+      via: [lerp(2 * upper[0] - shoulder[0], via[0], progress), lerp(2 * upper[1] - shoulder[1], via[1], progress)] as Pt,
+      exact: true,
+    };
+  };
+  const rArm = {...blend(R, d.rUpper, d.rHand, near, [R[0] + 0.14 * u, R[1] + 0.24 * u]), open: mittenThumbSide('right', 'back')};
+  const lArm = blend(L, d.lUpper, d.lHand, far, [L[0] + 0.16 * u, L[1] + 0.2 * u]);
   const a = paintFigureAt(p, c, CREW3D.W5, {...base, fig: {...base.fig, rArm, lArm}});
   if (!a) return;
   paintHeadBand(p, a, 0, 'right', SEBA_BAND, seed + 3);
@@ -287,42 +300,59 @@ const sebaHug = (p: Painter, c: YCam, key: string, t: number, at: V3, stackAt: V
 
 /** W1 staggers once under a full sack on his near shoulder (`new: stagger-load`): leans back, knees soft, near RIGHT hand up holding the
  *  sack, far LEFT arm out for balance, grinning. */
-const w1Stagger = (p: Painter, c: YCam, key: string, t: number, at: V3, seed: number) => {
-  const base: FigureAtOpts = {at, view: 'right', pose: 'P01', face: 'happy', t, seed, fig: {lean: -0.08}};
+export const w1Stagger = (p: Painter, c: YCam, key: string, t: number, at: V3, seed: number, sway = 0, fall = 1, squash = 0) => {
+  const base: FigureAtOpts = {at, view: 'right', pose: 'P01', face: 'happy', t, seed, fig: {lean: -0.08 + sway, rise: -Math.abs(sway) * 0.3}};
   const d = dryAnchors(c, CREW3D.W1, base);
   if (!d) return;
   const u = camUnit(c, at), R = d.rShoulder, L = d.lShoulder;
-  // the sack lies across both shoulders behind the neck (painted first: the head and the near arm come over it), its neck forward
-  const sackC: Pt = [R[0] - 0.02 * u, R[1] + 0.0 * u];
-  const sw = 0.46 * u, sh = 0.17 * u;
-  const pts: Pt[] = [[sackC[0] - sw, sackC[1] + sh * 0.5], [sackC[0] - sw * 0.75, sackC[1] - sh], [sackC[0] + sw * 0.6, sackC[1] - sh * 0.95], [sackC[0] + sw, sackC[1] - sh * 0.1], [sackC[0] + sw * 0.8, sackC[1] + sh * 1.1], [sackC[0] - sw * 0.8, sackC[1] + sh * 1.1]];
-  hardFill(p, seed + 30, SACK_FULL, pts);
-  hardFill(p, seed + 31, mixColor(SACK_FULL, '#3a2a1c', 0.14), [pts[3], pts[4], pts[5], [sackC[0], sackC[1] + sh * 0.3]]);
-  inkLine(p, seed + 32, pts, {color: SACK_LINE, weight: 0.45, still: true, closed: true});
-  // R2.4.1: near RIGHT hand grips the sack's front end on the shoulder; the far LEFT arm hangs (the old arm held out read as a wave)
-  const grip: Pt = [sackC[0] + sw * 0.62, sackC[1] - sh * 0.35];
+  // The broad tail projects behind the neck, and the gathered lower corner rests on the near shoulder.
+  const x = d.head[0] - 45 + 2 * squash, fallY = 850 * (1 - fall);
+  const top = d.headTop - 16 + 11 * squash - fallY;
+  const bottom = R[1] + 10 - fallY;
+  const h = bottom - top, left = Math.max(5, x - 0.17 * u);
+  const grip: Pt = [x + 0.24 * u, bottom - 0.065 * u];
+  const bulge = Math.min(0.09 * u, (x - left) * 0.41);
+  const pts: Pt[] = [[left, top + 0.20 * h], [left + 0.04 * u, top + 0.035 * h], [x, top],
+    [x + bulge, top + 0.17 * h], [x + bulge, top + 0.55 * h], grip,
+    [x + 0.10 * u, bottom], [left + 0.045 * u, bottom - 0.07 * h], [left, top + 0.67 * h]];
+  const shoulderCloth = mixColor(SACK_FULL, '#653e20', 0.38);
+  const drawSack = () => {
+    hardFill(p, seed + 30, shoulderCloth, pts);
+    hardFill(p, seed + 31, mixColor(shoulderCloth, '#3a2a1c', 0.24), [pts[4], grip, pts[6], pts[7], [x - 0.055 * u, top + 0.69 * h]]);
+    inkLine(p, seed + 32, pts, {color: '#59452e', weight: 0.8, still: true});
+    inkLine(p, seed + 33, [pts[1], [x - 0.065 * u, top + 0.48 * h], grip], {color: '#795936', weight: 0.75, still: true});
+  };
   const redraws: ((q: Painter) => void)[] = [];
-  const rArm = {to: grip, via: [R[0] + 0.16 * u, R[1] + 0.1 * u] as Pt, exact: true, fist: mittenThumbSide('right', 'back'), flatFist: true, onFlatFist: (f: (q: Painter) => void) => { redraws.push(f); }};
+  // The right elbow points down and toward the lens. Both segments foreshorten as the fist comes back to the shoulder.
+  const hangElbow: Pt = [2 * d.rUpper[0] - R[0], 2 * d.rUpper[1] - R[1]];
+  const elbow: Pt = [lerp(hangElbow[0], R[0] + 0.10 * u, fall), lerp(hangElbow[1], R[1] + 0.15 * u, fall)];
+  const hand: Pt = [lerp(d.rHand[0], grip[0], fall), lerp(d.rHand[1] - 0.03 * u, grip[1] + fallY, fall)];
+  const rArm = {to: hand, via: elbow, exact: true, fist: mittenThumbSide('right', 'back'), flatFist: true,
+    onFlatFist: (draw: (q: Painter) => void) => { redraws.push(draw); }};
   const lArm = {to: [L[0] - 0.05 * u, L[1] + 0.46 * u] as Pt, via: [L[0] - 0.02 * u, L[1] + 0.24 * u] as Pt, exact: true, open: mittenThumbSide('left', 'palm')};
-  const a = paintFigureAt(p, c, CREW3D.W1, {...base, fig: {...base.fig, rArm, lArm}});
+  if (fall < 1) drawSack();
+  const a = paintFigureAt(p, c, CREW3D.W1, {...base, fig: {...base.fig, ...(fall > 0 ? {rArm, lArm} : {})}});
   if (!a) return;
-  // the sack's front end over the near shoulder (a lump the fist grips), then the fist again on top
-  const fl: Pt[] = Array.from({length: 14}, (_, i): Pt => [grip[0] - 0.07 * u + 0.24 * u * Math.cos(i / 14 * 6.283) * 0.55, grip[1] + 0.13 * u + 0.1 * u * Math.sin(i / 14 * 6.283)]);
-  hardFill(p, seed + 33, SACK_FULL, fl);
-  inkLine(p, seed + 34, fl, {color: SACK_LINE, weight: 0.45, still: true, closed: true});
-  redraws.forEach((f) => f(p));
+  if (fall === 1) {
+    drawSack();
+    // The load crosses the shoulder in the foreground, with the profile head and touching fist over it.
+    paintHeadSide(p, seed + 1, a.head[0], a.head[1], (a.head[1] - a.headTop) / 1.17, EXPRESSIONS.happy, CREW3D.W1.head, 1, t);
+    redraws.forEach((f) => f(p));
+  }
   figRec(`${key}-W1`, a);
-  MEASURE[`${key}-W1-arm`] = {rReach: reach(a, 'r', u), lReach: reach(a, 'l', u), sackTop: rnd(sackC[1] - sh), headTop: rnd(a.headTop)};
+  MEASURE[`${key}-W1-arm`] = {rReach: reach(a, 'r', u), lReach: reach(a, 'l', u), sackTop: rnd(top), headTop: rnd(a.headTop),
+    behindNeck: d.head[0] - x, gripGap: fall === 1 ? gap(rArm.to, grip) : -1,
+    upperBone: gap(R, elbow), foreBone: gap(elbow, hand)};
 };
 
 // ---------------------------------------------------------------- the reed-mat insert (VD35-23): B05-SH01, B07-SH01 --------------------------
 
-const MAT = {reed: '#c9a35a', reedLight: '#d6b46c', reedDark: '#a8843f', cord: '#6a4a24', edge: '#8a6a34', earth: '#cdb791', earthDark: '#b8a07a', shade: '#5a4632'} as const;
+export const MAT = {reed: '#c9a35a', reedLight: '#d6b46c', reedDark: '#a8843f', cord: '#6a4a24', edge: '#8a6a34', earth: '#cdb791', earthDark: '#b8a07a', shade: '#5a4632'} as const;
 const OTHER = {stone: '#d8d2c4', edge: '#aaa292', speck: '#c4bdae', ink: '#3a3530'} as const;
 
 /** `new: reed-mat-ground`: the scribe's reed mat seen from above (reeds across, twined cords down), a strip of sandy earth past its top edge,
  *  morning light from the upper left, the awning's deep shade over the lower part (it carries the caption band and the palette). */
-const reedMat = (p: Painter) => {
+export const reedMat = (p: Painter) => {
   p.flat(MAT.earth, [[0, 0], [1080, 0], [1080, 150], [0, 150]]);
   for (let i = 0; i < 40; i++) { const x = hash(39000 + i) * 1080, y = hash(39050 + i) * 140, r = 2 + hash(39100 + i) * 5; p.flat(i % 2 ? MAT.earthDark : '#d9c6a2', [[x - r, y], [x, y - r * 0.7], [x + r, y], [x, y + r * 0.7]]); }
   p.flat(MAT.reed, [[0, 150], [1080, 150], [1080, 1920], [0, 1920]]);
@@ -361,7 +391,7 @@ const reedMat = (p: Painter) => {
 const flakeShadow = (p: Painter, poly: Pt[], w: number) => p.flat(mixColor(MAT.reed, MAT.shade, 0.55), poly.map(([x, y]) => [x + w * 0.035, y + w * 0.04] as Pt));
 
 /** One of the other flakes (`new: ostracon-pile`, VD35-09): smaller, greyer, a different outline per seed, a few rows of black strokes only. */
-const otherFlake = (p: Painter, seed: number, cx: number, cy: number, w: number, ang: number) => {
+export const otherFlake = (p: Painter, seed: number, cx: number, cy: number, w: number, ang: number, written = true) => {
   const base = flakeOutline(hash(seed) > 0.5 ? 'front' : 'back');
   const sx = 0.85 + hash(seed + 1) * 0.3, sy = 0.8 + hash(seed + 2) * 0.35;
   const poly = base.map(([x, y], i): Pt => {
@@ -373,7 +403,7 @@ const otherFlake = (p: Painter, seed: number, cx: number, cy: number, w: number,
   p.flat(OTHER.stone, poly);
   for (let i = 0; i < 18; i++) { const x = cx + (hash(seed + 40 + i) - 0.5) * w * 0.7, y = cy + (hash(seed + 60 + i) - 0.5) * w * 0.45, r = 1.5 + hash(seed + 80 + i) * 2.5; p.flat(OTHER.speck, [[x - r, y], [x, y - r], [x + r, y], [x, y + r]]); }
   inkLine(p, seed + 5, [...poly, poly[0]], {color: '#9a927f', weight: 0.4, still: true});
-  const rows = 2 + Math.floor(hash(seed + 3) * 3), sz = w * 0.05;
+  const rows = written ? 2 + Math.floor(hash(seed + 3) * 3) : 0, sz = w * 0.05;
   for (let r = 0; r < rows; r++) {
     const ry = -0.14 + r * 0.09, x0 = 0.3 - hash(seed + 90 + r) * 0.05;
     const g = group(seed + 100 + r * 13, 3 + Math.floor(hash(seed + 110 + r) * 3), 0, 0, sz);
@@ -387,7 +417,7 @@ const otherFlake = (p: Painter, seed: number, cx: number, cy: number, w: number,
 };
 
 /** The hero flake on the mat (one drawing, `flake.ts`) with its contact shadow. */
-const heroOnMat = (p: Painter, side: 'front' | 'back', cx: number, cy: number, w: number, rows?: number, u?: number) => {
+export const heroOnMat = (p: Painter, side: 'front' | 'back', cx: number, cy: number, w: number, rows?: number, u?: number) => {
   flakeShadow(p, flakeOutline(side).map(([x, y]) => [cx + x * w, cy + y * w] as Pt), w);
   return paintFlake(p, {cx, cy, w, side, rows, u, allRows: true, edge: true, id: 41});
 };
@@ -407,11 +437,11 @@ const lfVowInsert = (side: 'front' | 'back') => (): LookDef => {
 
 /** LF-PILE: B05-SH01 f961 (local 55): the back half written (4 of 7 rows, no chip), slid left to x 120-700; six greyer flakes landed at the
  *  right in y 520-820 (the last at f961). */
+export const PILE_SPOTS = [[850, 600, 250, -0.25], [960, 690, 230, 0.35], [800, 735, 210, 0.1], [940, 590, 210, 0.6], [995, 760, 190, -0.4], [870, 680, 215, -0.05]] as const;
 const lfPile = (): LookDef => ({shot: 'B05-SH01', t: 32.03, paper: MAT.reed, caption: 'ยังมีอีกนะ…', label: false, paint: (p) => {
   reedMat(p);
   const fl = heroOnMat(p, 'back', 410, 470, 580, 7);
-  const spots: [number, number, number, number][] = [[850, 600, 250, -0.25], [960, 690, 230, 0.35], [800, 735, 210, 0.1], [940, 590, 210, 0.6], [995, 760, 190, -0.4], [870, 680, 215, -0.05]];
-  const boxes = spots.map(([x, y, w, a], i) => otherFlake(p, 39700 + i * 37, x, y, w, a));
+  const boxes = PILE_SPOTS.map(([x, y, w, a], i) => otherFlake(p, 39700 + i * 37, x, y, w, a));
   MEASURE['LF-PILE'] = {heroL: rnd(fl.box[0]), heroR: rnd(fl.box[2]), heroW: rnd(fl.box[2] - fl.box[0]), heroTop: rnd(fl.box[1]), heroBottom: rnd(fl.box[3]), rows: fl.rowsY.length,
     pileL: rnd(Math.min(...boxes.map((b) => b[0]))), pileTop: rnd(Math.min(...boxes.map((b) => b[1]))), pileBottom: rnd(Math.max(...boxes.map((b) => b[3]))), n: boxes.length};
 }});
@@ -424,11 +454,11 @@ const lfPile = (): LookDef => ({shot: 'B05-SH01', t: 32.03, paper: MAT.reed, cap
  *  profile hold puts it in front of the face). The camera moves in front of him, (-1.7, 0.9, 0.25), yaw 86: he faces the lens
  *  (`front`, P17 show-beside-the-face), the front poles fall outside the frame and the back pole at (1.1, 0.9) clears the flake (it cut the flake at z -0.05); hy 650 keeps the chin above y 840. */
 export const LF_VOW_CAM: YCam = {x: -1.7, y: 0.9, z: 0.25, yaw: 86 * DEG, f: 1000, hy: 650};
-const SCRIBE_AT: V3 = [0.15, 0, -0.05];
-const PILE_AT: V3 = [0.45, 0, -0.35];
+export const SCRIBE_AT: V3 = [0.15, 0, -0.05];
+export const PILE_AT: V3 = [0.45, 0, -0.35];
 
 /** The other-flake pile in the world (14 flakes, about 0.36 m high), drawn bottom to top: each flake an irregular slab, grey, a dark edge. */
-const worldPile = (p: Painter, c: YCam, n: number) => {
+export const worldPile = (p: Painter, c: YCam, n: number) => {
   longShadow(p, c, 39800, PILE_AT, 0.36, 0.22, 40);
   for (let i = 0; i < n; i++) {
     const y = i * 0.026, rx = 0.15 + hash(39810 + i) * 0.05, rz = 0.11 + hash(39830 + i) * 0.04, a = hash(39850 + i) * 3.1;
@@ -451,17 +481,17 @@ const worldPile = (p: Painter, c: YCam, n: number) => {
 /** LF-VOW: B07-SH01 f1405 (local 42), "อย่างที่ลั่นไว้": the scribe seated on his mat facing the lens, the hero flake (front) held up beside his
  *  face on his LEFT (screen right) by its two lower corners: LEFT fist on the outer corner, RIGHT fist across the chest on the inner corner
  *  (`P17` hand placement, CP-P10 elbows in), chin up, smug; the pile of 14 behind him on his right; pen behind the ear (not drawn). */
-const lfVow = (): LookDef => ({shot: 'B07-SH01', t: 46.83, paper: DM.ground, caption: 'อย่างที่ลั่นไว้', label: false, paint: (p) => {
-  const c = LF_VOW_CAM, t = 46.83, key = 'LF-VOW';
+export const paintVow = (p: Painter, t: number, lift = 1, key = 'LF-VOW', nod = 1) => {
+  const c = LF_VOW_CAM;
   const items: Placement[] = [
     {at: PILE_AT, draw: () => worldPile(p, c, 14)},
     {at: SCRIBE_AT, draw: () => {
       const redraws: ((q: Painter) => void)[] = [];
       let fb: {cx: number; cy: number; w: number} | undefined;
-      const o = paintScribe(p, c, {at: SCRIBE_AT, view: 'front', act: 'holdUp', face: 'smug', t, seed: 40100, fig: {nod: [0, 0.06]},
+      const o = paintScribe(p, c, {at: SCRIBE_AT, view: 'front', act: 'holdUp', face: 'smug', t, seed: 40100, fig: {nod: [0, 0.06 * nod]},
         arms: (R, L, u) => {
           const uF = u * 1.15, w = 0.385 * uF, mid = (R[0] + L[0]) / 2, sy = (R[1] + L[1]) / 2;
-          const x0 = mid + 0.22 * u, cy = sy - 0.17 * u, bottom = cy + 0.13 * uF;
+          const x0 = mid + 0.22 * u, cy = sy - 0.17 * u + (1 - lift) * 0.14 * u, bottom = cy + 0.13 * uF;
           fb = {cx: x0 + w / 2, cy, w};
           const inner: Pt = [x0 + 0.05 * uF, bottom], outer: Pt = [x0 + w - 0.07 * uF, bottom + 0.01 * uF];
           return {
@@ -478,7 +508,8 @@ const lfVow = (): LookDef => ({shot: 'B07-SH01', t: 46.83, paper: DM.ground, cap
   ];
   // no flake stand (the flake is in his hands); the mat and palette come with the set
   lineSet(p, c, t, key, items, [SCRIBE_AT], {scribe: false});
-}});
+};
+const lfVow = (): LookDef => ({shot: 'B07-SH01', t: 46.83, paper: DM.ground, caption: 'อย่างที่ลั่นไว้', label: false, paint: (p) => paintVow(p, 46.83)});
 
 export const LOOK_DEFS5: Record<string, () => LookDef> = {
   'LF-PAY': lfPay, 'LF-PAY-END': lfPayEnd, 'LF-VOW-FRONT': lfVowInsert('front'), 'LF-VOW-BACK': lfVowInsert('back'), 'LF-VOW': lfVow, 'LF-PILE': lfPile,

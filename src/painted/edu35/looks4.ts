@@ -1,9 +1,11 @@
+import {createElement} from 'react';
 import {drawMosquitoDot} from '../kit/mosquito';
 import {clipPainter} from '../kit/clip-circle';
 import {ell, hardFill, inkLine, INK} from '../kit/draw';
 import {paintFigureAt, type FigureAtOpts} from '../kit/figure-at';
 import {handFacing} from '../kit/hand-gestures';
-import {macroHand, MACRO_TONES, paintHandMacro, type HandMacro} from '../kit/hands';
+import {macroHand, macroSkeleton, MACRO_TONES, type HandMacro} from '../kit/hands';
+import {elbowIK, paintTube, toneFromSkin} from '../kit/hand-place';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
 import type {V3} from '../kit/space';
 import {camPoint, camUnit, type YCam} from '../kit/ycam';
@@ -14,13 +16,15 @@ import {dm1NearDressing, street} from './looks2';
 import {MEASURE} from './measure';
 import {paintScorpion} from './scorpion';
 import {EG, paintPlaster} from './style';
+import {Hand3DLayer} from './hand3d-layer';
 import {CREW3D, dryAnchors, paintCollar, paintHeadBand, paintScribe, paintStaff, SEBA_BAND, SUPERIOR3D} from './village-cast';
 import type {LookDef} from './looks';
 
 // EDU-EP35-SHORT W5.1 look frames, group 3a (Film, 2026-11-22; scene sheet EDU-EP35-SCENES-R1, Q7 framing LF-DM1-B): LF-SC (B03-SH03 start,
-// the low camera at Seba's feet with the scorpion walking in), LF-SC-END (B03-SH03 end, Seba seated holding his ankle, W6 crouched beside him,
+// the low camera at Seba's feet with the scorpion walking in), LF-SC-STING (fix round 1: f699, the sting on his RIGHT hand; fix round 2: the hand is the kit three.js `Hands3D`),
+// LF-SC-END (B03-SH03 end, Seba seated holding his stung hand (fix round 1; was his ankle), W6 crouched beside him,
 // end camera pos (-3.8, 1.15, 3.0) yaw 28 hy 700, D6), LF-RING and LF-RING-DOT (B03-SH04, the office ring over the live village: the forearm, the
-// kit mosquito on the bite, then the pink dot) and LF-BOSS (B04-SH01 at f806: the superior at his mark z 0.7 with the staff UPRIGHT in his left
+// kit mosquito on the bite, then the pink dot; fix round 2: the hand is `Hands3D`) and LF-BOSS (B04-SH01 at f806: the superior at his mark z 0.7 with the staff UPRIGHT in his left
 // hand, the beckon, W3 shouldering his basket; D8, viewer-check finding 7). The set is SET-DM1 (`dm1.ts`, cliff from `paintCliff`, no pyramid).
 
 const DEG = Math.PI / 180;
@@ -32,7 +36,7 @@ export const figRec = (key: string, a: {top: number; bottom: number; headTop: nu
 const dist = (c: YCam, at: V3) => Math.hypot(at[0] - c.x, at[2] - c.z);
 
 /** The corner inset Fi (as LF-DM1): the hero flake small on its plaster ground, `rows` written, the last row's red reason drawn to `u`. */
-const insetFi = (p: Painter, key: string, rows: number, u: number) => {
+export const insetFi = (p: Painter, key: string, rows: number, u: number) => {
   hardFill(p, 35950, '#2b2620', [[734, 164], [1046, 164], [1046, 386], [734, 386]]);
   paintPlaster(p, {pt: (q) => q, k: 1}, 740, 170, 1040, 380, {seed: 61, specks: 40});
   hardFill(p, 35951, EG.band, [[740, 360], [1040, 360], [1040, 380], [740, 380]]);
@@ -77,14 +81,14 @@ export const standAt = (p: Painter, c: YCam, key: string, id: keyof typeof CREW3
 }});
 
 /** A mallet (wooden head, short handle) lying on the ground at `at`, handle toward +x. */
-const malletOnGround = (p: Painter, c: YCam, seed: number, at: V3) => {
+export const malletOnGround = (p: Painter, c: YCam, seed: number, at: V3) => {
   const f = (s: number, col: string, pts: V3[]) => { const q = camPolyClip(c, pts); if (q.length >= 3) hardFill(p, s, col, q); };
   f(seed, DM.woodDark, [[at[0], 0.01, at[2] - 0.012], [at[0] + 0.24, 0.01, at[2] - 0.01], [at[0] + 0.24, 0.01, at[2] + 0.01], [at[0], 0.01, at[2] + 0.012]]);
   cyl(p, c, seed + 1, [at[0] - 0.04, 0, at[2]], 0.055, 0.1, DM.wood, {rTop: 0.05});
 };
 
 /** Limestone chips round a chiselling spot (UT12: the work leaves marks on the ground); darker than the lit sand, under the subject (UT12a). */
-const chips = (p: Painter, c: YCam, seed: number, cx: number, cz: number, n: number, spread: number, tone = 0) => {
+export const chips = (p: Painter, c: YCam, seed: number, cx: number, cz: number, n: number, spread: number, tone = 0) => {
   for (let i = 0; i < n; i++) {
     const h1 = Math.abs(Math.sin(seed * 0.13 + i * 12.9898) * 43758.5453) % 1, h2 = Math.abs(Math.sin(seed * 0.29 + i * 78.233) * 12345.678) % 1;
     const x = cx + (h1 - 0.5) * spread, z = cz + (h2 - 0.5) * spread * 0.8, r = 0.008 + h1 * h2 * 0.022;
@@ -102,9 +106,9 @@ const chips = (p: Painter, c: YCam, seed: number, cx: number, cz: number, n: num
 export const LF_SC_CAM: YCam = {x: -2.7, y: 0.25, z: 1.2, yaw: 22 * DEG, f: 1000, hy: 470, near: 0.05};
 /** Scorpion ground point at f650 (about a third of its walk from the right edge to Seba's near foot at f690), crossing screen-left in front of
  *  the foot (side-on to the lens, claws leading) before it turns to the foot. */
-const SC_AT: V3 = [-2.25, 0, 0.66];
+export const SC_AT: V3 = [-2.25, 0, 0.66];
 /** Near ground in shade (UT12a, the start camera only): the lens is 0.25 m over the sand, so the strip nearest it is darker and grainier. */
-const nearShade = (p: Painter, c: YCam) => {
+export const nearShade = (p: Painter, c: YCam) => {
   const f = (s: number, col: string, pts: V3[]) => { const q = camPolyClip(c, pts); if (q.length >= 3) hardFill(p, s, col, q); };
   f(36390, mixColor(DM.ground, '#7d6c58', 0.14), [[-3.4, 0.002, 0.95], [-1.6, 0.002, 0.7], [-1.6, 0.002, 1.4], [-3.4, 0.002, 1.4]]);
   f(36391, mixColor(DM.ground, '#6f604f', 0.24), [[-3.4, 0.003, 1.08], [-1.6, 0.003, 0.86], [-1.6, 0.003, 1.4], [-3.4, 0.003, 1.4]]);
@@ -141,33 +145,138 @@ const lfSc = (): LookDef => ({shot: 'B03-SH03', t: 21.7, paper: DM.ground, capti
   insetFi(p, key, 3, 1);
 }});
 
+// ---------------------------------------------------------------- B03-SH03 contact: LF-SC-STING (f699, local f68) ------------------------------
+
+/** Fix round 1 (user, 2026-11-22: "3D แค่ช็อต แมงป่องต่อย ตบยุง"): the scorpion stings Seba's RIGHT hand, a five-finger hand (kit
+ *  `macroHand('flat')` skeleton, rendered by `Hands3D` since fix round 2, the pose of the B03-SH04 office hand: a deliberate rhyme, sand then desk) at close-up
+ *  size. Seba squats at his mark (P35 profile base) and puts his RIGHT hand flat on the sand beside his right foot to sweep the chips aside;
+ *  the scorpion, come in from the right, arches its tail and stings the back of the hand. Camera at f697-700 (scene sheet SCENES-R1.3): the start
+ *  camera cranes up from 0.25 to 0.40 m, tilts down to pitch -55 and pushes the lens to f 1600 over f661-697, 0.5 m from the wrist; his foot and
+ *  body are just outside the frame, the forearm enters from the top left. Everything sits above the caption band. */
+export const LF_SC_STING_CAM: YCam = {x: -2.04, y: 0.4, z: 1.0, yaw: 26 * DEG, pitch: -55 * DEG, f: 1400, hy: 700, near: 0.05};
+/** Seba's RIGHT shoulder in the squat (leaning forward-right over the knee); the elbow from a two-bone solve toward the wrist. */
+export const STING_SHOULDER: V3 = [-2.08, 0.5, 0.45];
+/** Seba's RIGHT hand flat on the sand (back up, fingers spread toward +x and out toward the street at +z), thumb toward his body (-z). */
+export const stingHand = (): HandMacro => macroHand('flat', {side: 1, base: 36600, size: 1.15, unit: 0.01, plane: 0, at: [-2.02, 0.66], yaw: 120,
+  tone: toneFromSkin(CREW3D.W5.head.skin), shadowDir: [0.35, -1, -0.25]});
+
+/** Fix round 2: the contact shadow of a `Hands3D` hand on its plane, painted in the canvas under the 3D layer (the same drop the macro hand paints:
+ *  one ground capsule per phalanx and the palm outline, along `shadowDir`, at `shadowAlpha` default 0.3). `Hands3D` itself casts no shadow. */
+export const handShadow = (p: Painter, c: YCam, h: HandMacro, seed: number) => {
+  if (h.plane === undefined) return;
+  const sk = macroSkeleton(h, p.t), pl = h.plane, d0 = h.shadowDir ?? [0.14, -0.9, 0.11], dl = Math.hypot(d0[0], d0[1], d0[2]);
+  const L: V3 = [d0[0] / dl, d0[1] / dl, d0[2] / dl], sp = p.layer(h.shadowAlpha ?? 0.3, seed * 16), col = h.shadowColor ?? '#2a1c14';
+  const drop = (v: V3): V3 => { const k = Math.max(0, v[1] - pl) / Math.max(0.2, -L[1]); return [v[0] + L[0] * k, pl, v[2] + L[2] * k]; };
+  let sid = 0;
+  for (const f of Object.values(sk.fingers)) for (let k = 0; k < 3; k++, sid++) {
+    const a = drop(f.joints[k]), b = drop(f.joints[k + 1]), ra = f.radii[k], rb = f.radii[k + 1], ang = Math.atan2(b[2] - a[2], b[0] - a[0]);
+    const pts: V3[] = [];
+    for (let i = 0; i <= 6; i++) { const t = ang - Math.PI / 2 + (Math.PI * i) / 6; pts.push([b[0] + rb * Math.cos(t), pl, b[2] + rb * Math.sin(t)]); }
+    for (let i = 0; i <= 6; i++) { const t = ang + Math.PI / 2 + (Math.PI * i) / 6; pts.push([a[0] + ra * Math.cos(t), pl, a[2] + ra * Math.sin(t)]); }
+    const poly = pts.map((v) => camPoint(c, v)).filter((v): v is Pt => !!v);
+    if (poly.length === pts.length) hardFill(sp, seed + sid, col, poly);
+  }
+  const pal = sk.palm.map((v) => camPoint(c, drop([v[0] - sk.normal[0] * sk.S * 0.6, v[1] - sk.normal[1] * sk.S * 0.6, v[2] - sk.normal[2] * sk.S * 0.6])));
+  if (pal.every(Boolean)) hardFill(sp, seed + 40, col, pal as Pt[]);
+};
+/** Fix round 2 (user, 2026-11-22, answers FX1-Q1): the sting hand and forearm as the kit three.js hand (`Hands3D`), same skeleton and elbow as the
+ *  painted chain, so every measured point stays; the forearm is 3D too (wrist to the elbow, which is off frame at -200,-257), so no painted/3D
+ *  join shows in the frame. The scorpion's tail end is drawn over the hand as SVG (svgPainter), as the canvas repaint did before. */
+export const stingLayer = () => {
+  const hand = stingHand(), sk = macroSkeleton(hand), elbow = elbowIK(STING_SHOULDER, hand.wrist, [0.25, 0.4, 1]);
+  const mf = sk.fingers.middle, L = 0.13;
+  const target: V3 = [mf.joints[2][0] + mf.dorsal[1][0] * mf.radii[2], mf.joints[2][1] + mf.dorsal[1][1] * mf.radii[2], mf.joints[2][2] + mf.dorsal[1][2] * mf.radii[2]];
+  const fw = Math.hypot(sk.forward[0], sk.forward[2]), fx = sk.forward[0] / fw, fz = sk.forward[2] / fw;
+  const scAt: [number, number] = [mf.joints[3][0] + fx * 0.44 * L, mf.joints[3][2] + fz * 0.44 * L];
+  const heading = Math.atan2(-fz, -fx), tip = [Math.hypot(target[0] - scAt[0], target[2] - scAt[1]) / L, target[1] / L] as const;
+  return {hand, sk, elbow, target, scAt, heading, tip, L};
+};
+const lfScSting = (): LookDef => ({shot: 'B03-SH03', t: 23.3, paper: DM.ground, caption: 'ต่อยหนักเลย', overlay: () => {
+  const s = stingLayer();
+  // lit tone = Seba's skin (#6e4429) exactly; the toon shadow step = that skin 18 % toward black, the painted rig's own far-limb shade (cast.ts),
+  // because toneFromSkin's shade is within a few levels of this dark skin and the 3D hand read as a flat cut-out (fix round 2 render fix2 v1)
+  const skin = CREW3D.W5.head.skin, hand = {...s.hand, tone: {...s.hand.tone!, shade: mixColor(skin, '#000000', 0.18)}};
+  return createElement(Hand3DLayer, {cam: LF_SC_STING_CAM, t: 23.3, arms: [{hand, elbow: s.elbow}],
+    over: (q: Painter) => { paintScorpion(q, LF_SC_STING_CAM, {at: s.scAt, heading: s.heading, len: s.L, walk: 0, strike: 1, strikeTip: s.tip, seed: 36250, shadow: false, tailOnly: true}); }});
+}, paint: (p) => {
+  const c = LF_SC_STING_CAM, t = 23.3, key = 'LF-SC-STING';
+  const hand = stingHand(), sk = macroSkeleton(hand);
+  const elbow = elbowIK(STING_SHOULDER, hand.wrist, [0.25, 0.4, 1]);
+  // the sting point: the back of the middle finger over its last joint; the scorpion stands just past the fingertips (its claws at them),
+  // facing back along the fingers, side-on to the lens, and its tail arches over its head down onto that point
+  const mf = sk.fingers.middle, L = 0.13;
+  const target: V3 = [mf.joints[2][0] + mf.dorsal[1][0] * mf.radii[2], mf.joints[2][1] + mf.dorsal[1][1] * mf.radii[2], mf.joints[2][2] + mf.dorsal[1][2] * mf.radii[2]];
+  const fw = Math.hypot(sk.forward[0], sk.forward[2]), fx = sk.forward[0] / fw, fz = sk.forward[2] / fw;
+  const scAt: [number, number] = [mf.joints[3][0] + fx * 0.44 * L, mf.joints[3][2] + fz * 0.44 * L];
+  const heading = Math.atan2(-fz, -fx), tip = [Math.hypot(target[0] - scAt[0], target[2] - scAt[1]) / L, target[1] / L] as const;
+  paintDM1Back(p, c, {t, inStreet: street(t)});
+  // the sand under the lens (the lower half of this frame, below the caption band): two darker steps toward the lens (UT12a), the chips of his
+  // chiselling scattered down to the lens, a few pebbles; the subject stays in the upper half, above the band
+  const f = (sd: number, col: string, pts: V3[]) => { const q = camPolyClip(c, pts); if (q.length >= 3) hardFill(p, sd, col, q); };
+  f(36392, mixColor(DM.ground, '#7d6c58', 0.12), [[-2.6, 0.002, 0.8], [-1.4, 0.002, 0.88], [-1.4, 0.002, 1.3], [-2.6, 0.002, 1.3]]);
+  f(36393, mixColor(DM.ground, '#6f604f', 0.22), [[-2.6, 0.003, 0.9], [-1.4, 0.003, 0.97], [-1.4, 0.003, 1.3], [-2.6, 0.003, 1.3]]);
+  chips(p, c, 36300, -1.9, 0.6, 24, 0.36);
+  chips(p, c, 36340, -1.75, 0.66, 10, 0.3, 0.45);
+  chips(p, c, 36360, -1.95, 0.84, 18, 0.5, 0.5);
+  chips(p, c, 36380, -1.98, 0.93, 12, 0.36, 0.75);
+  // (his chisel and mallet are in his LEFT hand above the frame; he drops them at the sting, f700, where the end frame finds them: DROP)
+  const b = paintScorpion(p, c, {at: scAt, heading, len: L, walk: 0, strike: 1, strikeTip: tip, seed: 36200, shadow: mixColor(DM.ground, DM.shadow, 0.35)});
+  if (b) MEASURE[`${key}-scorpion`] = {x0: rnd(b[0]), y0: rnd(b[1]), x1: rnd(b[2]), y1: rnd(b[3]), w: rnd(b[2] - b[0]), lenM: L, tipFwd: Math.round(tip[0] * 100) / 100, tipH: Math.round(tip[1] * 100) / 100, atX: Math.round(scAt[0] * 100) / 100, atZ: Math.round(scAt[1] * 100) / 100, headingDeg: rnd(heading * 180 / Math.PI)};
+  // the arm as one solved chain shoulder -> elbow -> wrist: the upper arm tube from the shoulder (above the frame); fix round 2: the forearm and
+  // hand are the `Hands3D` overlay (stingLayer), with their contact shadow painted here; the tail end over the hand is in that overlay too
+  const skin = CREW3D.W5.head.skin;
+  paintTube(p, c, 36590, STING_SHOULDER, elbow, 0.05, 0.042, skin);
+  handShadow(p, c, hand, 36860);
+  const hp = [...Object.values(sk.fingers).flatMap((f) => f.joints), hand.wrist].map((v) => camPoint(c, v)).filter((v): v is Pt => !!v);
+  const xs = hp.map((q) => q[0]), ys = hp.map((q) => q[1]);
+  const ix = sk.fingers.index, w = camPoint(c, hand.wrist), e = camPoint(c, elbow), tg = camPoint(c, target), u = camUnit(c, ix.joints[2]);
+  const hf = handFacing(c, hand);
+  const len = (a: V3, b2: V3) => Math.hypot(a[0] - b2[0], a[1] - b2[1], a[2] - b2[2]);
+  MEASURE[key + '-hand'] = {x0: rnd(Math.min(...xs)), y0: rnd(Math.min(...ys)), x1: rnd(Math.max(...xs)), y1: rnd(Math.max(...ys)), indexWidthPx: rnd(2 * ix.radii[2] * u),
+    wrist: w ? w.map(rnd).join(',') : 'off', elbow: e ? e.map(rnd).join(',') : 'off', sting: tg ? tg.map(rnd).join(',') : 'off', shows: hf.shows, thumbOnScreen: hf.thumbOnScreen,
+    upperArmM: Math.round(len(STING_SHOULDER, elbow) * 100) / 100, forearmM: Math.round(len(elbow, hand.wrist) * 100) / 100, reach: Math.round((len(STING_SHOULDER, hand.wrist) / 0.55) * 100) / 100,
+    foot: (camPoint(c, [-2.08, 0.02, 0.42]) ?? [NaN, NaN]).map(rnd).join(','), wristW: hand.wrist.map((v) => Math.round(v * 100) / 100).join(','), elbowW: elbow.map((v) => Math.round(v * 100) / 100).join(','), stingW: target.map((v) => Math.round(v * 1000) / 1000).join(',')};
+  // the Fi inset writes the scorpion reason f700-711 (chip f703): at f699 it is not there yet, so one row fewer than the end frame (5)
+  insetFi(p, key, 4, 1);
+}});
+
 // ---------------------------------------------------------------- B03-SH03 end: LF-SC-END (f716, local f85) ----------------------------------
 
 /** B03-SH03 end camera. Scene sheet (D6): pos (-3.8, 1.15, 3.0), yaw 28, f 1000, hy 700. Film deviation G3A-2 (measured on the frame): there the
  *  seated Seba's chin sits at y 865 (the sheet estimated 818), in the caption band; the camera moves 0.7 m back along its own view line to
  *  (-4.13, 1.15, 3.62), eye 1.15 and hy 700 kept (Q7), yaw kept. Held as the backdrop of B03-SH04 (D7). */
 export const LF_SC_END_CAM: YCam = {x: -3.8 - 0.7 * Math.sin(28 * DEG), y: 1.15, z: 3.0 + 0.7 * Math.cos(28 * DEG), yaw: 28 * DEG, f: 1000, hy: 700};
-const SEBA_SIT: V3 = [-2.2, 0, 0.22];
-const W6_KNEEL: V3 = [-2.62, 0, 0.36];
+export const SEBA_SIT: V3 = [-2.2, 0, 0.22];
+export const W6_KNEEL: V3 = [-2.62, 0, 0.36];
 /** Where Seba dropped his chisel and mallet (in front of him, clear of W6). */
-const DROP: V3 = [-1.85, 0, 0.6];
+export const DROP: V3 = [-1.85, 0, 0.6];
 
-/** Seba seated on the ground at his mark (P33 base + `new: hold-ankle`, `ouch`), both hands round his near (RIGHT) ankle, and W6 kneeling just
+/** Seba seated on the ground at his mark (P33 base + `new: clutch-hand`, `ouch`; fix round 1: was `hold-ankle`), his stung RIGHT hand held to his
+ *  chest and gripped at the wrist by his LEFT, and W6 kneeling just
  *  behind him (P34, `worried`), W6's near RIGHT hand on Seba's shoulder from behind, looking down at the ankle: help, not an embrace (care set:
  *  Seba helped, never laughed at). W6 is 0.27 m nearer the lens, so he is painted after Seba. */
-const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => {
+export const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => {
   const sebaBase: FigureAtOpts = {at: SEBA_SIT, view: 'right', pose: 'P33', face: 'ouch', t, seed: 36410};
   return [
     {at: SEBA_SIT, draw: () => {
       const d = dryAnchors(c, CREW3D.W5, sebaBase);
       if (!d) return;
       const hh = d.chin - d.headTop;
-      // both hands round the lower shin just above the near (RIGHT) ankle. P33 profile, measured on the v4 frame in head units from the head
-      // centre: knee (+0.57, +1.13), foot (+1.26, +1.78); the RIGHT hand at 55 % knee -> foot, the LEFT a hand-width behind it; a small forward bend.
-      const at = (k: number): Pt => [d.head[0] + (0.57 + 0.69 * k) * hh, d.head[1] + (1.13 + 0.65 * k) * hh];
-      const ankle = at(0.55), lTo = at(0.38);
-      const rArm = {to: ankle, via: [(d.rShoulder[0] + ankle[0]) / 2 - 0.05 * hh, (d.rShoulder[1] + ankle[1]) / 2 + 0.22 * hh] as Pt, exact: true};
-      const lArm = {to: lTo, via: [(d.lShoulder[0] + lTo[0]) / 2 - 0.05 * hh, (d.lShoulder[1] + lTo[1]) / 2 + 0.25 * hh] as Pt, exact: true};
+      // fix round 1 (2026-11-22): the sting is on the RIGHT hand now (LF-SC-STING), so he holds that hand to his chest, fingers up, and his LEFT
+      // hand grips it at the wrist (`new: clutch-hand` on the P33 base; was `hold-ankle`). Head units from the shoulders (estimates, measured below).
+      // two-bone elbows in the picture with the rig's bone (0.26 m at his distance), bending down (the elbows low, in front of the belly)
+      const bn = 0.26 * camUnit(c, SEBA_SIT);
+      const elbow2 = (sh: Pt, to: Pt): Pt => {
+        const dx = to[0] - sh[0], dy = to[1] - sh[1], dd = Math.min(Math.hypot(dx, dy), 1.98 * bn), a = dd / 2, h = Math.sqrt(Math.max(0, bn * bn - a * a));
+        const ux = dx / (Math.hypot(dx, dy) || 1), uy = dy / (Math.hypot(dx, dy) || 1);
+        const n1: Pt = [-uy, ux], n2: Pt = [uy, -ux], nn = n1[1] > n2[1] ? n1 : n2; // the side that puts the elbow lower
+        return [sh[0] + ux * a + nn[0] * h, sh[1] + uy * a + nn[1] * h];
+      };
+      const rTo: Pt = [d.rShoulder[0] + 0.48 * hh, d.rShoulder[1] + 0.02 * hh];
+      const lTo: Pt = [rTo[0] - 0.08 * hh, rTo[1] + 0.3 * hh];
+      const ankle = rTo;
+      const rArm = {to: rTo, via: elbow2(d.rShoulder, rTo), exact: true};
+      const lArm = {to: lTo, via: elbow2(d.lShoulder, lTo), exact: true};
       // R2.4.1: the seated kilt hem is a pale wedge between the feet that read as a blade at 270 px; Seba sits in the awning's shade, so his linen is one step shaded
       const shaded: typeof CREW3D.W5 = {...CREW3D.W5, outfit: {...CREW3D.W5.outfit, skirt: '#9c8a68'}};
       const a = paintFigureAt(p, c, shaded, {...sebaBase, fig: {rArm, lArm, bend: 0.12}});
@@ -175,7 +284,7 @@ const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => 
         paintHeadBand(p, a, 0, 'right', SEBA_BAND, 36415);
         figRec(`${key}-W5`, a);
         const u = camUnit(c, SEBA_SIT), bone = 0.26 * u;
-        MEASURE[`${key}-W5-arms`] = {rReach: Math.round((Math.hypot(a.rHand[0] - a.rShoulder[0], a.rHand[1] - a.rShoulder[1]) / (2 * bone)) * 100) / 100, lReach: Math.round((Math.hypot(a.lHand[0] - a.lShoulder[0], a.lHand[1] - a.lShoulder[1]) / (2 * bone)) * 100) / 100, rHandToAnkle: rnd(Math.hypot(a.rHand[0] - ankle[0], a.rHand[1] - ankle[1]))};
+        MEASURE[`${key}-W5-arms`] = {rReach: Math.round((Math.hypot(a.rHand[0] - a.rShoulder[0], a.rHand[1] - a.rShoulder[1]) / (2 * bone)) * 100) / 100, lReach: Math.round((Math.hypot(a.lHand[0] - a.lShoulder[0], a.lHand[1] - a.lShoulder[1]) / (2 * bone)) * 100) / 100, rHandToTarget: rnd(Math.hypot(a.rHand[0] - ankle[0], a.rHand[1] - ankle[1])), rUpperBone: Math.round((Math.hypot(rArm.via[0] - a.rShoulder[0], rArm.via[1] - a.rShoulder[1]) / bone) * 100) / 100, rForeBone: Math.round((Math.hypot(a.rHand[0] - rArm.via[0], a.rHand[1] - rArm.via[1]) / bone) * 100) / 100, lUpperBone: Math.round((Math.hypot(lArm.via[0] - a.lShoulder[0], lArm.via[1] - a.lShoulder[1]) / bone) * 100) / 100, lForeBone: Math.round((Math.hypot(a.lHand[0] - lArm.via[0], a.lHand[1] - lArm.via[1]) / bone) * 100) / 100};
         SEBA_SHOULDER.pt = a.rShoulder;
         SEBA_SHOULDER.hh = hh;
       }
@@ -197,11 +306,11 @@ const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => 
     }},
   ];
 };
-const SEBA_SHOULDER: {pt?: Pt; hh?: number} = {};
+export const SEBA_SHOULDER: {pt?: Pt; hh?: number} = {};
 
 /** Darker near-ground dressing for the B03-SH03 end camera (Q7 / UT12a, the LF-DM1-B idea moved to where this camera sees the near ground): two
  *  water jars at the lower left, a tool basket with a mallet handle at the lower right, a few larger flakes. */
-const nearDressingEnd = (p: Painter, c: YCam) => {
+export const nearDressingEnd = (p: Painter, c: YCam) => {
   const dk = (col: string) => mixColor(col, '#4a3a2a', 0.4);
   const f = (s: number, col: string, pts: V3[]) => { const q = camPolyClip(c, pts); if (q.length >= 3) hardFill(p, s, col, q); };
   cyl(p, c, 36800, [-3.62, 0, 1.78], 0.12, 0.36, dk('#b8724a'), {rTop: 0.06, bulge: 1.25});
@@ -238,26 +347,26 @@ const lfScEnd = (): LookDef => ({shot: 'B03-SH03', t: 23.9, paper: DM.ground, ca
 
 // ---------------------------------------------------------------- B03-SH04: LF-RING (f754 bite), LF-RING-DOT (f765) ------------------------------
 
-const OFFICE = {desk: '#d9d6cf', deskShade: '#bdb9b0', deskEdge: '#8f8a80', key: '#3a3d44', keyTop: '#4a4e57', keyLine: '#2a2c31', shirt: '#cfdcec', shirtShade: '#a9bdd6', paper: '#f4f2ec', mug: '#3f8f8a'} as const;
+export const OFFICE = {desk: '#d9d6cf', deskShade: '#bdb9b0', deskEdge: '#8f8a80', key: '#3a3d44', keyTop: '#4a4e57', keyLine: '#2a2c31', shirt: '#cfdcec', shirtShade: '#a9bdd6', paper: '#f4f2ec', mug: '#3f8f8a'} as const;
 /** Ring camera (desk space in cm, desk top y 0): 0.39 m from the bite point, looking down 55 deg at desk point (0, 0, 2); principal point at the
  *  ring centre (540, 490). The scene sheet's in-ring push s 1.00 -> 1.05 is f 1100 -> 1155 (f754 about 1.03). */
-const RING_AIM: V3 = [0, 0, 2];
+export const RING_AIM: V3 = [0, 0, 2];
 const RING_PITCH = 55, RING_YAW = 8, RING_H = 32;
 export const ringCam = (s = 1.03): YCam => {
   const back = RING_H / Math.tan(RING_PITCH * DEG);
   return {x: RING_AIM[0] - back * Math.sin(RING_YAW * DEG), y: RING_H, z: RING_AIM[2] + back * Math.cos(RING_YAW * DEG), yaw: RING_YAW * DEG, pitch: -RING_PITCH * DEG, f: 1100 * s, hy: 490, near: 2};
 };
-const RING = {cx: 540, cy: 490, r: 320} as const;
-/** The office worker's RIGHT forearm resting on the desk, the hand flat (back up), the sleeve rolled to mid-forearm (macroHand `flat`). */
+export const RING = {cx: 540, cy: 490, r: 320} as const;
+/** The office worker's RIGHT forearm resting on the desk, the hand flat (back up), the sleeve rolled to mid-forearm (macroHand `flat` skeleton, rendered by `Hands3D`: `ringLayer`). */
 export const ringHand = (): HandMacro => macroHand('flat', {side: 1, base: 37000, size: 1.12, tone: {...MACRO_TONES.generic, sleeve: OFFICE.shirt, sleeveShade: OFFICE.shirtShade}, plane: 0, at: [-2.15, 5.6], yaw: 55, elbow: [-22.15, 3.2, 21.6], sleeve: {to: [-30, 3.6, 27], color: OFFICE.shirt, shade: OFFICE.shirtShade, cuff: 0.62}, shadowDir: [0.3, -0.9, 0.2]});
 /** Forearm skin point (cm) where the mosquito lands: 20 % of the way from the wrist to the elbow (the cuff starts at 62 %), on top of the forearm
  *  (axis height plus about 2.3 cm of forearm radius; an estimate, checked on the frame). */
-const biteAt = (h: HandMacro): V3 => {
+export const biteAt = (h: HandMacro): V3 => {
   const e = h.elbow ?? h.wrist, k = 0.2;
   return [h.wrist[0] + (e[0] - h.wrist[0]) * k, h.wrist[1] + (e[1] - h.wrist[1]) * k + 2.3, h.wrist[2] + (e[2] - h.wrist[2]) * k];
 };
 
-const officeRing = (q: Painter, mode: 'bite' | 'dot') => {
+export const officeRing = (q: Painter, mode: 'bite' | 'dot') => {
   const c = ringCam(mode === 'bite' ? 1.03 : 1.04);
   const f = (s: number, col: string, pts: V3[]) => { const k = camPolyClip(c, pts); if (k.length >= 3) hardFill(q, s, col, k); };
   // desk top and its front edge; a sheet of paper and the keyboard at the top of the ring, a mug rim at the right
@@ -277,29 +386,44 @@ const officeRing = (q: Painter, mode: 'bite' | 'dot') => {
   // mug at the far right, half out of the ring
   const mug = camPoint(c, [26, 9, -14]), mu = camUnit(c, [26, 9, -14]);
   if (mug) { hardFill(q, 37600, OFFICE.mug, ell(mug[0], mug[1] + 2.5 * mu, 4.2 * mu, 6.5 * mu, 20)); hardFill(q, 37601, mixColor(OFFICE.mug, '#ffffff', 0.25), ell(mug[0], mug[1], 4.2 * mu, 1.6 * mu, 20)); }
-  // the forearm and hand (five-finger macro hand, UT14), with its contact shadow on the desk
+  // the forearm and hand: fix round 2 (user, 2026-11-22), the kit three.js hand (`Hands3D`) in the overlay (ringLayer), same skeleton, elbow and
+  // sleeve; only its contact shadow on the desk is painted here. The mosquito and the bite dot sit on the skin, so they are drawn over the 3D hand
+  // in that overlay (onSkin); the flying mosquito at the ring's top right stays in the canvas.
   const hand = ringHand(), BITE = biteAt(hand);
-  paintHandMacro(q, c, hand);
+  handShadow(q, c, {...hand, plane: 0, shadowAlpha: 0.3}, 37730);
   const bite = camPoint(c, BITE), bu = camUnit(c, BITE);
   if (mode === 'bite') {
-    // R2.4.1: a flat-drawn resting mosquito (6 legs, 2 wings, proboscis into the skin) replaces the kit macro build, whose thin legs read as a spider
-    if (bite) drawRestingMosquito(q, 37700, bite, bu);
     if (bite) MEASURE['LF-RING-mosquito'] = {x: rnd(bite[0]), y: rnd(bite[1]), pxPerCm: Math.round(bu * 10) / 10};
   } else if (bite) {
-    // f764 on: a tiny pink dot with a faint pale halo where the bite was; the mosquito gone
-    hardFill(q, 37720, '#f3c9b4', ell(bite[0], bite[1], 0.55 * bu, 0.4 * bu, 14));
-    hardFill(q, 37721, '#e0707a', ell(bite[0], bite[1], 0.24 * bu, 0.19 * bu, 12));
     drawMosquitoDot(q, 37725, [RING.cx + 230, RING.cy - 210], 5, [-1, 0.4], 3);
     MEASURE['LF-RING-DOT-dot'] = {x: rnd(bite[0]), y: rnd(bite[1]), dPx: rnd(0.48 * bu), haloPx: rnd(1.1 * bu)};
   }
   const hf = handFacing(c, hand);
   MEASURE[`LF-RING-hand-${mode}`] = {shows: hf.shows, thumbOnScreen: hf.thumbOnScreen};
 };
+/** What lies on the ring hand's skin, drawn over the 3D hand (SVG): R2.4.1 the flat-drawn resting mosquito (6 legs, 2 wings, proboscis into the
+ *  skin) at f754; f764 on, a tiny pink dot with a faint pale halo where the bite was, the mosquito gone. */
+export const onSkin = (mode: 'bite' | 'dot') => (q: Painter) => {
+  const c = ringCam(mode === 'bite' ? 1.03 : 1.04), BITE = biteAt(ringHand()), bite = camPoint(c, BITE), bu = camUnit(c, BITE);
+  if (!bite) return;
+  if (mode === 'bite') drawRestingMosquito(q, 37700, bite, bu);
+  else {
+    hardFill(q, 37720, '#f3c9b4', ell(bite[0], bite[1], 0.55 * bu, 0.4 * bu, 14));
+    hardFill(q, 37721, '#e0707a', ell(bite[0], bite[1], 0.24 * bu, 0.19 * bu, 12));
+  }
+};
+/** Fix round 2: the ring hand as `Hands3D` (desk space in cm, so the ink hull is 0.16 cm), its sleeve from the cuff (0.62) past the elbow to the
+ *  macro sleeve's end, clipped to the ring circle. */
+const ringLayer = (mode: 'bite' | 'dot') => {
+  const h = ringHand();
+  return createElement(Hand3DLayer, {cam: ringCam(mode === 'bite' ? 1.03 : 1.04), t: mode === 'bite' ? 25.1 : 25.5, ink: 0.16, clip: RING,
+    arms: [{hand: h, elbow: h.elbow!, shoulder: h.sleeve!.to, sleeve: OFFICE.shirt, cuff: h.sleeve!.cuff}], over: onSkin(mode)});
+};
 
 
 /** R2.4.1 resting mosquito seen from above-oblique at the bite: proboscis into the skin at `at`, body axis up-right, 3 legs a side (6), two pale wings
  *  swept back over the abdomen, banded abdomen. `u` = px per cm; body about 0.9 cm head to tail. */
-const drawRestingMosquito = (q: Painter, seed: number, at: Pt, u0: number) => {
+export const drawRestingMosquito = (q: Painter, seed: number, at: Pt, u0: number) => {
   const u = u0 * 1.35;
   const ax: Pt = [0.6, -0.8], nx: Pt = [0.8, 0.6];
   const P = (s: number, w = 0): Pt => [at[0] + (ax[0] * s + nx[0] * w) * u, at[1] + (ax[1] * s + nx[1] * w) * u];
@@ -326,7 +450,7 @@ const drawRestingMosquito = (q: Painter, seed: number, at: Pt, u0: number) => {
 };
 
 /** B03-SH04: the village from the B03-SH03 end camera held (D7), Seba and W6 leaving left mostly behind the ring, the ring at full size. */
-const lfRing = (mode: 'bite' | 'dot') => (): LookDef => ({shot: 'B03-SH04', t: mode === 'bite' ? 25.1 : 25.5, paper: DM.ground, caption: 'ออฟฟิศเราแค่ยุงกัด', paint: (p) => {
+const lfRing = (mode: 'bite' | 'dot') => (): LookDef => ({shot: 'B03-SH04', t: mode === 'bite' ? 25.1 : 25.5, paper: DM.ground, caption: 'ออฟฟิศเราแค่ยุงกัด', overlay: () => ringLayer(mode), paint: (p) => {
   const c = LF_SC_END_CAM, t = mode === 'bite' ? 25.1 : 25.5, key = mode === 'bite' ? 'LF-RING' : 'LF-RING-DOT';
   const SEBA_W: V3 = [-3.0, 0, 0.62], W6_W: V3 = [-3.15, 0, 0.38];
   const items: Placement[] = [
@@ -358,7 +482,7 @@ const K806 = 30 / 64;
 export const LF_BOSS_CAM: YCam = {x: -6.8 - 0.3 * K806, y: 1.15, z: 3.6, yaw: (28 - 6 * K806) * DEG, f: 1000, hy: 700};
 /** Superior's mark. Scene sheet D8: (-4.4, 0, 0.7). Film deviation G3A-3 (measured): there his head lands 80 px from W3's (x 827 vs 907) and the
  *  beckoning hand covers W3's face; (-4.7, 0, 0.75) puts him midway between W1 (x 632) and W3 at 510 px. */
-const SUP_AT: V3 = [-4.7, 0, 0.75];
+export const SUP_AT: V3 = [-4.7, 0, 0.75];
 const lfBoss = (): LookDef => ({shot: 'B04-SH01', t: 26.9, paper: DM.ground, caption: 'เพราะไปทำงาน', chip: {text: 'ทำงานให้เจ้านาย', box: [680, 395, 1040, 455]}, paint: (p) => {
   const c = LF_BOSS_CAM, t = 26.9, key = 'LF-BOSS';
   const items: Placement[] = [
@@ -421,5 +545,5 @@ const lfBoss = (): LookDef => ({shot: 'B04-SH01', t: 26.9, paper: DM.ground, cap
 }});
 
 export const LOOK_DEFS4: Record<string, () => LookDef> = {
-  'LF-SC': lfSc, 'LF-SC-END': lfScEnd, 'LF-RING': lfRing('bite'), 'LF-RING-DOT': lfRing('dot'), 'LF-BOSS': lfBoss,
+  'LF-SC': lfSc, 'LF-SC-STING': lfScSting, 'LF-SC-END': lfScEnd, 'LF-RING': lfRing('bite'), 'LF-RING-DOT': lfRing('dot'), 'LF-BOSS': lfBoss,
 };

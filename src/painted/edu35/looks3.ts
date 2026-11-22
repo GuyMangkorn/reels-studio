@@ -1,3 +1,4 @@
+import {createElement} from 'react';
 import type {CastDef, FigPose} from '../kit/cast';
 import {ell, hardFill, inkLine} from '../kit/draw';
 import {paintFigureAt, type FigureAtOpts} from '../kit/figure-at';
@@ -9,6 +10,7 @@ import {awning, flakeStand, longShadow, MURAL, paintAnimals, paintDM1Back} from 
 import {paintFlake} from './flake';
 import {MEASURE} from './measure';
 import {MODERN, paintPhoneShot, PHONE, PHONE_BOXES} from './phone';
+import {PhoneHandSvg, phoneHandMeasure} from './phone-hand';
 import {DM2, paintBier, paintCase, paintDM2Back, paintDM2Fore, paintDM3Back, paintDM3Fore, paintMUBack, paintPot, paintStool, paintVKBack, paintVKDoor, paintVKForeground, paintVKMid, MU, VK, VK_DOORS} from './sets2b';
 import {EG, paintPlaster} from './style';
 import {dryAnchors, KILT_SHORT_HEM, LINEN, LINEN_SHADE, paintScribe} from './village-cast';
@@ -28,7 +30,7 @@ const fig = (key: string, a: {top: number; bottom: number; headTop: number; chin
 
 /** The other-flake corner card (Space Fo, VD35-24): a greyer, smaller flake (the back's outline, so it is not the hero's shape) on its plaster
  *  ground with a thin dark frame, the chip under it. Never the hero flake (F006, VD35-08). */
-const otherFlakeCard = (p: Painter, seed: number) => {
+export const otherFlakeCard = (p: Painter, seed: number) => {
   hardFill(p, seed, '#2b2620', [[734, 164], [1046, 164], [1046, 386], [734, 386]]);
   paintPlaster(p, {pt: (q) => q, k: 1}, 740, 170, 1040, 380, {seed: 63, specks: 40});
   hardFill(p, seed + 1, EG.band, [[740, 360], [1040, 360], [1040, 380], [740, 380]]);
@@ -46,9 +48,12 @@ const lfPhone = (): LookDef => {
       {text: 'ลาป่วยค่ะ', box: out.userBubble, size: 46, color: '#ffffff', weight: 600},
       {text: 'เป็นอะไร', box: out.bossBubble, size: 46, color: MODERN.ink, weight: 600},
     ],
+    // fix round 1 (2026-11-22): the holding hand is the SVG layer, rebalanced to an adult hand against the phone (phone-hand.tsx)
+    overlay: () => createElement(PhoneHandSvg),
     paint: (p) => {
       paintPhoneShot(p, 3);
       MEASURE['LF-PHONE'] = {phoneTop: PHONE.body[1], phoneBottom: PHONE.body[3], phonePx: PHONE.body[3] - PHONE.body[1], userBubble: out.userBubble.join(','), bossBubble: out.bossBubble.join(',')};
+      MEASURE['LF-PHONE-hand'] = phoneHandMeasure();
     }};
 };
 

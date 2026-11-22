@@ -1,18 +1,17 @@
-import {capsule, ring} from '../kit/hands';
+import {ring} from '../kit/hands';
 import {hardFill, inkLine} from '../kit/draw';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
-import {hull} from '../kit/world';
 
 // EDU-EP35-SHORT B01-SH01 present-day phone (Film, W3.1 group 2b, 2026-11-22; brief VD35-11 "present-day flat style", Space O): screen px, the
 // modern flat palette (cool grey #d9dde0, white, teal accent #2a8c8c, office dark #2b2f33), thin even outlines, no plaster grain. A generic
-// phone (no brand, no logo, no real app UI, no time digits) held in the RIGHT hand from the lower right: the phone's back on the palm, the thumb
+// phone (no brand, no logo, no real app UI, no time digits) held in the RIGHT hand from the lower right (fix round 1: the hand is now the SVG
+// layer in phone-hand.tsx, rebalanced to an adult hand): the phone's back on the palm, the thumb
 // comes up the right edge onto the screen (nail to the viewer), the four fingertips wrap the far (left) edge, index highest (thumb rule: right
 // hand, palm toward the viewer, fingers pointing screen left -> thumb on the upper side). Text (header name, bubbles) is a DOM layer laid on the
 // boxes this returns (`LookDef.texts`), like the EP18 FPOV phone (painted body, crisp text, one box shared by both).
 
 export const MODERN = {grey: '#d9dde0', greyDark: '#b9bfc4', white: '#ffffff', teal: '#2a8c8c', dark: '#2b2f33', key: '#41464c', keyHi: '#4c5258',
   green: '#2f9e6e', desk: '#c9ced2', deskDark: '#aeb5ba', wall: '#e3e6e8', ink: '#2c2630'} as const;
-export const HAND = {skin: '#e2b084', shade: '#c99468', deep: '#b98257', nail: '#f1d6c2', line: '#9c6f52'} as const;
 export const PHONE = {body: [150, 120, 930, 1900] as const, screen: [190, 200, 890, 1820] as const, r: 90};
 
 type Box = [number, number, number, number];
@@ -29,7 +28,7 @@ export type PhoneOut = {header: Box; userBubble: Box; bossBubble: Box};
 /** Text boxes (picture px) shared by the painted shapes and the DOM text layer: header name, the user's bubble (right), the boss's (left). */
 export const PHONE_BOXES: PhoneOut = {header: [365, 236, 640, 294], userBubble: [560, 520, 850, 600], bossBubble: [230, 640, 470, 720]};
 
-/** The B01-SH01 frame: desk behind, phone, chat UI shapes, keyboard and the holding hand. `stage` 0..3: 0 empty chat, 1 the user's bubble,
+/** The B01-SH01 frame: desk behind, phone, chat UI shapes and keyboard (the holding hand is `PhoneHandSvg`, an SVG layer above). `stage` 0..3: 0 empty chat, 1 the user's bubble,
  *  2 + typing dots, 3 the boss's bubble ("เป็นอะไร"). */
 export const paintPhoneShot = (p: Painter, stage: number): PhoneOut => {
   // office desk, flat and soft (no detail that competes with the phone): wall, desk top, a monitor foot and a mug at the edges
@@ -86,34 +85,6 @@ export const paintPhoneShot = (p: Painter, stage: number): PhoneOut => {
   hardFill(p, 37231, MODERN.keyHi, rrect([210, 1430, 310, 1526], 14));
   hardFill(p, 37232, MODERN.teal, rrect([770, 1430, 870, 1526], 14));
   ink(p, 37240, rrect(PHONE.body, PHONE.r), 0.8, '#121416');
-  paintHoldingHand(p);
+  // the holding hand is the SVG layer `PhoneHandSvg` (phone-hand.tsx, fix round 1, 2026-11-22), laid over this canvas
   return {header, userBubble, bossBubble};
-};
-
-/** The RIGHT hand holding the phone from the lower right (see the file note): palm heel over the lower right corner, the thumb up the right edge
- *  onto the keyboard (nail to the viewer), the four fingertips over the left edge (index highest, little lowest). */
-export const paintHoldingHand = (p: Painter) => {
-  // fingertips over the far (left) edge: each tip curls onto the bezel; their nails face the viewer
-  const tips: [number, number, number][] = [[1200, 120, 54], [1345, 128, 56], [1490, 122, 52], [1625, 110, 46]];
-  tips.forEach(([y, h, w], i) => {
-    const pts = capsule([122, y], [184, y + 6], w, w * 0.92);
-    hardFill(p, 37300 + i * 3, i === 0 ? HAND.skin : mixColor(HAND.skin, HAND.shade, 0.25 * i), pts);
-    inkLine(p, 37301 + i * 3, [...pts, pts[0]], {color: HAND.line, weight: 0.55, still: true, curve: 0.2});
-    hardFill(p, 37302 + i * 3, HAND.nail, ring(170, y + 5, w * 0.22, w * 0.28, 12));
-    void h;
-  });
-  // palm heel and wrist: a large mass over the lower right corner going off frame, the forearm beyond it
-  const heel: Pt[] = [[1100, 1430], [1010, 1500], [935, 1610], [900, 1740], [905, 1930], [1100, 1930]];
-  hardFill(p, 37320, HAND.shade, heel);
-  hardFill(p, 37321, HAND.skin, [[1100, 1470], [1030, 1530], [968, 1630], [944, 1750], [952, 1930], [1100, 1930]]);
-  // thumb: base at the heel, two segments up and left over the keyboard, the nail near the tip
-  const base: Pt = [960, 1640], knuckle: Pt = [840, 1520], tip: Pt = [726, 1452];
-  const seg1 = capsule(base, knuckle, 124, 104), seg2 = capsule(knuckle, tip, 104, 92);
-  const thumb = hull([...seg1, ...seg2]);
-  hardFill(p, 37330, HAND.skin, thumb);
-  inkLine(p, 37332, [...thumb, thumb[0]], {color: HAND.line, weight: 0.6, still: true, curve: 0.15});
-  // nail: an oval along the thumb near the tip, a lighter free edge
-  const ang = Math.atan2(tip[1] - knuckle[1], tip[0] - knuckle[0]);
-  hardFill(p, 37334, HAND.nail, ring(748, 1450, 34, 24, 16).map(([x, y]) => { const dx = x - 748, dy = y - 1450; return [748 + dx * Math.cos(ang) - dy * Math.sin(ang), 1450 + dx * Math.sin(ang) + dy * Math.cos(ang)] as Pt; }));
-  inkLine(p, 37335, [[848, 1530], [862, 1510]], {color: HAND.line, weight: 0.45, still: true});
 };
