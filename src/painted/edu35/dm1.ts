@@ -134,9 +134,9 @@ export const longShadow = (p: Painter, c: YCam, seed: number, at: V3, h: number,
 };
 
 /** A vertical cylinder (hull of its rings), lit from -x. */
-export const cyl = (p: Painter, c: YCam, seed: number, at: V3, r: number, h: number, col: string, o: {rTop?: number; bulge?: number} = {}) => {
+export const cyl = (p: Painter, c: YCam, seed: number, at: V3, r: number, h: number, col: string, o: {rTop?: number; bulge?: number; profile?: [number, number][]} = {}) => {
   const ring = (y: number, rr: number) => Array.from({length: 16}, (_, i): V3 => [at[0] + rr * Math.cos(i / 16 * 6.283), y, at[2] + rr * Math.sin(i / 16 * 6.283)]);
-  const rings = [ring(at[1], r), ring(at[1] + h * 0.5, r * (o.bulge ?? 1)), ring(at[1] + h, o.rTop ?? r)];
+  const rings = o.profile ? o.profile.map(([f, k]) => ring(at[1] + h * f, r * k)) : [ring(at[1], r), ring(at[1] + h * 0.5, r * (o.bulge ?? 1)), ring(at[1] + h, o.rTop ?? r)];
   const pts = rings.flat().map((v) => camPoint(c, v)).filter((q): q is Pt => !!q);
   if (pts.length < 6) return;
   const xs = pts.map((q) => q[0]), ys = pts.map((q) => q[1]);
@@ -286,7 +286,7 @@ export const flakeStand = (p: Painter, c: YCam, o: {rows?: number; u?: number} =
   const ctr = camPoint(c, [at[0], 0.36 + 0.165, at[2]]);
   if (!ctr) return null;
   const u = camUnit(c, [at[0], 0.5, at[2]]);
-  return paintFlake(p, {cx: ctr[0], cy: ctr[1], w: 0.385 * u, rows: o.rows ?? 4, u: o.u ?? 0.5, id: 21, edge: true});
+  return paintFlake(p, {cx: ctr[0], cy: ctr[1], w: 0.385 * u, rows: o.rows ?? 4, u: o.u ?? 0.5, allRows: true, id: 21, edge: true});
 };
 
 /** Palette (0.32 x 0.07) with a red and a black ink cake, and the pen case, on the mat. */

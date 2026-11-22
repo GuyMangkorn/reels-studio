@@ -1,4 +1,4 @@
-import {buildMosquito, drawMosquitoDot, MOSQUITO_POSES} from '../kit/mosquito';
+import {drawMosquitoDot} from '../kit/mosquito';
 import {clipPainter} from '../kit/clip-circle';
 import {ell, hardFill, inkLine, INK} from '../kit/draw';
 import {paintFigureAt, type FigureAtOpts} from '../kit/figure-at';
@@ -8,7 +8,6 @@ import {mixColor, type Painter, type Pt} from '../kit/painter';
 import type {V3} from '../kit/space';
 import {camPoint, camUnit, type YCam} from '../kit/ycam';
 import {wp as camPolyClip} from '../kit/world';
-import {paintBeast} from '../survival/beast';
 import {awning, basket, chisel, cyl, DM, flakeStand, longShadow, paintAnimals, paintDM1Back, paintForeground} from './dm1';
 import {paintFlake} from './flake';
 import {dm1NearDressing, street} from './looks2';
@@ -37,7 +36,7 @@ const insetFi = (p: Painter, key: string, rows: number, u: number) => {
   hardFill(p, 35950, '#2b2620', [[734, 164], [1046, 164], [1046, 386], [734, 386]]);
   paintPlaster(p, {pt: (q) => q, k: 1}, 740, 170, 1040, 380, {seed: 61, specks: 40});
   hardFill(p, 35951, EG.band, [[740, 360], [1040, 360], [1040, 380], [740, 380]]);
-  const fl = paintFlake(p, {cx: 890, cy: 268, w: 250, rows, u, id: 31, edge: true});
+  const fl = paintFlake(p, {cx: 890, cy: 268, w: 250, rows, u, allRows: true, id: 31, edge: true});
   MEASURE[`${key}-inset`] = {flakeW: rnd(fl.box[2] - fl.box[0]), rows, u};
 };
 
@@ -127,7 +126,7 @@ const lfSc = (): LookDef => ({shot: 'B03-SH03', t: 21.7, paper: DM.ground, capti
   ];
   // the scorpion walking in from frame right along the ground toward Seba's near foot (f635-690; at f650 about a third of the way)
   items.push({at: SC_AT, draw: () => {
-    const b = paintScorpion(p, c, {at: [SC_AT[0], SC_AT[2]], heading: Math.atan2(-0.6, -0.8), len: 0.1, walk: 0.3, seed: 36200, shadow: mixColor(DM.ground, DM.shadow, 0.35)});
+    const b = paintScorpion(p, c, {at: [SC_AT[0], SC_AT[2]], heading: Math.atan2(-0.6, -0.8), len: 0.13, walk: 0.3, seed: 36200, shadow: mixColor(DM.ground, DM.shadow, 0.35)});
     if (b) MEASURE[`${key}-scorpion`] = {x0: rnd(b[0]), y0: rnd(b[1]), x1: rnd(b[2]), y1: rnd(b[3]), w: rnd(b[2] - b[0]), h: rnd(b[3] - b[1])};
   }});
   paintDM1Back(p, c, {t, inStreet: street(t)});
@@ -169,7 +168,9 @@ const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => 
       const ankle = at(0.55), lTo = at(0.38);
       const rArm = {to: ankle, via: [(d.rShoulder[0] + ankle[0]) / 2 - 0.05 * hh, (d.rShoulder[1] + ankle[1]) / 2 + 0.22 * hh] as Pt, exact: true};
       const lArm = {to: lTo, via: [(d.lShoulder[0] + lTo[0]) / 2 - 0.05 * hh, (d.lShoulder[1] + lTo[1]) / 2 + 0.25 * hh] as Pt, exact: true};
-      const a = paintFigureAt(p, c, CREW3D.W5, {...sebaBase, fig: {rArm, lArm, bend: 0.12}});
+      // R2.4.1: the seated kilt hem is a pale wedge between the feet that read as a blade at 270 px; Seba sits in the awning's shade, so his linen is one step shaded
+      const shaded: typeof CREW3D.W5 = {...CREW3D.W5, outfit: {...CREW3D.W5.outfit, skirt: '#9c8a68'}};
+      const a = paintFigureAt(p, c, shaded, {...sebaBase, fig: {rArm, lArm, bend: 0.12}});
       if (a) {
         paintHeadBand(p, a, 0, 'right', SEBA_BAND, 36415);
         figRec(`${key}-W5`, a);
@@ -186,7 +187,8 @@ const sebaAndW6 = (p: Painter, c: YCam, key: string, t: number): Placement[] => 
       if (!d || !sh) return;
       const to: Pt = [sh[0] - 0.12 * sh0, sh[1] - 0.06 * sh0];
       const rArm = {to, via: [(d.rShoulder[0] + to[0]) / 2 - 0.02 * sh0, (d.rShoulder[1] + to[1]) / 2 + 0.28 * sh0] as Pt, exact: true};
-      const a = paintFigureAt(p, c, CREW3D.W6, {...base, fig: {rArm, nod: [0.06, 0.1]}});
+      const w6Shaded: typeof CREW3D.W6 = {...CREW3D.W6, outfit: {...CREW3D.W6.outfit, skirt: '#cdbf9f'}}; // R2.4.1: the same awning shade as Seba's linen
+      const a = paintFigureAt(p, c, w6Shaded, {...base, fig: {rArm, nod: [0.06, 0.1]}});
       figRec(`${key}-W6`, a);
       if (a) {
         const u = camUnit(c, W6_KNEEL);
@@ -280,9 +282,8 @@ const officeRing = (q: Painter, mode: 'bite' | 'dot') => {
   paintHandMacro(q, c, hand);
   const bite = camPoint(c, BITE), bu = camUnit(c, BITE);
   if (mode === 'bite') {
-    // the kit mosquito resting on the skin (macro build in millimetres: the ring camera scaled x10), nose down into the skin
-    const mm: YCam = {...c, x: c.x * 10, y: c.y * 10, z: c.z * 10, near: 20};
-    paintBeast(q, mm, buildMosquito({...MOSQUITO_POSES.rest(), pitch: -0.25}), {at: [BITE[0] * 10, BITE[2] * 10], heading: 2.3, ground: BITE[1] * 10 - 3, seed: 37700});
+    // R2.4.1: a flat-drawn resting mosquito (6 legs, 2 wings, proboscis into the skin) replaces the kit macro build, whose thin legs read as a spider
+    if (bite) drawRestingMosquito(q, 37700, bite, bu);
     if (bite) MEASURE['LF-RING-mosquito'] = {x: rnd(bite[0]), y: rnd(bite[1]), pxPerCm: Math.round(bu * 10) / 10};
   } else if (bite) {
     // f764 on: a tiny pink dot with a faint pale halo where the bite was; the mosquito gone
@@ -293,6 +294,35 @@ const officeRing = (q: Painter, mode: 'bite' | 'dot') => {
   }
   const hf = handFacing(c, hand);
   MEASURE[`LF-RING-hand-${mode}`] = {shows: hf.shows, thumbOnScreen: hf.thumbOnScreen};
+};
+
+
+/** R2.4.1 resting mosquito seen from above-oblique at the bite: proboscis into the skin at `at`, body axis up-right, 3 legs a side (6), two pale wings
+ *  swept back over the abdomen, banded abdomen. `u` = px per cm; body about 0.9 cm head to tail. */
+const drawRestingMosquito = (q: Painter, seed: number, at: Pt, u0: number) => {
+  const u = u0 * 1.35;
+  const ax: Pt = [0.6, -0.8], nx: Pt = [0.8, 0.6];
+  const P = (s: number, w = 0): Pt => [at[0] + (ax[0] * s + nx[0] * w) * u, at[1] + (ax[1] * s + nx[1] * w) * u];
+  const body = '#2a2624', band = '#d9d4c8', wing = '#c9d4e0', legC = '#2e2a28';
+  const rot = (s: number, w: number, a: number, b: number, n = 16): Pt[] => Array.from({length: n}, (_, i): Pt => P(s + a * Math.cos(i / n * 6.283), w + b * Math.sin(i / n * 6.283)));
+  // legs first (behind the body): hips on the thorax, knee out and up, foot on the skin
+  const thor = 0.5;
+  [[0.32, 1], [0.5, 1], [0.68, 1], [0.32, -1], [0.5, -1], [0.68, -1]].forEach(([s, g], i) => {
+    const hip = P(thor + (s - 0.5) * 0.28, g * 0.05), knee = P(thor + (s - 0.5) * 0.9, g * 0.36), foot = P(thor + (s - 0.5) * 1.5 + 0.02, g * 0.58);
+    inkLine(q, seed + 10 + i, [hip, knee, foot], {color: legC, weight: 0.8, still: true, curve: 0.1});
+  });
+  inkLine(q, seed + 1, [P(0, 0), P(0.3, 0)], {color: body, weight: 0.45, still: true});
+  hardFill(q, seed + 2, body, rot(0.4, 0, 0.1, 0.075));
+  hardFill(q, seed + 3, body, rot(thor, 0, 0.2, 0.15));
+  hardFill(q, seed + 4, body, rot(thor + 0.62, 0, 0.42, 0.115));
+  [0.3, 0.5, 0.7].forEach((k, i) => hardFill(q, seed + 5 + i, band, [P(thor + 0.62 - 0.42 + k * 0.84 - 0.04, -0.1), P(thor + 0.62 - 0.42 + k * 0.84 + 0.04, -0.1), P(thor + 0.62 - 0.42 + k * 0.84 + 0.04, 0.1), P(thor + 0.62 - 0.42 + k * 0.84 - 0.04, 0.1)]));
+  // wings: two narrow translucent blades from the thorax back over the abdomen, spread a little
+  [1, -1].forEach((g, i) => {
+    const pts = [P(thor + 0.08, g * 0.08), P(thor + 0.3, g * 0.3), P(thor + 0.95, g * 0.28), P(thor + 1.0, g * 0.14), P(thor + 0.5, g * 0.06)];
+    hardFill(q, seed + 20 + i, wing, pts);
+    inkLine(q, seed + 22 + i, [pts[0], pts[2]], {color: '#8a96a6', weight: 0.3, still: true});
+    inkLine(q, seed + 24 + i, [...pts, pts[0]], {color: '#8a96a6', weight: 0.3, still: true, closed: true});
+  });
 };
 
 /** B03-SH04: the village from the B03-SH03 end camera held (D7), Seba and W6 leaving left mostly behind the ring, the ring at full size. */

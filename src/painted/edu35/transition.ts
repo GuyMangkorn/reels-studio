@@ -47,7 +47,7 @@ const wallStand = (p: Painter, xf: Xf, x: number, base: number, w: number, topH 
   p.inkStill(3700, 'rotring', EG.black, lineW(2.2 * xf.k));
   p.brush.spline([xf.pt([x - half, top - 8]), xf.pt([x + half, top - 8]), xf.pt([x + half, top]), xf.pt([x - half, top]), xf.pt([x - half, top - 8])], 0);
   const c = xf.pt([x, top - 8 - w * 0.36]);
-  paintFlake(p, {cx: c[0], cy: c[1], w: w * xf.k, rows: 5, id: 9, edge: true});
+  paintFlake(p, {cx: c[0], cy: c[1], w: w * xf.k, rows: 5, allRows: true, id: 9, edge: true});
 };
 
 /** The whole wall at the break as one picture through `xf` (wall camera, optionally moved): plaster, rulings, band, W5/W6 at the left edge, the

@@ -11,7 +11,7 @@ import {hull} from '../kit/world';
 // projected hull, sorted far to near; legs and claw fingers are ink chains. Pure function of its inputs (deterministic, no clock).
 // Boss hardens it (kit intake: `ANIMALS` has no arthropods; a walk cycle beyond the `walk` phase is not built).
 
-export const SCORP = {body: '#d7b25a', shade: '#b28a3a', rim: '#f0d48a', dark: '#6a4b22', tip: '#3a2a18', shadow: '#a88c62'} as const;
+export const SCORP = {body: '#c9a24c', shade: '#a47e32', rim: '#f0d48a', dark: '#6a4b22', tip: '#3a2a18', shadow: '#a88c62'} as const;
 
 export type ScorpionOpts = {
   /** Ground point under the body centre (x, z), metres. */

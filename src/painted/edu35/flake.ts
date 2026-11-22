@@ -127,6 +127,8 @@ export type FlakeOpts = {
   side?: 'front' | 'back';
   /** Rows written (0..n); the last row's red reason is drawn to `u`. Default: all rows, complete. */
   rows?: number; u?: number;
+  /** All black rows drawn (front 8, back 7, brief count); `rows`/`u` then only gate the red reasons (R2.4.1: one line count on every still). */
+  allRows?: boolean;
   /** Draw the stone's thickness edge (insert and case); off for tiny insets. */
   edge?: boolean;
   id?: number;
@@ -154,7 +156,7 @@ export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
   const reasons: readonly number[] = REASON_ROWS[side];
   const blackW = Math.max(1.6, o.w * 0.0068), redW = Math.max(1.6, o.w * 0.0072);
   const redTips: Pt[] = [], rowsY: number[] = [];
-  for (let r = 0; r < Math.min(shown, nRows); r++) {
+  for (let r = 0; r < (o.allRows ? nRows : Math.min(shown, nRows)); r++) {
     const uy = top + r * pitch + 0.02;
     const [lo, hi] = spanAt(out, uy);
     const xr = (hi - inset) * o.w + o.cx, xl = (lo + inset) * o.w + o.cx, y = o.cy + uy * o.w;
@@ -169,7 +171,7 @@ export const paintFlake = (p: Painter, o: FlakeOpts): FlakeOut => {
     const more = group(seed + 11, 14, date.end - sz * 0.5, y, sz);
     const black = [tick, ...name.strokes, ...date.strokes, ...more.strokes].filter((st) => st.every(([x]) => x > xl));
     black.forEach((st) => reedStroke(p, st, blackW, EG.ink.black));
-    if (reasons.includes(r)) {
+    if (reasons.includes(r) && r < Math.min(shown, nRows)) {
       // Red reason ABOVE the dates (26 px above at the 900 px insert), smaller, starting over the date group.
       const ry = y - o.w * 0.035;
       const red = group(seed + 13, 4 + Math.floor(hash(seed + 5) * 2), dateX + sz * 0.3, ry, sz * 0.86);

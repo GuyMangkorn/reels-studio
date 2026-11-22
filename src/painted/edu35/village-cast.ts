@@ -189,9 +189,9 @@ export const paintCollar = (p: Painter, a: FigAnchors, u: number, view: 'front' 
 
 /** Staff of office upright in a hand (`hand` picture px): from the ground point's row to `above` m over the hand; never raised at anyone (VD35-13). */
 export const paintStaff = (p: Painter, hand: Pt, groundY: number, u: number, seed: number, above = 0.55) => {
-  const w = 0.028 * u;
+  const w = 0.046 * u; // R2.4.1: thicker (0.028 -> 0.046 m) and darker so the staff reads at 270 px
   const top = hand[1] - above * u;
-  hardFill(p, seed, '#7a4e2c', [[hand[0] - w / 2, top], [hand[0] + w / 2, top], [hand[0] + w / 2, groundY], [hand[0] - w / 2, groundY]]);
+  hardFill(p, seed, '#4e2f17', [[hand[0] - w / 2, top], [hand[0] + w / 2, top], [hand[0] + w / 2, groundY], [hand[0] - w / 2, groundY]]);
   hardFill(p, seed + 1, '#d9a441', ell(hand[0], top, w * 0.9, w * 0.6, 10));
   ink(p, seed + 2, [[hand[0] - w / 2, top], [hand[0] - w / 2, groundY]], 0.4, '#3a2416');
 };

@@ -4,7 +4,7 @@ Record [delivery.md](delivery.md) · Updated 2026-11-22, Film (W5.1 look frames 
 
 ## EDU-EP35-SHORT
 
-**Now:** W5 builds from [EDU-EP35-SCENES-R1.2](short/scene-sheet.md) (Boss hard shots first, Ton cues, Editor). **Next:** coordinator viewer check and publish of [ROWS-R7](short/review-rows.json) (groups 3a and 3b, built locally, not published).
+**Now:** W5 builds from [EDU-EP35-SCENES-R1.2](short/scene-sheet.md) (Boss hard shots first, Ton cues, Editor). **Next:** coordinator viewer check and publish of [ROWS-R7.1](short/review-rows.json) (groups 3a and 3b with the viewer-check R2 fixes, BRIEF-R2.4.1, built locally, not published).
 
 - [x] W0 Ideation
   - [x] W0.1 Preaw concepts — [C137 R24](../concepts/C137.md)

@@ -211,7 +211,7 @@ const lfDm1 = (cam: YCam = LF_DM1_CAM, key = 'LF-DM1', near = false) => (): Look
   hardFill(p, 35950, '#2b2620', [[734, 164], [1046, 164], [1046, 386], [734, 386]]);
   paintPlaster(p, {pt: (q) => q, k: 1}, 740, 170, 1040, 380, {seed: 61, specks: 40});
   hardFill(p, 35951, EG.band, [[740, 360], [1040, 360], [1040, 380], [740, 380]]);
-  const fl = paintFlake(p, {cx: 890, cy: 268, w: 250, rows: 5, u: 0.4, id: 31, edge: true});
+  const fl = paintFlake(p, {cx: 890, cy: 268, w: 250, rows: 5, u: 0.4, allRows: true, id: 31, edge: true});
   MEASURE[`${key}-inset`] = {flakeW: Math.round(fl.box[2] - fl.box[0]), flakeTop: Math.round(fl.box[1]), flakeBottom: Math.round(fl.box[3])};
   void r;
 }});

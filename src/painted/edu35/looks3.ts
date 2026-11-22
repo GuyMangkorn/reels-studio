@@ -32,7 +32,7 @@ const otherFlakeCard = (p: Painter, seed: number) => {
   hardFill(p, seed, '#2b2620', [[734, 164], [1046, 164], [1046, 386], [734, 386]]);
   paintPlaster(p, {pt: (q) => q, k: 1}, 740, 170, 1040, 380, {seed: 63, specks: 40});
   hardFill(p, seed + 1, EG.band, [[740, 360], [1040, 360], [1040, 380], [740, 380]]);
-  const fl = paintFlake(tintPainter(p, '#8d9096', 0.38, {brush: true}), {cx: 890, cy: 266, w: 205, side: 'back', rows: 3, u: 1, id: 33, edge: true});
+  const fl = paintFlake(tintPainter(p, '#8d9096', 0.38, {brush: true}), {cx: 890, cy: 266, w: 205, side: 'back', rows: 3, u: 1, allRows: true, id: 33, edge: true});
   return fl;
 };
 
