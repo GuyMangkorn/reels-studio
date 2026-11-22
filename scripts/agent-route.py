@@ -13,7 +13,7 @@ the pinned model or effort for the Agent call. Any other provider runs the role 
   python3 -I scripts/agent-route.py clear boss-apply
   python3 -I scripts/agent-route.py run boss-apply BRIEF.md [--read-only] [--image F ...] [--dry-run]
   python3 -I scripts/agent-route.py hook      (PreToolUse hook on the Agent tool, .claude/settings.json)
-  python3 -I scripts/agent-route.py serve [--port 8791]   (the switch page, http://127.0.0.1:8791)
+  python3 -I scripts/agent-route.py serve [--port 4310]   (the hub's Route tab, http://127.0.0.1:4310/#route)
 
 `run` sends the role's instructions plus the brief to the provider, prints only the final message, keeps the full
 log under out/logs/ and exits 75 on the provider's usage limit. On a usage limit it also takes every role off that
@@ -21,12 +21,13 @@ provider in the routing file (back to the pinned agent) and notes why under `bou
 the role's route and says what to run instead; an Agent prompt containing `routing-fallback: <reason>` passes
 (the provider hit its limit or failed). The hook never blocks on its own errors.
 
-`serve` is a local page over the same file (scripts/agent-route.html): one row per role, a change saves at once.
+`serve` opens the hub (scripts/hub/serve.py), whose Route tab is a page over the same file (scripts/agent-route.html):
+one row per role, a change saves at once.
 
 Adding a provider: one PROVIDERS entry (default model and effort, the models the page offers, the argv builder,
 the usage-limit pattern).
 """
-import argparse, datetime, http.server, json, os, re, subprocess, sys
+import argparse, datetime, json, os, re, subprocess, sys
 
 ROUTING = os.path.expanduser(os.environ.get('REELS_ROUTING') or '~/.config/reels-studio/agent-routing.json')
 FALLBACK = 'routing-fallback:'
@@ -245,48 +246,23 @@ def state(project):
     return dict(file=ROUTING, roles=roles, providers=providers, efforts=EFFORTS, runs=runs[::-1])
 
 
+def apply_change(project, body):
+    """One change from the switch page: {"role", "provider"?, "model"?, "effort"?}; no provider clears the route.
+    Returns (error or None, state)."""
+    try: role, provider = str(body['role']), body.get('provider')
+    except (KeyError, TypeError, AttributeError): return 'bad request', None
+    if provider is None:
+        error = None if read_role(project, role) is not None else f'unknown role: {role}'
+        if not error: clear_route(role)
+    else:
+        error = set_route(project, role, str(provider), body.get('model') or None, body.get('effort') or None)
+    return error, None if error else state(project)
+
+
 def cmd_serve(args):
-    page = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'agent-route.html')
-    own = (f'127.0.0.1:{args.port}', f'localhost:{args.port}')
-
-    class Handler(http.server.BaseHTTPRequestHandler):
-        def send(self, code, body, kind='application/json'):
-            data = body if isinstance(body, bytes) else json.dumps(body, ensure_ascii=False).encode()
-            self.send_response(code)
-            self.send_header('Content-Type', kind + '; charset=utf-8')
-            self.send_header('Content-Length', str(len(data)))
-            self.send_header('Cache-Control', 'no-store')
-            self.end_headers()
-            self.wfile.write(data)
-
-        def do_GET(self):
-            if self.headers.get('Host') not in own: return self.send(403, dict(error='host'))
-            if self.path == '/': return self.send(200, open(page, 'rb').read(), 'text/html')
-            if self.path == '/api/state': return self.send(200, state(args.project))
-            self.send(404, dict(error='not found'))
-
-        def do_POST(self):
-            # Only this page may write: another site's script cannot send JSON here without a preflight.
-            origin = self.headers.get('Origin')
-            if (self.headers.get('Host') not in own or (origin and origin.split('//')[-1] not in own)
-                    or 'application/json' not in (self.headers.get('Content-Type') or '') or self.path != '/api/route'):
-                return self.send(403, dict(error='refused'))
-            try:
-                body = json.loads(self.rfile.read(min(int(self.headers.get('Content-Length') or 0), 4096)))
-                role, provider = str(body['role']), body.get('provider')
-            except (ValueError, KeyError, TypeError):
-                return self.send(400, dict(error='bad request'))
-            if provider is None:
-                error = None if read_role(args.project, role) is not None else f'unknown role: {role}'
-                if not error: clear_route(role)
-            else:
-                error = set_route(args.project, role, str(provider), body.get('model') or None, body.get('effort') or None)
-            self.send(400 if error else 200, dict(error=error) if error else state(args.project))
-
-        def log_message(self, *a): pass
-
-    print(f'role routing: http://127.0.0.1:{args.port}  (file {ROUTING})', flush=True)
-    http.server.ThreadingHTTPServer(('127.0.0.1', args.port), Handler).serve_forever()
+    """The switch page now lives in the hub (scripts/hub/serve.py), Route tab."""
+    hub = os.path.join(os.path.dirname(os.path.abspath(__file__)), 'hub', 'serve.py')
+    os.execv(sys.executable, [sys.executable, '-I', hub, '--port', str(args.port), '--project', args.project])
 
 
 def main():
@@ -301,7 +277,7 @@ def main():
     s.add_argument('role'); s.add_argument('brief', help='brief file, or - for stdin')
     s.add_argument('--read-only', action='store_true'); s.add_argument('--image', action='append'); s.add_argument('--dry-run', action='store_true')
     sub.add_parser('hook').set_defaults(fn=cmd_hook)
-    s = sub.add_parser('serve'); s.set_defaults(fn=cmd_serve); s.add_argument('--port', type=int, default=8791)
+    s = sub.add_parser('serve'); s.set_defaults(fn=cmd_serve); s.add_argument('--port', type=int, default=4310)
     args = p.parse_args()
     if args.cmd == 'hook':
         try: cmd_hook(args)

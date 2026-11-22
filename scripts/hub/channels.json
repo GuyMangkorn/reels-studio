@@ -1,0 +1,15 @@
+{
+  "edu": {
+    "label": "Edu",
+    "repo": "~/Developer/reels-creator",
+    "episodes": "scripts/edu-series",
+    "publish": "edu/EDU",
+    "id": "EDU-EP{n:02d}-SHORT"
+  },
+  "fiction": {
+    "label": "Fiction",
+    "repo": "~/Developer/reels-fiction",
+    "enabled": false,
+    "note": "Fill episodes, publish and id when the fiction repo has episodes to show."
+  }
+}

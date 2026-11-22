@@ -308,6 +308,8 @@ Painted plate and sheet IDs (`S02-SH01`, `KSO-LF01`, `ZCPAINT-R26-A`, …) are l
 
 ## EDU EP33 guilty-face dog
 
+- Cover W6c.1: [pick 1 composition data](../src/videos/covers/edu-ep33.ts) (`EDU-EP33-SHORT-PIC-COVERS`), [registration](../src/videos/covers/index.ts), and [picture scores and evidence](../scripts/edu-series/ep33/cover/notes.md).
+
 - Scripts: [ep33/](../scripts/edu-series/ep33/delivery.md), [task](../scripts/edu-series/ep33/task.md), pitch [C120](../scripts/edu-series/concepts/C120.md), [research](../scripts/edu-series/ep33/research.md), [hook options](../scripts/edu-series/ep33/short/hook-options.md), [script](../scripts/edu-series/ep33/short/script.md) and [script notes](../scripts/edu-series/ep33/short/script-notes.md) (EDU-EP33-SCRIPT-R1). W1.3 Boat fact-check next (21 Nov 2026).
 - Film W2.1/W2.2 (2026-11-21, SCRIPT-R2): [Film brief](../scripts/edu-series/ep33/short/film-brief.md) (`EDU-EP33-BRIEF-R2`, VD33-01–VD33-24, Spaces L/B/S), [storyboard](../scripts/edu-series/ep33/short/storyboard.md) (`EDU-EP33-BOARD-R2`, 27 shots untimed, build classes), [review rows](../scripts/edu-series/ep33/short/review-rows.json) (`EDU-EP33-ROWS-R2`); fact-check [fact-check.md](../scripts/edu-series/ep33/short/fact-check.md).
 - Film W5.1 (2026-11-22, SCRIPT-R3, voice r3): [timed scene sheet](../scripts/edu-series/ep33/short/timed-sheet.md) (`EDU-EP33-SS-R1`, 25 shots, 2380 f, B06-SH03/SH04 retired), [timed projections](../scripts/edu-series/ep33/short/timed-projection.ts) (kit `camPoint` for every camera key; `node --import tsx`)

@@ -9,4 +9,4 @@ User picked and likes **Gemini TTS Achernar** as the female storyteller narrator
 
 **Why:** the user wants to reuse this narrator voice in other videos.
 
-**How to apply:** when a new project needs a female narrator and the user has not named a voice, propose Achernar first (see [[narrator-pace-plus5]] for the +5% rule and [[gemini-tts-quota-tier1]] for the 100 requests/day limit). Takes and measures are in the asset store under `projects/WDG-EP01-SHORT/audio/voice-lock-v2/`.
+**How to apply:** when a new project needs a female narrator and the user has not named a voice, propose Achernar first (see [[narrator-audition-paces]] for the pace audition and [[gemini-tts-quota-tier1]] for the 100 requests/day limit). Takes and measures are in the asset store under `projects/WDG-EP01-SHORT/audio/voice-lock-v2/`.

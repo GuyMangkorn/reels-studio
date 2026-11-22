@@ -19,3 +19,17 @@ Source: authenticated YouTube Studio Advanced mode, Content breakdown, **2026-10
 | EDU-EP07-SHORT — disappearing Sun | 3,924 | 0:54 | 102.5% | 26.6% | 90.1% |
 
 APV and segment-watch ratios can include rewatching. Neither column is the percentage of unique people completing the video. These three lead on both low swipe-away and near-end hold in the available data; explanation of the script pattern remains an observational hypothesis.
+
+<a id="studio-snapshot-2026-11-22"></a>
+## Studio snapshot — 2026-11-22
+
+Source: the user's screenshots of each video's Studio card `How viewers engaged` (since published), 22 Nov 2026; views are public counts the same day. EP31 was one day old and EP32 a few hours old. The API had no rows yet for EP31 and EP32, and only the first day for EP26.
+
+| Video | Posted | Views | Stayed to watch | Swiped away |
+| --- | --- | ---: | ---: | ---: |
+| EDU-EP26-SHORT — washing with urine | 2026-11-19 | 12,546 | 79.9% | 20.1% |
+| EDU-EP05-SHORT — ant-sized human | 2026-11-07 | 32,892 | 78.5% | 21.5% |
+| EDU-EP31-SHORT — lemon juice robber | 2026-11-21 | 1,208 | 56.1% | 43.9% |
+| EDU-EP32-SHORT — CIA spy cat | 2026-11-22 | 771 | 54.1% | 45.9% |
+
+A frame check of the first 3 s of these four MP4s led to the trial rules [ER15 and ER16](script.md#er15). The same day's API `engagedViews / views` read 63.8% for EP05 and 53.9% for EP26 (first day only): not a substitute for `Stayed to watch`, as the 15 Nov snapshot already found.

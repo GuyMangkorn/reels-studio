@@ -1,7 +1,6 @@
 import type {CSSProperties} from 'react';
 import {drawAnimal, type AnimalAnchors, type AnimalPose} from '../kit/animals';
 import {CctvOverlay, CCTV_FILTERS, cctvHold} from '../kit/cctv';
-import {inkLine} from '../kit/draw';
 import type {V3} from '../kit/space';
 import type {Painter} from '../kit/painter';
 import {recordingPainter} from '../kit/paper-card';
@@ -71,17 +70,11 @@ export const paintCctvShelf = (p: Painter, f: number) => {
   if (!g) return;
   const unit = camUnit(M_CAM, shelf);
   const anchors: AnimalAnchors = {};
+  // The push is the cat's own screen-left foreleg (her right): shoulder, elbow out, forearm, paw on the vase's near side.
+  const reach = f >= 63 && f < 87 ? ease(f, 63, 71) * (1 - ease(f, 81, 87)) : 0;
+  const pawTo = reach > 0 ? camPoint(M_CAM, [vase[0] + .07, vase[1] + .19, vase[2]]) : null;
   drawAnimal(p, 33005, irSom, g, unit * 1.6, {view: 'front', state: 'sit', seatedFinish: true, lid: .16,
-    contact: .65, catLook: -.75 * (1 - ease(f, 8, 24))}, .65 + Math.max(0, f - 62) / 30, anchors);
+    contact: .65, catLook: -.75 * (1 - ease(f, 8, 24)), ...(pawTo ? {pawUp: reach, pawTo: pawTo as [number, number]} : {})},
+    .65 + Math.max(0, f - 62) / 30, anchors);
   if (f >= 24) paintEyeHighlights(p, anchors, unit, 1);
-  if (f >= 63 && f < 87) {
-    const target = camPoint(M_CAM, [vase[0] + .045, vase[1] + .12, vase[2]]);
-    if (target && anchors.withers) {
-      const gain = ease(f, 63, 71) * (1 - ease(f, 81, 87));
-      const start = anchors.withers;
-      const paw = [start[0] + (target[0] - start[0]) * gain, start[1] + (target[1] - start[1]) * gain] as [number, number];
-      if (gain > 0) inkLine(p, 37150, [start, [start[0] - unit * .06, start[1] + unit * .04], paw],
-        {color: '#f3dec1', weight: unit * .030, closed: false, still: true});
-    }
-  }
 };
