@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C148**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C154**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -108,5 +108,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C145 | ทำไมกะลาสีเรือสมัยก่อน ฟันหลุดกลางทะเล (CAT02) | pitched | - | R25 | [C145.md](C145.md) |
 | C146 | ทำไมเมืองนี้ห้ามคนตาย (wild card) (CAT03) | pitched | - | R25 | [C146.md](C146.md) |
 | C147 | ทำไมสนามบินแก้คนบ่นรอกระเป๋า ด้วยการให้เดินไกลขึ้นหกเท่า (CAT04) | pitched | - | R25 | [C147.md](C147.md) |
+| C148 | ทำไมเหยียบเลโก้ ถึงเจ็บกว่าเหยียบอะไรทั้งนั้น (CAT01) | pitched | - | R26 | [C148.md](C148.md) |
+| C149 | ทำไมดูดสเลอปี้เร็ว ๆ แล้วปวดจี๊ดที่หน้าผาก (CAT01) | picked | EDU-EP41-SHORT | R26 | [C149.md](C149.md) |
+| C150 | ทำไมตื่นนอนมา ปากเหม็นทุกเช้า (CAT01) | picked | EDU-EP42-SHORT | R26 | [C150.md](C150.md) |
+| C151 | ทำไมเห็นคนหาว แล้วเราหาวตาม (CAT04) | pitched | - | R26 | [C151.md](C151.md) |
+| C152 | ทำไมหิวแล้ว ถึงหงุดหงิดใส่คนที่รัก (CAT04) | pitched | - | R26 | [C152.md](C152.md) |
+| C153 | ทำไมกางเกงยีนส์ มีกระเป๋าจิ๋วที่ใส่อะไรไม่ได้ (CAT02) | picked | EDU-EP43-SHORT | R26 | [C153.md](C153.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md).
