@@ -64,19 +64,21 @@ test('lead height (hat top): front at the LF01 camera within 5 % of the legacy (
 
 // ---- T12 r5 row G0: the stroke lists of the four gunner proof views (recorded painter, j 0 and j 1). Front, back and right are the pre-G0 lists; the 3/4 view
 // now repaints its fists over the gun (`man(); gun(); fists()`), baseline 8c1a7bda3a0f / 105bd70aef30.
+// Numbers are rounded to 1e-6 before hashing: Node 24 returns some Math results 1 ulp apart from Node 20/22 (seen at 1e-13 px), which is not a stroke change.
+const R6 = (_: string, v: unknown) => (typeof v === 'number' ? Math.round(v * 1e6) / 1e6 : v);
 const hashOf = (id: string, L: number) => {
-  const log: string[] = [], brush = new Proxy({}, {get: (_, k) => (...a: unknown[]) => { log.push(String(k) + JSON.stringify(a)); }}) as Brush;
+  const log: string[] = [], brush = new Proxy({}, {get: (_, k) => (...a: unknown[]) => { log.push(String(k) + JSON.stringify(a, R6)); }}) as Brush;
   gunnerProof(BY[id]).paint(makePainter(brush, {t: 0, frame: 0}), L, BY[id].cam);
   return createHash('sha1').update(log.join('\n')).digest('hex').slice(0, 12);
 };
 // Locks re-recorded 23 Nov 2026 after two intended kit face changes of 21 Nov 2026 (f3b42e0 doubled-brow fix, c3ad37f brow hairs inside the brow and
 // sideDetail on every PEOPLE head): every hash with a visible face changed, the back views did not. EP30 frames checked on the re-recorded build.
 test('G0: front, back and right stroke hashes unchanged; the 3/4 view changed (fists over the gun)', () => {
-  const want: Record<string, string[]> = {'C30-gunner-front': ['e7d39dfe1da1', 'e58d475e3bbd'], 'C30-gunner-back': ['480ed2012f79', 'f8c43e8db24b'], 'C30-gunner-right': ['e0805ba26300', '557e35b53957']};
+  const want: Record<string, string[]> = {'C30-gunner-front': ['3ded49925da1', 'de050ff9eb02'], 'C30-gunner-back': ['1f4eafc80011', '5166842a84be'], 'C30-gunner-right': ['65adcbf4c725', '7d8ec99c7e52']};
   for (const [id, h] of Object.entries(want)) assert.deepEqual([hashOf(id, 0), hashOf(id, 1)], h, id);
   const q = [hashOf('C30-gunner-34', 0), hashOf('C30-gunner-34', 1)];
   console.log(`G0 3/4 hashes ${q.join(' ')} (baseline 8c1a7bda3a0f 105bd70aef30)`);
-  assert.deepEqual(q, ['05ff7294a731', 'b8b28c5188c7']);
+  assert.deepEqual(q, ['4b0ba731aeb3', 'c4defbc527cc']);
 });
 
 // ---- T12: salute (A), P44 back (D), loader (F), farmer (G)
@@ -197,10 +199,10 @@ test('T12 G2 (r6): farmer point: the line from the shoulder through the mitten c
 // r6: only the salute hold and the farmer rise/hold/lower change; every other T12 stroke list (recorded painter) is the r5 one.
 test('T12 r6: stroke hashes of the unchanged poses (salute L 0 and 28, kit, P44 back x2, loader, farmer L 0 and 60) equal r5', () => {
   const want: Record<string, Record<number, string>> = {
-    'C30-crew-salute': {0: '980be36ea286', 28: '980be36ea286'}, 'C30-crew-kit': {0: '54773d08b78d'}, 'C30-crew-p44back': {0: 'e2c643d40f56'}, 'C30-crew-p44back-full': {0: 'eb83acf1e4cf'},
-    'C30-crew-loader': {0: '145b19288469', 25: 'd2ef58495002', 28: '047df7f22181', 30: '2a07ec3c03b7', 45: '3c9c64c43a68', 46: 'a5614af1f6ed'}, 'C30-crew-farmer': {0: '45d4f986095f', 60: '94e5b26bae01'}};
+    'C30-crew-salute': {0: '709034dc2494', 28: '709034dc2494'}, 'C30-crew-kit': {0: '946ae27e83c2'}, 'C30-crew-p44back': {0: '4f021ee1e288'}, 'C30-crew-p44back-full': {0: 'deab3317fe25'},
+    'C30-crew-loader': {0: 'ebeb37393e96', 25: 'a6c46bae9e82', 28: 'c1252a531844', 30: '46488e523714', 45: 'b28fafaedcca', 46: 'a9c5230da4a0'}, 'C30-crew-farmer': {0: '3d4a78e39549', 60: 'f736da80222d'}};
   for (const d of CREW_PROOFS) for (const [L, h] of Object.entries(want[d.id] ?? {})) {
-    const log: string[] = [], brush = new Proxy({}, {get: (_, k) => (...a: unknown[]) => { log.push(String(k) + JSON.stringify(a)); }}) as Brush;
+    const log: string[] = [], brush = new Proxy({}, {get: (_, k) => (...a: unknown[]) => { log.push(String(k) + JSON.stringify(a, R6)); }}) as Brush;
     d.paint(makePainter(brush, {t: 0, frame: 0}), Number(L), d.cam(0));
     assert.equal(createHash('sha1').update(log.join('\n')).digest('hex').slice(0, 12), h, `${d.id} L${L}`);
   }

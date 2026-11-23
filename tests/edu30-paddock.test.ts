@@ -10,9 +10,11 @@ import * as pad from '../src/painted/edu30/paddock';
 // EDU-EP30-SHORT ticket T09 r1: paddock states (light mix, stubble, eaten ridges, blast lean, ruts, high view, fence from the track).
 
 /** A painter that records every call (a null painter with a log), so a stroke list can be compared. */
+// Numbers are rounded to 1e-6 before hashing: Node 24 returns some Math results 1 ulp apart from Node 20/22 (seen at 1e-13 px), which is not a stroke change.
+const R6 = (_: string, v: unknown) => (typeof v === 'number' ? Math.round(v * 1e6) / 1e6 : v);
 const recorder = () => {
   const log: string[] = [];
-  const rec = (name: string) => (...a: unknown[]) => { log.push(name + JSON.stringify(a)); };
+  const rec = (name: string) => (...a: unknown[]) => { log.push(name + JSON.stringify(a, R6)); };
   const brush = new Proxy({}, {get: (_, k) => rec('brush.' + String(k))});
   const p = {brush, t: 0, frame: 0, alpha: 1, wash: rec('wash'), flat: rec('flat'), ink: rec('ink'), inkStill: rec('inkStill'), group: rec('group')} as unknown as Painter;
   return {p, log, hash: () => createHash('sha1').update(log.join('\n')).digest('hex').slice(0, 12), n: () => log.length};
@@ -51,8 +53,8 @@ test('shadows follow the sun vector: a west post shadow is at least 2.5 x the mo
 });
 
 test('defaults reproduce the locked painter: no new option leaves the stroke list changed', () => {
-  // golden hashes recorded from the pre-T09 paddock.ts (3c3d6d3) with this recorder; the ground changes only by the ruts (ticket value)
-  const GOLD: Record<string, string> = {ridges: '6b9bb3f70504:621', texture: '6b6d6630bd52:440', stalks: '6e37c3ddb4bc:243', fence: '870ac65a78bb:175', gum: '54522304f1fe:84', camp: '83d4a9adbb52:1026', sky: '81987f74ab69:10'};
+  // golden hashes recorded from the pre-T09 paddock.ts (3c3d6d3) with this recorder (re-hashed with 1e-6 rounding 23 Nov 2026, same stroke lists); the ground changes only by the ruts (ticket value)
+  const GOLD: Record<string, string> = {ridges: '28077a0737bf:621', texture: '40db750b48b3:440', stalks: 'b171b3c827fa:243', fence: 'c380d1a46247:175', gum: 'ef614dcd443a:84', camp: '29c25734498b:1026', sky: 'ce4f50983952:10'};
   const run = (m: typeof pad) => {
     const out: Record<string, string> = {};
     const go = (k: string, f: (p: Painter) => void) => { const r = recorder(); f(r.p); out[k] = r.hash() + ':' + r.n(); };
