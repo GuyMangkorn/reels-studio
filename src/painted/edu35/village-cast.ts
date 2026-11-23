@@ -76,7 +76,7 @@ export type ScribeAct = 'write' | 'penUp' | 'sigh' | 'pointUp' | 'holdUp' | 'res
 export type ScribeOpts = {
   at: V3; view: 'left' | 'right' | 'front'; act: ScribeAct; t: number; face?: FigureAtOpts['face']; seed?: number;
   /** Picture point the pen tip must reach (LF-TR match): the RIGHT hand is placed so the pen tip lands here. */
-  penTip?: Pt; penAng?: number;
+  penTip?: Pt; penAng?: number; pointLift?: number;
   /** Writing hand target in picture px (write: the flake on its stand). */
   writeAt?: Pt;
   fig?: Partial<FigPose>;
@@ -107,13 +107,14 @@ export const paintScribe = (p: Painter, c: YCam, o: ScribeOpts): ScribeOut | nul
   const fist = {flatFist: true, fist: (dir > 0 ? 1 : -1) as 1 | -1};
   if (o.act === 'penUp' || o.act === 'pointUp') {
     const tipWanted = o.penTip;
-    const reach = o.act === 'pointUp' ? [0.14, 0.46] : [0.3, 0.36];
+    const lift = o.pointLift ?? 1;
+    const reach = o.act === 'pointUp' ? (lift === 1 ? [0.14, 0.46] : [0.26 - 0.12 * lift, -0.31 + 0.77 * lift]) : [0.3, 0.36];
     let hand = off(R, dir, u, reach[0], reach[1]);
     if (tipWanted && o.act === 'penUp') {
       const len = 0.2 * u, d: Pt = [Math.cos(penAng), Math.sin(penAng)];
       hand = [tipWanted[0] - d[0] * len * 0.8, tipWanted[1] - d[1] * len * 0.8];
     }
-    const elbow = off(R, dir, u, 0.2, 0.06);
+    const elbow = o.pointLift === undefined ? off(R, dir, u, 0.2, 0.06) : off(R, dir, u, 0.08 + 0.12 * lift, -0.23 + 0.29 * lift);
     rArm = {to: hand, via: elbow, ...fist, exact: true};
     lArm = {to: off(L, dir, u, 0.26, -0.3), via: off(L, dir, u, 0.1, -0.22), exact: true};
     penHand = hand;

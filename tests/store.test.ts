@@ -249,16 +249,25 @@ test('publish keeps one MP4 and one cover per video, refuses review renders and 
   assert.equal(readFileSync(path.join(folder, 'X-EP01-SHORT_cover.png'), 'utf8'), 'cover-C');
   assert.match(readFileSync(path.join(store, 'manifest.tsv'), 'utf8'), /projects\/legacy\/X\/renders\/X-EP01-SHORT\/covers\/pick-C\.png/);
 
+  // The publish copy (W6d) sits beside the MP4; a scheduled upload (W8.3) is recorded until the video is posted.
+  assert.equal(run('publish', 'X-EP01-SHORT', '--copy', write('in/notes.txt', 'x'), '--reason', 'copy').code, 1);
+  assert.equal(run('publish', 'X-EP01-SHORT', '--copy', write('in/publish-copy.md', '# copy'), '--reason', 'copy').code, 0);
+  assert.equal(readFileSync(path.join(folder, 'X-EP01-SHORT_copy.md'), 'utf8'), '# copy');
+  assert.equal(run('publish', 'X-EP01-SHORT', '--scheduled', '2026-12-01T18:00+07:00').code, 2); // needs --youtube
+  assert.equal(run('publish', 'X-EP01-SHORT', '--scheduled', '2026-12-01T18:00', '--youtube', 'abc').code, 1); // no timezone
+  assert.equal(run('publish', 'X-EP01-SHORT', '--scheduled', '2026-12-01T18:00+07:00', '--youtube', 'abc').code, 0);
+  assert.match(JSON.parse(readFileSync(path.join(folder, 'publish.json'), 'utf8')).status, /scheduled 2026-12-01T18:00\+07:00 \(youtube abc\)/);
+
   assert.equal(run('publish', 'X-EP01-SHORT', '--posted', '2026-11-07').code, 0);
   assert.match(readFileSync(path.join(store, 'publish/INDEX.md'), 'utf8'), /X-EP01-SHORT.*posted 2026-11-07/);
 
   // A cover fix after posting replaces the file in place and flags the video for a decision.
   assert.equal(run('publish', 'X-EP01-SHORT', '--cover', write('in/fix.png', 'cover-fix')).code, 2);
   assert.equal(run('publish', 'X-EP01-SHORT', '--cover', path.join(store, '..', 'in/fix.png'), '--reason', 'headline fix').code, 0);
-  assert.deepEqual(readdirSync(folder).sort(), ['X-EP01-SHORT.mp4', 'X-EP01-SHORT_cover.png', 'history.tsv', 'publish.json']);
+  assert.deepEqual(readdirSync(folder).sort(), ['X-EP01-SHORT.mp4', 'X-EP01-SHORT_copy.md', 'X-EP01-SHORT_cover.png', 'history.tsv', 'publish.json']);
   assert.equal(readFileSync(path.join(folder, 'X-EP01-SHORT_cover.png'), 'utf8'), 'cover-fix');
   assert.match(JSON.parse(readFileSync(path.join(folder, 'publish.json'), 'utf8')).status, /re-cut after posting 2026-11-07/);
-  assert.equal(readFileSync(path.join(folder, 'history.tsv'), 'utf8').trim().split('\n').length, 5);
+  assert.equal(readFileSync(path.join(folder, 'history.tsv'), 'utf8').trim().split('\n').length, 7);
 
   assert.equal(run('put', write('in/x.mp4', 'x'), 'publish/X/x.mp4').code, 2);
   assert.equal(run('verify').code, 0);

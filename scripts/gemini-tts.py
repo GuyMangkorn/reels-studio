@@ -2,7 +2,7 @@
 Usage: out/gemini-venv/bin/python -I scripts/gemini-tts.py say --voice Kore --style "sad, slow and quiet" --text "..." OUT.wav
        out/gemini-venv/bin/python -I scripts/gemini-tts.py voices [--gender female] [--pitch low] [--search warm]
        out/gemini-venv/bin/python -I scripts/gemini-tts.py design --name "grandma-noi" --gender female --text "..." SAMPLE.wav
-Needs GEMINI_API_KEY (and optionally GEMINI_API_KEY_REEL_EXTRA, tried once after a 429) in the environment and the local venv (not a project requirement):
+Needs GEMINI_API_KEY (and optionally GEMINI_API_KEY_REEL_EXTRA, tried once after a 429) in the environment, or as KEY=value lines in ~/.config/reels-studio/.env (override with REELS_ENV; the environment wins), and the local venv (not a project requirement):
   python3 -m venv out/gemini-venv && out/gemini-venv/bin/pip install 'google-genai>=2.25'
 say: 48 kHz mono WAV, two-pass loudnorm to -16 LUFS (same as voice-preset.py), plus OUT.json with model, voice, style, text.
 say caches each raw take in $REELS_STORE/cache/tts/<key>.wav, keyed by model, voice, style and text, so a repeat call
@@ -20,6 +20,18 @@ MODEL = 'gemini-3.8-flash-tts'  # Flash-Lite has no Thai
 FALLBACK_KEY = 'GEMINI_API_KEY_REEL_EXTRA'  # used once when GEMINI_API_KEY hits HTTP 429
 LN = 'loudnorm=I=-16:TP=-1.5:LRA=11'
 CACHE = Path(os.environ.get('REELS_STORE') or Path.home() / 'ReelsStore') / 'cache' / 'tts'
+ENV_FILE = Path(os.environ.get('REELS_ENV') or Path.home() / '.config' / 'reels-studio' / '.env')
+
+def load_env_file():
+    """Fill GEMINI_API_KEY* from ENV_FILE (KEY=value lines); values already in the environment win."""
+    if not ENV_FILE.is_file():
+        return
+    for line in ENV_FILE.read_text().splitlines():
+        key, sep, value = line.strip().partition('=')
+        if sep and key.startswith('GEMINI_API_KEY') and key not in os.environ:
+            os.environ[key] = value.strip().strip('"\'')
+
+load_env_file()
 
 def status(e):
     return getattr(e, 'status_code', None) or getattr(e, 'code', None)

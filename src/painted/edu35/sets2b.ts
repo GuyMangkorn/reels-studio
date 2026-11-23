@@ -88,7 +88,7 @@ export const paintDM3Back = (p: Painter, c: YCam, t: number) => {
 
 /** The hearth, the pot (lid off, leaning on the stones) and the wort with its bubbles: `boil` 0..1 (0 = still, 1 = full boil). Returns the
  *  pot's rim box in picture px (the bubbles' zone). */
-export const paintPot = (p: Painter, c: YCam, t: number, boil: number): [number, number, number, number] | null => {
+export const paintPot = (p: Painter, c: YCam, t: number, boil: number, options?: {ownLid: boolean; bubbles: boolean}): [number, number, number, number] | null => {
   // three hearth stones and the small fire under the pot
   ([[-0.22, 0.1], [0.22, 0.12], [0, -0.22]] as Pt[]).forEach(([x, z], i) => cyl(p, c, 36200 + i * 4, [x, 0, z], 0.09, 0.14, DM3.stone, {rTop: 0.06}));
   [0, 1, 2, 3].forEach((i) => {
@@ -105,12 +105,12 @@ export const paintPot = (p: Painter, c: YCam, t: number, boil: number): [number,
   inkLine(p, 36237, [...rim, rim[0]], {color: '#4a2a18', weight: 0.5, still: true, curve: 0.2});
   // the lid leaning on the front stone
   const lid = camPoint(c, [0.3, 0.12, 0.28]), lu = camUnit(c, [0.3, 0.12, 0.28]);
-  if (lid) { hardFill(p, 36238, DM3.clayDark, ell(lid[0], lid[1], 0.14 * lu, 0.1 * lu, 16, -0.4)); hardFill(p, 36239, DM3.clay, ell(lid[0] - 0.01 * lu, lid[1] - 0.01 * lu, 0.12 * lu, 0.08 * lu, 16, -0.4)); }
+  if (lid && !options?.ownLid) { hardFill(p, 36238, DM3.clayDark, ell(lid[0], lid[1], 0.14 * lu, 0.1 * lu, 16, -0.4)); hardFill(p, 36239, DM3.clay, ell(lid[0] - 0.01 * lu, lid[1] - 0.01 * lu, 0.12 * lu, 0.08 * lu, 16, -0.4)); }
   // bubbles (cartoon round blorps: rising domes on the wort, some popped as rings), above the rim
   const xs = rim.map((q) => q[0]), ys = rim.map((q) => q[1]);
   const bx0 = Math.min(...xs), bx1 = Math.max(...xs), by = Math.min(...ys);
   const u = camUnit(c, [0, 0.45, 0]);
-  const n = Math.round(4 + 6 * boil);
+  const n = options?.bubbles === false ? 0 : Math.round(4 + 6 * boil);
   for (let i = 0; i < n; i++) {
     const ph = (t * 1.3 + hash(i * 7.1)) % 1, x = bx0 + (bx1 - bx0) * (0.18 + 0.64 * hash(i * 3.3));
     const r = (0.035 + 0.035 * hash(i * 1.9)) * u * (0.7 + 0.5 * ph), y = by + (ys.reduce((a, b) => a + b, 0) / ys.length - by) * 0.5 - ph * 0.16 * u * boil;
@@ -245,7 +245,7 @@ export const paintVKBack = (p: Painter, c: YCam) => {
 };
 
 /** One tomb doorway: a sloping cut with steps down into the scree, the doorway (blocked with stones, or breached and dark). Returns its centre. */
-export const paintVKDoor = (p: Painter, c: YCam, i: number, x: number, breached: boolean): Pt | null => {
+export const paintVKDoor = (p: Painter, c: YCam, i: number, x: number, breached: boolean, breakProgress = 1): Pt | null => {
   const z = vkZ(x) + 0.25, seed = 36800 + i * 40;
   // the cut: a dark trapezoid in the scree in front of the door, the steps as light lines
   fill(p, c, seed, VK.cut, [[x - 0.95, 0.9, z], [x + 0.95, 0.9, z], [x + 1.1, 0.01, z + 2.6], [x - 1.1, 0.01, z + 2.6]]);
@@ -262,7 +262,12 @@ export const paintVKDoor = (p: Painter, c: YCam, i: number, x: number, breached:
     }
   } else {
     // a few blocks pulled out and lying on the steps
-    ([[x - 0.5, z + 0.8], [x + 0.35, z + 1.2], [x - 0.1, z + 1.7]] as Pt[]).forEach(([bx, bz], k) => box(p, c, seed + 30 + k * 6, bx - 0.22, bx + 0.22, 0.5 - k * 0.15, 0.78 - k * 0.15, bz - 0.15, bz + 0.15, {front: VK.block, side: VK.blockLine, top: VK.cliffLit}));
+    const blocks: Pt[] = [[x - 0.5, z + 0.8], [x + 0.35, z + 1.2], [x - 0.1, z + 1.7]];
+    blocks.forEach(([bx, bz], k) => {
+      const depth = z + 0.15 + (bz - z - 0.15) * breakProgress;
+      const y = 0.5 - k * 0.15 + (1 - breakProgress) * (0.16 + k * 0.29);
+      box(p, c, seed + 30 + k * 6, bx - 0.22, bx + 0.22, y, y + 0.28, depth - 0.15, depth + 0.15, {front: VK.block, side: VK.blockLine, top: VK.cliffLit});
+    });
   }
   return camPoint(c, [x, 1.3, z]);
 };

@@ -26,6 +26,7 @@ const Still = ({id}: {id: string}) => {
   return (
     <AbsoluteFill style={{background: look.paper}}>
       <BrushCanvas paint={fn} paper={look.paper} />
+      {look.overlay?.()}
       {look.texts?.map((q, i) => <span key={i} lang="th" style={{position: 'absolute', left: q.box[0], top: q.box[1], width: q.box[2] - q.box[0], height: q.box[3] - q.box[1], display: 'flex', alignItems: 'center', justifyContent: q.align === 'left' ? 'flex-start' : 'center', fontFamily: 'Noto Sans Thai', fontWeight: q.weight ?? 600, fontSize: q.size, color: q.color, lineHeight: 1}}>{q.text}</span>)}
       {props.caption !== false && <>
         {look.caption && <Subtitles text={look.caption} style={{preset: 'outline', bottomEdgeY: CAPTION_BOTTOM, scale: 1.4, ...CAPTION_OUTLINE}} />}

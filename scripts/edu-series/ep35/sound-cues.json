@@ -1,13 +1,14 @@
 {
   "deliverable": "EDU-EP35-SHORT",
-  "sceneSheets": "EDU-EP35-SCENES-R1",
+  "sceneSheets": "EDU-EP35-SCENES-R1.7",
   "video": "src/videos/edu-ep35",
   "sources": [
-    "src/videos/edu-ep35"
+    "src/videos/edu-ep35",
+    "scripts/edu-series/ep35/short/sound-mix.py"
   ],
   "fps": 30,
-  "durationFrames": 1675,
-  "notes": "Frames are composition frames (scene-local, offset 0, 30 fps). Layers: ambience (beds), texture (foley, ticks, scratches), accent (clack, crumble, crackle, hmph, bubble, stinger, ending). Music (layer bed) was added in a follow-up pass (2026-11-22): one original clerk loop (bed_clerk-loop-harp-drum_01, 576 f bar-aligned) cut by Editor into the spans below; the music cues are measured, not listened. Bed gains are set 17-19 LU under the narration (-16 LUFS): the brief's 'about 14 dB' is under the 15 LU EP08b floor, so the floor wins. The `bed` stem is the sum of the music cues. startGainDb is a first guess against the file's master level (sfx peak -1 dBFS, ambience -14 LUFS), the measured dV decides. Nothing here has been listened to.",
+  "durationFrames": 1693,
+  "notes": "Frames are composition frames (scene-local, offset 0, 30 fps). Layers: ambience (beds), texture (foley, ticks, scratches), accent (clack, crumble, crackle, hmph, bubble, stinger, ending). Music (layer bed) was added in a follow-up pass (2026-11-22): one original clerk loop (bed_clerk-loop-harp-drum_01, 576 f bar-aligned) cut by Editor into the spans below; the music cues are measured, not listened. Bed gains are set 17-19 LU under the narration (-16 LUFS): the brief's 'about 14 dB' is under the 15 LU EP08b floor, so the floor wins. The `bed` stem is the sum of the music cues. startGainDb is a first guess against the file's master level (sfx peak -1 dBFS, ambience -14 LUFS), the measured dV decides. Nothing here has been listened to. R1.6 retime (2026-11-22): every cue moved to the SCENES-R1.6 frame (range tiles 0-1557); the old frame is the first words of each cue note; any other frame number inside a note is an R1.4 frame, the `frame` field and the table in sound-cue-retime-R1.6 below rule. Re-cut files: whoosh _02 (0.52 s), crumble _02 (0.8 s), scuttle _02 (0.667 s), new sack-shoulder thud for the f1240 thump. R1.7 retime (2026-11-22, fixlist round 6, R6-23/R6-24/R6-29): every cue moved to its SCENES-R1.7 frame (tiles 0-1693); the frame field rules; the old frame is the first words of each cue note. Removed cues (ending decisions): B07-SH03-stinger, B07-SH03-drum1, B07-SH03-drum2. New cue: B03-SH03-scuttle2 (second scuttle piece). Ending music trimmed to the third pluck (inPointSec 3.05, f1598). Ambience, loop and music durations follow the new ranges. levels.checks windows re-based to the R1.7 beat bounds.",
   "cues": [
     {
       "cue": "B01-amb-office",
@@ -16,10 +17,10 @@
       "brief": "Office ambience: aircon hum, one far keyboard, no music.",
       "id": "room_office-aircon-keyboard_01",
       "origin": "generated",
-      "durationFrames": 117,
+      "durationFrames": 70,
       "layer": "ambience",
       "startGainDb": -22,
-      "note": "Loop. Fade out over f93-117 under the whoosh into the wall air. Measured, not listened."
+      "note": "R1.7 retime (was f0; the frame field rules, any other frame number below is R1.6 or older). Crossfade out with the whoosh into the wall air over f53-70 (sheet). R1.6 retime (was f0). Loop. Fade out over f50-117 under the whoosh into the wall air. Measured, not listened."
     },
     {
       "cue": "B01-SH01-send",
@@ -31,541 +32,565 @@
       "durationFrames": 5,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Attack on f6. Measured, not listened."
+      "note": "R1.7 retime (was f6; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f6). Attack on f6. Measured, not listened."
     },
     {
       "cue": "B01-SH01-recv",
       "shot": "B01-SH01",
-      "frame": 57,
+      "frame": 32,
       "brief": "Chat receive pop, lower and flatter than the send, 0.2 s.",
       "id": "ui_chat-receive-pop-flat_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -18,
-      "note": "File is 0.05 s: very short, place attack on f57. Measured, not listened."
+      "note": "R1.7 retime (was f30; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f57). File is 0.05 s: very short, place attack on f30. Measured, not listened."
     },
     {
       "cue": "B01-SH02-whoosh",
       "shot": "B01-SH02",
-      "frame": 93,
+      "frame": 53,
       "brief": "Soft whoosh with plaster-dust shimmer as the phone glass turns to plaster, 0.8 s.",
-      "id": "whoosh_plaster-dust-shimmer_01",
+      "id": "whoosh_plaster-dust-shimmer_02",
       "origin": "generated",
-      "durationFrames": 30,
+      "durationFrames": 16,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Dust shimmer lands at the end of the file (about f110-120). Fade the file out by f123. Measured, not listened."
+      "note": "R1.7 retime (was f50; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f93). File re-cut to 0.52 s (whoosh_plaster-dust-shimmer_02: the peak and dust shimmer of _01, 60 ms in, 120 ms out); attack f50, ends f66, shimmer lands f60-66. Measured, not listened."
     },
     {
       "cue": "B01-SH02-wallair",
       "shot": "B01-SH02",
-      "frame": 93,
+      "frame": 53,
       "brief": "Space W: the wall's dry air, still and faint, from the dissolve to the wall opening.",
       "id": "room_wall-cavity-air_01",
       "origin": "generated",
-      "durationFrames": 403,
+      "durationFrames": 334,
       "layer": "ambience",
       "startGainDb": -22,
-      "note": "Loop. Crossfade in with the office air over f93-117; stops at f496 (cut, 6 f fade). Measured, not listened."
+      "note": "R1.7 retime (was f50; the frame field rules, any other frame number below is R1.6 or older). Crossfade in with the office air over f53-70; stops f387 (the wall opens, cut with a 6 f fade). R1.6 retime (was f93). Loop. Crossfade in with the office air over f50-117; stops at f369 (cut, 6 f fade). Measured, not listened."
     },
     {
       "cue": "B01-SH03-clack",
       "shot": "B01-SH03",
-      "frame": 237,
+      "frame": 85,
       "brief": "Heavy dry stone clack as the flake is set down, with a short dust hiss (F239).",
       "id": "impact_limestone-clack-dust_01",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "accent",
       "startGainDb": -14,
-      "note": "Attack on f237; the dust hiss is in the file tail. No chisel anywhere. Measured, not listened."
+      "note": "R1.7 retime (was f80; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f237). Attack on f80; the dust hiss is in the file tail. No chisel anywhere. Measured, not listened."
     },
     {
       "cue": "B01-SH03-pen",
       "shot": "B01-SH03",
-      "frame": 251,
+      "frame": 93,
       "brief": "Episode reed-pen scratch, soft and papery, 0.4 s.",
       "id": "foley_reed-pen-scratch_02",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Same pen family for every scratch. Measured, not listened."
+      "note": "R1.7 retime (was f88; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f251). Same pen family for every scratch. Measured, not listened."
     },
     {
       "cue": "B02-SH01-tick1",
       "shot": "B02-SH01",
-      "frame": 278,
+      "frame": 121,
       "brief": "Dry tick as each reason is ticked off, 0.1 s.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Tiny tick, attack on the frame. Measured, not listened."
+      "note": "R1.7 retime (was f114; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f278). Tiny tick, attack on the frame. Measured, not listened."
     },
     {
       "cue": "B02-SH01-tick2",
       "shot": "B02-SH01",
-      "frame": 290,
+      "frame": 138,
       "brief": "Dry tick as each reason is ticked off, 0.1 s.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Tiny tick, attack on the frame. Measured, not listened."
+      "note": "R1.7 retime (was f130; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f290). Tiny tick, attack on the frame. Measured, not listened."
     },
     {
       "cue": "B02-SH01-tick3",
       "shot": "B02-SH01",
-      "frame": 302,
+      "frame": 155,
       "brief": "Dry tick as each reason is ticked off, 0.1 s.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Tiny tick, attack on the frame. Measured, not listened."
+      "note": "R1.7 retime (was f146; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f302). Tiny tick, attack on the frame. Measured, not listened."
     },
     {
       "cue": "B02-SH01-tick4",
       "shot": "B02-SH01",
-      "frame": 314,
+      "frame": 172,
       "brief": "Dry tick as each reason is ticked off, 0.1 s.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Tiny tick, attack on the frame. Measured, not listened."
+      "note": "R1.7 retime (was f162; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f314). Tiny tick, attack on the frame. Measured, not listened."
     },
     {
       "cue": "B02-SH01-scratch1",
       "shot": "B02-SH01",
-      "frame": 346,
+      "frame": 235,
       "brief": "Reed-pen scratch per red reason writing itself.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 8,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
+      "note": "R1.7 retime (was f220; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f346). Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
     },
     {
       "cue": "B02-SH01-scratch2",
       "shot": "B02-SH01",
-      "frame": 354,
+      "frame": 244,
       "brief": "Reed-pen scratch per red reason writing itself.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 8,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
+      "note": "R1.7 retime (was f228; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f354). Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
     },
     {
       "cue": "B02-SH01-scratch3",
       "shot": "B02-SH01",
-      "frame": 362,
+      "frame": 252,
       "brief": "Reed-pen scratch per red reason writing itself.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 8,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
+      "note": "R1.7 retime (was f236; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f362). Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
     },
     {
       "cue": "B02-SH01-scratch4",
       "shot": "B02-SH01",
-      "frame": 370,
+      "frame": 261,
       "brief": "Reed-pen scratch per red reason writing itself.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 8,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
+      "note": "R1.7 retime (was f244; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f370). Cut the file to 8 f (spacing is 8 f), 40 ms fade. Measured, not listened."
     },
     {
       "cue": "B02-SH02-tap",
       "shot": "B02-SH02",
-      "frame": 481,
+      "frame": 372,
       "brief": "Reed-pen tap, hollow, small, 0.15 s.",
       "id": "foley_reed-pen-tap-hollow_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Attack on f481, just before the silence. Measured, not listened."
+      "note": "R1.7 retime (was f354; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f481). Attack on f354, just before the silence. Measured, not listened."
     },
     {
       "cue": "B02-SH03-crackle",
       "shot": "B02-SH03",
-      "frame": 485,
+      "frame": 376,
       "brief": "Plaster crackle, fine dry crazing like an eggshell, rising, 0.4 s, in the 6 f silence.",
       "id": "foley_plaster-crackle_01",
       "origin": "generated",
-      "durationFrames": 13,
+      "durationFrames": 12,
       "layer": "accent",
       "startGainDb": -18,
-      "note": "Attack on f485; file is 0.43 s, ends f498. Prominent cue: candidates raw ep35_plaster-crackle_v1-v4. Measured, not listened."
+      "note": "R1.7 retime (was f358; the frame field rules, any other frame number below is R1.6 or older). Ends f388 in the 8 f silence. R1.6 retime (was f485). Attack on f358; file is 0.43 s, ends f370. Prominent cue: candidates raw ep35_plaster-crackle_v1-v4. Measured, not listened."
     },
     {
       "cue": "B02-SH03-crumble",
       "shot": "B02-SH03",
-      "frame": 492,
+      "frame": 383,
       "brief": "Plaster crumble-and-fall, soft rush of light flakes, airy, never a boom, 0.8 s.",
-      "id": "foley_plaster-crumble-fall_01",
+      "id": "foley_plaster-crumble-fall_02",
       "origin": "generated",
-      "durationFrames": 28,
+      "durationFrames": 24,
       "layer": "accent",
       "startGainDb": -20,
-      "note": "Editor ducks it a further -6 dB under L05 from f493. No impact, no low end. Prominent cue: candidates raw ep35_plaster-crumble_v1-v4. Measured, not listened."
+      "note": "R1.7 retime (was f365; the frame field rules, any other frame number below is R1.6 or older). f383-407; Editor ducks it -6 dB under L05 from f383. R1.6 retime (was f492). File cut to 0.8 s of _01 with a 150 ms fade (foley_plaster-crumble-fall_02): f365-389. Editor ducks it a further -6 dB under L05 from f366. No impact, no low end. Prominent cue: candidates raw ep35_plaster-crumble_v1-v4. Measured, not listened."
     },
     {
       "cue": "B02-SH03-grains",
       "shot": "B02-SH03",
-      "frame": 504,
+      "frame": 395,
       "brief": "A few last plaster grains pattering on packed earth, 0.5 s.",
       "id": "foley_plaster-grains-patter_01",
       "origin": "generated",
       "durationFrames": 12,
       "layer": "texture",
       "startGainDb": -22,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f377; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f504). Measured, not listened."
     },
     {
       "cue": "B02-amb-village",
       "shot": "B02-SH03",
-      "frame": 496,
+      "frame": 387,
       "brief": "SET-DM1 village morning, doves, swallows, quern, a goat bell, far wordless voices, palm-rib breeze.",
       "id": "nature_village-morning-quern_01",
       "origin": "generated",
-      "durationFrames": 945,
+      "durationFrames": 1039,
       "layer": "ambience",
       "startGainDb": -20,
-      "note": "Loop 12.5 s, 1.5 s crossfade seam. Fade in over f496-516. Runs to f1441 except where booth, courtyard and office cues take over (see below); quieter (-4 dB) under close scribe shots. Fade out f1428-1441. Measured, not listened."
+      "note": "R1.7 retime (was f369; the frame field rules, any other frame number below is R1.6 or older). Fade in over f387-407. Runs to f1426, fade out f1426-1447 with the loop slow-out (under the first L17 word f1452). Booth (f899-1098), courtyard (f1098-1217) and office (f641-690) cues take over as before. R1.6 retime (was f496). Loop 12.5 s, 1.5 s crossfade seam. Fade in over f369-389. Runs to f1328 except where booth (f835-1022), courtyard (f1022-1128) and office (f590-636) cues take over; quieter (-4 dB) under close scribe shots. Fade out f1314-1328 with the loop slow-out. Measured, not listened."
     },
     {
       "cue": "B03-SH01-pen1",
       "shot": "B03-SH01",
-      "frame": 523,
+      "frame": 415,
       "brief": "Reed-pen scratch.",
       "id": "foley_reed-pen-scratch_02",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f395; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f523). Measured, not listened."
     },
     {
       "cue": "B03-SH01-steps1",
       "shot": "B03-SH01",
-      "frame": 524,
+      "frame": 424,
       "brief": "Bare feet on packed earth, very soft, first walk-off, 2-3 steps.",
       "id": "foley_bare-steps-earth_01",
       "origin": "generated",
-      "durationFrames": 30,
+      "durationFrames": 27,
       "layer": "texture",
       "startGainDb": -26,
-      "note": "Frame estimated (sheet gives no frame): put on the walk-off onset, Editor owns it (+/-8 f). Use file seconds 0.0-1.0. Measured, not listened."
+      "note": "R1.7 retime (was f404; the frame field rules, any other frame number below is R1.6 or older). W2 walk-off f424-451, file seconds 0.0-0.9. R1.6 retime (was f524). Sheet gives W2's walk-off f404-431: play file seconds 0.0-0.9 (27 f). Very soft, Editor owns +/-8 f. Measured, not listened."
     },
     {
       "cue": "B03-SH01-pen2",
       "shot": "B03-SH01",
-      "frame": 555,
+      "frame": 430,
       "brief": "Reed-pen scratch.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 9,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f410; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f555). Measured, not listened."
     },
     {
       "cue": "B03-SH01-steps2",
       "shot": "B03-SH01",
-      "frame": 548,
+      "frame": 444,
       "brief": "Bare feet on packed earth, very soft, second walk-off, 2-3 steps.",
       "id": "foley_bare-steps-earth_01",
       "origin": "generated",
-      "durationFrames": 28,
+      "durationFrames": 22,
       "layer": "texture",
       "startGainDb": -26,
-      "note": "Frame estimated: on the second walk-off onset. Use file seconds 1.0-2.0. Measured, not listened."
+      "note": "R1.7 retime (was f424; the frame field rules, any other frame number below is R1.6 or older). W4 walk-off f444-466, file seconds 1.0-1.73. R1.6 retime (was f548). Sheet gives W4's walk-off f424-446: file seconds 1.0-1.73 (22 f). Very soft, Editor owns +/-8 f. Measured, not listened."
     },
     {
       "cue": "B03-SH03-scuttle",
       "shot": "B03-SH03",
-      "frame": 635,
-      "brief": "Dry light scorpion scuttle, no menace, 0.6 s plus tail.",
-      "id": "creature_scorpion-scuttle-light_01",
+      "frame": 524,
+      "brief": "Dry light scorpion scuttle, piece 1 of 2: walk-in, no menace, 14 f.",
+      "id": "creature_scorpion-scuttle-light_03",
       "origin": "generated",
-      "durationFrames": 35,
+      "durationFrames": 14,
       "layer": "texture",
       "startGainDb": -22,
-      "note": "Light, no pain cue, no comic sting. Measured, not listened."
+      "note": "R1.7: piece 1 of 2, f524-538 (14 f; was f502, 20 f _02). R1.7: piece 1 of 2, f524-538 (14 f). File creature_scorpion-scuttle-light_03 = first 0.467 s of _01 (100 ms out fade), peak -1 dBFS like _02. The sound stops when the scorpion stops (6 f silent stop f538-544). Replaces the 20 f _02 (kept in the library, unused by this episode now). Measured, not listened."
+    },
+    {
+      "cue": "B03-SH03-scuttle2",
+      "shot": "B03-SH03",
+      "frame": 544,
+      "brief": "Dry light scorpion scuttle, piece 2 of 2: after the 6 f stop, close, dry, 17 f.",
+      "id": "creature_scorpion-scuttle-light_04",
+      "origin": "generated",
+      "durationFrames": 17,
+      "layer": "texture",
+      "startGainDb": -22,
+      "note": "R1.7 (new cue, R6-29): piece 2 of 2, f544-561 (17 f). File creature_scorpion-scuttle-light_04 = _01 from 0.533 s for 0.567 s (20 ms fade in, 100 ms fade out), peak -1 dBFS. Silent f538-544 while the scorpion stops, then it moves again. Pieces 1 and 2 are cut from one 1.17 s generation (_01, 35 f), so 14 + 17 = 31 f of sound is covered with 4 f to spare (f0.467-0.533 s unused). Measured, not listened."
+    },
+    {
+      "cue": "B03-SH03-hand-sand",
+      "shot": "B03-SH03",
+      "frame": 573,
+      "brief": "Seba's right hand plants flat on the sand by the stone chips: one soft gritty pat, close and dry, no menace (R1.3).",
+      "id": "foley_hand-pat-sand_01",
+      "origin": "generated",
+      "durationFrames": 6,
+      "layer": "texture",
+      "startGainDb": -22,
+      "note": "R1.7 retime (was f533; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f692). Pat lands at the file start (hand contact f533-535, Editor owns +/-2 f). Nothing for the strike at f538 (silence policy). Library searched first: no hand-on-sand sound (nearest foley_hand-pat-carton_01 is a carton, wrong material), so generated; 4 candidates (seeds 51384800-03), v3 chosen: trimmed to 0.175 s, peak -1 dBFS, shortest and most compact of the set (v1 0.23 s, v4 0.035 s at a -35 dB trim). Measured, not listened."
     },
     {
       "cue": "B03-SH03-pen",
       "shot": "B03-SH03",
-      "frame": 700,
+      "frame": 581,
       "brief": "Reed-pen scratch.",
       "id": "foley_reed-pen-scratch_02",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f540; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f700). Measured, not listened."
     },
     {
       "cue": "B03-SH04-office",
       "shot": "B03-SH04",
-      "frame": 724,
+      "frame": 641,
       "brief": "Office ambience leaks in with the ring (aircon) over the village air.",
       "id": "room_office-aircon-keyboard_01",
       "origin": "generated",
-      "durationFrames": 52,
+      "durationFrames": 49,
       "layer": "ambience",
       "startGainDb": -22,
-      "note": "6 f fades both ends; out with the ring by f776. Measured, not listened."
+      "note": "R1.7 retime (was f590; the frame field rules, any other frame number below is R1.6 or older). Leaks in with the ring over village air f641-683, 6 f in; out with the ring f681-690 (fade from f681, the shot ends f690). R1.6 retime (was f724). 6 f fades both ends; out with the ring by f636. Measured, not listened."
     },
     {
       "cue": "B03-SH04-mosq",
       "shot": "B03-SH04",
-      "frame": 741,
-      "brief": "Tiny mosquito whine, f741-752.",
+      "frame": 655,
+      "brief": "Tiny mosquito whine, f603-752.",
       "id": "creature_mosquito-whine-circling_01",
       "origin": "library",
       "durationFrames": 12,
       "layer": "texture",
       "startGainDb": -24,
       "fit": "Single steady mosquito whine around 600-660 Hz at the scale the cue asks for; 0.4 s of the 4.5 s loop is enough, nothing a new generation would add.",
-      "note": "Cut the library loop to its first 0.4 s, 40 ms fades. Measured, not listened."
+      "note": "R1.7 retime (was f603; the frame field rules, any other frame number below is R1.6 or older). Sheet f655-667. R1.6 retime (was f741). Cut the library loop to its first 0.4 s, 40 ms fades. Measured, not listened."
     },
     {
       "cue": "B03-SH04-land",
       "shot": "B03-SH04",
-      "frame": 750,
+      "frame": 661,
       "brief": "Mosquito landing tick.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -24,
-      "note": "Tiny; barely audible by design. Measured, not listened."
+      "note": "R1.7 retime (was f609; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f750). Tiny; barely audible by design. Measured, not listened."
     },
     {
       "cue": "B03-SH04-scratch1",
       "shot": "B03-SH04",
-      "frame": 757,
+      "frame": 670,
       "brief": "Fingertip scratch on a bitten spot, 0.3 s.",
       "id": "foley_finger-scratch-skin_01",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -22,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f617; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f757). Measured, not listened."
     },
     {
       "cue": "B03-SH04-scratch2",
       "shot": "B03-SH04",
-      "frame": 762,
+      "frame": 675,
       "brief": "Second fingertip scratch.",
       "id": "foley_finger-scratch-skin_01",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -24,
-      "note": "Overlaps the first by 5 f: lower by 2 dB. Measured, not listened."
+      "note": "R1.7 retime (was f622; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f762). Overlaps the first by 5 f: lower by 2 dB. Measured, not listened."
     },
     {
       "cue": "B04-SH01-staff",
       "shot": "B04-SH01",
-      "frame": 800,
+      "frame": 728,
       "brief": "Staff tap, dull, 0.2 s.",
       "id": "foley_staff-tap-earth_01",
       "origin": "generated",
       "durationFrames": 7,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f672; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f800). Measured, not listened."
     },
     {
       "cue": "B04-SH01-pen",
       "shot": "B04-SH01",
-      "frame": 806,
+      "frame": 735,
       "brief": "Reed-pen scratch.",
       "id": "foley_reed-pen-scratch_01",
       "origin": "generated",
       "durationFrames": 9,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f678; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f806). Measured, not listened."
     },
     {
       "cue": "B04-SH02-hmph",
       "shot": "B04-SH02",
-      "frame": 846,
+      "frame": 774,
       "brief": "Low plucked string bent down, a grumpy \"hmph\", 0.5 s.",
       "id": "stinger_lute-hmph-bend_01",
       "origin": "generated",
       "durationFrames": 21,
       "layer": "accent",
       "startGainDb": -16,
-      "note": "Gap cue; the loop is stopped. File is 0.7 s with a 250 ms fade; keep the first 0.5 s loud. Measured, not listened."
+      "note": "R1.7 retime (was f715; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f846). Gap cue; the loop is stopped. File is 0.7 s with a 250 ms fade; keep the first 0.5 s loud. Measured, not listened."
     },
     {
       "cue": "B04-SH02-wind",
       "shot": "B04-SH02",
-      "frame": 850,
+      "frame": 778,
       "brief": "Airy wind-lift, about 1.0 s.",
       "id": "whoosh_wind-lift-dust_01",
       "origin": "generated",
       "durationFrames": 32,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Overlaps the hmph tail; keep under it. Measured, not listened."
+      "note": "R1.7 retime (was f719; the frame field rules, any other frame number below is R1.6 or older). Sheet f778-810. R1.6 retime (was f850). Overlaps the hmph tail; keep under it. Measured, not listened."
     },
     {
       "cue": "B04-SH02-crackle",
       "shot": "B04-SH02",
-      "frame": 890,
+      "frame": 818,
       "brief": "Paint-crackle tick, 0.1 s.",
       "id": "foley_paint-crackle-tick_01",
       "origin": "generated",
       "durationFrames": 3,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Attack on f890, loop resumes f893. Measured, not listened."
+      "note": "R1.7 retime (was f759; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f890). Attack on f759, loop resumes f762. Measured, not listened."
     },
     {
       "cue": "B05-SH01-flip",
       "shot": "B05-SH01",
-      "frame": 909,
+      "frame": 838,
       "brief": "Stone flip, flake lands flat, 0.4 s.",
       "id": "foley_limestone-flip-land_01",
       "origin": "generated",
       "durationFrames": 10,
       "layer": "texture",
       "startGainDb": -18,
-      "note": "Clack is at the file start (the scrape lead was cut). Measured, not listened."
+      "note": "R1.7 retime (was f778; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f909). Clack is at the file start (the scrape lead was cut). Measured, not listened."
     },
     {
       "cue": "B05-SH01-cascade",
       "shot": "B05-SH01",
-      "frame": 938,
+      "frame": 869,
       "brief": "Six small dry stone clacks cascading, 0.8 s.",
       "id": "foley_limestone-flake-cascade_01",
       "origin": "generated",
-      "durationFrames": 30,
+      "durationFrames": 28,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Six hits across 1.0 s of file: first at f938, last at about f967; cut to f964 if it must clear the shot. Measured, not listened."
+      "note": "R1.7 retime (was f807; the frame field rules, any other frame number below is R1.6 or older). Sheet f869-899; first hit f869, cut to f897 if it must clear the shot. R1.6 retime (was f938). Six hits across 1.0 s of file: first at f807, last at about f836; cut to f835 if it must clear the shot. Measured, not listened."
     },
     {
       "cue": "B05-SH02-booth",
       "shot": "B05-SH02",
-      "frame": 964,
+      "frame": 899,
       "brief": "SET-DM2 hushed booth, the village far and muffled.",
       "id": "room_booth-hush-muffled_01",
       "origin": "generated",
-      "durationFrames": 180,
+      "durationFrames": 199,
       "layer": "ambience",
       "startGainDb": -22,
-      "note": "Loop; crossfade with the village air over 12 f at f964 and back at f1144. No gag sounds in this shot. Measured, not listened."
+      "note": "R1.7 retime (was f835; the frame field rules, any other frame number below is R1.6 or older). Loop; crossfade with the village air over 12 f at f899 and back at f1098. R1.6 retime (was f964). Loop; crossfade with the village air over 12 f at f835 and back at f1022. No gag sounds in this shot. Measured, not listened."
     },
     {
       "cue": "B05-SH02-hall",
       "shot": "B05-SH02",
-      "frame": 1033,
+      "frame": 963,
       "brief": "Hall ambience (soft fan, wordless murmur) under the inset.",
       "id": "room_hall-fan-murmur_01",
       "origin": "generated",
-      "durationFrames": 68,
+      "durationFrames": 90,
       "layer": "ambience",
       "startGainDb": -24,
-      "note": "6 f fades, f1033-1101. Measured, not listened."
+      "note": "R1.7 retime (was f896; the frame field rules, any other frame number below is R1.6 or older). Under the inset f963-1053 with 6 f fades (R1.6 84 f, the sheet inset is 90 f now). R1.6 retime (was f1033). 6 f fades, f896-980. Measured, not listened."
     },
     {
       "cue": "B05-SH02-cloth",
       "shot": "B05-SH02",
-      "frame": 1128,
+      "frame": 1081,
       "brief": "Soft cloth rustle, 0.5 s.",
       "id": "foley_linen-rustle_01",
       "origin": "generated",
       "durationFrames": 19,
       "layer": "texture",
       "startGainDb": -22,
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f1006; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f1128). Measured, not listened."
     },
     {
       "cue": "B05-SH03-hearth",
       "shot": "B05-SH03",
-      "frame": 1144,
+      "frame": 1098,
       "brief": "SET-DM3 courtyard: hearth crackle and a sparrow, the village far. Covers the dead stop of the loop.",
       "id": "nature_courtyard-hearth-sparrow_01",
       "origin": "generated",
-      "durationFrames": 100,
+      "durationFrames": 119,
       "layer": "ambience",
       "startGainDb": -22,
-      "note": "Loop; f1144-1244, fade out into the village air by f1244. Measured, not listened."
+      "note": "R1.7 retime (was f1022; the frame field rules, any other frame number below is R1.6 or older). Loop f1098-1217, fade out into the village air by f1217. R1.6 retime (was f1144). Loop; f1022-1128, fade out into the village air by f1128. Measured, not listened."
     },
     {
       "cue": "B05-SH03-bubble",
       "shot": "B05-SH03",
-      "frame": 1176,
-      "brief": "Bubbling-pot gag, round comic blorps, 0.8 s, clears \"เสมียน\" at f1201.",
+      "frame": 1133,
+      "brief": "Bubbling-pot gag, round comic blorps, 0.8 s, clears \"เสมียน\" at f1087.",
       "id": "comedy_pot-blorps-round_01",
       "origin": "generated",
-      "durationFrames": 26,
+      "durationFrames": 25,
       "layer": "accent",
       "startGainDb": -16,
-      "note": "Attack f1176; file 0.85 s ends f1201.5, fade the last 2 f so it clears f1201. Comic: only on the pot, not on the embalming lines. Measured, not listened."
+      "note": "R1.7 retime (was f1055; the frame field rules, any other frame number below is R1.6 or older). Attack f1133, played 25 f (to f1158), clears \"เสมียน\" at f1168 with margin. R1.6 retime (was f1176). Attack f1055; file 0.85 s is played 25 f (to f1080) with a 2 f fade, so it clears \"เสมียน\" at f1087. Comic: only on the pot, not on the embalming lines. Measured, not listened."
     },
     {
       "cue": "B05-SH04-pen",
       "shot": "B05-SH04",
-      "frame": 1217,
+      "frame": 1185,
       "brief": "Reed-pen scratch as the scribe writes it down.",
       "id": "foley_reed-pen-scratch-wet_01",
       "origin": "generated",
       "durationFrames": 16,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Wetter, longer variant. Measured, not listened."
+      "note": "R1.7 retime (was f1103; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f1217). Wetter, longer variant. Measured, not listened."
     },
     {
       "cue": "B05-SH04-tick",
       "shot": "B05-SH04",
-      "frame": 1230,
+      "frame": 1199,
       "brief": "Stone tick, 0.15 s.",
       "id": "foley_small-stone-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Loop resumes f1232. Measured, not listened."
+      "note": "R1.7 retime (was f1116; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f1230). Loop resumes f1118. Measured, not listened."
     },
     {
       "cue": "B06-SH01-pour",
       "shot": "B06-SH01",
-      "frame": 1286,
+      "frame": 1258,
       "brief": "Barley grain pour, 1.0 s.",
       "id": "foley_grain-pour-sack_01",
       "origin": "generated",
-      "durationFrames": 31,
+      "durationFrames": 27,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "f1286-1312, trim to 26 f if it must end on f1312. Measured, not listened."
+      "note": "R1.7 retime (was f1166; the frame field rules, any other frame number below is R1.6 or older). Sheet f1258-1287. R1.6 retime (was f1286). f1166-1312, trim to 26 f if it must end on f1193. Measured, not listened."
     },
     {
       "cue": "B06-SH01-sack1",
       "shot": "B06-SH01",
-      "frame": 1346,
+      "frame": 1331,
       "brief": "Soft grain-sack thump on \"กระสอบ\".",
       "id": "foley_rice-sack-thud_01",
       "origin": "library",
@@ -573,211 +598,193 @@
       "layer": "texture",
       "startGainDb": -20,
       "fit": "Heavy rice sack set down, one soft thud, 0.28 s, peak at 0.01 s and a fast decay: the soft thump the cue asks for (a wooden shelf under it is close enough to a raised clay bench).",
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f1234; the frame field rules, any other frame number below is R1.6 or older). R1.6 retime (was f1346). Measured, not listened. Sheet R1.6: first thump on the stack (f1234); the second is the shoulder landing (cue B06-SH01-sack2)."
     },
     {
       "cue": "B06-SH01-sack2",
       "shot": "B06-SH01",
-      "frame": 1352,
-      "brief": "Second grain-sack thump.",
-      "id": "foley_rice-sack-thud_01",
-      "origin": "library",
-      "durationFrames": 8,
+      "frame": 1337,
+      "brief": "Second thump, R1.6: the sack lands on W1's shoulders, softer and closer, a body-borne thud with a small grain shift, 0.3 s.",
+      "id": "foley_sack-shoulder-thud_01",
+      "origin": "generated",
+      "durationFrames": 9,
       "layer": "texture",
-      "startGainDb": -22,
+      "startGainDb": -18,
       "fit": "Same file, 2 dB lower; overlaps the first by 2 f.",
-      "note": "Measured, not listened."
+      "note": "R1.7 retime (was f1240; the frame field rules, any other frame number below is R1.6 or older). The sack lands on W1 shoulders. R1.6 retime (was f1352) and re-made (fixlist round 3 / FQ3-18): new file foley_sack-shoulder-thud_01, 0.32 s, raw ep35_sack-shoulder_v1 of 4 (onset 0.05 s, single thud then a grain shift to 0.3 s; v2-v4 had a second hit or a flatter attack). Contact f1240; place the attack on f1240. Not the rice-sack file (that stays on f1234). Gain -3 dB against sack1 for softer. Measured, not listened."
     },
     {
       "cue": "B07-SH01-tap",
       "shot": "B07-SH01",
-      "frame": 1389,
+      "frame": 1385,
       "brief": "Reed-pen tap (as B02-SH02).",
       "id": "foley_reed-pen-tap-hollow_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "texture",
       "startGainDb": -20,
-      "note": "Same file as the f481 tap. Measured, not listened."
+      "note": "R1.7 retime (was f1276; the frame field rules, any other frame number below is R1.6 or older). Echoes B02-SH02 f372. R1.6 retime (was f1389). Same file as the f354 tap. Measured, not listened."
     },
     {
       "cue": "B07-amb-wind",
       "shot": "B07-SH02",
-      "frame": 1434,
+      "frame": 1444,
       "brief": "SET-VK dry night wind over rock, sparse, no animal cries.",
       "id": "weather_night-wind-rock_01",
       "origin": "generated",
-      "durationFrames": 104,
+      "durationFrames": 108,
       "layer": "ambience",
       "startGainDb": -20,
-      "note": "Loop (master is about -22 LUFS, quieter than the other beds). Fade in over 12 f. Measured, not listened."
+      "note": "R1.7 retime (was f1321; the frame field rules, any other frame number below is R1.6 or older). Loop f1444-1552 (shot B07-SH02 is 108 f); 12 f fade in. R1.6 retime (was f1434). Loop (master is about -22 LUFS, quieter than the other beds). Fade in over 12 f. Measured, not listened."
     },
     {
       "cue": "B07-SH02-scrape",
       "shot": "B07-SH02",
-      "frame": 1484,
+      "frame": 1495,
       "brief": "Distant dull stone scrape, far, unnamed, 0.8 s.",
       "id": "foley_stone-scrape-far-dull_01",
       "origin": "generated",
       "durationFrames": 24,
       "layer": "texture",
       "startGainDb": -22,
-      "note": "Cut to f1508 (24 f); long fade-out is in the file. Gain down for distance; no impact. Measured, not listened."
+      "note": "R1.7 retime (was f1368; the frame field rules, any other frame number below is R1.6 or older). Sheet f1495-1521; file plays 24 f (to f1519), its own fade covers the last frames. R1.6 retime (was f1484). Cut to f1392 (24 f); long fade-out is in the file. Gain down for distance; no impact. Measured, not listened."
     },
     {
       "cue": "B07-amb-museum",
       "shot": "B07-SH03",
-      "frame": 1538,
+      "frame": 1552,
       "brief": "SET-MU large quiet museum hall room tone, soft HVAC, no footsteps.",
       "id": "room_museum-hall-tone_01",
       "origin": "generated",
-      "durationFrames": 137,
+      "durationFrames": 141,
       "layer": "ambience",
       "startGainDb": -20,
-      "note": "Loop (master about -21 LUFS); runs to the last frame. Measured, not listened."
+      "note": "R1.7 retime (was f1421; the frame field rules, any other frame number below is R1.6 or older). Loop f1552-1693, to the last frame. -20 dB unless the bed hold row fails. R1.6 retime (was f1538). Loop (master about -21 LUFS); runs to the last frame. Measured, not listened."
     },
     {
-      "cue": "B07-SH03-stinger",
+      "cue": "B07-SH03-ending-music",
       "shot": "B07-SH03",
-      "frame": 1600,
-      "brief": "Soft stinger on \"พิพิธภัณฑ์\": plucked dyad and felt-soft frame-drum tap, hall tail, 1.2 s.",
-      "id": "stinger_lute-dyad-drum-hall_01",
+      "frame": 1598,
+      "brief": "Ending music (user, Draft 1, 22 Nov 2026): a short dry harp/lute phrase (R1.7: from its third pluck) that settles on a chord at the start of the 2.0 s hold and rings out over the museum hall to the last frame; wry, quiet, not a loop.",
+      "id": "stinger_clerk-ending-harp-resolve_01",
       "origin": "generated",
-      "durationFrames": 42,
-      "layer": "accent",
-      "startGainDb": -16,
-      "note": "Prominent cue: candidates raw ep35_stinger-register_v1-v4 (picked v2). Over the last word: accent speech row >= 12 dV, 42 f. Ends f1642, overlapping the ending tick and first drum tap. Measured, not listened."
+      "durationFrames": 95,
+      "layer": "bed",
+      "startGainDb": -23,
+      "note": "R1.7 (R6-23): TRIMMED TO THE THIRD PLUCK. Clip frame f1598, file in-point 3.05 s (inPointSec), plays to the file end at f1693 (95 f = 3.15 s of the 6.2 s file); no loop, no fade added except a 15 ms fade in at the cut (the file at 3.05 s carries a first-pluck residual about -26 dB RMS, 11 dB under the third pluck). File landmarks after the cut: third pluck at 3.10 s = f1599.5, chord at 4.18 s = f1632 (the first frame of the 2.0 s hold), chord to end 2.02 s. GAIN in two stages (Editor ramps): -23 dB from f1598, 100 ms ramp to -13 dB over f1629-1632 so the chord plays at -13 (measured at -13: chord M max -23.2 LUFS, TP -14.0 dBFS), held to the end. Reason: plucks 1 and 2 would fall at f1508 and f1542 over the night valley where the music is out. Music in speech from f1598 (the last 35 f of L17) is a departure from the B07-SH02 line; the sheet R1.7 P6 and R6-23 decide it. Measured, not listened. R1.6 frame was 1371 (relative to end).",
+      "inPointSec": 3.05
     },
     {
       "cue": "B07-SH03-tick",
       "shot": "B07-SH03",
-      "frame": 1625,
+      "frame": 1644,
       "brief": "Ending, UT15: one dry reed-pen tick, the scribe's check mark, close, the only audible sound.",
       "id": "foley_reed-pen-tick_01",
       "origin": "generated",
       "durationFrames": 2,
       "layer": "accent",
-      "startGainDb": -14,
-      "note": "File is 0.05 s, shorter than the 0.3 s the sheet gives: if it reads as too small, a swap is a generated _02. Stinger tail must be under -30 dB by f1625. Measured, not listened."
-    },
-    {
-      "cue": "B07-SH03-drum1",
-      "shot": "B07-SH03",
-      "frame": 1640,
-      "brief": "Ending: frame drum clerk rhythm, step one, very soft.",
-      "id": "stinger_frame-drum-tap-soft_01",
-      "origin": "generated",
-      "durationFrames": 7,
-      "layer": "accent",
-      "startGainDb": -24,
-      "note": "Prominent cue: candidates raw ep35_ending-drum_v1-v4 (picked v1). Measured, not listened."
-    },
-    {
-      "cue": "B07-SH03-drum2",
-      "shot": "B07-SH03",
-      "frame": 1655,
-      "brief": "Ending: frame drum clerk rhythm, step two, very soft, resolving.",
-      "id": "stinger_frame-drum-tap-soft_01",
-      "origin": "generated",
-      "durationFrames": 7,
-      "layer": "accent",
-      "startGainDb": -27,
-      "note": "Same file 3 dB lower as the \"lower\" second step; tonic resolution is not guaranteed by the file (one pitch). Track ends f1675. Measured, not listened."
+      "startGainDb": -10,
+      "note": "R1.7 retime (was f1508, -14 dB). Raised to -10 dB (R6-24) so it reads over the chord ring; peak -10.8 dBFS true peak at -10 dB, 10.8 dB over the museum tone peak (-21.6). The last event, f1644. Measured, not listened."
     },
     {
       "cue": "B02-music-loop-a",
       "shot": "B01-SH02",
-      "frame": 93,
-      "brief": "Clerk loop enters on 'สามพันกว่าปีก่อน' (light), steady under L03, a touch prouder under L04, runs to the drop at f578.",
+      "frame": 53,
+      "brief": "Clerk loop enters on 'สามพันกว่าปีก่อน' (light), steady under L03, a touch prouder under L04, runs to the drop at f447.",
       "id": "bed_clerk-loop-harp-drum_01",
       "origin": "generated",
-      "durationFrames": 485,
+      "durationFrames": 414,
       "layer": "bed",
       "startGainDb": -20,
-      "note": "Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f93-578 in one pass. Light at entry; fold to near-mono (Editor: mono sum plus a gentle 6 kHz low-pass) until f496, then step to full stereo at f496 (the loop 'steps inside' with the village); a touch prouder from f393 (B02-SH02): +2 dB. Cut at f578 with an 8-frame fade at the drop. Silent under L01 (f0-93). Measured, not listened."
+      "note": "R1.7 retime (was f50; the frame field rules, any other frame number below is R1.6 or older). Plays f53-467 in one pass (cut at f467 for the drop-pluck; R1.6 397 f). R1.6 retime (was f93). Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f50-447 in one pass. Light at entry; fold to near-mono (Editor: mono sum plus a gentle 6 kHz low-pass) until f369, then step to full stereo at f369 (the loop 'steps inside' with the village); a touch prouder from f260 (B02-SH02): +2 dB. Cut at f447 with an 8-frame fade at the drop. Silent under L01 (f0-50). Measured, not listened."
     },
     {
       "cue": "B02-music-flute-answer",
       "shot": "B02-SH03",
-      "frame": 496,
-      "brief": "Reed-flute answer, first phrase, as the loop steps inside the village at f496.",
+      "frame": 387,
+      "brief": "Reed-flute answer, first phrase, as the loop steps inside the village at f369.",
       "id": "bed_clerk-reed-flute-answer_01",
       "origin": "generated",
       "durationFrames": 144,
       "layer": "bed",
       "startGainDb": -21,
-      "note": "4.8 s two-bar phrase, attack on f496, ends by f640 with its own 200 ms fade; mix it over the loop, sparing: this is the only flute in the video besides the answers baked in the loop file. Candidate 2 of 3 (v3 dropped an octave). Measured, not listened."
+      "note": "R1.7 retime (was f369; the frame field rules, any other frame number below is R1.6 or older). Attack f387 (loop steps inside). R1.6 retime (was f496). 4.8 s two-bar phrase, attack on f369, ends by f513 with its own 200 ms fade; mix it over the loop, sparing: this is the only flute in the video besides the answers baked in the loop file. Candidate 2 of 3 (v3 dropped an octave). Measured, not listened."
     },
     {
       "cue": "B03-SH02-drop-pluck",
       "shot": "B03-SH02",
-      "frame": 578,
-      "brief": "Loop drops to a single plucked low note under L06's sigh f578-601.",
+      "frame": 467,
+      "brief": "Loop drops to a single plucked low note under L06's sigh f447-601.",
       "id": "pluck_clerk-single-low-note_01",
       "origin": "generated",
       "durationFrames": 72,
       "layer": "bed",
       "startGainDb": -22,
-      "note": "One low harp string, 2.4 s with a 0.4 s fade out; attack f578, decays under the loop's return at f626. The loop (cue B02-music-loop-a) is cut at f578, so the drop is true: pluck alone with village air. Measured, not listened."
+      "note": "R1.7 retime (was f447; the frame field rules, any other frame number below is R1.6 or older). Sheet f467-490; the loop (loop-a) is cut at f467. R1.6 retime (was f578). One low harp string, 2.4 s with a 0.4 s fade out; attack f447, decays under the loop's return at f495. The loop (cue B02-music-loop-a) is cut at f447, so the drop is true: pluck alone with village air. Measured, not listened."
     },
     {
       "cue": "B03-music-loop-b",
       "shot": "B03-SH02",
-      "frame": 626,
-      "brief": "Loop returns after 'ใจ' at f626, softer under L07 (the scorpion), no sting.",
+      "frame": 515,
+      "brief": "Loop returns after 'ใจ' at f495, softer under L07 (the scorpion), no sting.",
       "id": "bed_clerk-loop-harp-drum_01",
       "origin": "generated",
-      "durationFrames": 196,
+      "durationFrames": 235,
       "layer": "bed",
       "startGainDb": -21,
-      "note": "Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f626-822 from the file head, 1 dB softer than loop-a under L07. 3 f fade in. Measured, not listened.MISSED BEAT f822 (B04-SH01, 'เจ้านาย'): Editor cuts this cue at f822 with an 8 f fade and holds silence to f893. The scene sheet asks a one-beat miss at f822 and a stop at f833, 11 f apart (less than a beat, 18 f at 100 bpm), so they are one event; open with Film. The loop's own bars cannot lose one drum hit (the drum is not a separate stem). Not verified by ear."
+      "note": "R1.7 retime (was f495; the frame field rules, any other frame number below is R1.6 or older). Plays f515-750 from the file head (cut at f750 on \"เจ้านาย\", the stop is the missed beat; R1.6 197 f). R1.6 retime (was f626). Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f495-692 from the file head, 1 dB softer than loop-a under L07. 3 f fade in. Measured, not listened.MISSED BEAT f692 (B04-SH01, 'เจ้านาย'): Editor cuts this cue at f692 with an 8 f fade and holds silence to f762. The scene sheet asks a one-beat miss at f692 and a stop at f702, 10 f apart (less than a beat, 18 f at 100 bpm), so they are one event; open with Film. The loop's own bars cannot lose one drum hit (the drum is not a separate stem). Not verified by ear."
     },
     {
       "cue": "B04-music-resume",
       "shot": "B04-SH02",
-      "frame": 893,
-      "brief": "Loop resumes at f893 after the mural blinks; carries B05 soft and thin from f909 (L11-L12, no gag sounds).",
+      "frame": 821,
+      "brief": "Loop resumes at f762 after the mural blinks; carries B05 soft and thin from f775 (L11-L12, no gag sounds).",
       "id": "bed_clerk-loop-harp-drum_01",
       "origin": "generated",
-      "durationFrames": 257,
+      "durationFrames": 282,
       "layer": "bed",
       "startGainDb": -21,
-      "note": "Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f893-1150 from the file head; Editor ramps it to -24 dB from f909 over 12 f and keeps it there through the booth (respectful, thin), and cuts it dead at f1150. Measured, not listened.Loop stops dead at f1150 (3 f fade; courtyard air only, covers 'แล้วก็…' and the pause, scene sheet f1150-1170) and stays out through the bubbling gag to f1232."
+      "note": "R1.7 retime (was f762; the frame field rules, any other frame number below is R1.6 or older). Plays f821-1103 from the file head (R1.6 265 f); Editor ramps it to -24 dB over 12 f from f834 and keeps it there through the booth, cuts it dead at f1103. R1.6 retime (was f893). Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f762-1027 from the file head; Editor ramps it to -24 dB from f775 over 12 f and keeps it there through the booth (respectful, thin), and cuts it dead at f1027. Measured, not listened.Loop stops dead at f1027 (3 f fade; courtyard air only, covers 'แล้วก็…' and the pause, scene sheet f1027-1049) and stays out through the bubbling gag to f1118."
     },
     {
       "cue": "B05-SH04-music-resume",
       "shot": "B05-SH04",
-      "frame": 1232,
-      "brief": "Loop resumes at f1232 after the scribe's scratch and tick; steady and a touch brighter under B06 (payday).",
+      "frame": 1201,
+      "brief": "Loop resumes at f1118 after the scribe's scratch and tick; steady and a touch brighter under B06 (payday).",
       "id": "bed_clerk-loop-harp-drum_01",
       "origin": "generated",
-      "durationFrames": 196,
+      "durationFrames": 225,
       "layer": "bed",
       "startGainDb": -19,
-      "note": "Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f1232-1428 from the file head; Editor lifts it +2 dB at f1244 (B06 payday, bright); this is the loudest the bed gets (still 17+ LU under the voice). Measured, not listened."
+      "note": "R1.7 retime (was f1118; the frame field rules, any other frame number below is R1.6 or older). Plays f1201-1426 from the file head (R1.6 196 f); Editor lifts it +2 dB at f1217 (B06 payday); cut at f1426 with an 8 f fade, slow-out starts there. R1.6 retime (was f1232). Loop file is 8 bars, 576 f at 30 fps, bar-aligned, one 3 ms/8 ms edge fade; if a span is longer than 576 f repeat it every 576 f (none is here). Start the file at its head so the first pluck lands on the cue frame. Plays f1118-1314 from the file head; Editor lifts it +2 dB at f1128 (B06 payday, bright); this is the loudest the bed gets (still 17+ LU under the voice). Measured, not listened."
     },
     {
       "cue": "B07-SH01-music-slowout",
       "shot": "B07-SH01",
-      "frame": 1428,
-      "brief": "The loop slows and drops out f1428-1441; the village air fades with it under the first L17 words.",
+      "frame": 1426,
+      "brief": "The loop slows and drops out f1314-1328; the village air fades with it under the first L17 words.",
       "id": "bed_clerk-loop-slowout_01",
       "origin": "generated",
       "durationFrames": 69,
       "layer": "bed",
       "startGainDb": -21,
-      "note": "2.3 s derived from bar 1 of the loop: two beats at 0.85x then one at 0.65x and a 1.2 s fade (ffmpeg atempo, derived; recipe in the sidecar). Editor cuts cue B05-SH04-music-resume at f1428 with an 8 f fade and starts this file at f1428; it is not phase-locked to the loop (the loop's last 13 f are cut, so the join is a new bar start). Music is out by f1441 for L17 except the ending sounds. Measured, not listened."
+      "note": "R1.7 retime (was f1314; the frame field rules, any other frame number below is R1.6 or older). Sheet: slows over f1426-1438, out by f1447. The file is unchanged (69 f, 1.2 s fade in the file); Editor cuts it with a fade so it is silent by f1447 (21 f in), R1.6 asked for 14 f. R1.6 retime (was f1428). 2.3 s derived from bar 1 of the loop: two beats at 0.85x then one at 0.65x and a 1.2 s fade (ffmpeg atempo, derived; recipe in the sidecar). Editor cuts cue B05-SH04-music-resume at f1314 with an 8 f fade and starts this file at f1314; it is not phase-locked to the loop (the loop's last 13 f are cut, so the join is a new bar start). Music is out by f1328 for L17 except the ending sounds. Measured, not listened. Loop drop f1314-1328 is the sheet's; music out by f1328."
     }
   ],
   "swaps": [],
-  "exempt": [],
+  "exempt": [
+    {
+      "src": "audio/edu/EDU-EP35-SHORT-draft-stem-v2.wav",
+      "reason": "stem baked by short/sound-mix.py from these cues"
+    }
+  ],
   "levels": {
     "stems": {
-      "voice": "",
-      "ambience": "",
-      "texture": "",
-      "accent": "",
-      "bed": ""
+      "voice": "out/stems/voice.wav",
+      "ambience": "out/stems/ambience.wav",
+      "texture": "out/stems/texture.wav",
+      "accent": "out/stems/accent.wav",
+      "bed": "out/stems/bed.wav"
     },
     "checks": [
       {
@@ -785,298 +792,326 @@
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 0,
-        "toSec": 8.87
+        "fromSec": 0.0,
+        "toSec": 3.53
       },
       {
         "beat": "B01",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 0,
-        "toSec": 8.87
+        "fromSec": 0.0,
+        "toSec": 3.53
       },
       {
         "beat": "B01",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 0,
-        "toSec": 8.87
+        "fromSec": 0.0,
+        "toSec": 3.53
       },
       {
         "beat": "B01",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 0,
-        "toSec": 8.87
+        "fromSec": 0.0,
+        "toSec": 3.53
       },
       {
         "beat": "B02",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 8.87,
-        "toSec": 17.33
+        "fromSec": 3.53,
+        "toSec": 13.77
       },
       {
         "beat": "B02",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 8.87,
-        "toSec": 17.33
+        "fromSec": 3.53,
+        "toSec": 13.77
       },
       {
         "beat": "B02",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 8.87,
-        "toSec": 17.33
+        "fromSec": 3.53,
+        "toSec": 13.77
       },
       {
         "beat": "B02",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 8.87,
-        "toSec": 17.33
+        "fromSec": 3.53,
+        "toSec": 13.77
       },
       {
         "beat": "B03",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 17.33,
-        "toSec": 25.87
+        "fromSec": 13.77,
+        "toSec": 23.0
       },
       {
         "beat": "B03",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 17.33,
-        "toSec": 25.87
+        "fromSec": 13.77,
+        "toSec": 23.0
       },
       {
         "beat": "B03",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 17.33,
-        "toSec": 25.87
+        "fromSec": 13.77,
+        "toSec": 23.0
       },
       {
         "beat": "B03",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 17.33,
-        "toSec": 25.87
+        "fromSec": 13.77,
+        "toSec": 23.0
       },
       {
         "beat": "B04",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 25.87,
-        "toSec": 30.2
+        "fromSec": 23.0,
+        "toSec": 27.8
       },
       {
         "beat": "B04",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 25.87,
-        "toSec": 30.2
+        "fromSec": 23.0,
+        "toSec": 27.8
       },
       {
         "beat": "B04",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 25.87,
-        "toSec": 30.2
+        "fromSec": 23.0,
+        "toSec": 27.8
       },
       {
         "beat": "B04",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 25.87,
-        "toSec": 30.2
+        "fromSec": 23.0,
+        "toSec": 27.8
       },
       {
         "beat": "B05",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 30.2,
-        "toSec": 41.47
+        "fromSec": 27.8,
+        "toSec": 40.57
       },
       {
         "beat": "B05",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 30.2,
-        "toSec": 41.47
+        "fromSec": 27.8,
+        "toSec": 40.57
       },
       {
         "beat": "B05",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 30.2,
-        "toSec": 41.47
+        "fromSec": 27.8,
+        "toSec": 40.57
       },
       {
         "beat": "B05",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 30.2,
-        "toSec": 41.47
+        "fromSec": 27.8,
+        "toSec": 40.57
       },
       {
         "beat": "B06",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 41.47,
-        "toSec": 45.43
+        "fromSec": 40.57,
+        "toSec": 45.03
       },
       {
         "beat": "B06",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 41.47,
-        "toSec": 45.43
+        "fromSec": 40.57,
+        "toSec": 45.03
       },
       {
         "beat": "B06",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 41.47,
-        "toSec": 45.43
+        "fromSec": 40.57,
+        "toSec": 45.03
       },
       {
         "beat": "B06",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 41.47,
-        "toSec": 45.43
+        "fromSec": 40.57,
+        "toSec": 45.03
       },
       {
         "beat": "B07",
         "layer": "background",
         "when": "speech",
         "min": 15,
-        "fromSec": 45.43,
-        "toSec": 55.83
+        "fromSec": 45.03,
+        "toSec": 56.43
       },
       {
         "beat": "B07",
         "layer": "ambience",
         "when": "speech",
         "warnAbove": 20,
-        "fromSec": 45.43,
-        "toSec": 55.83
+        "fromSec": 45.03,
+        "toSec": 56.43
       },
       {
         "beat": "B07",
         "layer": "texture",
         "when": "speech",
         "min": 18,
-        "fromSec": 45.43,
-        "toSec": 55.83
+        "fromSec": 45.03,
+        "toSec": 56.43
       },
       {
         "beat": "B07",
         "layer": "accent",
         "when": "speech",
         "min": 12,
-        "fromSec": 45.43,
-        "toSec": 55.83
+        "fromSec": 45.03,
+        "toSec": 56.43
+      },
+      {
+        "beat": "B07",
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 51.73,
+        "toSec": 56.43
+      },
+      {
+        "beat": "B01",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 1.77,
+        "toSec": 3.53
+      },
+      {
+        "beat": "B02",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 3.53,
+        "toSec": 13.77
+      },
+      {
+        "beat": "B03",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 13.77,
+        "toSec": 23.0
+      },
+      {
+        "beat": "B04",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 23.0,
+        "toSec": 27.8
+      },
+      {
+        "beat": "B05",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 27.8,
+        "toSec": 40.57
+      },
+      {
+        "beat": "B06",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 40.57,
+        "toSec": 45.03
+      },
+      {
+        "beat": "B07",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 45.03,
+        "toSec": 48.23
+      },
+      {
+        "beat": "B07",
+        "layer": "bed",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 53.27,
+        "toSec": 54.43,
+        "note": "ending music third pluck under the last words of L17 at -23 dB"
+      },
+      {
+        "beat": "B07",
+        "layer": "bed",
+        "when": "peak",
+        "min": 3,
+        "max": 21.6,
+        "fromSec": 54.43,
+        "toSec": 56.43,
+        "note": "hold f1633-1693: the chord (bed) at least 6 dB over the museum tone. Retuned by the Editor on draft cut 2 (the locked VOICE-R3.1 speech level is -12.9 LUFS, not the -16 this row assumed): measured on the real stems chord dV 12.1, tone dV 27.6, so max = 27.6 - 6 = 21.6 (was 18.7 = 24.7 - 6)"
+      },
+      {
+        "beat": "B07",
+        "layer": "ambience",
+        "when": "peak",
+        "min": 23,
+        "max": 33,
+        "fromSec": 54.43,
+        "toSec": 56.43,
+        "note": "hold f1633-1693: the museum tone alone (-20 dB), measured dV 27.6 on the real stems at the -12.9 LUFS voice (Ton's 24.7 assumed -16 LUFS); window retuned +3 dB (was 20..30); the chord row's reference"
       },
       {
         "beat": "B07",
         "layer": "accent",
         "when": "peak",
-        "min": -6,
-        "max": 3,
-        "fromSec": 54.1,
-        "toSec": 55.83,
-        "note": "ending tick f1625 and drum f1640/f1655 in the hold"
-      },
-      {
-        "beat": "B07",
-        "layer": "ambience",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 53.67,
-        "toSec": 55.83
-      },
-      {
-        "beat": "B01",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 3.1,
-        "toSec": 8.87
-      },
-      {
-        "beat": "B02",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 8.87,
-        "toSec": 17.33
-      },
-      {
-        "beat": "B03",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 17.33,
-        "toSec": 25.87
-      },
-      {
-        "beat": "B04",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 25.87,
-        "toSec": 30.2
-      },
-      {
-        "beat": "B05",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 30.2,
-        "toSec": 41.47
-      },
-      {
-        "beat": "B06",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 41.47,
-        "toSec": 45.43
-      },
-      {
-        "beat": "B07",
-        "layer": "bed",
-        "when": "speech",
-        "warnAbove": 20,
-        "fromSec": 45.43,
-        "toSec": 48.03
+        "max": 23.6,
+        "fromSec": 54.43,
+        "toSec": 56.43,
+        "note": "hold f1633-1693: the tick f1644 (-10 dB). Tick peak at least 10 dB over the tone peak (measured true peaks -10.8 vs -21.6 dBFS = 10.8 dB); the M-meter proxy is tick M at least 4 dB over tone M (measured 4.9: dV 19.8 vs 24.7; Editor, draft cut 2, real stems at the -12.9 LUFS voice: tick dV 22.9 vs tone 27.6 = 4.7 dB over), so max dV = 27.6 - 4 = 23.6 (was 20.7)"
       }
     ]
   }

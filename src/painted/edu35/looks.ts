@@ -1,3 +1,4 @@
+import type {ReactNode} from 'react';
 import type {Painter, Pt} from '../kit/painter';
 import {CREW, makeFigure, PHARAOH, POSES, SCALE, SCRIBE, SUPERIOR, WORKMAN, penProp, sackProp, staffProp, type Dress, type FigureOpts} from './cast';
 import {drawFigure, type Placed, type Pose} from './cutout';
@@ -22,7 +23,9 @@ export type LookDef = {shot: string; t: number; paper: string; caption?: string;
   /** Crisp DOM text laid on painted boxes (group 2b LF-PHONE: header name and chat bubbles), screen box [x0, y0, x1, y1]. */
   texts?: {text: string; box: readonly [number, number, number, number]; size: number; color: string; weight?: number; align?: 'left' | 'center'}[];
   /** false: no story label (VD35-12: on f0-132, faded by f147); group 3b stills past f147 draw `@TamMaiLa` only. Default true (the opening state). */
-  label?: boolean};
+  label?: boolean;
+  /** A crisp layer laid over the canvas, under the DOM text and captions (fix round 1, 2026-11-22: the LF-PHONE SVG hand, `PhoneHandSvg`). */
+  overlay?: () => ReactNode};
 
 const box = (b: [number, number, number, number]) => ({top: Math.round(b[1]), bottom: Math.round(b[3]), height: Math.round(b[3] - b[1]), left: Math.round(b[0]), right: Math.round(b[2])});
 /** Record a figure: screen height, head unit (crown to chin), heads tall, feet/seat bottom vs its baseline, face row. */

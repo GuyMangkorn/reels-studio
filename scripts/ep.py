@@ -45,9 +45,11 @@ def section(L, deliverable):
     return lo, next((k for k in range(lo + 1, len(L)) if L[k].startswith('## ')), len(L))
 
 
-# A deliverable is not published or posted while its cover step is open (docs/delivery-workflow.md#cover-step).
-COVER_GATED = ('W8', 'W8.2', 'W8.3')
-COVER_STEP = re.compile(r'^\s*- \[([ xX])\] W6c(?=\s|$)')
+# A deliverable is not published or posted while its cover step (W6c) or publish-copy step (W6d) is open
+# (docs/delivery-workflow.md#cover-step, #publish-copy-step).
+GATED = ('W8', 'W8.2', 'W8.3')
+GATES = (('W6c', 'cover and title', 'invoke the cover agent', 'Cover and title', 'cover-step'),
+         ('W6d', 'publish copy', 'invoke the cover agent for the publish copy', 'Publish copy', 'publish-copy-step'))
 
 
 def section_of(L, i):
@@ -61,12 +63,14 @@ def tick(path, step, text=None, undo=False, deliverable=None):
     lo, hi = section(L, deliverable)
     i = one([k for k in range(lo, hi) if rx.match(L[k])], f'step {step}')
     m = rx.match(L[i])
-    if not undo and step in COVER_GATED:
+    if not undo and step in GATED:
         slo, shi = section_of(L, i)
-        cover = [l for l in L[slo:shi] if COVER_STEP.match(l)]
-        if not cover: print('ep.py: warning: this deliverable has no W6c cover step; add "- [ ] W6c Cover and title" (docs/delivery-workflow.md#cover-step)', file=sys.stderr)
-        elif any(COVER_STEP.match(l).group(1) == ' ' for l in cover):
-            die(f'{step} needs W6c (cover and title) ticked first: invoke the cover agent, or tick W6c with --text "Cover and title N/A — <reason>"')
+        for gate, what, how, label, anchor in GATES:
+            grx = re.compile(r'^\s*- \[([ xX])\] ' + gate + r'(?=\s|$)')
+            lines = [l for l in L[slo:shi] if grx.match(l)]
+            if not lines: print(f'ep.py: warning: this deliverable has no {gate} step; add "- [ ] {gate} {label}" (docs/delivery-workflow.md#{anchor})', file=sys.stderr)
+            elif any(grx.match(l).group(1) == ' ' for l in lines):
+                die(f'{step} needs {gate} ({what}) ticked first: {how}, or tick {gate} with --text "{label} N/A — <reason>"')
     rest = (' ' + text) if text is not None else m.group(4)
     L[i] = m.group(1) + (' ' if undo else 'x') + m.group(3) + step + rest
     write(path, '\n'.join(L)); print(L[i][:160])
