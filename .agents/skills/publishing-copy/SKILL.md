@@ -1,15 +1,15 @@
 ---
 name: publishing-copy
-description: "Titles, cover subtitles, platform descriptions and hashtags for publishing ทำไมล่ะ (YouTube Shorts, long-form, IG/FB Reels, TikTok). Use when writing title, description, caption, hashtag, ชื่อคลิป, คำบรรยาย, แคปชัน, or publishing copy after a script is ready."
+description: "Titles, cover subtitles, platform descriptions and hashtags for publishing NG Story TH (YouTube Shorts, long-form, IG/FB Reels, TikTok). Use when writing title, description, caption, hashtag, ชื่อคลิป, คำบรรยาย, แคปชัน, or publishing copy after a script is ready."
 ---
 
-# Publishing copy for ทำไมล่ะ
+# Publishing copy for NG Story TH
 
 **Status:** procedure for the Cover role, task step W6d, run after the user picks the cover and title in pick 2 (user, 23 Nov 2026; [publish-copy step](../../../docs/delivery-workflow.md#publish-copy-step)); the coordinator runs it itself only for an episode outside the pipeline. Output: `scripts/<episode>/publish-copy.md` in the [output template](#output-template); the coordinator copies it to the publish folder (`store.py publish --copy`) and uses it for the [scheduled upload](../../../docs/delivery-workflow.md#scheduled-upload). Research and platform rules checked 21 Nov 2026 (Asia/Bangkok). Path wording was aligned to this repo when the skill was filed. Do not post; the user approves every publish.
 
 This skill writes the **publish package**: three title options, cover subtitle options, and captions/descriptions/hashtags for each platform. It does **not** design the cover picture, run Cover's two-pick flow, or invent a new hook. Titles and cover text follow the [cover-design skill](../cover-design/SKILL.md) (legitbait CV04, ~40-character titles [CV11](../cover-design/SKILL.md#4-title-cv11), cover text does not repeat the cover headline CV02). Claims and hedges follow the episode's fact-check and the [editorial skill](../editorial/SKILL.md). Audience-facing Thai follows the edu channel's [script rules](../../../channels/edu/script.md). Authoring in this file is English; do not rewrite approved Thai narration to sound more formal.
 
-**Audience:** Thai viewers of ทำไมล่ะ (`edu`, mark `@TamMaiLa`). Keep casual spoken Thai and curiosity hooks. Do not gender the copy, and do not add slang the script does not use.
+**Audience:** Thai viewers of NG Story TH (`edu`, mark `NG Story TH`). Keep casual spoken Thai and curiosity hooks. Do not gender the copy, and do not add slang the script does not use.
 
 Registered in the [document index](../../../AGENTS.md#task-routing-and-ownership) and the [context map](../../../docs/context-map.md#covers-and-thumbnails). Platform quotes and unverified items: [research-notes.md](research-notes.md).
 
@@ -31,7 +31,7 @@ Do not use it to write the script, fact-check, or cover paintings. Cover owns th
 
 ## Inputs to read
 
-Read latest `main` (do not assume a stale checkout). Episode folders and cover files are not zero-padded (`ep22`, `edu-ep22.ts`). For channel `edu` (ทำไมล่ะ), episode records live in `scripts/edu-series/` ([channel file](../../../channels/edu/channel.md)). Open every file below that exists:
+Read latest `main` (do not assume a stale checkout). Episode folders and cover files are not zero-padded (`ep22`, `edu-ep22.ts`). For channel `edu` (NG Story TH), episode records live in `scripts/edu-series/` ([channel file](../../../channels/edu/channel.md)). Open every file below that exists:
 
 | Input | Where it is | What you take from it |
 | --- | --- | --- |
@@ -89,7 +89,7 @@ The disclaimer line uses the words the script or fact-check prints. [ER11](../..
   1. Line 1: the searchable hook in Thai (the phrase people would type, matching the title promise).
   2. Narration-based body, shortened only when a fact-check hedge requires it. Keep the story order. Do not start with `EP22`, credits, or hashtags.
   3. One disclaimer line, using the label named above.
-  4. Hashtags last, one line: `#ทำไมล่ะ #TamMaiLa #shorts` plus at most one or two topical tags (`#ประวัติศาสตร์`, `#วิทยาศาสตร์`, `#ความรู้รอบตัว` when they truly fit).
+  4. Hashtags last, one line: `#NGStoryTH #shorts` plus at most one or two topical tags (`#ประวัติศาสตร์`, `#วิทยาศาสตร์`, `#ความรู้รอบตัว` when they truly fit).
 - **Hashtag count:** 3–5 relevant tags. Official rule: more than 60 hashtags and **every** hashtag on that video is ignored; over-tagging can also hurt search. Official rule for the tags by the title: *up to three hashtags that are considered most engaging will appear by your video title* — not necessarily the first three. Still keep the set small and relevant. Do not use misleading or unrelated tags.
 - `#shorts` is **not required** to classify a Short. Since 15 Oct 2024, a square or vertical video up to three minutes is a Short because of format and duration. Keep `#shorts` in the description as house convention (hashtag page and habit). Do not put it in the title. Any extra ranking benefit is **unverified**.
 - Official description cap: 5,000 **characters** in YouTube Studio / Help (Thai Help: สูงสุด 5,000 ตัว). YouTube Data API: 5,000 **bytes**. Thai UTF-8 is usually 3 bytes per letter, so an API upload can hit the cap much sooner. House descriptions are normally well under both; if anyone posts via API, count bytes. API also forbids `<` and `>` in title and description.
@@ -104,7 +104,7 @@ Same title and description limits. Hook on line 1, then a longer body, then the 
 
 - One short caption for both, unless a platform-specific hedge is needed.
 - Line 1: hook / searchable keywords in Thai, in the **caption**, not in a comment (Mosseri, Instagram Search blog, 25 Aug 2021). Then two or three supported facts. Then the disclaimer in parentheses. Then hashtags.
-- **Hashtags:** `#ทำไมล่ะ` plus two topical tags. **Hard max on Instagram: 5.** Official Help (checked 21 Nov 2026): "You can use up to 5 tags on a post. If you include more than 5 tags on a single photo/video, your comment won't post." Facebook has no official hard cap found in Help this check; Meta's creator blog (24 Apr 2025 and 14 Jul 2025) says content with **no more than 5 hashtags** performs best, and long hashtag-stuffed or irrelevant captions can be shown only to followers and lose monetization. Follow 3, never more than 5.
+- **Hashtags:** `#NGStoryTH` plus two topical tags. **Hard max on Instagram: 5.** Official Help (checked 21 Nov 2026): "You can use up to 5 tags on a post. If you include more than 5 tags on a single photo/video, your comment won't post." Facebook has no official hard cap found in Help this check; Meta's creator blog (24 Apr 2025 and 14 Jul 2025) says content with **no more than 5 hashtags** performs best, and long hashtag-stuffed or irrelevant captions can be shown only to followers and lose monetization. Follow 3, never more than 5.
 - Instagram Help does not state a caption character limit. Meta's Graph API is the usual official source for a 2,200-character cap (confirm the caption parameter if uploading via API). House captions stay far below that. Facebook Reels description length was **not** found as an official hard cap this check; keep it as short as the IG caption.
 - Hashtags help Search / hashtag pages more than they are proven to boost the Reels tab or Feed. Irrelevant tags can hurt.
 - Meta **AI info** labels (self-disclosure or industry signals) apply to photorealistic or AI-generated/altered media on Facebook, Instagram, and Threads. Use the in-app disclosure when the upload flow asks. That does not replace the Thai disclaimer line.
@@ -113,7 +113,7 @@ Same title and description limits. Hook on line 1, then a longer body, then the 
 
 - One-liner: hook plus a short parenthetical disclaimer when the fact-check requires it. Then hashtags.
 - Official Creator Academy (*Elements of a TikTok video*, article still published as of this check; content timestamp 18 Aug 2026): write a clear caption so viewers understand the video; "When it comes to hashtags, less is more, so we encourage you to use **2 to 3 relevant hashtags** on each video."
-- House default: **3 tags** — `#ทำไมล่ะ` plus one or two topical tags. Do not use four generic tags if two of them are interchangeable (`#รู้หรือไม่` and `#ความรู้รอบตัว`). Never `#fyp` or equivalents.
+- House default: **3 tags** — `#NGStoryTH` plus one or two topical tags. Do not use four generic tags if two of them are interchangeable (`#รู้หรือไม่` and `#ความรู้รอบตัว`). Never `#fyp` or equivalents.
 - A mid-2025 "5 hashtag cap" appears in trade press only. **Unverified** in official Help or Academy this check. Follow the official 2–3 guidance anyway.
 - Official API caption limit (Direct Post, last updated 27 Oct 2026): 2,200 **UTF-16 runes**. An in-app 4,000-character figure is often repeated; **unverified** in official Help this check. One-liners are far under both.
 - FYP recommendations use "video information, which might include details like captions, sounds, and hashtags," at lower weight than user interactions (TikTok Newsroom, *How TikTok recommends videos #ForYou*). Official wording that search matches **on-screen video text** was **not** re-verified on a primary Academy page this check. Still put the search phrase in the visible caption (and keep on-screen text consistent with the script) so the video can match Thai queries.
@@ -154,7 +154,7 @@ Use this shape in chat and on the Notion copy page. Label the package `จาก
 <hook line — searchable Thai phrase>
 <body from narration>
 <disclaimer line>
-#ทำไมล่ะ #TamMaiLa #<topic> #shorts
+#NGStoryTH #<topic> #shorts
 ```
 
 ### IG/FB Reels
@@ -163,14 +163,14 @@ Use this shape in chat and on the Notion copy page. Label the package `จาก
 <hook line>
 <two or three supported facts>
 (<disclaimer>)
-#ทำไมล่ะ #<topic> #<topic>
+#NGStoryTH #<topic> #<topic>
 ```
 
 ### TikTok
 
 ```
 <one-liner hook> (<disclaimer if needed>)
-#ทำไมล่ะ #<topic> #<topic>
+#NGStoryTH #<topic> #<topic>
 ```
 
 ### อย่าแก้จุดนี้
@@ -186,7 +186,7 @@ Close the inner platform blocks with a fenced code block in the actual deliverab
 
 ## House-style changes (vs older delivered copy)
 
-Keep the proven format: 3 titles with ⭐, cover subtitles, narration-based YouTube description, short IG/FB, TikTok one-liner, `อย่าแก้จุดนี้`, status line, `#ทำไมล่ะ` everywhere, YouTube also `#TamMaiLa` and `#shorts`, no `#fyp`, no emoji, no arrows.
+Keep the proven format: 3 titles with ⭐, cover subtitles, narration-based YouTube description, short IG/FB, TikTok one-liner, `อย่าแก้จุดนี้`, status line, `#NGStoryTH` everywhere, YouTube also `#shorts`, no `#fyp`, no emoji, no arrows.
 
 Adjustments from the 21 Nov 2026 research, and why:
 
@@ -209,7 +209,7 @@ Adjustments from the 21 Nov 2026 research, and why:
 - [ ] Cover subtitle is the on-cover line(s), not SRT; locked words unchanged; title does not repeat the cover headline.
 - [ ] Every number, name, and cause in the captions appears in the script and survives the fact-check (ถ้า / อาจ / ราว ๆ / แทบ / น่าจะ / เกือบ as required).
 - [ ] The disclaimer on every platform is the label the script or fact-check names (ER11: `เรื่องสมมุติ` / `แต่งเติมจากเรื่องจริง`; reconstructions in this series also use `ภาพจำลอง`).
-- [ ] Hashtags: `#ทำไมล่ะ` on every platform; YouTube also `#TamMaiLa` and `#shorts`; IG/FB ≤5 (default 3); TikTok 2–3; no `#fyp` or spam tags; no spaces inside a tag.
+- [ ] Hashtags: `#NGStoryTH` on every platform; YouTube also `#shorts`; IG/FB ≤5 (default 3); TikTok 2–3; no `#fyp` or spam tags; no spaces inside a tag.
 - [ ] No arrows, no emoji, no unsupported absolutes, no unrelated tags.
 - [ ] Status line includes revision, approval, duration, cover, listen-check, and `MP4 ไม่ได้เช็ก`.
 - [ ] Source links point at `GuyMangkorn/reels-studio` `main`.
@@ -220,9 +220,11 @@ Adjustments from the 21 Nov 2026 research, and why:
 - **Misleading / clickbait:** YouTube Spam Policy bans malicious clickbait — titles, thumbnails, or descriptions that promise something the video does not deliver. This is the same test as legitbait (CV04). Unrelated hashtags are also banned on YouTube and discouraged on Meta and TikTok.
 - **Reused content:** This channel's films must stay original (own script, voice, pictures). YouTube TeamYouTube (1 Oct 2026) said Shorts recommendations now further prioritize original content and reduce reach of re-uploads with no added value. YouTube's YPP reused-content rule is a separate monetization policy at channel level. Facebook (14 Jul 2025) reduces distribution of unoriginal copies and of videos with visible third-party watermarks. Do not export a TikTok/IG watermark onto a YouTube or Facebook upload.
 - **AI / altered content:** YouTube requires Studio disclosure for realistic or meaningfully altered content; illustrated/non-realistic work and title/script/caption assistance generally do not. Meta applies "AI info" labels from self-disclosure or industry signals; high-risk deceptive media can get a stronger label or removal if it violates Community Standards. Caption disclaimers remain mandatory whenever the script is a reconstruction, a hypothetical, or fiction built on a real case.
-- **Thai language:** Official character limits are the same as English (YouTube: 100 / 5,000 อักขระ). Hashtags cannot contain spaces, so `#ทำไมล่ะ` is one token; do not split tone marks. Write the words Thai viewers would type. Instagram's 2021 Search blog said keyword search launched with a focus on English; **whether Thai keyword search is at full parity in 2026 is unverified** — still put Thai keywords in the title and caption. Always re-count in the official app.
+- **Thai language:** Official character limits are the same as English (YouTube: 100 / 5,000 อักขระ). Hashtags cannot contain spaces, so a Thai topical tag such as `#ความรู้รอบตัว` is one token; do not split tone marks. Write the words Thai viewers would type. Instagram's 2021 Search blog said keyword search launched with a focus on English; **whether Thai keyword search is at full parity in 2026 is unverified** — still put Thai keywords in the title and caption. Always re-count in the official app.
 
 ## Worked example — EP22 (delivered, locked title and cover)
+
+This episode was delivered before the channel was renamed NG Story TH (user, 23 Nov 2026), so its copy keeps the old tags `#ทำไมล่ะ #TamMaiLa`. New packages use `#NGStoryTH`.
 
 Sources on `main`: [script R3](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/short/script.md), [fact-check](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/short/fact-check.md), [cover](https://github.com/GuyMangkorn/reels-studio/blob/main/src/videos/covers/edu-ep22.ts), [delivery](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/delivery.md).
 
