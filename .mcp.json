@@ -12,7 +12,8 @@
     "youtube-analytics": {
       "type": "stdio",
       "command": "/Users/mangkornkatawong/Developer/youtube-analytics-mcp/.venv/bin/python",
-      "args": ["/Users/mangkornkatawong/Developer/youtube-analytics-mcp/server.py"]
+      "args": ["/Users/mangkornkatawong/Developer/youtube-analytics-mcp/server.py"],
+      "env": {"YT_MCP_DIR": "/Users/mangkornkatawong/.youtube-analytics-mcp"}
     }
   }
 }
