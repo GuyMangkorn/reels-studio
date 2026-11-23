@@ -19,7 +19,9 @@ the pinned model or effort for the Agent call. Any other provider runs the role 
 log under out/logs/ and exits 75 on the provider's usage limit. On a usage limit it also takes every role off that
 provider in the routing file (back to the pinned agent) and notes why under `bounced`, so the page shows it. The hook denies an Agent call that does not match
 the role's route and says what to run instead; an Agent prompt containing `routing-fallback: <reason>` passes
-(the provider hit its limit or failed). The hook never blocks on its own errors.
+(the provider hit its limit or failed). The hook also denies a `film` or `boss` call whose description names an apply
+pass (rows, re-timing, viewer check, kit intake, sets and props ...) and points to `film-apply` or `boss-apply`;
+a first prompt line `design-pass: <reason>` passes. The hook never blocks on its own errors.
 
 `serve` opens the hub (scripts/hub/serve.py), whose Route tab is a page over the same file (scripts/agent-route.html):
 one row per role, a change saves at once.
@@ -31,6 +33,13 @@ import argparse, datetime, json, os, re, subprocess, sys
 
 ROUTING = os.path.expanduser(os.environ.get('REELS_ROUTING') or '~/.config/reels-studio/agent-routing.json')
 FALLBACK = 'routing-fallback:'
+DESIGN = 'design-pass:'
+# Passes that apply decisions already made belong to the Sonnet child agent (docs/coordinator.md#film-model-by-pass,
+# #boss-model-by-pass). Matched on the Agent call's short description only, so a long brief cannot trip it.
+APPLY = {
+    'film': ('film-apply', re.compile(r'\b(review[- ]?rows|rows|re-?tim\w*|viewer[- ]check|frame check|batch check|qa sheets?)\b', re.I)),
+    'boss': ('boss-apply', re.compile(r'\b(kit intake|w8\.4|easy batch|sets?|props?|renderer)\b', re.I)),
+}
 CLAUDE_MODELS = ('sonnet', 'opus', 'haiku', 'fable')  # what the Agent tool's `model` accepts
 EFFORTS = ('low', 'medium', 'high', 'xhigh', 'max', 'ultra')
 
@@ -207,6 +216,14 @@ def cmd_hook(args):
     if d.get('tool_name') not in ('Agent', 'Task'): return
     inp = d.get('tool_input') or {}
     role = inp.get('subagent_type')
+    child, pattern = APPLY.get(role, (None, None))
+    hit = pattern.search(inp.get('description') or '') if pattern else None
+    if hit and DESIGN not in (inp.get('prompt') or ''):
+        deny(f'This {role} call reads as an apply pass ("{hit.group(0)}" in its description): send it to `{child}` '
+             f'(subagent_type: {child}; docs/coordinator.md#{role}-model-by-pass). If the same pass also designs, '
+             f'paints or judges a look, split the apply part off into `{child}`. Only when the whole pass needs '
+             f'{role}, send the call again with a first prompt line `{DESIGN} <reason>`.')
+        return
     route = load().get(role) if role else None
     if not route or FALLBACK in (inp.get('prompt') or ''): return
     project = os.environ.get('CLAUDE_PROJECT_DIR') or d.get('cwd') or '.'
