@@ -180,7 +180,7 @@ export const outlineLook = (style?: CaptionStyle) => {
   return {WebkitTextStroke: `${strokeWidth}px ${strokeColor}`, paintOrder: 'stroke fill', textShadow};
 };
 export const defaultCaptionStyle: Required<Omit<CaptionStyle, 'color' | 'bottomEdgeY' | 'centerY' | 'fadeOutWithLoop' | 'strokeWidth' | 'strokeColor' | 'textShadow'>> & {color: string; bottomEdgeY?: number; centerY?: number} = {preset: 'outline', position: 'bottom', color: '#fff', scale: 1};
-export const defaultChrome: Required<ChromeStyle> = {channelLabel: '@TamMaiLa', channelLabelStyle: 'ink', progressBar: false};
+export const defaultChrome: Required<ChromeStyle> = {channelLabel: 'NG Story TH', channelLabelStyle: 'ink', progressBar: false};
 /** Text look of the portrait channel mark (position and 22 px size are SceneRenderer's and never change). `ink`: the scene ink colour,
  * as every video before EDU-EP20. `outline`: light #fff1da fill, semibold, 6 px edu caption stroke (paint-order stroke fill, so 3 px
  * shows) and the `CAPTION_OUTLINE` halo, the look EDU-EP11 drew by hand on its sepia shots; it reads on dark hair and pale walls alike

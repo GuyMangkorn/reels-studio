@@ -4,7 +4,7 @@
 
 | Channel | ID | Folder | Status |
 | --- | --- | --- | --- |
-| Education (`@TamMaiLa`) | `edu` | [edu/](edu/channel.md) | active |
+| NG Story TH (education; renamed by the user 23 Nov 2026, was ทำไมล่ะ `@TamMaiLa`) | `edu` | [edu/](edu/channel.md) | active |
 | Fiction (`@mg.fiction`) | `fiction` | — | moved to its own repository, `reels-fiction` (user, 17 Nov 2026); the code keeps its mark for the channel machinery test |
 
 ## What a channel folder holds

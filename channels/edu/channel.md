@@ -1,4 +1,4 @@
-# Edu channel
+# NG Story TH channel (ID `edu`)
 
 **Status:** channel file ([channels](../README.md)); Default for every deliverable whose `delivery.md` names channel `edu`. The values below were moved here from the shared documents on 11 Nov 2026 without changing them; each keeps its date and evidence. Where this file is silent, the shared documents apply.
 
@@ -7,7 +7,8 @@
 | Field | Value |
 | --- | --- |
 | Channel ID | `edu` |
-| Channel mark | `@TamMaiLa`, top-left on every deliverable (code default `defaultChrome` in `src/scenes/media.ts`; placement in [production requirements](../../docs/production-requirements.md#thai-subtitles-narration-and-channel-label); user, 3 Nov 2026) |
+| Channel name | **NG Story TH** (user, 23 Nov 2026; was ทำไมล่ะ). Channel hashtag `#NGStoryTH`, which replaces `#ทำไมล่ะ` and `#TamMaiLa` in the [publish copy](../../.agents/skills/publishing-copy/SKILL.md). The YouTube handle is not recorded here |
+| Channel mark | `NG Story TH` (user, 23 Nov 2026; was `@TamMaiLa`), top-left on every deliverable (`CHANNEL_MARKS.edu` in `src/videos/types.ts` and the code default `defaultChrome` in `src/scenes/media.ts`; an episode that pins `@TamMaiLa` in its own files keeps it; placement in [production requirements](../../docs/production-requirements.md#thai-subtitles-narration-and-channel-label); user, 3 Nov 2026) |
 | Direction | Education (user, 11 Nov 2026: the channel's direction is education from here on) |
 | Genre / purpose | Funny Thai story Shorts: one story a friend tells, with a victim, a bit about every 8 s and one to three wow facts as punchlines ([fun bar](script.md#fun-bar), [ER11](script.md#er11), [ER12](script.md#er12); user, 18 Nov 2026). Fun comes before fact count |
 | Factual claims | The fact lines only (general knowledge or a named real case): Boat researches, fact-checks and runs the [clarity pass](../../docs/editorial-workflow.md#clarity-pass) on them. Story lines are checked only for the [ER11](script.md#er11) limits, not for evidence, and Boat protects the bits ([ER13](script.md#er13)) |
