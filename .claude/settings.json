@@ -1,5 +1,9 @@
 {
   "autoMemoryEnabled": false,
+  "enabledPlugins": {
+    "superpowers@synced": false,
+    "superpowers@inline": false
+  },
   "permissions": {
     "deny": ["mcp__Claude_Code_iOS_Simulator__*"]
   },

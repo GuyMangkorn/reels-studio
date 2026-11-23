@@ -18,4 +18,6 @@ Render video in stage order (.agents/skills/render/SKILL.md#render-stage): the h
 
 Sound: own shared sound capability (registry/renderer fields, asset-attached contact sounds, their tests); route sound generation requests to Ton rather than generating (docs/sound-generation-workflow.md#role-responsibilities).
 
+Figures (Requirement; user, 23 Nov 2026): this role has no Skill tool, so before you pose, move, check or report any character or animal, read .claude/skills/anatomy-check/SKILL.md by path, and .claude/skills/hand-drawing/SKILL.md when a hand or arm shows. Return the anatomy-check record lines and the sheet paths in the handoff; a frame with a posed figure and no record line is not reported as done.
+
 Checkpoint (docs/delivery-workflow.md#agent-invocation AI09): count your own tool calls. At about 80 calls or about 250k context, stop at the next clean point: finish the edit in hand, record progress, open items and evidence paths in the episode's build-notes.md, and return with what is done and what is left. Do not push on to finish the scope; the coordinator starts a fresh invocation for the rest.
