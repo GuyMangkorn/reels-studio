@@ -1,0 +1,121 @@
+{
+ "build": "voice-lock-build3.py",
+ "cut": {
+  "dip_s": [
+   4.135,
+   4.23
+  ],
+  "cut_A_s": 4.166,
+  "cut_B_s": 4.201,
+  "inserted_s": 0.21,
+  "aligned_L08_end_s": 3.84
+ },
+ "orus-x0.95-r2": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.33,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.52,
+    "end": 9.87,
+    "who": "INSPECTOR"
+   },
+   "L03": {
+    "start": 10.06,
+    "end": 13.1,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 13.29,
+    "end": 17.33,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 17.79,
+    "end": 20.0,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 20.34,
+    "end": 22.91,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 23.23,
+    "end": 28.35,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 28.54,
+    "end": 32.91,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 33.15,
+    "end": 35.47,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 35.84,
+    "end": 39.06,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 39.42,
+    "end": 43.63,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 43.84,
+    "end": 47.55,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 47.9,
+    "end": 54.61,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 54.8,
+    "end": 60.05,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 60.04,
+  "total_with_hold": 62.04,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L02",
+  "first_character_onset": 3.52,
+  "dialogue_share_letters": 0.294,
+  "dialogue_share_seconds": 0.376,
+  "note": "L08 end / L09 start set from the measured quiet run (32.91 s, 0.24 s long, to 33.15 s); whisper placed both at 32.58 s"
+ },
+ "seam_L08|L09_after": {
+  "gap_s": 0.24,
+  "f0_end_A": 201.7,
+  "f0_start_B": 166.4,
+  "chars_per_active_s_A": 12.85,
+  "chars_per_active_s_B": 16.59,
+  "rms_db_last0.5s_A": -14.0,
+  "rms_db_first0.5s_B": -21.3,
+  "quiet_gap_s_measured": 0.24
+ },
+ "seam_L08|L09_before": {
+  "gap_s": 0.0,
+  "f0_end_A": 201.7,
+  "f0_start_B": 166.7,
+  "chars_per_active_s_A": 12.85,
+  "chars_per_active_s_B": 16.59,
+  "rms_db_last0.5s_A": -14.0,
+  "rms_db_first0.5s_B": -20.7
+ },
+ "seam_L04|L05_ref": {
+  "gap_s": 0.44,
+  "f0_end_A": 194.3,
+  "f0_start_B": 134.8,
+  "chars_per_active_s_A": 15.36,
+  "chars_per_active_s_B": 16.41
+ }
+}

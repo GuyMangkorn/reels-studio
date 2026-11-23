@@ -102,6 +102,20 @@ export const CaptionShade = ({tl, cues, mode = 'band', strength, fps = 30, botto
   return <AbsoluteFill style={{pointerEvents: 'none', background}} />;
 };
 
+/**
+ * Caption backdrop fitted to the text (user, 22 Nov 2026): a soft rounded box exactly as wide as the caption's glyphs and as tall as its
+ * ink (`captionInk`: one line or two), plus `pad` px (default 20) each side, centred on x 540 (or `centerX`). Peak `opacity` is the lowest
+ * that reads on the brightest background the caption crosses (production-requirements#caption-backdrop). `width` is the glyph width in px
+ * after any fit-to-box scale; `scale` is the caption font scale (EP26 size is 1.4). Edges feather with a blur on the backdrop only.
+ */
+export const CaptionBox = ({width, lines, opacity, bottomEdgeY = 1344, scale = 1, pad = 20, centerX = 540}: {width: number; lines: number; opacity: number; bottomEdgeY?: number; scale?: number; pad?: number; centerX?: number}) => {
+  if (opacity <= 0) return null;
+  const ink = captionInk(bottomEdgeY, lines, scale);
+  const w = width + 2 * pad, h = ink.bottom - ink.top + 2 * pad;
+  return <div style={{position: 'absolute', left: centerX - w / 2, top: ink.center - h / 2, width: w, height: h, borderRadius: Math.min(h / 2, 34), pointerEvents: 'none',
+    background: `rgba(20,16,12,${opacity})`, filter: 'blur(5px)'}} />;
+};
+
 // ---- Timer ring and stamp (EDU-EP08-SHORT N7 / N9, Boss pass B). Both are screen-fixed, outside the picture camera (like Grade and
 // CaptionShade); geometry and clocks are pure and live in `timer-ring.ts` / `stamp.ts`.
 

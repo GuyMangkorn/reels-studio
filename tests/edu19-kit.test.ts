@@ -73,6 +73,22 @@ test('paintIdeaFinger and clipPainter draw the same marks as the episode', () =>
   assert.deepEqual(a.log, b.log);
 });
 
+test('clipPainter respects an elliptical aperture for brush marks and flat fills', () => {
+  const {p, log} = record();
+  const ellipse = kitClip(p, 540, 460, 420, 285);
+  const beyondBottom: Pt[] = [[500, 760], [560, 760], [560, 815], [500, 815]];
+  ellipse.brush.polygon(beyondBottom);
+  ellipse.brush.spline([[501, 785], [540, 795], [579, 785]], 0.3);
+  ellipse.flat('#e0c9aa', beyondBottom);
+  assert.equal(log.length, 0);
+
+  ellipse.brush.polygon([[533, 730], [550, 730], [550, 777], [533, 777]]);
+  assert.equal(log.length, 1);
+  assert.equal(log[0].startsWith('polygon'), true);
+  const [points] = JSON.parse(log[0].slice('polygon'.length)) as [Pt[]];
+  assert.ok(points.every(([x, y]) => ((x - 540) / 420) ** 2 + ((y - 460) / 285) ** 2 <= 1 + 1e-8));
+});
+
 test('wristWatchAt matches mumWatchAt', () => {
   const anchors = (hand: Pt): FigAnchors => ({lShoulder: [500, 700], lUpper: [520, 800], lHand: hand} as unknown as FigAnchors);
   for (const hand of [[540, 1000], [600, 760], [541, 901]] as Pt[]) {

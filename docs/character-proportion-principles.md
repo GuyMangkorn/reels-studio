@@ -79,6 +79,7 @@ Level 1 keeps a human-readable body while pushing it toward a cartoon read.
 | CP-F02 | Add slight asymmetry (brow height, mouth corner) so expressions do not look mechanical. |
 | CP-F03 | Brows carry anger and sadness. Give them a strong structure and heavy lids where the style needs expressiveness (the Aardman approach). |
 | CP-F04 | Use a fixed set of 16 mouth shapes per character (replacement mouths), not a muscle system. Aardman characters use roughly 16 replacement mouths. |
+| CP-F05 | **Requirement (user, 23 Nov 2026).** Scope: only the moustache (หนวด, the long hair on the upper lip), not a beard, goatee, sideburns or stubble. A moustache sits under the nose on the upper lip, above the mouth, in every view and expression, also with the mouth open or talking. It tilts and pitches with the head and never drops to the chin. A drawn-over moustache goes through the same head cock and pitch shift as the kit face. Check on a rendered close frame by measuring nose base, moustache bar, mouth and chin y ([anatomy-check](../.claude/skills/anatomy-check/SKILL.md)). Evidence: EDU-EP38-SHORT, `faceFrame` in `src/painted/edu38/props.ts`. |
 
 <a id="cp-p-arm-depth"></a>
 ## CP-P. Front-view arm depth (Default)

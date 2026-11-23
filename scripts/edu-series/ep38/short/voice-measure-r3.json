@@ -1,0 +1,131 @@
+{
+ "build": "voice-lock-build4.py",
+ "inputs": [
+  "voice3/s-L08.wav",
+  "voice3/s-L09.wav"
+ ],
+ "whisper_coverage": {
+  "L01": 0.98,
+  "L02": 0.78,
+  "L04": 0.96,
+  "L05": 0.78,
+  "L06": 0.95,
+  "L10": 0.98,
+  "L11": 1.0,
+  "L12": 0.91,
+  "L14": 0.94,
+  "L08": 0.78,
+  "L09": 0.95
+ },
+ "orus-x0.95-r3": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.33,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.52,
+    "end": 9.87,
+    "who": "INSPECTOR"
+   },
+   "L03": {
+    "start": 10.06,
+    "end": 13.1,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 13.29,
+    "end": 17.33,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 17.79,
+    "end": 20.0,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 20.34,
+    "end": 22.91,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 23.23,
+    "end": 28.35,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 28.54,
+    "end": 32.02,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 32.23,
+    "end": 35.75,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 35.93,
+    "end": 39.16,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 39.51,
+    "end": 43.72,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 43.93,
+    "end": 47.64,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 47.99,
+    "end": 54.7,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 54.9,
+    "end": 60.14,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 60.14,
+  "total_with_hold": 62.14,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L02",
+  "first_character_onset": 3.52,
+  "dialogue_share_letters": 0.294,
+  "dialogue_share_seconds": 0.374
+ },
+ "seam_L08|L09_native_rate": {
+  "gap_s_nominal": 0.22,
+  "gap_s_measured": 0.21,
+  "L08_dur_s": 3.48,
+  "L09_dur_s": 3.52,
+  "chars_per_active_s_L08": 14.47,
+  "chars_per_active_s_L09": 13.5,
+  "pace_ratio": 1.07,
+  "rms_db_whole_L08": -15.9,
+  "rms_db_whole_L09": -16.2,
+  "rms_db_last0.5s_L08": -17.5,
+  "rms_db_first0.5s_L09": -14.2,
+  "level_diff_db": 0.3,
+  "f0_end_L08": 135.0,
+  "f0_start_L09": 246.2
+ },
+ "neighbours_post_tempo": {
+  "L07_end_last0.5s_db": -18.5,
+  "L08_first0.5s_db": -17.0,
+  "L09_last0.5s_db": -18.0,
+  "L10_first0.5s_db": -13.8,
+  "gap_L07|L08_s": 0.19,
+  "gap_L09|L10_s": 0.18,
+  "line_rms_db": {
+   "L07": -15.9,
+   "L08": -15.9,
+   "L09": -16.2,
+   "L10": -14.3
+  }
+ }
+}

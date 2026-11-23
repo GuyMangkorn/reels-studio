@@ -1,0 +1,496 @@
+{
+ "coverage": {
+  "L01": 0.98,
+  "L02": 0.78,
+  "L04": 0.96,
+  "L05": 0.78,
+  "L06": 0.95,
+  "L08": 0.87,
+  "L09": 0.95,
+  "L10": 0.98,
+  "L11": 1.0,
+  "L12": 0.91,
+  "L14": 0.94
+ },
+ "passage_natural_gaps": {
+  "p-L04-06": {
+   "natural_gaps_s": [
+    0.08,
+    0.18
+   ]
+  },
+  "p-L08-09": {
+   "natural_gaps_s": [
+    0.0
+   ]
+  },
+  "p-L10-12": {
+   "natural_gaps_s": [
+    0.03,
+    0.03
+   ]
+  }
+ },
+ "orus-x1.00": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.17,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.37,
+    "end": 9.4,
+    "who": "INSPECTOR"
+   },
+   "L03": {
+    "start": 9.6,
+    "end": 12.48,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 12.68,
+    "end": 16.52,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 16.96,
+    "end": 19.06,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 19.38,
+    "end": 21.82,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 22.15,
+    "end": 27.02,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 27.22,
+    "end": 31.06,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 31.06,
+    "end": 33.62,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 34.0,
+    "end": 37.06,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 37.4,
+    "end": 41.4,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 41.6,
+    "end": 45.12,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 45.48,
+    "end": 51.86,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 52.06,
+    "end": 57.04,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 57.04,
+  "total_with_hold": 59.04,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L02",
+  "first_character_onset": 3.37,
+  "dialogue_share_letters": 0.294,
+  "dialogue_share_seconds": 0.376
+ },
+ "orus-x0.95": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.33,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.52,
+    "end": 9.87,
+    "who": "INSPECTOR"
+   },
+   "L03": {
+    "start": 10.06,
+    "end": 13.1,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 13.29,
+    "end": 17.33,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 17.79,
+    "end": 20.0,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 20.34,
+    "end": 22.91,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 23.23,
+    "end": 28.35,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 28.54,
+    "end": 32.58,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 32.58,
+    "end": 35.28,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 35.66,
+    "end": 38.88,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 39.24,
+    "end": 43.45,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 43.66,
+    "end": 47.37,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 47.72,
+    "end": 54.43,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 54.62,
+    "end": 59.87,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 59.86,
+  "total_with_hold": 61.86,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L02",
+  "first_character_onset": 3.52,
+  "dialogue_share_letters": 0.294,
+  "dialogue_share_seconds": 0.376
+ },
+ "kore-x1.00": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.17,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.37,
+    "end": 8.32,
+    "who": "NARR"
+   },
+   "L03": {
+    "start": 8.52,
+    "end": 11.41,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 11.61,
+    "end": 15.45,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 15.89,
+    "end": 17.99,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 18.31,
+    "end": 20.75,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 21.08,
+    "end": 25.94,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 26.14,
+    "end": 29.98,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 29.98,
+    "end": 32.54,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 32.92,
+    "end": 35.98,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 36.32,
+    "end": 40.32,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 40.52,
+    "end": 44.04,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 44.4,
+    "end": 50.78,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 50.98,
+    "end": 55.96,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 55.96,
+  "total_with_hold": 57.96,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L03",
+  "first_character_onset": 8.52,
+  "dialogue_share_letters": 0.208,
+  "dialogue_share_seconds": 0.269
+ },
+ "kore-x0.95": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.33,
+    "who": "NARR"
+   },
+   "L02": {
+    "start": 3.52,
+    "end": 8.74,
+    "who": "NARR"
+   },
+   "L03": {
+    "start": 8.93,
+    "end": 11.97,
+    "who": "INSPECTOR"
+   },
+   "L04": {
+    "start": 12.16,
+    "end": 16.2,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 16.66,
+    "end": 18.87,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 19.21,
+    "end": 21.78,
+    "who": "NARR"
+   },
+   "L07": {
+    "start": 22.1,
+    "end": 27.22,
+    "who": "INSPECTOR"
+   },
+   "L08": {
+    "start": 27.41,
+    "end": 31.45,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 31.45,
+    "end": 34.15,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 34.53,
+    "end": 37.75,
+    "who": "NARR"
+   },
+   "L11": {
+    "start": 38.11,
+    "end": 42.32,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 42.53,
+    "end": 46.24,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 46.59,
+    "end": 53.3,
+    "who": "INSPECTOR"
+   },
+   "L14": {
+    "start": 53.49,
+    "end": 58.74,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 58.73,
+  "total_with_hold": 60.73,
+  "odd_word_onset_L01": 0.0,
+  "first_character_line": "L03",
+  "first_character_onset": 8.93,
+  "dialogue_share_letters": 0.208,
+  "dialogue_share_seconds": 0.269
+ },
+ "seams": {
+  "L04|L05": {
+   "pass2": {
+    "gap_s": 0.44,
+    "f0_end_A": 194.3,
+    "f0_start_B": 134.8,
+    "chars_per_active_s_A": 15.36,
+    "chars_per_active_s_B": 16.41
+   },
+   "pass1": {
+    "gap_s": 0.2,
+    "f0_end_A": 187.9,
+    "f0_start_B": 195.9,
+    "chars_per_active_s_A": 16.1,
+    "chars_per_active_s_B": 14.35
+   }
+  },
+  "L05|L06": {
+   "pass2": {
+    "gap_s": 0.32,
+    "f0_end_A": 148.6,
+    "f0_start_B": 150.2,
+    "chars_per_active_s_A": 16.41,
+    "chars_per_active_s_B": 15.74
+   },
+   "pass1": {
+    "gap_s": 0.2,
+    "f0_end_A": 158.4,
+    "f0_start_B": 167.2,
+    "chars_per_active_s_A": 14.35,
+    "chars_per_active_s_B": 13.36
+   }
+  },
+  "L08|L09": {
+   "pass2": {
+    "gap_s": 0.0,
+    "f0_end_A": 201.7,
+    "f0_start_B": 166.7,
+    "chars_per_active_s_A": 12.85,
+    "chars_per_active_s_B": 16.59
+   },
+   "pass1": {
+    "gap_s": 0.2,
+    "f0_end_A": 157.9,
+    "f0_start_B": 175.2,
+    "chars_per_active_s_A": 11.22,
+    "chars_per_active_s_B": 14.74
+   }
+  },
+  "L10|L11": {
+   "pass2": {
+    "gap_s": 0.34,
+    "f0_end_A": 210.5,
+    "f0_start_B": 217.2,
+    "chars_per_active_s_A": 16.19,
+    "chars_per_active_s_B": 15.38
+   },
+   "pass1": {
+    "gap_s": 0.2,
+    "f0_end_A": 200.8,
+    "f0_start_B": 179.8,
+    "chars_per_active_s_A": 12.5,
+    "chars_per_active_s_B": 15.58
+   }
+  },
+  "L11|L12": {
+   "pass2": {
+    "gap_s": 0.2,
+    "f0_end_A": 249.4,
+    "f0_start_B": 266.7,
+    "chars_per_active_s_A": 15.38,
+    "chars_per_active_s_B": 17.33
+   },
+   "pass1": {
+    "gap_s": 0.2,
+    "f0_end_A": 179.8,
+    "f0_start_B": 182.2,
+    "chars_per_active_s_A": 15.58,
+    "chars_per_active_s_B": 13.97
+   }
+  }
+ },
+ "clip_metrics": {
+  "p-L01": {
+   "f0_median_hz": 229.7,
+   "f0_spread_hz": 95.6,
+   "voiced_frames": 263,
+   "centroid_hz": 1506.4,
+   "active_s": 3.02,
+   "chars": 43,
+   "chars_per_active_s": 14.238
+  },
+  "p-L02k": {
+   "f0_median_hz": 221.2,
+   "f0_spread_hz": 157.6,
+   "voiced_frames": 343,
+   "centroid_hz": 2270.2,
+   "active_s": 4.76,
+   "chars": 64,
+   "chars_per_active_s": 13.445
+  },
+  "p-L04-06": {
+   "f0_median_hz": 173.9,
+   "f0_spread_hz": 124.6,
+   "voiced_frames": 606,
+   "centroid_hz": 1609.6,
+   "active_s": 8.58,
+   "chars": 126,
+   "chars_per_active_s": 14.685
+  },
+  "p-L08-09": {
+   "f0_median_hz": 188.2,
+   "f0_spread_hz": 100.5,
+   "voiced_frames": 437,
+   "centroid_hz": 2067.5,
+   "active_s": 5.98,
+   "chars": 83,
+   "chars_per_active_s": 13.88
+  },
+  "p-L10-12": {
+   "f0_median_hz": 219.2,
+   "f0_spread_hz": 138.1,
+   "voiced_frames": 719,
+   "centroid_hz": 1776.1,
+   "active_s": 9.87,
+   "chars": 152,
+   "chars_per_active_s": 15.4
+  },
+  "p-L14": {
+   "f0_median_hz": 220.2,
+   "f0_spread_hz": 111.4,
+   "voiced_frames": 317,
+   "centroid_hz": 1835.1,
+   "active_s": 4.56,
+   "chars": 66,
+   "chars_per_active_s": 14.474
+  }
+ }
+}
