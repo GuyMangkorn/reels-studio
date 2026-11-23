@@ -5,7 +5,7 @@ type: project
 updated: 2026-11-23
 ---
 
-The user chose "ลองเป็นหมวดทดลอง" for science-based What If concepts on the edu channel: Preaw may pitch at most one What If among the six concepts of a round, and Boat checks that each consequence told has a source. The same day the user approved the long list (30 one-line ideas, then six) for every ideation round.
+The user chose "ลองเป็นหมวดทดลอง" for science-based What If concepts on the edu channel: Preaw may pitch at most one What If among the six concepts of a round, and Boat checks that each consequence told has a source. The same day the user approved the long list (30 one-line ideas, then six) for every ideation round, and said the ideas outside the six stay available for later rounds ("ไม่ใช่ไม่เอาเลย").
 
 **Why:** the user wants more creative topics ("จะได้เพิ่มความ creative ในการหาหัวข้อ") and brought a What If ideation prompt; the channel otherwise tells true stories.
 
