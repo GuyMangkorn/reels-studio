@@ -385,8 +385,15 @@ def publish(a):
         rel = stored_or_put(a.cover, f'projects/{home}/renders/{cid}/covers')
         if os.path.splitext(rel)[1].lower() not in ('.png', '.jpg', '.jpeg', '.webp'): return fail(f'{rel}: a cover is a picture')
         changed.append(('cover', f'{cid}_cover{os.path.splitext(rel)[1].lower()}', rel))
-    if not changed and not a.posted and a.title is None: return fail(f'{cid}: nothing to publish (give --video, --cover, --posted or --title)')
-    if changed and not a.reason: sys.exit('bad arguments: --reason is required when a file changes')
+    if a.copy and not (os.path.isfile(a.copy) and a.copy.endswith('.md')): return fail(f'{a.copy}: the publish copy is a Markdown file (scripts/<episode>/publish-copy.md)')
+    if a.scheduled:
+        if not a.youtube: sys.exit('bad arguments: --scheduled needs --youtube <video id>')
+        try: when = datetime.datetime.fromisoformat(a.scheduled.replace('Z', '+00:00'))
+        except ValueError: return fail(f'{a.scheduled}: not an ISO time')
+        if when.tzinfo is None: return fail(f'{a.scheduled}: give a timezone, e.g. 2026-11-25T18:00+07:00')
+    if not changed and not a.copy and not a.posted and not a.scheduled and a.title is None:
+        return fail(f'{cid}: nothing to publish (give --video, --cover, --copy, --scheduled, --posted or --title)')
+    if (changed or a.copy) and not a.reason: sys.exit('bad arguments: --reason is required when a file changes')
     os.makedirs(folder, exist_ok=True)
     history = os.path.join(folder, 'history.tsv'); new_history = not os.path.exists(history)
     with open(history, 'a', encoding='utf-8') as h:
@@ -398,6 +405,14 @@ def publish(a):
             row = manifest()[rel]
             meta[kind] = {'file': name, 'source': rel, 'sha256': row['sha256'], 'commit': row['commit']}
             h.write('\t'.join([today, kind, name, row['sha256'], rel, row['commit'], a.reason or '']) + '\n')
+        if a.copy:
+            name = f'{cid}_copy.md'; shutil.copyfile(a.copy, os.path.join(folder, name))
+            sha = hashlib.sha256(open(a.copy, 'rb').read()).hexdigest()
+            meta['copy'] = {'file': name, 'source': os.path.relpath(a.copy), 'sha256': sha}
+            h.write('\t'.join([today, 'copy', name, sha, os.path.relpath(a.copy), '', a.reason]) + '\n')
+        if a.scheduled:
+            meta['scheduled'] = {'at': a.scheduled, 'youtube': a.youtube}
+            h.write('\t'.join([today, 'scheduled', '', '', f'youtube {a.youtube}', '', a.scheduled]) + '\n')
         if a.posted:
             meta['posted'] = a.posted
             h.write('\t'.join([today, 'posted', '', '', '', '', a.posted]) + '\n')
@@ -405,6 +420,7 @@ def publish(a):
     if changed:
         waiting = [k for k in ('video', 'cover') if not meta.get(k)]
         meta['status'] = ('waiting: ' + ', '.join(waiting) if waiting else 'ready') if not meta.get('posted') else f"re-cut after posting {meta['posted']}: post again or keep"
+    if a.scheduled and not meta.get('posted'): meta['status'] = f'scheduled {a.scheduled} (youtube {a.youtube})'
     if a.posted: meta['status'] = f'posted {a.posted}'
     meta['updated'] = today
     with open(meta_path, 'w', encoding='utf-8') as f: json.dump(meta, f, ensure_ascii=False, indent=2); f.write('\n')
@@ -529,6 +545,9 @@ def main():
     p = sub.add_parser('publish', help='set the MP4/cover the user posts: publish/<PROJECT>/<ID>/')
     p.add_argument('id', help='composition ID'); p.add_argument('--video', help='stored delivery render (default: the newest)')
     p.add_argument('--cover', help='store path or local file of the picked cover'); p.add_argument('--posted', metavar='YYYY-MM-DD')
+    p.add_argument('--copy', help='the episode publish copy (scripts/<episode>/publish-copy.md, task step W6d)')
+    p.add_argument('--scheduled', metavar='ISO-TIME', help='YouTube publish time of a scheduled upload (W8.3); needs --youtube')
+    p.add_argument('--youtube', metavar='VIDEO-ID')
     p.add_argument('--title'); p.add_argument('--reason', help='why the file changes (required when one does)')
     p.set_defaults(fn=publish)
     p = sub.add_parser('backfill-chat'); p.add_argument('transcripts', nargs='+', help='transcript globs (Claude Code / Codex .jsonl)')
