@@ -95,3 +95,15 @@ test('clear returns the role to its pinned agent; bad input is refused and a bro
   writeFileSync(routing, '{broken');
   assert.equal(hook({subagent_type: 'boss-apply', prompt: 'build'}), null);
 });
+
+test('an apply pass sent to film or boss is pointed at the child agent unless marked design-pass', () => {
+  const rows = hook({subagent_type: 'film', description: 'Film rows R3 EP33', prompt: 'write rows'});
+  assert.equal(rows.permissionDecision, 'deny');
+  assert.match(rows.permissionDecisionReason, /subagent_type: film-apply/);
+  const intake = hook({subagent_type: 'boss', description: 'EP31 W8.4 kit intake (Boss)', prompt: 'file'});
+  assert.match(intake.permissionDecisionReason, /subagent_type: boss-apply/);
+  assert.equal(hook({subagent_type: 'film', description: 'Film rows R3', prompt: 'design-pass: rows change the look\nwrite'}), null);
+  assert.equal(hook({subagent_type: 'film', description: 'Film W3 look frames EP30', prompt: 'the rows are in review-rows.json'}), null);
+  assert.equal(hook({subagent_type: 'boss', description: 'Boss fix round 2 inspector arms', prompt: 'fix'}), null);
+  assert.equal(hook({subagent_type: 'film-apply', description: 'Film rows R3', prompt: 'write rows'}), null);
+});
