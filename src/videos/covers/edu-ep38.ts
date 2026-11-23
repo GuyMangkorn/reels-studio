@@ -38,5 +38,51 @@ export const EDU38_PICS: Cover[] = [
   ]),
 ];
 
-export const EDU38_COVERS: Cover[] = EDU38_PICS; // pick 2 not started
+/**
+ * EDU-EP38-SHORT-COVERS: pick 2 (cover-design skill sections 3-7), Cover, 2026-11-23. User picked picture P5 (painted EDU38-CV1, local 15) on 23 Nov 2026;
+ * pick-1 grade and red circle on the tail stump kept. Hook sheet: the PIC header above (SCRIPT-R2, FACT-R2). Bands: lower dark ground y 1150-1500 (C1, C2, C4, C5);
+ * C3 only: the dark top y 250-700 (edge grade). Nothing shown beyond tails, the tailless rat and the inspector (no farm, no tails-filled desk).
+ * Accent #f4c660 (gold of the inspector's tails and the series look). Last baseline 1445 (CV06 limit 1540). Constraints kept (FACT-R2): not "เต็มเมือง" alone (OF05),
+ * "ตามรายงาน" beside 20,000 (L08), no farm word (L12-L13 reveal), no "หนูหมด/เพิ่ม" claim (F014).
+ *
+ * Candidates (one text angle each; every word said or shown in the film):
+ *   C1 survival bet   "ซื้อหางหนู / เวิร์กมั้ย?"          accent line 2  yes/no; L01-L02 "หางหนู... ซื้อหางจริงนะ", answer L10-L14
+ *   C2 you            "ถ้าคุณ / เป็นผู้ตรวจ?"             accent line 2  L03-L04, L14 "ท่านผู้ตรวจ"; invites the viewer into the inspector's seat
+ *   C3 extreme number "20,000 / ตัวในวันเดียว / ตามรายงาน" accent number  L08 "เกิน 20,000 ตัวในวันเดียว ตามรายงาน"; top band
+ *   C4 odd detail     "หนูเป็น ๆ / ไม่มีหาง!"              accent line 2 on a sticker  L10 "หนูเป็น ๆ ไม่มีหาง"; the picture's circled stump
+ *   C5 contradiction  "จ่ายค่าหาง / หนูยังอยู่!"           accent line 2  L06 (pay for tails), L10-L11 (rats left alive)
+ *   Not used: "ฟาร์ม", "หางเต็มโต๊ะ" (L12, L14 punchlines), "เต็มเมือง" (OF05), "ทันสมัย" (L14 callback), any real name.
+ * Titles (skill section 4, CV11; scores and pairs in scripts/edu-series/ep38/cover/notes.md):
+ *   T1 you transformed "ถ้าคุณจ่ายเงินซื้อหางหนู… หนูจะหมดมั้ย?"          L03-L06, answer L10-L14 (no population claim: the bet is "will it work")
+ *   T2 survival yes/no "จ่ายเงินแลกหางหนู ไล่หนูได้มั้ย?"                  L04-L06, L10-L13
+ *   T3 contradiction   "ให้เงินล่าหนู… ทำไมเจอหนูไม่มีหาง?"                L06, L10-L11 (outside town, "นอกเมือง" stays in the film)
+ *   T4 scale / extreme "รายงานล่าหนู 20,000 ตัวใน 1 วัน… จริงมั้ย?"         L08 (reported tally, F003), L09 "ปั่น"
+ *   T5 myth / mistake  "ฝรั่งเศสซื้อหางหนู ปี 1902… พลาดตรงไหน?"           L02, L05, L10-L14
+ */
+const CV = {plate: 'EDU38-CV1', local: 15, scrim: false as const};
+const RING: NonNullable<CoverLayout['elements']> = [
+  {kind: 'ellipse', cx: 604, cy: 924, rx: 92, ry: 82, stroke: '#1d1612', sw: 26},
+  {kind: 'ellipse', cx: 604, cy: 924, rx: 92, ry: 82, stroke: '#ff5d49', sw: 14},
+];
+const LOW: CoverLayout = {grade: {vignette: 0.12, edge: {side: 'bottom', size: 560, opacity: 0.12}}, elements: [...mark, ...RING]};
+const TOP: CoverLayout = {grade: {vignette: 0.12, edge: {side: 'top', size: 700, opacity: 0.4}}, elements: [...mark, ...RING]};
+const STICKER = {label: {color: '#ff5d49', ink: '#ffffff', pad: 0.3}};
+export const EDU38_COVERS: Cover[] = [
+  {...CV, id: 'C1-bet-worth', lines: [
+    {text: 'ซื้อหางหนู', y: 1280, size: 150, x: 540},
+    {text: 'เวิร์กมั้ย?', y: 1445, size: 170, accent: true, x: 540}], layout: LOW},
+  {...CV, id: 'C2-you-inspector', lines: [
+    {text: 'ถ้าคุณ', y: 1280, size: 150, x: 540},
+    {text: 'เป็นผู้ตรวจ?', y: 1445, size: 160, accent: true, x: 540}], layout: LOW},
+  {...CV, id: 'C3-number-20000', lines: [
+    {text: '20,000', y: 440, size: 250, accent: true, x: 540},
+    {text: 'ตัวในวันเดียว', y: 565, size: 110, x: 540},
+    {text: 'ตามรายงาน', y: 640, size: 62, x: 540}], layout: TOP},
+  {...CV, id: 'C4-alive-tailless', lines: [
+    {text: 'หนูเป็น ๆ', y: 1280, size: 150, x: 540},
+    {text: 'ไม่มีหาง!', y: 1445, size: 170, accent: true, x: 540, look: STICKER}], layout: LOW},
+  {...CV, id: 'C5-paid-alive', lines: [
+    {text: 'จ่ายค่าหาง', y: 1280, size: 150, x: 540},
+    {text: 'หนูยังอยู่!', y: 1445, size: 165, accent: true, x: 540}], layout: LOW},
+];
 export const EDU38_COVER_STYLE: CoverStyle = {accent: '#f4c660'};
