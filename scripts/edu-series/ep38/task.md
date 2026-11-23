@@ -38,6 +38,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-22, Film (W5.1 timed scen
 - [ ] W6c Cover and title (Cover role, `subagent_type: cover`)
   - [x] W6c.1 Pick 1: five pictures, picture chosen (`<ID>-PIC-COVERS`): P5 CV1 tailless giant rat (user, 23 Nov 2026)
   - [x] W6c.2 Pick 2: five texts and five titles, user picks cover and title (`<ID>-COVERS`): cover C3 "20,000 ตัวในวันเดียว", title T2 "จ่ายเงินแลกหางหนู ไล่หนูได้มั้ย?" (user, 23 Nov 2026)
+- [x] W6d Publish copy (2026-11-23, Cover): short/publish-copy.md (user passed, 23 Nov 2026)
 - [x] W7 Pinned (17/17 shots, 17 scenes, 23 Nov 2026; `pin.mjs pin` per shot on the timing.ts ranges because the review rows carry no frame numbers)
 - [ ] W8 Deliver
   - [ ] W8.1 Assembled from the cache, picture lock
