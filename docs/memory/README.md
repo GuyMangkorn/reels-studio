@@ -25,5 +25,6 @@
 - [Dialogue share test](dialogue-share-test.md) — next 3 edu Shorts: character dialogue 30–40%, first line before 4 s, measure after 7 days (user, 22 Nov 2026)
 - [Hook first seconds test](hook-first-seconds-test.md) — next edu Shorts: odd word in the caption and a picture change within 1.5 s; target Studio "Stayed to watch" 75%+ (user, 22 Nov 2026)
 - [Body stakes pitch line](body-stakes-pitch-line.md) — edu ideation: concepts where the viewer's body is in the situation are listed first; a score, not a gate (user, 22 Nov 2026)
+- [Edu free topic](edu-free-topic.md) — edu ideation: no category pick, ER08 not a gate at the pitch, hook judged at the script (user, 23 Nov 2026)
 - [What If trial slot](what-if-trial-slot.md) — edu ideation: at most one science-based What If concept in six, Boat sources each consequence; review after three posted (user, 23 Nov 2026)
 - [Plate-tickets trial ended](plate-tickets-trial-ended.md) — one Sonnet Boss pass per ticket cost ~3x on EDU-EP30; Boss builds in beat batches (user, 20 Nov 2026)
