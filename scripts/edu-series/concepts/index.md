@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C143**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C148**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -103,5 +103,10 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C140 | ญี่ปุ่นเก็บภาษีคน ไปสร้างบ้านให้หมาเกือบแสนตัว (CAT02) | picked | EDU-EP36-SHORT | R24 | [C140.md](C140.md) |
 | C141 | สยามจะส่งช้างไปให้อเมริกา แล้วลินคอล์นต้องเขียนจดหมายปฏิเสธ (CAT02) | picked | EDU-EP37-SHORT | R24 | [C141.md](C141.md) |
 | C142 | ฝรั่งเศสจ่ายเงินซื้อหางหนู แล้วฮานอยก็มีฟาร์มหนู (CAT02) | picked | EDU-EP38-SHORT | R24 | [C142.md](C142.md) |
+| C143 | ทำไมนั่งพับเพียบนาน ๆ แล้วลุกขึ้นมา ขาไม่ใช่ของเรา (CAT01) | picked | EDU-EP40-SHORT | R25 | [C143.md](C143.md) |
+| C144 | ทำไมโดนแมงกะพรุน ห้ามให้เพื่อนฉี่ใส่ (CAT01) | pitched | - | R25 | [C144.md](C144.md) |
+| C145 | ทำไมกะลาสีเรือสมัยก่อน ฟันหลุดกลางทะเล (CAT02) | pitched | - | R25 | [C145.md](C145.md) |
+| C146 | ทำไมเมืองนี้ห้ามคนตาย (wild card) (CAT03) | pitched | - | R25 | [C146.md](C146.md) |
+| C147 | ทำไมสนามบินแก้คนบ่นรอกระเป๋า ด้วยการให้เดินไกลขึ้นหกเท่า (CAT04) | pitched | - | R25 | [C147.md](C147.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md).

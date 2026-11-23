@@ -1,0 +1,325 @@
+{
+ "build": "voice-lock-build.py",
+ "gap_s": 0.2,
+ "replay_silence_s": 1.0,
+ "hold_s": 2.0,
+ "fade_ms": 8.0,
+ "pause_cap_s": 0.3,
+ "narr_read_s": 29.92,
+ "line_spans_in_read_s": {
+  "L02": [
+   0.28,
+   1.78
+  ],
+  "L04": [
+   1.9,
+   2.64
+  ],
+  "L05": [
+   3.15,
+   5.16
+  ],
+  "L07": [
+   5.65,
+   8.47
+  ],
+  "L09": [
+   8.82,
+   13.0
+  ],
+  "L12": [
+   13.44,
+   15.84
+  ],
+  "L14": [
+   16.28,
+   22.0
+  ],
+  "L15": [
+   22.49,
+   25.71
+  ],
+  "L16": [
+   26.23,
+   29.64
+  ]
+ },
+ "passages": {
+  "n1": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 1.56
+  },
+  "n2": {
+   "natural_gaps_between_lines_s": [
+    0.51
+   ],
+   "capped": 1,
+   "dur_native_s": 3.11
+  },
+  "n3": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 2.88
+  },
+  "n4": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 4.24
+  },
+  "n5": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 2.46
+  },
+  "n6": {
+   "natural_gaps_between_lines_s": [
+    0.49,
+    0.52
+   ],
+   "capped": 2,
+   "dur_native_s": 13.01
+  }
+ },
+ "first_word_whisper": {
+  "L01": "ขาชาไม่ใช่ตอ",
+  "L10": "เจมยกสำรับเป",
+  "L17": "ข้าจะมันกันใ"
+ },
+ "track-x1.00": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.25,
+    "who": "JAMES"
+   },
+   "L02": {
+    "start": 3.48,
+    "end": 4.98,
+    "who": "NARR"
+   },
+   "L03": {
+    "start": 5.21,
+    "end": 8.55,
+    "who": "JAMES"
+   },
+   "L04": {
+    "start": 8.78,
+    "end": 9.52,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 9.82,
+    "end": 11.83,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 12.06,
+    "end": 14.45,
+    "who": "JAMES"
+   },
+   "L07": {
+    "start": 14.68,
+    "end": 17.5,
+    "who": "NARR"
+   },
+   "L08": {
+    "start": 17.73,
+    "end": 21.13,
+    "who": "JAMES"
+   },
+   "L09": {
+    "start": 21.36,
+    "end": 25.54,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 25.77,
+    "end": 28.38,
+    "who": "MOTHER"
+   },
+   "L11": {
+    "start": 28.58,
+    "end": 29.1,
+    "who": "JAMES"
+   },
+   "L12": {
+    "start": 30.33,
+    "end": 32.73,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 32.96,
+    "end": 37.35,
+    "who": "JAMES"
+   },
+   "L14": {
+    "start": 37.58,
+    "end": 43.3,
+    "who": "NARR"
+   },
+   "L15": {
+    "start": 43.6,
+    "end": 46.82,
+    "who": "NARR"
+   },
+   "L16": {
+    "start": 47.12,
+    "end": 50.53,
+    "who": "NARR"
+   },
+   "L17": {
+    "start": 50.76,
+    "end": 53.13,
+    "who": "FATHER"
+   },
+   "L18": {
+    "start": 53.33,
+    "end": 54.04,
+    "who": "JAMES"
+   },
+   "L19": {
+    "start": 54.24,
+    "end": 55.15,
+    "who": "FATHER"
+   }
+  },
+  "speech_end": 55.15,
+  "total_with_hold": 57.15,
+  "first_spoken_L01_onset": 0.0,
+  "dialogue_share_letters": 0.393,
+  "dialogue_share_seconds": 0.479,
+  "cause_to_call_L09_start_to_L11_end_s": 7.74,
+  "cause_L09_start_to_replay_end_s": 8.97
+ },
+ "track-x1.05": {
+  "lines": {
+   "L01": {
+    "start": 0.0,
+    "end": 3.09,
+    "who": "JAMES"
+   },
+   "L02": {
+    "start": 3.32,
+    "end": 4.75,
+    "who": "NARR"
+   },
+   "L03": {
+    "start": 4.98,
+    "end": 8.16,
+    "who": "JAMES"
+   },
+   "L04": {
+    "start": 8.38,
+    "end": 9.08,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 9.37,
+    "end": 11.28,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 11.5,
+    "end": 13.78,
+    "who": "JAMES"
+   },
+   "L07": {
+    "start": 14.02,
+    "end": 16.7,
+    "who": "NARR"
+   },
+   "L08": {
+    "start": 16.94,
+    "end": 20.17,
+    "who": "JAMES"
+   },
+   "L09": {
+    "start": 20.4,
+    "end": 24.38,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 24.61,
+    "end": 27.1,
+    "who": "MOTHER"
+   },
+   "L11": {
+    "start": 27.3,
+    "end": 27.8,
+    "who": "JAMES"
+   },
+   "L12": {
+    "start": 29.02,
+    "end": 31.31,
+    "who": "NARR"
+   },
+   "L13": {
+    "start": 31.54,
+    "end": 35.72,
+    "who": "JAMES"
+   },
+   "L14": {
+    "start": 35.96,
+    "end": 41.41,
+    "who": "NARR"
+   },
+   "L15": {
+    "start": 41.69,
+    "end": 44.76,
+    "who": "NARR"
+   },
+   "L16": {
+    "start": 45.05,
+    "end": 48.29,
+    "who": "NARR"
+   },
+   "L17": {
+    "start": 48.52,
+    "end": 50.78,
+    "who": "FATHER"
+   },
+   "L18": {
+    "start": 51.0,
+    "end": 51.67,
+    "who": "JAMES"
+   },
+   "L19": {
+    "start": 51.88,
+    "end": 52.75,
+    "who": "FATHER"
+   }
+  },
+  "speech_end": 52.76,
+  "total_with_hold": 54.76,
+  "first_spoken_L01_onset": 0.0,
+  "dialogue_share_letters": 0.393,
+  "dialogue_share_seconds": 0.479,
+  "cause_to_call_L09_start_to_L11_end_s": 7.4,
+  "cause_L09_start_to_replay_end_s": 8.62
+ },
+ "pick": {
+  "track": "track-x1.00",
+  "by": "user, 23 Nov 2026 (\"เอา 1.00\")",
+  "note": "x1.05 kept as an unpicked alternative"
+ },
+ "L01_reread_r2": {
+  "variant": "v4",
+  "voice": "Puck",
+  "style": "tense urgent whisper, crisp clear syllables, speaking very quickly",
+  "text": "ขาชา, ไม่ใช่ตอนนี้ ไม่ใช่ตอนนี้",
+  "whisper_large_v3_no_prompt": "ขาชา ไม่ใช่ตอนนี้ ไม่ใช่ตอนนี้",
+  "word_span_s": [
+   0.5,
+   1.2
+  ],
+  "word_len_s": 0.7,
+  "rejected": {
+   "v1": "heard ok, word 0.78 s, 3.92 s clip",
+   "v2": "spaced \"ขา ชา\", heard ok, 0.78 s, 4.24 s",
+   "v3": "heard \"ค้าช่า\"",
+   "r1": "heard \"ค่ะ\" without prompt, word about 1 s"
+  },
+  "requests_today": 15
+ }
+}
