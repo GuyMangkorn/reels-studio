@@ -1,6 +1,6 @@
 # Tasks — EP42
 
-Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-23, coordinator
+Record: [delivery.md](delivery.md) · Review: fast lane + RV listen · Updated: 2026-11-23, coordinator
 
 ## EDU-EP42-SHORT
 
@@ -26,7 +26,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-23, 
   - [ ] W3.2 **R2** Look frames approved (look lock)
   - [ ] W3.3 **R2** Storyboard passed (0/N shots)
 - [ ] W4 Voice lock
-  - [ ] W4.1 Voice chosen (fast lane: the channel's latest locked read)
+  - [ ] W4.1 **RV** User picks the pace from the ≤ 10 s sample at 0.95 and 1.00 (voice and style: the channel's latest locked read)
   - [ ] W4.2 Narration generated and measured
   - [ ] W4.3 **R2** User approves the voice
 - [ ] W5 Draft
