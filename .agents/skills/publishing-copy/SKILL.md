@@ -5,7 +5,7 @@ description: "Titles, cover subtitles, platform descriptions and hashtags for pu
 
 # Publishing copy for ทำไมล่ะ
 
-**Status:** procedure for the coordinator. Research and platform rules checked 21 Nov 2026 (Asia/Bangkok). Path wording was aligned to this repo when the skill was filed. Do not post; the user approves every publish.
+**Status:** procedure for the Cover role, task step W6d, run after the user picks the cover and title in pick 2 (user, 23 Nov 2026; [publish-copy step](../../../docs/delivery-workflow.md#publish-copy-step)); the coordinator runs it itself only for an episode outside the pipeline. Output: `scripts/<episode>/publish-copy.md` in the [output template](#output-template); the coordinator copies it to the publish folder (`store.py publish --copy`) and uses it for the [scheduled upload](../../../docs/delivery-workflow.md#scheduled-upload). Research and platform rules checked 21 Nov 2026 (Asia/Bangkok). Path wording was aligned to this repo when the skill was filed. Do not post; the user approves every publish.
 
 This skill writes the **publish package**: three title options, cover subtitle options, and captions/descriptions/hashtags for each platform. It does **not** design the cover picture, run Cover's two-pick flow, or invent a new hook. Titles and cover text follow the [cover-design skill](../cover-design/SKILL.md) (legitbait CV04, ~40-character titles [CV11](../cover-design/SKILL.md#4-title-cv11), cover text does not repeat the cover headline CV02). Claims and hedges follow the episode's fact-check and the [editorial skill](../editorial/SKILL.md). Audience-facing Thai follows the edu channel's [script rules](../../../channels/edu/script.md). Authoring in this file is English; do not rewrite approved Thai narration to sound more formal.
 
@@ -55,7 +55,7 @@ If a path is missing, say so. Do not draft from memory of an older episode.
 7. **Write `อย่าแก้จุดนี้`** — every hedge the fact-check requires (full list on the Notion/package page; the top two or three in a chat report).
 8. **Write the status line** and GitHub `main` source links (script, fact-check, research, cover, delivery).
 9. **Self-check** with the [checklist](#rules-and-hedges-checklist). Count title characters. Count hashtags per platform. Confirm no `#fyp`, no emoji, no arrows, no unsupported absolutes.
-10. **Hand back** the package. Do not post. Do not update Notion unless the user asked for that in the same request.
+10. **Hand back** the package: write it to `scripts/<episode>/publish-copy.md`, tick W6d with `scripts/ep.py`, and return the path. Do not post. Do not update Notion unless the user asked for that in the same request.
 
 ## Titles
 
