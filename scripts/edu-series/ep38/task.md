@@ -42,7 +42,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-22, Film (W5.1 timed scen
 - [x] W7 Pinned (17/17 shots, 17 scenes, 23 Nov 2026; `pin.mjs pin` per shot on the timing.ts ranges because the review rows carry no frame numbers)
 - [ ] W8 Deliver
   - [ ] W8.1 Assembled from the cache, picture lock
-  - [ ] W8.2 Delivery render and cover published (`publish/<channel>/<PROJECT>/<ID>/`)
+  - [x] W8.2 Delivery render and cover published (`publish/<channel>/<PROJECT>/<ID>/`) (23 Nov 2026: video + cover C3 + copy)
   - [ ] W8.3 Posted to the channel (user, date; `publish --posted`)
   - [ ] W8.4 Kit intake: new people, outfits, animals, poses, sets filed (KIT-P01)
 - 2026-11-22: EP38 is **trial episode 1 of 3** for ER15 (first 1.5 s) and ER16 (dialogue share 30–40%, first character line before 4 s), requested by the channel-analytics session. R2 measured: inspector share 30.4% (159/523 Thai letters), first character line about 3.09 s (estimated), length about 56.6 s. After posting, the measure is YouTube Studio's "Stayed to watch", target 75% or more, which the user reads from Studio; the API ratio is not a substitute. Baseline: EP26 79.9%, EP05 78.5%, EP31 56.1%, EP32 54.1%.
