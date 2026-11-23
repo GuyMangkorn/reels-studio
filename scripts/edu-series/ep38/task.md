@@ -36,7 +36,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-22, Film (W5.1 timed scen
   - [x] W5.3 Draft passed (17/17 user-passed: "ผ่านหมด" in chat, 23 Nov 2026, on draft cut W53-r5; sound check exceptions B04/B05 bed and B06 last coin passed by ear; integrated by Editor 23 Nov 2026, [build-notes](build-notes.md#w53-editor-draft-notes-23-nov-2026))
 - [x] W6 Final passed (user "ผ่าน" on the whole video, 23 Nov 2026; delivery file `projects/edu/EDU/renders/EDU-EP38-SHORT/243764b6ffe4-dirty-202611231106/EDU-EP38-SHORT.mp4`)
 - [ ] W6c Cover and title (Cover role, `subagent_type: cover`)
-  - [ ] W6c.1 Pick 1: five pictures, picture chosen (`<ID>-PIC-COVERS`)
+  - [x] W6c.1 Pick 1: five pictures, picture chosen (`<ID>-PIC-COVERS`): P5 CV1 tailless giant rat (user, 23 Nov 2026)
   - [ ] W6c.2 Pick 2: five texts and five titles, user picks cover and title (`<ID>-COVERS`)
 - [x] W7 Pinned (17/17 shots, 17 scenes, 23 Nov 2026; `pin.mjs pin` per shot on the timing.ts ranges because the review rows carry no frame numbers)
 - [ ] W8 Deliver
