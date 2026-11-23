@@ -135,9 +135,9 @@ A Long picks one hook for its opening. Skip the question when the user names the
 **Requirement (user, 2 Nov 2026):** every new video starts with an ideation round before Boat research, so the channel looks for the best concept instead of repeating its defaults. The user skips it for one video by naming the concept (genre, format and visual medium) in the prompt; record `W0 N/A — concept given by user` with their words. Re-edits and new versions of an existing deliverable skip it.
 
 0. **Category pick** (channel with a category index, e.g. [edu](../channels/edu/categories.md#category-pick)): the coordinator shows the index and the user picks before Preaw pitches, unless the prompt names a category or concept.
-1. **Preaw pitches** (one invocation) `scripts/<episode>/concepts.md`: six concepts `C1`–`C6` on the user's topic, or on topics Preaw proposes when the user gives none. Every concept belongs to the deliverable's [channel](../channels/README.md) and follows its channel files: the coordinator names the channel before this pass ([CH01](../channels/README.md#rules)) and passes `channels/<id>/channel.md` and, when it exists, `script.md` by path. Spread inside the channel: at least three clearly different angles (subject area, story shape or tone, as the channel file allows), at least two visual mediums, and one wild card that the current kit and [project defaults](#project-defaults) cannot make. A concept that belongs to the other channel is not pitched; Preaw notes it in one line at the end of the file for the user. Each concept gives: ID, Thai working title, genre, a one- or two-sentence logline, the hook's opening line in Thai, a 3–5 beat outline, ending type, voice and tone, why it would hold a viewer (hook mechanism, payoff, why someone would share it) and research load (none, general knowledge, named real case). Edu-channel concepts add the [pitch check](../channels/edu/script.md#edu-short-retention) (ER08); another channel adds its own check once its `script.md` has one.
+1. **Preaw pitches** (one invocation) `scripts/<episode>/concepts.md`: six concepts `C1`–`C6` on the user's topic, or on topics Preaw proposes when the user gives none. Every concept belongs to the deliverable's [channel](../channels/README.md) and follows its channel files: the coordinator names the channel before this pass ([CH01](../channels/README.md#rules)) and passes `channels/<id>/channel.md` and, when it exists, `script.md` by path. Spread inside the channel: at least three clearly different angles (subject area, story shape or tone, as the channel file allows), at least two visual mediums, and one wild card that the current kit and [project defaults](#project-defaults) cannot make. A concept that belongs to the other channel is not pitched; Preaw notes it in one line at the end of the file for the user. Each concept gives: ID, Thai working title, genre, a one- or two-sentence logline, the hook's opening line in Thai, <a id="mini-script"></a>a **mini script** (Requirement; user, 23 Nov 2026: the title and hook alone were confusing) of 3–4 lines of spoken Thai as the viewer would hear them, in story order from the hook through the turn to the ending, so the user sees the whole story at a glance, a 3–5 beat outline, ending type, voice and tone, why it would hold a viewer (hook mechanism, payoff, why someone would share it) and research load (none, general knowledge, named real case). Edu-channel concepts add the [pitch check](../channels/edu/script.md#edu-short-retention) (ER08); another channel adds its own check once its `script.md` has one.
 2. **Film annotates** (one fresh invocation) the same file: per concept, the visual approach in one or two lines (medium, engine, look reference), buildability from the kit catalog (`ready`, `new assets: <list>` or `missing capability: <list>`) and a production size `S`, `M` or `L`. Film does not drop or rewrite concepts. The coordinator runs this pass on Opus ([per-call override](coordinator.md#coordinator-and-agent-parity)).
-3. **The coordinator asks the user** to pick with the structured-question tool, after a summary table (ID, title, genre, medium, hook line, size; for edu concepts the ER08 pitch check, e.g. `6/6` or `5/6: two bits only`) in the reply. Where the tool caps options at four, ask two questions, `C1`–`C3` and `C4`–`C6`, each with a "none of these" option. The user may pick one, merge two, or ask for another round with a direction; a new round is a new revision of `concepts.md` (`R2`, …) and earlier rounds stay in the file.
+3. **The coordinator asks the user** to pick with the structured-question tool, after a summary table (ID, title, genre, medium, hook line, size; for edu concepts the ER08 pitch check, e.g. `6/6` or `5/6: two bits only`) in the reply. Each concept's option in the question shows its [mini script](#mini-script) (the option's preview, or its description where there is no preview), so the user picks from the story, not from the title. Where the tool caps options at four, ask two questions, `C1`–`C3` and `C4`–`C6`, each with a "none of these" option. The user may pick one, merge two, or ask for another round with a direction; a new round is a new revision of `concepts.md` (`R2`, …) and earlier rounds stay in the file.
 4. `delivery.md` records the chosen concept ID, revision and the user's words, and the style profile fields the concept names. The [project defaults](#project-defaults) fill only what the concept leaves open.
 
 A series with a concepts folder (`scripts/edu-series/concepts/`, user 13 Nov 2026) files the same passes as one file per concept plus a row in its `index.md`, following that index; Film annotates inside each concept file.
@@ -163,10 +163,12 @@ Concepts are pitches, not research: no claim in `concepts.md` or a concept file 
 - **Per-shot steps** (W3.3, W5, W6, W7) carry a count, e.g. `12/26 shots passed`; the per-shot verdicts stay on the storyboard review page.
 - For a deliverable whose engine is not painted 2D, W3.1–W3.2 are `N/A`; W5 is Editor's integration reviewed as the half-size draft cut split into storyboard shots, W6 the delivery render shown whole on the Final tab once every shot passed (`render.mjs --rows`), and W7 pins, as for painted work ([render stage](render-rules.md#render-stage)).
 
+- <a id="task-file-rounds"></a>**User steps are marked (Requirement; user, 23 Nov 2026).** Under the [fast lane](#fast-lane) only the lines marked **R1**–**R4** and the W8.3 **Time** line wait for the user; the agents tick every other line, with `(fast lane: <what was taken>)` where they took a pick. The coordinator copies the template as it is, so the marks travel into every new `task.md`. A gate the user restores for one deliverable (`Review: fast lane + hook pick`) is marked on its line in that `task.md`; the `Review:` line of an older deliverable that started without the fast lane says `Review: per-step gates`.
+
 ```markdown
 # Tasks — <EPISODE>
 
-Record: [delivery.md](delivery.md) · Updated: <YYYY-MM-DD>, <role>
+Record: [delivery.md](delivery.md) · Review: fast lane · Updated: <YYYY-MM-DD>, <role>
 
 ## <DELIVERABLE-ID>
 
@@ -175,41 +177,41 @@ Record: [delivery.md](delivery.md) · Updated: <YYYY-MM-DD>, <role>
 - [ ] W0 Ideation
   - [ ] W0.1 Preaw concepts (concepts.md R1)
   - [ ] W0.2 Film annotation
-  - [ ] W0.3 User picks a concept
+  - [ ] W0.3 **R1** User picks a concept
 - [ ] W1 Script lock
   - [ ] W1.1 Boat research
-  - [ ] W1.1b Hook pick: Preaw options, user picks (hook ID)
+  - [ ] W1.1b Hook: Preaw options, script on the recommended one (fast lane; hook ID shown at R2)
   - [ ] W1.2 Preaw script
   - [ ] W1.3 Boat fact-check
   - [ ] W1.4 Length check: projected length ≤ target + 5 % (s; no full read)
-  - [ ] W1.5 User approves the script
+  - [ ] W1.5 **R2** User approves the script
 - [ ] W2 Brief and storyboard
   - [ ] W2.1 Film brief (text)
   - [ ] W2.2 Film storyboard rows (review-rows.json)
   - [ ] W2.3 Storyboard page published
 - [ ] W3 Look frames and storyboard pass
-  - [ ] W3.1 Look frames on the page (0/L locations)
-  - [ ] W3.2 Look frames approved (look lock)
-  - [ ] W3.3 Storyboard passed (0/N shots)
+  - [ ] W3.1 Look frames on the page (0/L locations; viewer check picks the thumbnails)
+  - [ ] W3.2 **R2** Look frames approved (look lock)
+  - [ ] W3.3 **R2** Storyboard passed (0/N shots)
 - [ ] W4 Voice lock
-  - [ ] W4.1 Voice chosen
+  - [ ] W4.1 Voice chosen (fast lane: the channel's latest locked read)
   - [ ] W4.2 Narration generated and measured
-  - [ ] W4.3 User approves the voice
+  - [ ] W4.3 **R2** User approves the voice
 - [ ] W5 Draft
   - [ ] W5.1 Film timed scene sheets
   - [ ] W5.2 Boss assets and plates (shot groups 0/G)
   - [ ] W5.2s Ton sounds and cue sheet (0/C cues; generated/library)
-  - [ ] W5.3 Draft passed (0/N shots)
-- [ ] W6 Final passed (0/N shots)
+  - [ ] W5.3 **R3** Draft passed (0/N shots)
+- [ ] W6 **R4** Final passed (0/N shots)
 - [ ] W6c Cover and title (Cover role, `subagent_type: cover`)
-  - [ ] W6c.1 Pick 1: five pictures, picture chosen (`<ID>-PIC-COVERS`)
-  - [ ] W6c.2 Pick 2: five texts and five titles, user picks cover and title (`<ID>-COVERS`)
+  - [ ] W6c.1 Pick 1: five pictures, highest score taken (fast lane; the other four shown at R4) (`<ID>-PIC-COVERS`)
+  - [ ] W6c.2 **R4** Pick 2: five texts and five titles, user picks cover and title (`<ID>-COVERS`)
 - [ ] W6d Publish copy (Cover role): `publish-copy.md`, title, descriptions and hashtags per platform
 - [ ] W7 Pinned (0/N shots)
 - [ ] W8 Deliver
   - [ ] W8.1 Assembled from the cache, picture lock
   - [ ] W8.2 Delivery render, cover and publish copy published (`publish/<channel>/<PROJECT>/<ID>/`)
-  - [ ] W8.3 Scheduled on YouTube (video ID, time; `publish --scheduled`) and posted (date; `publish --posted`)
+  - [ ] W8.3 **Time** Scheduled on YouTube (video ID, time; `publish --scheduled`) and posted (date; `publish --posted`)
   - [ ] W8.4 Kit intake: new people, outfits, animals, poses, sets filed (KIT-P01)
 ```
 
