@@ -27,6 +27,7 @@ Created 26 October 2026. The first entry records tooling checks while adding thi
 
 | Finding ID / link | Subject / tags | Status | Last checked / commit | Film implication |
 | --- | --- | --- | --- | --- |
+| <a id="df-20261123-edu38-section-paint-cost"></a>[DF-20261123-EDU38-section-paint-cost](dev-findings/DF-20261123-edu38-section-paint-cost.md) | EP38 crowd and hidden street heap / painted renderer cost | fixed for the level truck | 2026-11-23 / worktree on `243764b` | VD38-05 and VD38-17: profile the sewer truck and the two-floor reveal separately |
 | <a id="df-20261026-studio-emfile"></a>[DF-20261026-studio-emfile](dev-findings/DF-20261026-studio-emfile.md) | Studio file watcher / tooling | open | 2026-10-26 / `906a85e` | CLI renders are available; Studio seeking remains unverified |
 | <a id="df-20261116-brush-scale-cumulative"></a>[DF-20261116-brush-scale-cumulative](dev-findings/DF-20261116-brush-scale-cumulative.md) | p5.brush `scaleBrushes` is cumulative; two canvases give 25× lines / 2D painted | workaround | 2026-11-16 / working tree | Look frames and video can differ; avoid a second brush canvas |
 | <a id="df-20261116-painted-seated-card-low-in-cabin"></a>[DF-20261116-painted-seated-card-low-in-cabin](dev-findings/DF-20261116-painted-seated-card-low-in-cabin.md) | Seated four-head card sits below door, wheel and dash in a real-size car cabin / 2D painted, camera, scale | workaround | 2026-11-16 / working tree | Avoid windscreen lenses on a seated figure or repeat the per-lens cheat; kit change needs user review |

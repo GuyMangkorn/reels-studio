@@ -1,0 +1,1146 @@
+{
+ "deliverable": "EDU-EP38-SHORT",
+ "sceneSheets": "EDU-EP38-SCENE-R1",
+ "video": "src/videos/edu-ep38",
+ "sources": [
+  "src/videos/edu-ep38",
+  "scripts/edu-series/ep38/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1956,
+ "frameClock": "composition-global frames; `shot` names the owning shot",
+ "cues": [
+  {
+   "cue": "SFX-B01-SH01-0",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "brief": "Faint warm room air only, near-silent dry air, no hum, so the first syllable lands clean.",
+   "id": "room_room-air-warm_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "bed",
+   "durationFrames": 45
+  },
+  {
+   "cue": "SFX-B01-SH01-1",
+   "shot": "B01-SH01",
+   "frame": 28,
+   "brief": "The bundle meets the wood: a soft rope-and-cloth flump, close and dry.",
+   "id": "foley_bundle-flump-twine_01",
+   "origin": "generated",
+   "gainDb": -10,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH01-2",
+   "shot": "B01-SH01",
+   "frame": 31,
+   "brief": "One small copper coin set down and slid on wood, a short bright clink then a soft scrape; the deal is done. The coin family that opens and closes the video.",
+   "id": "foley_coin-copper-set-slide_01",
+   "origin": "generated",
+   "gainDb": -12,
+   "layer": "accent",
+   "note": "Lands on \"เงิน\" (speech); 0.94 s. Prominent cue: candidates ep38_coin-set-slide_v1..v4 in library/sound/_raw."
+  },
+  {
+   "cue": "SFX-B01-SH02-1a",
+   "shot": "B01-SH02",
+   "frame": 47,
+   "brief": "Light comic patter of many tiny claws on paper-covered boards, quick and bouncy, panning left to right, swelling then passing; a silly rush, never a swarm roar.",
+   "id": "comedy_rat-patter-stage_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture",
+   "durationFrames": 54,
+   "note": "1.8 s file. Film wants the patter from f47 to a dead cut at f152: this cue plays f47-101, SFX-B01-SH03-0 continues to 152. Pan L to R across both."
+  },
+  {
+   "cue": "SFX-B01-SH03-0",
+   "shot": "B01-SH03",
+   "frame": 101,
+   "brief": "The same patter continues and cuts dead on the inspector stop (P15).",
+   "id": "comedy_rat-patter-stage_01",
+   "origin": "generated",
+   "gainDb": -12,
+   "layer": "texture",
+   "durationFrames": 51,
+   "note": "Global frame 101 (SH02 L56), second instance, hard cut at f152 (SH03 L25) with a 2-frame fade."
+  },
+  {
+   "cue": "SFX-B01-SH02-2a",
+   "shot": "B01-SH02",
+   "frame": 66,
+   "brief": "Tiny cheerful high squeak, cute, never pained.",
+   "id": "creature_rat-squeak-cheer-single_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "note": "one squeak each at SH02 L21 (f66 \"ไม่มีหาง\"), L47, L52"
+  },
+  {
+   "cue": "SFX-B01-SH02-2b",
+   "shot": "B01-SH02",
+   "frame": 92,
+   "brief": "Tiny cheerful high squeak, cute, never pained.",
+   "id": "creature_rat-squeak-cheer-single_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH02-2c",
+   "shot": "B01-SH02",
+   "frame": 97,
+   "brief": "Tiny cheerful high squeak, cute, never pained.",
+   "id": "creature_rat-squeak-cheer-single_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH02-3",
+   "shot": "B01-SH02",
+   "frame": 103,
+   "brief": "Soft quick airy whoosh as the hero rat jumps the lens, left to right.",
+   "id": "whoosh_rat-hop-airy_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-1a",
+   "shot": "B01-SH03",
+   "frame": 134,
+   "brief": "Firm dry leather-shoe step on paper-covered boards, close; he owns this stage.",
+   "id": "foley_step-leather-boards_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-1b",
+   "shot": "B01-SH03",
+   "frame": 142,
+   "brief": "Firm dry leather-shoe step on paper-covered boards, close; he owns this stage.",
+   "id": "foley_step-leather-boards_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-1c",
+   "shot": "B01-SH03",
+   "frame": 150,
+   "brief": "Firm dry leather-shoe step on paper-covered boards, close; he owns this stage.",
+   "id": "foley_step-leather-boards_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-2",
+   "shot": "B01-SH03",
+   "frame": 163,
+   "brief": "Short reverse whirr rising and stopping dead at SH03 L49 (f176).",
+   "id": "reveal_rewind-whirr_01",
+   "origin": "library",
+   "gainDb": -12,
+   "layer": "accent",
+   "fit": "Library file is a fast reverse sweep rising and stopping abruptly (0.44 s, EP11 rewind): the same source, action and shape as Film's rewind whirr; a stretch to 0.67 s adds nothing the description needs.",
+   "note": "File is 13 f: start at SH03 L36 so it ends on L49 (Film L29 start would stop at L42). Speech overlap: cue <= 2 s."
+  },
+  {
+   "cue": "SFX-B01-SH03-3",
+   "shot": "B01-SH03",
+   "frame": 173,
+   "brief": "Tiny questioning squeak, rising \"eh?\".",
+   "id": "creature_rat-squeak-curious_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-4a",
+   "shot": "B01-SH03",
+   "frame": 179,
+   "brief": "Soft tiptoe tick of tiny claws on paper.",
+   "id": "creature_rat-tiptoe-tick_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-4b",
+   "shot": "B01-SH03",
+   "frame": 183,
+   "brief": "Soft tiptoe tick of tiny claws on paper.",
+   "id": "creature_rat-tiptoe-tick_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-4c",
+   "shot": "B01-SH03",
+   "frame": 187,
+   "brief": "Soft tiptoe tick of tiny claws on paper.",
+   "id": "creature_rat-tiptoe-tick_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B01-SH03-5",
+   "shot": "B01-SH03",
+   "frame": 181,
+   "brief": "Soft airy muffled close for the stage iris.",
+   "id": "whoosh_muffled-iris-in_01",
+   "origin": "library",
+   "gainDb": -14,
+   "layer": "texture",
+   "durationFrames": 18,
+   "fit": "Library file is an airy muffled whoosh lowpassed at 1.8 kHz made for an iris-in (0.9 s): the same source, action, material and space as Film's soft airy iris close; Editor trims it to 18 frames (0.6 s) as Film allows."
+  },
+  {
+   "cue": "MUS-01-full",
+   "shot": "B01-SH04",
+   "frame": 197,
+   "brief": "MUS-01 inspector's waltz: pickup from f197, two bars of accordion and pizzicato into the full waltz at about f279, brushed snare, boast motif with glockenspiel at f329, smug held chord by about f411; out at the cut f538 with a 6 f tail, ducked under his lines.",
+   "id": "bed_waltz-inspector-full_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "bed",
+   "durationFrames": 347,
+   "note": "File is 12 s (360 f) but the cue needs 341 f: Editor trims at f538 + 6 f fade. The model cannot place the motif on f329: listen and shift the file start by whole beats if the boast lands off \"ทันสมัย\" (bar = 1.36 s = 41 f); the cue only fixes the start. listened: no."
+  },
+  {
+   "cue": "AMB-XS-UP-a",
+   "shot": "B01-SH04",
+   "frame": 200,
+   "brief": "Boulevard bed: breeze in tamarind leaves, far horse-cart clop, faint morning birds; fades in over L8-40 and crossfades to the sewer bed by f462.",
+   "id": "city_boulevard-morning-tamarind_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "bed",
+   "durationFrames": 262,
+   "note": "Fade in f200-232; fade out toward f462."
+  },
+  {
+   "cue": "SFX-B01-SH04-1",
+   "shot": "B01-SH04",
+   "frame": 232,
+   "brief": "Far wooden rickshaw wheel creak passing, distant, dry.",
+   "id": "vehicle_rickshaw-creak-far_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture",
+   "note": "CONDITIONAL: place only if the rickshaw is built (Film)."
+  },
+  {
+   "cue": "SFX-B01-SH04-2",
+   "shot": "B01-SH04",
+   "frame": 292,
+   "brief": "One sewer drip below as the camera reaches the section.",
+   "id": "water_single-drip-stream_01",
+   "origin": "library",
+   "gainDb": -14,
+   "layer": "accent",
+   "fit": "Library file is one drip plinking into a stream (0.175 s): the same source, action and length as Film's single sewer drip; a new generation would measure the same."
+  },
+  {
+   "cue": "AMB-XS-DOWN-a",
+   "shot": "B02-SH01",
+   "frame": 304,
+   "brief": "Sewer bed: slow drips into shallow water, low trickle, hollow brick; low under the boulevard bed until f397, full by f462, out at f538.",
+   "id": "water_sewer-drips-trickle_01",
+   "origin": "generated",
+   "gainDb": -26,
+   "layer": "bed",
+   "durationFrames": 234,
+   "note": "Level follows camera height: -26 dB to f397, rises to -20 by f462, fades out f530-538."
+  },
+  {
+   "cue": "SFX-B02-SH01-1",
+   "shot": "B02-SH01",
+   "frame": 309,
+   "brief": "Light patter of small claws on wet brick, three rats arriving, soft, under the street.",
+   "id": "creature_rat-patter-wet-brick_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B02-SH01-2",
+   "shot": "B02-SH01",
+   "frame": 352,
+   "brief": "One curious squeak as Rat A sniffs.",
+   "id": "creature_rat-squeak-curious_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B02-SH02-1",
+   "shot": "B02-SH02",
+   "frame": 419,
+   "brief": "Quick linen sleeve flick, close, dismissive.",
+   "id": "foley_cloth-sleeve-flick_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B02-SH02-2",
+   "shot": "B02-SH02",
+   "frame": 459,
+   "brief": "Tiny cloth scrap dragged over wet brick, soft; moving in.",
+   "id": "foley_cloth-drag-wet-brick_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B02-SH02-3",
+   "shot": "B02-SH02",
+   "frame": 464,
+   "brief": "One sleepy contented yawning squeak.",
+   "id": "creature_rat-squeak-yawn_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B02-SH02-4",
+   "shot": "B02-SH02",
+   "frame": 502,
+   "brief": "One bright drip plink.",
+   "id": "water_single-drip-stream_01",
+   "origin": "library",
+   "gainDb": -14,
+   "layer": "accent",
+   "fit": "Library file is one drip plinking into a stream (0.175 s): matches the brief's bright single plink; same file as SFX-B01-SH04-2."
+  },
+  {
+   "cue": "AMB-XS-UP-b",
+   "shot": "B02-SH03",
+   "frame": 538,
+   "brief": "Boulevard air, low.",
+   "id": "city_boulevard-morning-tamarind_01",
+   "origin": "generated",
+   "gainDb": -26,
+   "layer": "bed",
+   "durationFrames": 80
+  },
+  {
+   "cue": "SFX-B02-SH03-1",
+   "shot": "B02-SH03",
+   "frame": 552,
+   "brief": "One steel-nib pen scratch on paper as he signs; official business.",
+   "id": "foley_pen-nib-signature_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "AMB-DESK-a",
+   "shot": "B03-SH01",
+   "frame": 618,
+   "brief": "Boulevard bed with a soft wordless queue murmur; runs through B03-SH03 (to f1011).",
+   "id": "crowd_queue-murmur-boulevard_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "bed",
+   "durationFrames": 393
+  },
+  {
+   "cue": "MUS-01-light",
+   "shot": "B03-SH01",
+   "frame": 618,
+   "brief": "MUS-01 back lighter, pizzicato and accordion only; boast motif quoted once, bright, at f742 (\"ก็พอ!\"); thinned to pizzicato from f864; out at the cut f1011.",
+   "id": "bed_waltz-inspector-light_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "bed",
+   "durationFrames": 393,
+   "note": "File 14 s (420 f): trim at f1011 with 6 f fade. Motif is in the file at about 4 s, not pinned to f742: listen, shift by whole beats if needed. listened: no."
+  },
+  {
+   "cue": "SFX-B03-SH01-1",
+   "shot": "B03-SH01",
+   "frame": 684,
+   "brief": "Bundle flump on wood (same file as B01-SH01-1).",
+   "id": "foley_bundle-flump-twine_01",
+   "origin": "generated",
+   "gainDb": -10,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH01-2a",
+   "shot": "B03-SH01",
+   "frame": 694,
+   "brief": "Small copper coin clinks into a palm, dry.",
+   "id": "foley_coin-copper-palm-clink_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture",
+   "note": "Two clinks: L76 and L82"
+  },
+  {
+   "cue": "SFX-B03-SH01-2b",
+   "shot": "B03-SH01",
+   "frame": 700,
+   "brief": "Second coin into the palm.",
+   "id": "foley_coin-copper-palm-clink_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH02-1",
+   "shot": "B03-SH02",
+   "frame": 713,
+   "brief": "Cane chair creak as he stands, dry rattan.",
+   "id": "foley_chair-cane-creak_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH02-2",
+   "shot": "B03-SH02",
+   "frame": 737,
+   "brief": "Tiny dangling-twine creak as the bundle lifts.",
+   "id": "foley_twine-bundle-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH02-3",
+   "shot": "B03-SH02",
+   "frame": 806,
+   "brief": "Light pen flick swish, tick.",
+   "id": "foley_pen-flick-tick_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH02-4",
+   "shot": "B03-SH02",
+   "frame": 838,
+   "brief": "Bundle flump on wood (same file as B01-SH01-1).",
+   "id": "foley_bundle-flump-twine_01",
+   "origin": "generated",
+   "gainDb": -10,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH02-5",
+   "shot": "B03-SH02",
+   "frame": 841,
+   "brief": "Quick dry palm pats, job done.",
+   "id": "foley_palm-pats-two_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture",
+   "note": "One file holds the two pats (Film L130 and L136, 6 f apart); the file's own gap is about 0.4 s: Editor may split it."
+  },
+  {
+   "cue": "SFX-B03-SH03-1",
+   "shot": "B03-SH03",
+   "frame": 870,
+   "brief": "Quick steel-nib scratch flurry, tally strokes; busy and pleased.",
+   "id": "foley_pen-nib-tally-flurry_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH03-2",
+   "shot": "B03-SH03",
+   "frame": 905,
+   "brief": "Pen set down, a light tap.",
+   "id": "foley_pen-down-tap_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH03-3",
+   "shot": "B03-SH03",
+   "frame": 912,
+   "brief": "Cane chair creak as he leans back (same file as B03-SH02-1).",
+   "id": "foley_chair-cane-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH03-4",
+   "shot": "B03-SH03",
+   "frame": 972,
+   "brief": "Rubber stamp thunk on paper over wood.",
+   "id": "foley_rubber-stamp-thunk_01",
+   "origin": "library",
+   "gainDb": -12,
+   "layer": "accent",
+   "fit": "Library file is a rubber stamp thunk on paper (0.35 s, EP04): same source, action and length as Film's stamp; the desk surface is not audible in a 0.35 s thunk."
+  },
+  {
+   "cue": "AMB-NOW",
+   "shot": "B03-SH04",
+   "frame": 1011,
+   "brief": "Aircon hum and one far keyboard, today's office.",
+   "id": "room_office-aircon-keyboard_02",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "bed",
+   "durationFrames": 67
+  },
+  {
+   "cue": "SFX-B03-SH04-1",
+   "shot": "B03-SH04",
+   "frame": 1026,
+   "brief": "Heavy paper-stack slap on a laminate desk.",
+   "id": "foley_paper-stack-slap_01",
+   "origin": "generated",
+   "gainDb": -12,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH04-2",
+   "shot": "B03-SH04",
+   "frame": 1046,
+   "brief": "Envelope sliding on laminate, soft.",
+   "id": "foley_envelope-slide-laminate_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "AMB-DESK-b",
+   "shot": "B03-SH05",
+   "frame": 1078,
+   "brief": "Boulevard and queue murmur, up a little.",
+   "id": "crowd_queue-murmur-boulevard_01",
+   "origin": "generated",
+   "gainDb": -22,
+   "layer": "bed",
+   "durationFrames": 53
+  },
+  {
+   "cue": "MUS-01-turn",
+   "shot": "B03-SH05",
+   "frame": 1078,
+   "brief": "Bright two-bar waltz turn from f1078 (shot start moved from 1094, L09 patch 23 Nov 2026); its second bar becomes the held low accordion note of B04-SH01, fading out by f1243.",
+   "id": "bed_waltz-turn-held-note_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "bed",
+   "durationFrames": 165,
+   "note": "File 5.5 s (165 f); starts f1078 after the L09 patch, so the file ends f1243 and the 30 f fade out ends f1243 (was f1250; the second bar now runs 16 f earlier into B04-SH01). listened: no."
+  },
+  {
+   "cue": "SFX-B03-SH05-1",
+   "shot": "B03-SH05",
+   "frame": 1090,
+   "brief": "Two woven-cane baskets set down on the wooden desk, creak and soft thump.",
+   "id": "foley_baskets-cane-set-down_01",
+   "origin": "generated",
+   "gainDb": -12,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B03-SH05-2",
+   "shot": "B03-SH05",
+   "frame": 1098,
+   "brief": "Short warm chuckle from two adults, no words.",
+   "id": "crowd_chuckle-warm-pair_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "note": "Wordless; listen once for any vowel that reads as a word."
+  },
+  {
+   "cue": "SFX-B03-SH05-3",
+   "shot": "B03-SH05",
+   "frame": 1106,
+   "brief": "One coin clink in passing, softer.",
+   "id": "foley_coin-copper-palm-clink_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "texture"
+  },
+  {
+   "cue": "AMB-EDGE",
+   "shot": "B04-SH01",
+   "frame": 1131,
+   "brief": "Open paddy air, wind through rice and bamboo, daytime insects, one far buffalo bell; low under B04-SH02.",
+   "id": "nature_paddy-edge-town_01",
+   "origin": "generated",
+   "gainDb": -22,
+   "layer": "bed",
+   "durationFrames": 255,
+   "note": "-28 dB from f1262."
+  },
+  {
+   "cue": "SFX-B04-SH01-1a",
+   "shot": "B04-SH01",
+   "frame": 1136,
+   "brief": "Leather-shoe step on packed dry earth, medium distance; the last one is the stop.",
+   "id": "foley_step-leather-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-1b",
+   "shot": "B04-SH01",
+   "frame": 1144,
+   "brief": "Leather-shoe step on packed dry earth, medium distance; the last one is the stop.",
+   "id": "foley_step-leather-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-1c",
+   "shot": "B04-SH01",
+   "frame": 1152,
+   "brief": "Leather-shoe step on packed dry earth, medium distance; the last one is the stop.",
+   "id": "foley_step-leather-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-1d",
+   "shot": "B04-SH01",
+   "frame": 1160,
+   "brief": "Leather-shoe step on packed dry earth, medium distance; the last one is the stop.",
+   "id": "foley_step-leather-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-2a",
+   "shot": "B04-SH01",
+   "frame": 1163,
+   "brief": "Soft quick claw patter on earth; a small living thing.",
+   "id": "creature_rat-patter-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-2b",
+   "shot": "B04-SH01",
+   "frame": 1224,
+   "brief": "Soft quick claw patter on earth.",
+   "id": "creature_rat-patter-earth_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH01-3",
+   "shot": "B04-SH01",
+   "frame": 1187,
+   "brief": "One tiny squeak as it looks at us, curious, not hurt.",
+   "id": "creature_rat-squeak-curious_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-1",
+   "shot": "B04-SH02",
+   "frame": 1270,
+   "brief": "Soft airy puff as the belief bubble opens, storybook.",
+   "id": "comedy_bubble-puff-storybook_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-2",
+   "shot": "B04-SH02",
+   "frame": 1300,
+   "brief": "Cupped-hands pat, soft; caught.",
+   "id": "foley_hands-cupped-pat_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-3",
+   "shot": "B04-SH02",
+   "frame": 1333,
+   "brief": "Small cork-like pok, cartoon, never a cut or blade sound.",
+   "id": "comedy_cork-pok_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-4",
+   "shot": "B04-SH02",
+   "frame": 1350,
+   "brief": "Quick light hop patter.",
+   "id": "creature_rat-hop-patter_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-4b",
+   "shot": "B04-SH02",
+   "frame": 1362,
+   "brief": "Tiny baby squeak.",
+   "id": "creature_rat-squeak-baby-single_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B04-SH02-4c",
+   "shot": "B04-SH02",
+   "frame": 1368,
+   "brief": "Second tiny baby squeak.",
+   "id": "creature_rat-squeak-baby-single_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture"
+  },
+  {
+   "cue": "AMB-FARM",
+   "shot": "B05-SH01",
+   "frame": 1386,
+   "brief": "Yard air, bamboo creaks, contented tiny squeaks and nibbling from the cages; rises at the reveal L57; low after f1525.",
+   "id": "nature_farmyard-rat-cages_01",
+   "origin": "generated",
+   "gainDb": -22,
+   "layer": "bed",
+   "durationFrames": 325,
+   "note": "Dead stop f1518-1525: only yard air (-30 dB) remains before \"เดี๋ยวนะ\". Raise +4 dB at f1443, -8 dB from f1525."
+  },
+  {
+   "cue": "SFX-B05-SH01-1",
+   "shot": "B05-SH01",
+   "frame": 1426,
+   "brief": "Dry bamboo leaves brushing past close as the camera clears the posts.",
+   "id": "nature_bamboo-leaves-brush_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-2a",
+   "shot": "B05-SH01",
+   "frame": 1456,
+   "brief": "Bran pattering into a woven cage.",
+   "id": "foley_bran-patter-cage_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "note": "Film named foley_seeds-patter-leaves_01 (leaf litter); new bran file fits better."
+  },
+  {
+   "cue": "SFX-B05-SH01-2b",
+   "shot": "B05-SH01",
+   "frame": 1496,
+   "brief": "Bran pattering into a woven cage.",
+   "id": "foley_bran-patter-cage_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-3a",
+   "shot": "B05-SH01",
+   "frame": 1446,
+   "brief": "Springy creak of the carrying pole, one per step.",
+   "id": "foley_bamboo-pole-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-3b",
+   "shot": "B05-SH01",
+   "frame": 1461,
+   "brief": "Springy creak of the carrying pole, one per step.",
+   "id": "foley_bamboo-pole-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-3c",
+   "shot": "B05-SH01",
+   "frame": 1476,
+   "brief": "Springy creak of the carrying pole, one per step.",
+   "id": "foley_bamboo-pole-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-3d",
+   "shot": "B05-SH01",
+   "frame": 1491,
+   "brief": "Springy creak of the carrying pole, one per step.",
+   "id": "foley_bamboo-pole-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-3e",
+   "shot": "B05-SH01",
+   "frame": 1506,
+   "brief": "Springy creak of the carrying pole, one per step.",
+   "id": "foley_bamboo-pole-creak_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH01-4",
+   "shot": "B05-SH01",
+   "frame": 1481,
+   "brief": "A far rooster, once.",
+   "id": "nature_rooster-far_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH02-1",
+   "shot": "B05-SH02",
+   "frame": 1535,
+   "brief": "One tiny sniffing squeak at his moustache, close, curious.",
+   "id": "creature_rat-squeak-curious_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH02-2",
+   "shot": "B05-SH02",
+   "frame": 1553,
+   "brief": "His recoil: shoe scuff on dry earth and helmet wobble.",
+   "id": "foley_scuff-helmet-wobble_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B05-SH02-3",
+   "shot": "B05-SH02",
+   "frame": 1609,
+   "brief": "Soft cloth rustle and a faint copper coin rub as he takes the coin out; muted.",
+   "id": "foley_pocket-coin-rub_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "note": "File is 0.17 s, shorter than the 0.3 s asked."
+  },
+  {
+   "cue": "SFX-B05-SH02-4",
+   "shot": "B05-SH02",
+   "frame": 1671,
+   "brief": "Small dry nibble-crunch from the rat under \"ค่าเลี้ยง\", contented.",
+   "id": "creature_rat-nibble-crunch_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "AMB-XS-DOWN-b",
+   "shot": "B06-SH01",
+   "frame": 1711,
+   "brief": "Sewer bed from the start of B06, crossfading to the boulevard with the boom f1815-1874.",
+   "id": "water_sewer-drips-trickle_01",
+   "origin": "generated",
+   "gainDb": -22,
+   "layer": "bed",
+   "durationFrames": 163
+  },
+  {
+   "cue": "AMB-XS-UP-c",
+   "shot": "B06-SH01",
+   "frame": 1815,
+   "brief": "Boulevard bed fades in with the boom (f1815-1874) and out f1916-1931; silence after.",
+   "id": "city_boulevard-morning-tamarind_01",
+   "origin": "generated",
+   "gainDb": -22,
+   "layer": "bed",
+   "durationFrames": 116,
+   "note": "Fade in f1815-1874, fade out f1916-1931."
+  },
+  {
+   "cue": "MUS-01-ending",
+   "shot": "B06-SH01",
+   "frame": 1766,
+   "brief": "The boast motif returns slow and slightly flat from f1766 (\"ทันสมัยจริง\") and resolves on a pizzicato cadence at f1897, ringing out by about f1907; silent after.",
+   "id": "bed_waltz-ending-flat-cadence_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "bed",
+   "durationFrames": 146,
+   "note": "File 6 s (180 f): trim at f1912 with a 6 f fade. Cadence is in the file at about 4 s (about f1886), not pinned to f1897: listen and shift by up to a beat (bar at 100 bpm = 1.8 s). listened: no."
+  },
+  {
+   "cue": "SFX-B06-SH01-1",
+   "shot": "B06-SH01",
+   "frame": 1802,
+   "brief": "Tiny contented yawn-squeak, close.",
+   "id": "creature_rat-squeak-yawn_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B06-SH01-2",
+   "shot": "B06-SH01",
+   "frame": 1916,
+   "brief": "Sliding bundle's soft flump on the wooden desk, a touch softer (same file as B01-SH01-1).",
+   "id": "foley_bundle-flump-twine_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture"
+  },
+  {
+   "cue": "SFX-B06-SH01-3",
+   "shot": "B06-SH01",
+   "frame": 1928,
+   "brief": "The last coin: one dry copper coin dropping flat on the wooden desk, a short bright clink that settles; UT15 ending, same coin family as the first sound; silence after.",
+   "id": "foley_coin-copper-last-drop_01",
+   "origin": "generated",
+   "gainDb": -3,
+   "layer": "accent",
+   "note": "Global frame 1928; file 0.73 s ends f1950. No other sound after f1931 (last bed out). Prominent cue: candidates ep38_coin-last-drop_v1..v4 in library/sound/_raw (v1 chosen, shortest clean ring)."
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/edu/EDU-EP38-SHORT-draft-stem-v1.wav",
+   "reason": "stem baked by short/sound-mix.py from this sheet"
+  }
+ ],
+ "notes": [
+  "gainDb is a starting gain re the library file (SFX peak -1 dBFS; beds and music -14 LUFS); levels.checks decide the final mix. Music: the brief says about 14 dB under VO but EP08b background >= 15 binds, so mix it 16-18 under.",
+  "L08 (f869-998, the number 20,000) and L13 need background >= 20: duck music and texture further there."
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/stems/voice.wav",
+   "bed": "out/stems/bed.wav",
+   "texture": "out/stems/texture.wav",
+   "accent": "out/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.0,
+    "toSec": 10.13
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.0,
+    "toSec": 10.13
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 0.0,
+    "toSec": 10.13
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 0.0,
+    "toSec": 10.13
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 10.13,
+    "toSec": 20.6
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 10.13,
+    "toSec": 20.6
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 10.13,
+    "toSec": 20.6
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 10.13,
+    "toSec": 20.6
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 20.6,
+    "toSec": 37.7
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 20.6,
+    "toSec": 37.7
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 20.6,
+    "toSec": 37.7
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 20.6,
+    "toSec": 37.7
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 37.7,
+    "toSec": 46.2
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 21,
+    "fromSec": 37.7,
+    "toSec": 46.2,
+    "note": "user passed by ear 23 Nov 2026: bed measured 20.3 / 20.7 dB, warn raised to 21"
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 37.7,
+    "toSec": 46.2
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 37.7,
+    "toSec": 46.2
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 46.2,
+    "toSec": 57.03
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 21,
+    "fromSec": 46.2,
+    "toSec": 57.03,
+    "note": "user passed by ear 23 Nov 2026: bed measured 20.3 / 20.7 dB, warn raised to 21"
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 46.2,
+    "toSec": 57.03
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 46.2,
+    "toSec": 57.03
+   },
+   {
+    "beat": "B06",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 57.03,
+    "toSec": 63.77
+   },
+   {
+    "beat": "B06",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 57.03,
+    "toSec": 63.77
+   },
+   {
+    "beat": "B06",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 57.03,
+    "toSec": 63.77
+   },
+   {
+    "beat": "B06",
+    "layer": "accent",
+    "when": "peak",
+    "min": -6,
+    "max": 12,
+    "fromSec": 64.2,
+    "toSec": 65.0,
+    "note": "the last coin in the hold, after the voice ends at 63.18 s",
+    "exception": "user passed by ear 23 Nov 2026: last coin measured 11.8 dB, max raised from 3 to 12"
+   }
+  ]
+ }
+}

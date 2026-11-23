@@ -77,3 +77,32 @@ After any revision, recheck: L02 and L10 together with L01 (the hook's condition
 
 1. None blocking. Optional: accept OF01 (name "เต็มเมือง" in L02)? Boat recommends it, since it costs about +3 syllables and makes the correction audible on one listen.
 2. Access gap: Vann 2003 full text or *The Great Hanoi Rat Hunt* would lift the farm and who-was-paid lines from medium-high/medium. Without them the script stays true but no archive document has been checked.
+
+## EDU-EP38-FACT-R2
+
+- ID **`EDU-EP38-FACT-R2`**, 2026-11-22, Boat. Rechecks only the lines changed or new in **`EDU-EP38-SCRIPT-R2`** (L01, L02, L04, L07, L09, L13; no new lines) against [EDU-EP38-RESEARCH-R1](../research.md) (F001–F014) and the sources FACT-R1 opened. No new source was fetched: no changed line adds a fact beyond F001, F002, F004, F006 and F007. Unchanged lines were read for the dependent checks below. The FACT-R1 limits stay: one evidence chain (Vann), no archive document and no Vann 2003 opened. Not a runtime, audio or picture validation; not user approval.
+- Severity per [finding severity](../../../../.agents/skills/editorial/SKILL.md#finding-severity).
+
+| Line | Verdict | Notes |
+| --- | --- | --- |
+| L01 หางหนูแลกเงิน… แล้วหนูไม่มีหางก็วิ่งเต็มเมือง | **ok** (conditional, as in R1) | Payment for tails (F002/F004) and tailless living rats (F006) are true. "เต็มเมือง" is still a spoken narrator exaggeration (F006/F014: sighting "just outside of Hanoi", no citywide count). It stays acceptable only because L02 corrects it 0.2 s later and L10 gives the location. The year and "รัฐบาล" moved out of L01: no loss of truth. |
+| L02 ที่ว่าเต็มเมืองน่ะเล่นใหญ่ แต่ปี 1902 ฝรั่งเศสซื้อหางจริงนะ ที่ฮานอย | **ok**; OF01 now met | "ที่ว่าเต็มเมือง" names the spoken word, which fixes the R1 weak spot ("ฉากเมื่อกี้"). The facts the composite states are supported: 1902, French colonial government, paid for tails, Hanoi (F002, F004). He states no number, no end date and nothing else the research lacks. The character voice does not make the correction less true; the label covers the direct address. Note: the correction says only that "เต็มเมือง" was overplayed, not what the true scale was; L10 (33 s later) carries that, so L10 must keep "นอกเมือง". |
+| L04 ท่านผู้ตรวจอยากไล่หนู แต่หนูได้บ้านใหม่ในท่อระบายน้ำซะงั้น | **ok** | Sewer habitat supported (F001, SRC003: rats "scurried into the brand-new sewer system"). The wish is invented and labelled. Optional nit only: "ไล่" (drive off) where the French hunted and killed. It is the character's wish, so no change needed. |
+| L07 เอาแค่หางก็พอ! คุณส่งหาง ผมขีดนับ ง่ายจะตาย | **ok** (not-factual) | The tail rule is sourced (F004: proof by tail, paid at police station or office). "ผมขีดนับ" is the fictional desk routine of a composite, not a claim about who counted or where. Keep the composite unnamed (constraint 7). |
+| L09 เหมือนให้โบนัสตามยอดเอกสาร ก็ปั่นสิจ๊ะ | **optional** | Analogy (ER13), not a claim. One risk: "ปั่น" can be heard as "faked the paperwork or the count", which the research does not say (tails were real tails; the gaming was cutting and farming, F006/F007). Counts being unreliable "best guesses" (SRC002) is a different point. Proposed true line, same length and bite if Preaw wants it: **เหมือนให้โบนัสตามยอดเอกสาร ก็เร่งส่งยอดสิจ๊ะ**. Accepting the line as written breaks no constraint. |
+| L13 เดี๋ยวนะ… ถึงขั้นเปิดฟาร์มเลยเหรอ ผมจะกำจัดหนู นี่ผมจ่ายค่าเลี้ยงด้วยเหรอ | **ok** (not-factual) | The farm fact is in L12 (F007), before the reaction. "จ่ายค่าเลี้ยง" is the character's comic reading of the incentive: the money went for tails, and farms raised rats for those tails. A fair joke, no number or event invented, no named person. |
+
+### Dependent checks (unchanged lines, read in R2 context)
+
+- L05 plague: motive only, plain, no outbreak or 1903 link. Met.
+- L06: catchers and townspeople together, medium point on who was paid unchanged (R1 OF03; no change required).
+- L08: "เกิน 20,000 ตัวในวันเดียว ตามรายงาน" intact, no date, no total. Met. Captions and ledger keep "ตามรายงาน" on the same card (script.md Full script note). Met.
+- L10 "นอกเมือง" intact; L11 "เจ้าหน้าที่เชื่อว่า" over all three steps (OF02 in effect); L12 farm claim precedes L13. Met.
+- No bounty end date anywhere; the only date is 1902 as the year of the bounty (F002). Met.
+- Seven FACT-R1 constraints: all still met in R2's text and Film handoff paragraphs (label from first frame, placeless comic opening, report label on the peak, plain plague line, French-quarter drains with Old Quarter gutters, cartoon rats and dramatised sound, composite inspector and Vann citation form).
+- Hook conditional: L01 + L02 + L10 all present as written, so R1's "not must-fix" holds. If L02 is cut or L10 loses "นอกเมือง" it reverts to must-fix. R1 OF05 still applies: cover and titles must not use "วิ่งเต็มเมือง" alone.
+- ER09 and ER14 note: L02 is 6.5 s and L13 is 5.6 s of inspector speech; both are character lines, not answers. Understandability of the 6.5 s L02 (correction plus year and place in one sentence) is for first-listen review at voice lock.
+
+**Findings:** no must-fix. One optional (L09, "ปั่น" can read as faked counts). R1 findings OF01 now applied; OF02 applied earlier; OF03 and OF05 unchanged; OF04 superseded by the new L09 wording.
+
+**Handoff status: `ready-for-storyboard` for `EDU-EP38-SCRIPT-R2`** (matching the exact revision; the R2 board and timed materials may be updated from it). Open for the user: none. Access gap unchanged: Vann 2003 and *The Great Hanoi Rat Hunt* not opened.

@@ -24,9 +24,9 @@ export const clipConvex = (pts: Pt[], clip: Pt[]): Pt[] => {
   return out;
 };
 
-/** A painter whose marks stay inside the circle (cx, cy, r): polygons clipped, ink splines cut to their inside runs. */
-export const clipPainter = (p: Painter, cx: number, cy: number, r: number): Painter => {
-  const circle: Pt[] = Array.from({length: 72}, (_, i) => [cx + r * Math.cos((i / 72) * 6.283), cy + r * Math.sin((i / 72) * 6.283)]);
+/** A painter whose marks stay inside the circle (or ellipse with vertical radius ry): polygons clipped, ink splines cut to their inside runs. */
+export const clipPainter = (p: Painter, cx: number, cy: number, r: number, ry = r): Painter => {
+  const circle: Pt[] = Array.from({length: 72}, (_, i) => [cx + r * Math.cos((i / 72) * 6.283), cy + ry * Math.sin((i / 72) * 6.283)]);
   const raw = p.brush as unknown as Record<string | symbol, unknown>;
   const brush = new Proxy(raw, {get: (t, k) => {
     const v = Reflect.get(t, k, t);
@@ -35,13 +35,13 @@ export const clipPainter = (p: Painter, cx: number, cy: number, r: number): Pain
     if (k === 'spline') return (pts: Pt[], curv?: number) => {
       let run: Pt[] = [];
       const flush = () => { if (run.length >= 2) v.call(t, run, curv); run = []; };
-      for (const q of pts) { if (Math.hypot(q[0] - cx, q[1] - cy) <= r) run.push(q); else flush(); }
+      for (const q of pts) { if (Math.hypot(q[0] - cx, (q[1] - cy) * (r / ry)) <= r) run.push(q); else flush(); }
       flush();
     };
     return v.bind(t);
   }}) as unknown as Brush;
   // Painter.wash / flat draw through makePainter's own brush, so they are clipped here too.
-  const q: Painter = {...p, brush, layer: (a, base) => clipPainter(p.layer(a, base), cx, cy, r),
+  const q: Painter = {...p, brush, layer: (a, base) => clipPainter(p.layer(a, base), cx, cy, r, ry),
     wash: (col, op, pts, bleed, tex) => { const k = clipConvex(pts, circle); if (k.length >= 3) p.wash(col, op, k, bleed, tex); },
     flat: (col, pts) => { const k = clipConvex(pts, circle); if (k.length >= 3) p.flat(col, k); }};
   return q;
