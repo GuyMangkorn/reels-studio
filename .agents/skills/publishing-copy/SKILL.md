@@ -1,15 +1,15 @@
 ---
 name: publishing-copy
-description: "Titles, cover subtitles, platform descriptions and hashtags for publishing NG Story TH (YouTube Shorts, long-form, IG/FB Reels, TikTok). Use when writing title, description, caption, hashtag, ชื่อคลิป, คำบรรยาย, แคปชัน, or publishing copy after a script is ready."
+description: "Titles, cover subtitles, platform descriptions and hashtags for publishing NG Story (YouTube Shorts, long-form, IG/FB Reels, TikTok). Use when writing title, description, caption, hashtag, ชื่อคลิป, คำบรรยาย, แคปชัน, or publishing copy after a script is ready."
 ---
 
-# Publishing copy for NG Story TH
+# Publishing copy for NG Story
 
 **Status:** procedure for the Cover role, task step W6d, run after the user picks the cover and title in pick 2 (user, 23 Nov 2026; [publish-copy step](../../../docs/delivery-workflow.md#publish-copy-step)); the coordinator runs it itself only for an episode outside the pipeline. Output: `scripts/<episode>/publish-copy.md` in the [output template](#output-template); the coordinator copies it to the publish folder (`store.py publish --copy`) and uses it for the [scheduled upload](../../../docs/delivery-workflow.md#scheduled-upload). Research and platform rules checked 21 Nov 2026 (Asia/Bangkok). Path wording was aligned to this repo when the skill was filed. Do not post; the user approves every publish.
 
 This skill writes the **publish package**: three title options, cover subtitle options, and captions/descriptions/hashtags for each platform. It does **not** design the cover picture, run Cover's two-pick flow, or invent a new hook. Titles and cover text follow the [cover-design skill](../cover-design/SKILL.md) (legitbait CV04, ~40-character titles [CV11](../cover-design/SKILL.md#4-title-cv11), cover text does not repeat the cover headline CV02). Claims and hedges follow the episode's fact-check and the [editorial skill](../editorial/SKILL.md). Audience-facing Thai follows the edu channel's [script rules](../../../channels/edu/script.md). Authoring in this file is English; do not rewrite approved Thai narration to sound more formal.
 
-**Audience:** Thai viewers of NG Story TH (`edu`, mark `NG Story TH`). Keep casual spoken Thai and curiosity hooks. Do not gender the copy, and do not add slang the script does not use.
+**Audience:** Thai viewers of NG Story (`edu`, mark `NG Story`). Keep casual spoken Thai and curiosity hooks. Do not gender the copy, and do not add slang the script does not use.
 
 Registered in the [document index](../../../AGENTS.md#task-routing-and-ownership) and the [context map](../../../docs/context-map.md#covers-and-thumbnails). Platform quotes and unverified items: [research-notes.md](research-notes.md).
 
@@ -31,7 +31,7 @@ Do not use it to write the script, fact-check, or cover paintings. Cover owns th
 
 ## Inputs to read
 
-Read latest `main` (do not assume a stale checkout). Episode folders and cover files are not zero-padded (`ep22`, `edu-ep22.ts`). For channel `edu` (NG Story TH), episode records live in `scripts/edu-series/` ([channel file](../../../channels/edu/channel.md)). Open every file below that exists:
+Read latest `main` (do not assume a stale checkout). Episode folders and cover files are not zero-padded (`ep22`, `edu-ep22.ts`). For channel `edu` (NG Story), episode records live in `scripts/edu-series/` ([channel file](../../../channels/edu/channel.md)). Open every file below that exists:
 
 | Input | Where it is | What you take from it |
 | --- | --- | --- |
@@ -224,7 +224,7 @@ Adjustments from the 21 Nov 2026 research, and why:
 
 ## Worked example — EP22 (delivered, locked title and cover)
 
-This episode was delivered before the channel was renamed NG Story TH (user, 23 Nov 2026), so its copy keeps the old tags `#ทำไมล่ะ #TamMaiLa`. New packages use `#NGStoryTH`.
+This episode was delivered before the channel was renamed NG Story (user, 23 Nov 2026), so its copy keeps the old tags `#ทำไมล่ะ #TamMaiLa`. New packages use `#NGStoryTH`.
 
 Sources on `main`: [script R3](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/short/script.md), [fact-check](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/short/fact-check.md), [cover](https://github.com/GuyMangkorn/reels-studio/blob/main/src/videos/covers/edu-ep22.ts), [delivery](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep22/delivery.md).
 
