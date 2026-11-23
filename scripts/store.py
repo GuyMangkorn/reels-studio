@@ -552,7 +552,12 @@ def main():
     p.set_defaults(fn=publish)
     p = sub.add_parser('backfill-chat'); p.add_argument('transcripts', nargs='+', help='transcript globs (Claude Code / Codex .jsonl)')
     p.set_defaults(fn=backfill_chat)
-    a = ap.parse_args()
+    a, extra = ap.parse_known_args()
+    if extra:
+        # argparse before Python 3.12 leaves a '*' positional empty when it follows an option ("adopt ep --project X a b"): put those back
+        key = {'adopt': 'paths', 'fetch': 'episodes', 'archive': 'ids'}.get(a.cmd)
+        if key and not any(x.startswith('-') for x in extra): setattr(a, key, list(getattr(a, key) or []) + extra)
+        else: ap.error('unrecognized arguments: ' + ' '.join(extra))
     try:
         return a.fn(a)
     except SystemExit as e:
