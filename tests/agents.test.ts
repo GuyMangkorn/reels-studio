@@ -55,6 +55,26 @@ test('Cursor role agents match Claude (python3 -I scripts/cursor-agents.py)', ()
   }
 });
 
+test('Antigravity role agents match Claude (python3 -I scripts/antigravity-agents.py)', () => {
+  const pluginDir = '.agents/plugins/reels-creator';
+  const manifest = JSON.parse(readFileSync(`${pluginDir}/plugin.json`, 'utf8'));
+  assert.equal(manifest.name, 'reels-creator');
+  const rootMcp = JSON.parse(readFileSync('.mcp.json', 'utf8')).mcpServers;
+  const agyMcp = JSON.parse(readFileSync(`${pluginDir}/mcp_config.json`, 'utf8')).mcpServers;
+  assert.deepEqual(Object.keys(agyMcp).sort(), Object.keys(rootMcp).sort());
+  for (const [server, cfg] of Object.entries(agyMcp) as [string, Record<string, unknown>][]) {
+    assert.equal('type' in cfg, false, `${server} drops unsupported type key`);
+    assert.equal(cfg.command, rootMcp[server].command, `${server} command matches .mcp.json`);
+  }
+  for (const role of roles) {
+    const match = readFileSync(`${pluginDir}/agents/${role}.md`, 'utf8').match(
+      /^---\nname: (.+)\ndescription: "(.+)"\nsubagent: true\nmainAgent: false\ntools: \[.+\]\n---\n\n([\s\S]+)$/,
+    );
+    assert.ok(match, `${pluginDir}/agents/${role}.md exists with Antigravity subagent front matter`);
+    assert.deepEqual({name: match[1], description: match[2], instructions: match[3].trim()}, readClaude(role), role);
+  }
+});
+
 test('every document an agent references exists', () => {
   for (const role of roles) {
     for (const doc of new Set(readClaude(role).instructions.match(/docs\/[a-z-]+\.md|\.agents\/skills\/[a-z-]+\/SKILL\.md/g) ?? [])) assert.ok(existsSync(doc), `${role} references missing ${doc}`);

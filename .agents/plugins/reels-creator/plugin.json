@@ -1,0 +1,6 @@
+{
+  "name": "reels-creator",
+  "displayName": "Reels Creator",
+  "version": "1.0.0",
+  "description": "Role subagents (Preaw, Boat, Film, Boss, Ton, Editor, Cover) and local MCP servers for the Reels Creator production pipeline."
+}
