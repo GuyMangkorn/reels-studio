@@ -16,7 +16,7 @@ import {AudioTracks, EntryTransition, MediaLayer, QuadTextLayer, SceneSounds} fr
 import {visualAt} from '../assets/visuals/types';
 import {VisualStage} from '../assets/visuals/VisualStage';
 import {PaintedStage} from '../painted/PaintedStage';
-import {CardsShotView} from '../cards/shot-view';
+import {CardsShotView} from '../kit/cards/shot-view';
 
 export type Narration = {src: string; amplitude: readonly number[]; fps: number; startFrame?: number};
 export type SceneRendererProps = {/** Episode chrome drawn above every scene on the composition clock (SVG markers, cards); optional, absent = none. */ overlay?: string; /** Serialisable props for the overlay (data, never functions). */ overlayProps?: Record<string, unknown>; timeline: Timeline; narration?: Narration; ending?: Ending; endHoldSec?: number; endFadeSec?: number; sceneTransitionFrames?: number; loopFadeFrames?: number; loopBlendFrames?: number; audio?: AudioTrack[]; captionStyle?: CaptionStyle; chrome?: ChromeStyle};

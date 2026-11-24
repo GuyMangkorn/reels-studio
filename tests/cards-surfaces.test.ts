@@ -1,9 +1,9 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {surface, texSpan, texWallWithHole, type SurfaceKind} from '../src/cards/sets/surfaces';
-import {PIXEL_FONT_CHARS, pixelText, pixelTextWidth} from '../src/cards/sets/screen-text';
-import {cardAnchors, cardToMetres} from '../src/cards/kit/card';
-import {castCard} from '../src/cards/kit/cast';
+import {surface, texSpan, texWallWithHole, type SurfaceKind} from '../src/kit/cards/sets/surfaces';
+import {PIXEL_FONT_CHARS, pixelText, pixelTextWidth} from '../src/kit/cards/sets/screen-text';
+import {cardAnchors, cardToMetres} from '../src/kit/cards/kit/card';
+import {castCard} from '../src/kit/cards/kit/cast';
 
 // Shared additions for MGF-EP04 (Boss, 19 Nov 2026): surface textures (UT12), pixel screen text (DEP04), reach pose (DEP08).
 const KINDS: SurfaceKind[] = ['plaster', 'paint', 'wood-floor', 'linoleum', 'carpet', 'clapboard', 'brick', 'asphalt', 'concrete', 'grass', 'shingle', 'door-panel', 'tile', 'lawn-snow', 'laminate'];

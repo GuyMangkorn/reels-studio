@@ -14,6 +14,9 @@ for a in "$@"; do case "$a" in --no-venvs) venvs=0;; --repair-worktrees) repair=
 fail=0
 step() { local name=$1; shift; if "$@" > "out/logs/setup-$name.log" 2>&1; then echo "ok    $name"; else echo "FAIL  $name (out/logs/setup-$name.log)"; fail=1; fi; }
 
+# src/kit/ is the shared reels-kit submodule; a fresh checkout or worktree has it empty until it is initialised.
+if [ -e src/kit/README.md ]; then echo "ok    submodules (src/kit present)"; else step submodules git submodule update --init; fi
+
 # Empty Finder-style duplicates ("@types/react 2") break typecheck with TS2688; only empty folders are removed.
 [ -d node_modules/@types ] && find node_modules/@types -maxdepth 1 -type d -name '* [0-9]*' -empty -delete
 # A partial install (folder present, packages missing or extraneous) fails `npm ls`; it shows up later as a bundle error.

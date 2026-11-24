@@ -6,7 +6,7 @@ import {PHYSICAL_ACTOR_SPECS} from '../rig/physicalScale';
 import type {Actor, Scene, ScenePropSpec, Timeline} from './types';
 import {validateSceneMedia} from './media';
 import {validateScenePainted} from './painted';
-import {validateCardsShot} from '../cards/shot';
+import {validateCardsShot} from '../kit/cards/shot';
 const bgNames = ['forest', 'city', 'room', 'sea', 'nightSky'];
 const animalPoses = ['idle', 'walk', 'sit', 'wave'];
 const stimulusVariants = ['square', 'kanizsa', 'outward-control'];

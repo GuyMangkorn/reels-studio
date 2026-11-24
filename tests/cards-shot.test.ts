@@ -1,13 +1,13 @@
 // test-scope: shared
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {applyDrift, cameraAt, cardsShotAt, castSpecAt, driftAt, gradeAt, shotTextures, stageSets, validateCardsShot, validateCardsShotSet, type CardsShot} from '../src/cards/shot';
-import {INTERROGATION} from '../src/cards/sets/crime/interrogation';
-import type {CrimeSet} from '../src/cards/sets/types';
+import {applyDrift, cameraAt, cardsShotAt, castSpecAt, driftAt, gradeAt, shotTextures, stageSets, validateCardsShot, validateCardsShotSet, type CardsShot} from '../src/kit/cards/shot';
+import {INTERROGATION} from '../src/kit/cards/sets/crime/interrogation';
+import type {CrimeSet} from '../src/kit/cards/sets/types';
 import {collectEpisodes} from '../src/videos/registry';
 import {validateTimeline} from '../src/scenes/timeline';
-import {gradePxScale, vignetteAxes} from '../src/cards/stage/scene';
-import {rainCaptionBand} from '../src/cards/sets/render';
+import {gradePxScale, vignetteAxes} from '../src/kit/cards/stage/scene';
+import {rainCaptionBand} from '../src/kit/cards/sets/render';
 
 // MGF-EP04 DEP01-DEP03, DEP06: the cards-in-3D scene type, the caption shade in both formats, 16:9 stage post.
 const shot = (over: Partial<CardsShot> = {}): CardsShot => ({
@@ -120,7 +120,7 @@ test('hide drops set shapes by name or prefix for one shot (L08 2005 redress)', 
 });
 
 test('DEP10 step: the picture holds each recorded frame (10 fps in 30), seek-safe; timecode clock and validation', async () => {
-  const {steppedFrame, timecodeAt} = await import('../src/cards/shot');
+  const {steppedFrame, timecodeAt} = await import('../src/kit/cards/shot');
   assert.deepEqual([0, 1, 2, 3, 4, 5, 29, 30, 31].map((f) => steppedFrame(f, 10)), [0, 0, 0, 3, 3, 3, 27, 30, 30]);
   assert.equal(steppedFrame(7, undefined), 7);
   assert.equal(steppedFrame(7, 30), 7);

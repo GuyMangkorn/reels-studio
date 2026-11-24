@@ -3,7 +3,7 @@ import type {BackgroundName, TimeOfDay} from '../assets/Background';
 import type {PropName, PropTone, StimulusVariant} from '../assets/Props';
 import type {CharacterProps} from '../rig/Character';
 import type {PoseName} from '../rig/poses';
-import type {CardsShot} from '../cards/shot';
+import type {CardsShot} from '../kit/cards/shot';
 export type PictureMoveKey = {atSec: number; x: number; y: number; scale: number};
 export type BoundsMeters = {left: number; right: number; bottom: number; top: number};
 export type OrthographicView = {bounds: BoundsMeters; cameraMoves?: {atSec: number; x: number; y: number; zoom?: number; cut?: boolean}[]};
@@ -124,7 +124,7 @@ export type Scene = {
   transitionIn?: SceneTransition;
   /** Painted plates (requires `bg: 'none'`; captions, chrome, label and audio stay Remotion). */
   /** Cards-in-3D shot drawn as the scene picture (set by id, cast by kit casting line, camera and grade keys on the
-   * scene-local frame); `bg` should be `none`. Shape and validation: src/cards/shot.ts (the shared reels-kit submodule). */
+   * scene-local frame); `bg` should be `none`. Shape and validation: src/kit/cards/shot.ts (the shared reels-kit submodule). */
   cards3d?: CardsShot;
   painted?: PaintedScene;
 };

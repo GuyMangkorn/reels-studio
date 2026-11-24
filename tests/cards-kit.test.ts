@@ -1,19 +1,19 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
-import {bodyGeo, torsoHalf} from '../src/cards/kit/body';
-import {cardAnchors, cardSvg, cardTexture, cardToMetres, resolveCard} from '../src/cards/kit/card';
-import {CARD_PEOPLE, PERSON_IDS, castCard, parseCardCasting} from '../src/cards/kit/cast';
-import {CRIME_EXPRESSIONS, CRIME_OUTFITS, CRIME_PEOPLE, CRIME_POSES, CRIME_PROPS, ERA_OUTFITS, ERA_PEOPLE, HEAD_VIEW_LINES, SHEETS, SUSPECT_SHADES} from '../src/cards/kit/catalog';
-import {OUTFITS, skirtShapes} from '../src/cards/kit/outfits';
-import {drawHairBehind, drawHairFront, headAt} from '../src/cards/kit/hair';
-import {Svg} from '../src/cards/kit/svg';
-import type {V3} from '../src/cards/sets/types';
-import {HAND_SCALE, POSES, POSE_VIEWS, drawHand, placeArms} from '../src/cards/kit/poses';
-import * as ids from '../src/cards/kit/spec';
-import type {CardSpec} from '../src/cards/kit/spec';
+import {bodyGeo, torsoHalf} from '../src/kit/cards/kit/body';
+import {cardAnchors, cardSvg, cardTexture, cardToMetres, resolveCard} from '../src/kit/cards/kit/card';
+import {CARD_PEOPLE, PERSON_IDS, castCard, parseCardCasting} from '../src/kit/cards/kit/cast';
+import {CRIME_EXPRESSIONS, CRIME_OUTFITS, CRIME_PEOPLE, CRIME_POSES, CRIME_PROPS, ERA_OUTFITS, ERA_PEOPLE, HEAD_VIEW_LINES, SHEETS, SUSPECT_SHADES} from '../src/kit/cards/kit/catalog';
+import {OUTFITS, skirtShapes} from '../src/kit/cards/kit/outfits';
+import {drawHairBehind, drawHairFront, headAt} from '../src/kit/cards/kit/hair';
+import {Svg} from '../src/kit/cards/kit/svg';
+import type {V3} from '../src/kit/cards/sets/types';
+import {HAND_SCALE, POSES, POSE_VIEWS, drawHand, placeArms} from '../src/kit/cards/kit/poses';
+import * as ids from '../src/kit/cards/kit/spec';
+import type {CardSpec} from '../src/kit/cards/kit/spec';
 
-// Cards kit (src/cards/kit/, LOOK-CARDS3D genre), added 18 Nov 2026.
+// Cards kit (src/kit/cards/kit/, LOOK-CARDS3D genre), added 18 Nov 2026.
 
 /** The MGF-EP04 hand props sheet (frame 570 before MGF-EP05 appended its sheets after it). */
 const EP04_PROPS_AT = SHEETS.findIndex((s) => s.title.startsWith('MGF-EP04 hand props'));
@@ -125,7 +125,7 @@ test('UT26 eras: every era outfit shows front, side and back, every era template
 });
 
 test('smiles show teeth (UT27): happy, laugh, smug and cheeky draw a toothy mouth, the closed grin and smile stay', async () => {
-  const {EXPRESSIONS, TEETH} = await import('../src/cards/kit/face');
+  const {EXPRESSIONS, TEETH} = await import('../src/kit/cards/kit/face');
   for (const e of ['happy', 'laugh', 'smug', 'cheeky'] as const) {
     assert.match(EXPRESSIONS[e].mouth, /^toothy/, `${e} uses a toothy mouth`);
     for (const view of ['front', 'right', 'left'] as const) for (const sex of ['male', 'female'] as const) {
@@ -201,7 +201,7 @@ test('crime kit: templates follow design r2 (suspect, default faces, casting lin
 });
 
 test('crime kit: faint-smile is the closed-mouthed UT27 exception; the suspect\'s happy stays toothy', async () => {
-  const {EXPRESSIONS, TEETH} = await import('../src/cards/kit/face');
+  const {EXPRESSIONS, TEETH} = await import('../src/kit/cards/kit/face');
   assert.equal(EXPRESSIONS['faint-smile'].mouth, 'smile');
   for (const e of CRIME_EXPRESSIONS) assert.ok(!cardSvg({...(CARD_PEOPLE['man-suspect'] as CardSpec), expression: e}).includes(`fill="${TEETH}"`), `${e} is closed`);
   assert.ok(cardSvg({...(CARD_PEOPLE['man-suspect'] as CardSpec), expression: 'happy'}).includes(`fill="${TEETH}"`));
@@ -369,8 +369,8 @@ test('headView: absent = view (byte-identical), head turned on a front body, own
 });
 
 test('MGF-EP04 DEP08 hand props fish and letter, worn backpack: listed, on the ep04 sheet, anchored; absent = unchanged', async () => {
-  const {EP04_PROPS} = await import('../src/cards/kit/catalog');
-  const {BACKPACK} = await import('../src/cards/kit/card');
+  const {EP04_PROPS} = await import('../src/kit/cards/kit/catalog');
+  const {BACKPACK} = await import('../src/kit/cards/kit/card');
   assert.deepEqual([...EP04_PROPS], ['fish', 'letter']);
   for (const p of EP04_PROPS) assert.ok(ids.PROP_IDS.includes(p));
   assert.deepEqual([...ids.WORN_IDS], ['none', 'backpack', 'fins', 'leg-engines']); // fins: WIF-EP01 BT03 (tests/cards-water.test.ts); leg-engines: D03 (tests/wif-ep01.test.ts)
@@ -406,7 +406,7 @@ test('MGF-EP04 DEP08 hand props fish and letter, worn backpack: listed, on the e
 });
 
 test('MGF-EP04 SHORT01 SH01-DEP02/03: write pose (seated, front only) with a pen whose nib is the anchor; newspaper-folded', async () => {
-  const {EP04_SH01_POSES, EP04_SH01_PROPS} = await import('../src/cards/kit/catalog');
+  const {EP04_SH01_POSES, EP04_SH01_PROPS} = await import('../src/kit/cards/kit/catalog');
   assert.deepEqual([...EP04_SH01_POSES, ...EP04_SH01_PROPS], ['write', 'pen', 'newspaper-folded', 'newspaper-half']);
   const last = SHEETS.slice(EP04_PROPS_AT, EP04_PROPS_AT + 1).flatMap((s) => s.cells.map((c) => resolveCard(c.spec)));
   for (const p of EP04_SH01_PROPS) assert.ok(last.some((s) => s.prop === p), `ep04 sheet shows ${p}`);
@@ -459,7 +459,7 @@ test('MGF-EP05 r2 (22 Nov 2026): lapel flower slot, grey temples, homburg-tipped
 });
 
 test('castSpecAt: a change line with a new expression changes the card at that frame (MGF-EP05 F8)', async () => {
-  const shot = await import('../src/cards/shot');
+  const shot = await import('../src/kit/cards/shot');
   const line = 'office-man + three-piece-1920, hold, smug, front';
   const c = {key: 'e', line, spec: {expression: 'neutral'} as CardSpec, path: [{f: 0, pos: [0, 0, 0] as V3}], changes: [{f: 10, line: 'office-man + three-piece-1920, hold, cheeky, front'}]};
   assert.equal(shot.castSpecAt(c, 9).expression, 'neutral', 'the base spec expression wins before the change');

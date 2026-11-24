@@ -1,11 +1,11 @@
 // test-scope: shared
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {basiliskAnchors, basiliskRunAt, basiliskSvg, basiliskToMetres} from '../src/cards/kit/animals';
-import {FIN, cardAnchors, cardSvg} from '../src/cards/kit/card';
-import {castCardsAt, castSpecAt, shotTextures, validateCardsShot, type CardsCast, type CardsShot} from '../src/cards/shot';
-import {SPLASH_FRAMES, SPLASH_TEX, WATER_FX_TEXTURES, pondShapes, waterFxAt, type WaterStrike} from '../src/cards/sets/water';
-import type {StageCamera} from '../src/cards/sets/types';
+import {basiliskAnchors, basiliskRunAt, basiliskSvg, basiliskToMetres} from '../src/kit/cards/kit/animals';
+import {FIN, cardAnchors, cardSvg} from '../src/kit/cards/kit/card';
+import {castCardsAt, castSpecAt, shotTextures, validateCardsShot, type CardsCast, type CardsShot} from '../src/kit/cards/shot';
+import {SPLASH_FRAMES, SPLASH_TEX, WATER_FX_TEXTURES, pondShapes, waterFxAt, type WaterStrike} from '../src/kit/cards/sets/water';
+import type {StageCamera} from '../src/kit/cards/sets/types';
 
 const CAM: StageCamera = {eye: [0, 1, 5], look: [0, 1, 0], focus: [0, 1, 0], fov: 30, fstop: 8};
 

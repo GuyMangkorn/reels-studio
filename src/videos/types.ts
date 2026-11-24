@@ -1,7 +1,7 @@
 import type {Ending} from '../scenes/endings';
 import type {Narration} from '../scenes/SceneRenderer';
 import type {AudioTrack, CaptionStyle, ChromeStyle, Timeline} from '../scenes/types';
-import type {CrimeSet} from '../cards/sets/types';
+import type {CrimeSet} from '../kit/cards/sets/types';
 
 /** Canvas presets from docs/production-requirements.md; a video selects one instead of repeating sizes. */
 export const FORMATS = {

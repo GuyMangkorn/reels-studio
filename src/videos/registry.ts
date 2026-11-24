@@ -1,6 +1,6 @@
 import {validateTimeline} from '../scenes/timeline';
 import {validateVideoStyle} from '../scenes/media';
-import {stageSets, validateCardsShotSet} from '../cards/shot';
+import {stageSets, validateCardsShotSet} from '../kit/cards/shot';
 import {CHANNEL_MARKS, FORMATS, type EpisodeVideos} from './types';
 
 /** An episode with a channel: videos that leave `chrome.channelLabel` unset take the channel's mark. No channel = unchanged (the `edu` code default applies). */

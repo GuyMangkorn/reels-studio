@@ -1,7 +1,7 @@
 import {Composition, Folder} from 'remotion';
 import {SceneRenderer, type SceneRendererProps} from './scenes/SceneRenderer';
-import {StageSetsContext} from './cards/shot-view';
-import {stageSets} from './cards/shot';
+import {StageSetsContext} from './kit/cards/shot-view';
+import {stageSets} from './kit/cards/shot';
 import {timelineFrames} from './scenes/timeline';
 import {collectEpisodes} from './videos/registry';
 import {FORMATS, type EpisodeVideos} from './videos/types';

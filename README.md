@@ -32,7 +32,7 @@ The historical `main` baseline ships the reusable 2D human/cat/dog library and a
 ## Setup and preview
 
 ```bash
-git submodule update --init   # src/cards/ is the shared reels-kit submodule; run again in every new worktree
+git submodule update --init   # src/kit/ is the shared reels-kit submodule; run again in every new worktree
 npm ci
 npm start
 ```

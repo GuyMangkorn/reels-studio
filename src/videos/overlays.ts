@@ -1,6 +1,6 @@
 import type {ComponentType} from 'react';
-import {CardsCatalog} from '../cards/kit/catalog';
-import {CrimeCatalog} from '../cards/sets/crime/sheet';
+import {CardsCatalog} from '../kit/cards/kit/catalog';
+import {CrimeCatalog} from '../kit/cards/sets/crime/sheet';
 import {WendigoChrome} from './wendigo/chrome';
 import {CoverOverlay} from './cover-overlay';
 import {Edu17Chrome} from './edu-ep17/chrome';

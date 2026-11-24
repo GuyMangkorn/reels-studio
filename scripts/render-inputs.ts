@@ -204,9 +204,9 @@ async function digest({root: requestedRoot, id, props}: Request) {
           if (value && ts.isStringLiteralLike(value)) addMedia(value.text, true);
           else if (file !== path.join(root, 'src/scenes/MediaLayers.tsx') &&
             !(value && ts.isCallExpression(value) && (staticFileNames.has(value.expression.getText(source)) || value.expression.getText(source).endsWith('.staticFile'))) &&
-            // cardTexture(spec) is a pure function of its spec and the kit source (a data-URI SVG drawn in src/cards/kit); that
+            // cardTexture(spec) is a pure function of its spec and the kit source (a data-URI SVG drawn in src/kit/cards/kit); that
             // source is reached through this file's imports and hashed, so the picture needs no file of its own.
-            !(file === path.join(root, 'src/cards/kit/catalog.tsx') && value && ts.isCallExpression(value) && value.expression.getText(source) === 'cardTexture')) {
+            !(file === path.join(root, 'src/kit/cards/kit/catalog.tsx') && value && ts.isCallExpression(value) && value.expression.getText(source) === 'cardTexture')) {
             fail(`Computed picture source in ${path.relative(root, file)}`);
           }
         }
@@ -221,7 +221,7 @@ async function digest({root: requestedRoot, id, props}: Request) {
             (file === path.join(root, 'src/scenes/media.ts') && argument?.getText(source) === 'src') ||
             // textureUrl(t) of the cards Stage: `data:` cards are drawn from hashed kit source; a public path is a string
             // literal in set/kit source (picked up by the string-literal scan) or a media string in the effective props.
-            (file === path.join(root, 'src/cards/stage/scene.tsx') && argument?.getText(source) === 't'))) {
+            (file === path.join(root, 'src/kit/cards/stage/scene.tsx') && argument?.getText(source) === 't'))) {
             fail(`Computed staticFile path in ${path.relative(root, file)}`);
           }
         }
