@@ -1,8 +1,8 @@
 """Token usage report for this project's Claude Code transcripts (main sessions and role subagents).
 
-Usage: python3 -I scripts/usage-report.py [--since YYYY-MM-DD] [--top N] [--by-model] [--rework]
+Usage: python3 -I scripts/usage-report.py [--since YYYY-MM-DD] [--top N] [--by-model] [--rework] [--by-episode]
 
-Reads ~/.claude/projects/<this checkout and its worktrees>/. Costs are input-token equivalents weighted by the
+Reads ~/.claude*/projects/<this checkout and its worktrees, T3 Code worktrees included>/, every Claude account. Costs are input-token equivalents weighted by the
 API price ratios (cache read 0.1, 5 min cache write 1.25, 1 h cache write 2, output 5); compare runs, not invoices.
 Context attribution estimates 3.5 characters per token and 1,600 tokens per image.
 
@@ -11,6 +11,9 @@ above 100K). Effort comes from the Agent call's override, else from out/logs/age
 PreToolUse hook (scripts/hooks/agent-run-log.py), else '?'.
 --rework: repeat runs of the same role on the same branch, and runs whose description reads as a fix or redo.
 Shot-group splits also count as repeats, so read it as an upper bound and compare models, not absolute values.
+--by-episode: usage per episode. A session and its role agents go to the episode whose folder
+(scripts/<series>/epNN) the session names most, when that is at least EP_MIN mentions; branch names are not
+used. The mean and median cover full productions only (FULL_M weighted tokens or more), per series.
 """
 import argparse, collections, glob, json, os, re, subprocess
 
@@ -20,6 +23,8 @@ IMG_TOK, CHARS_PER_TOK = 1600, 3.5
 PRICE = {'claude-fable-5-1': (10, 50), 'claude-opus-5-5': (4, 20), 'claude-opus-5': (5, 25),
          'claude-sonnet-5-5': (2, 10), 'claude-sonnet-5': (2, 10), 'claude-haiku-5-5': (0.10, 0.50)}
 HAIKU_LONG = (0.50, 2.50)  # Haiku 5.5 prompts above 100K tokens
+EPISODE = re.compile(r'scripts/([a-z0-9-]+/ep\d+)\b')
+EP_MIN, FULL_M = 20, 15e6  # mentions to claim a session; weighted tokens of a full production
 REWORK = re.compile(r'\b(fix|redo|re-?run|retry|rework|revis\w*|again|r\d+)\b', re.I)
 
 
@@ -34,8 +39,9 @@ def main_root():
 
 
 def project_dirs():
-    slug = re.sub(r'[^A-Za-z0-9]', '-', main_root())
-    return [d for d in glob.glob(os.path.expanduser('~/.claude/projects/*')) if os.path.basename(d).startswith(slug)]
+    slug = re.sub(r'[^A-Za-z0-9]', '-', main_root()); t3 = f"-t3-worktrees-{os.path.basename(main_root())}-"
+    return [d for d in glob.glob(os.path.expanduser('~/.claude*/projects/*'))
+            if os.path.basename(d).startswith(slug) or t3 in os.path.basename(d)]
 
 
 def category(name, inp):
@@ -62,11 +68,12 @@ def category(name, inp):
 def scan(path, since):
     """One transcript: usage totals, first-call context, and tool-result tokens with the call index they entered at."""
     u = collections.Counter(); seen = set(); id2cat = {}; events = []; first_ctx = None; first_ts = None; images = 0
-    models = collections.Counter(); usd = 0.0; branch = None; agent_calls = {}
+    models = collections.Counter(); usd = 0.0; branch = None; agent_calls = {}; eps = collections.Counter()
     for line in open(path, errors='replace'):
         try: d = json.loads(line)
         except ValueError: continue
         if since and d.get('timestamp', '9999') < since: continue
+        eps.update(EPISODE.findall(line))
         m = d.get('message') or {}
         content = m.get('content') if isinstance(m.get('content'), list) else []
         if d.get('type') == 'assistant':
@@ -97,7 +104,7 @@ def scan(path, since):
                 if imgs: events.append((u['calls'], 'images', imgs * IMG_TOK)); images += imgs
     model = next((k for k, _ in models.most_common() if k and k != '<synthetic>'), '?')
     return dict(u=u, first_ctx=first_ctx or 0, events=events, first_ts=first_ts, images=images,
-                model=model, usd=usd, branch=branch or '?', agent_calls=agent_calls)
+                model=model, usd=usd, branch=branch or '?', agent_calls=agent_calls, eps=eps)
 
 
 def cost(u):
@@ -149,12 +156,27 @@ def rework(runs):
               f"  {x['n']/len(x['tasks']):4.1f}  {repeat/total:4.0%}  named={x['named']}")
 
 
+def by_episode(episodes):
+    print(f'\nBy episode: first day, weighted, API $, sessions, role agents (full = {FULL_M/1e6:.0f}M or more)')
+    series = collections.defaultdict(list)
+    for ep, x in sorted(episodes.items(), key=lambda kv: (kv[0] == '(none)', kv[1]['day'], kv[0])):
+        full = ep != '(none)' and x['w'] >= FULL_M
+        if full: series[ep.split('/')[0]].append(x)
+        print(f"  {ep:22} {x['day']}  {x['w']/1e6:6.1f}M  ${x['usd']:5.0f}  s={x['n']:2}  a={x['agents']:3}{'  full' if full else ''}")
+    for name, xs in sorted(series.items()):
+        w = sorted(x['w'] for x in xs); u = sorted(x['usd'] for x in xs); mid = len(xs) // 2
+        med = lambda v: v[mid] if len(v) % 2 else (v[mid - 1] + v[mid]) / 2
+        print(f"  {name}: {len(xs)} full, mean {sum(w)/len(w)/1e6:.1f}M ${sum(u)/len(u):.0f}, median {med(w)/1e6:.1f}M ${med(u):.0f}")
+
+
 def main():
     ap = argparse.ArgumentParser(); ap.add_argument('--since'); ap.add_argument('--top', type=int, default=8)
     ap.add_argument('--by-model', action='store_true'); ap.add_argument('--rework', action='store_true')
+    ap.add_argument('--by-episode', action='store_true')
     a = ap.parse_args()
     roles = collections.defaultdict(lambda: dict(u=collections.Counter(), n=0, ctx=[], images=0))
     attrib = collections.Counter(); sessions = []; runs = []; logged = run_log()
+    episodes = collections.defaultdict(lambda: dict(w=0, usd=0.0, n=0, agents=0, day='9999'))
     for d in project_dirs():
         for f in glob.glob(os.path.join(d, '*.jsonl')):
             jobs = [('(main)', f, {})]
@@ -162,11 +184,12 @@ def main():
                 meta = sf[:-6] + '.meta.json'
                 meta = json.load(open(meta)) if os.path.exists(meta) else {}
                 jobs.append((meta.get('agentType', '?'), sf, meta))
-            total = collections.Counter(); start = None; agent_calls = {}
+            total = collections.Counter(); start = None; agent_calls = {}; eps = collections.Counter(); usd = 0.0
             for role, path, meta in jobs:
                 r = scan(path, a.since)
                 if role == '(main)': agent_calls = r['agent_calls']
                 if not r['u']['calls']: continue
+                eps += r['eps']; usd += r['usd']
                 if role != '(main)':
                     tid = meta.get('toolUseId'); call = agent_calls.get(tid, {}); hook = logged.get(tid, {})
                     runs.append(dict(role=role, model=r['model'], u=r['u'], usd=r['usd'], branch=r['branch'],
@@ -179,6 +202,10 @@ def main():
                 for at, cat, tok in r['events']:
                     attrib[cat] += tok * (max(calls - at, 0) * W['cr'] + W['cw1h'])
             if total['calls']: sessions.append((cost(total), os.path.basename(f)[:8], (start or '')[:10], len(jobs) - 1))
+            if total['calls']:
+                ep, hits = (eps.most_common(1) or [('(none)', 0)])[0]
+                x = episodes[ep if hits >= EP_MIN else '(none)']; x['w'] += cost(total); x['usd'] += usd; x['n'] += 1
+                x['agents'] += len(jobs) - 1; x['day'] = min(x['day'], (start or '9999')[:10])
     tot = sum((g['u'] for g in roles.values()), collections.Counter()); T = cost(tot) or 1
     print(f"Weighted total {T/1e6:.1f}M over {tot['calls']} calls"
           f" | cache read {tot['cr']*W['cr']/T:.0%}, cache write {(tot['cw5']*W['cw5']+tot['cw1h']*W['cw1h'])/T:.0%},"
@@ -194,6 +221,7 @@ def main():
     for c, sid, day, n in sorted(sessions, reverse=True)[:a.top]: print(f"  {c/1e6:6.1f}M  {sid}  {day}  {n}")
     if a.by_model: by_model(runs)
     if a.rework: rework(runs)
+    if a.by_episode: by_episode(episodes)
 
 
 if __name__ == '__main__':
