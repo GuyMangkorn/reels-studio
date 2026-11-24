@@ -35,8 +35,13 @@ export const bodyFor = (cam: YCam, def: CastDef, at: V3, view: 'front' | 'back')
   return view === 'front' ? {at, x: scale3(R, -1), y: [0, 1, 0], z: T, def, view} : {at, x: R, y: [0, 1, 0], z: scale3(T, -1), def, view};
 };
 
-/** One hand of a mid action, body frame. `w`: wrist from the shoulder (x outward from the body for this side, y up, z forward); a `put` places a landmark instead. */
-type MidHand = {gesture: GestureId; w?: V3; put?: {landmark: (sk: Sk) => V3; at: V3}; f?: V3; b?: V3; thumb?: V3};
+/** One hand of a mid action, body frame. `w`: wrist from the shoulder (x outward from the body for this side, y up, z forward); a `put` places a landmark instead.
+ *  `pole`: the elbow's pull direction in the same frame (default `MID_POLE`, out, down and back); a hand in front of the face wants the elbow
+ *  down and forward in front of the chest (`fan-nose`, EDU-EP42 B04-SH03, 23 Nov 2026). `scale`: hand size over `MID_HAND_SIZE` (default 1)
+ *  for a hand near the lens that reads too large against the face (EDU-EP42 fix batch 3, 24 Nov 2026). */
+export type MidHand = {gesture: GestureId; w?: V3; put?: {landmark: (sk: Sk) => V3; at: V3}; f?: V3; b?: V3; thumb?: V3; pole?: V3; scale?: number};
+/** Default elbow pole of `placeMidHand` (body frame, x outward for that side): out, down and back. */
+export const MID_POLE: V3 = [0.6, -1, -0.35];
 /** `scale`: the prop's size against its catalog size (hand-props.ts), applied as the length of its frame axes (both engines draw through
  *  the frame); absent = 1. Set where the catalog prop is too big for the kit hand that holds it (KIT-HAND-SIZE, 24 Nov 2026). */
 type MidProp = {id: KitProp['id']; frame: (sk: Sk, b: Body) => Frame3; front?: boolean; scale?: number};
@@ -47,7 +52,7 @@ export const MID_FACE: Partial<Record<string, ExpressionId>> = {
   'hand-on-chest': 'relieved', 'phone-call': 'talk', 'offer-apple': 'happy', 'hands-on-hips': 'smug', wai: 'happy', shrug: 'worried', clap: 'happy',
   present: 'happy', 'scratch-head': 'worried', 'chin-think': 'suspicious',
   facepalm: 'worried', 'cover-mouth': 'surprised', 'hands-on-head': 'surprised', 'arms-crossed': 'smug', 'wait-finger': 'talk', beckon: 'smug',
-  'point-down': 'talk', 'count-on-fingers': 'talk', 'hold-money': 'happy',
+  'point-down': 'talk', 'count-on-fingers': 'talk', 'hold-money': 'happy', 'fan-nose': 'disgusted',
 };
 /** A clock time with the eyes open (the rig blinks on its own clock; a still at a blink reads as asleep). */
 export const openEyesT = (seed: number) => { for (let t = 0.4; t < 4; t += 0.1) if (!blinking(t, seed) && !blinking(t + 0.2, seed)) return t; return 1; };
@@ -100,6 +105,10 @@ export const MID_ACTIONS = {
     prop: {hand: 'r', id: 'bill', frame: (sk) => { // the note lies across, its lower edge in the pinch, so the fingers hold an edge and the face shows
       const z = norm3(sub3(sk.fingers.index.joints[3], sk.fingers.thumb.joints[3])), up = norm3(sub3(sk.forward, scale3(z, dot3(sk.forward, z)))), y = cross3(z, up);
       return frameOf(add3(add3(LANDMARKS.pinch(sk), scale3(up, 0.03)), scale3(y, 0.05)), y, z); }}},
+  // Added 23 Nov 2026 (EDU-EP42 B04-SH03, Film's spec scene-sheets/b04.md): a flat LEFT palm toward the face in front of the nose, fanning a
+  // smell away; elbow down and forward in front of the chest (`pole`), not out to the side (that read as a wave). Shots animate the fan by
+  // swinging `w.x` about +-0.021 and `f.x` -0.35 .. -0.05 in phase.
+  'fan-nose': {verb: 'fan a bad smell away from the nose', th: 'โบกมือปัดกลิ่นเหม็น', l: {gesture: 'stop', w: [0.03, 0.12, 0.22], f: [-0.2, 1, 0.05], b: [0.15, 0, 1], pole: [0.35, -1, 0.45]}},
   'hands-clasped': {verb: 'hands clasped at the chest (hoping)', th: 'ประสานมือ', r: {gesture: 'fist', w: [-0.12, -0.28, 0.24], f: [-0.9, 0.45, 0], b: [0, 0.2, 1]}, l: {gesture: 'claw', w: [-0.1, -0.3, 0.27], f: [-0.9, 0.4, 0], b: [0, 0.2, 1]}}, // one hand wraps the other fist at chest height
 } satisfies Record<string, MidAction>;
 export type MidActionId = keyof typeof MID_ACTIONS;
@@ -122,9 +131,9 @@ export const placeMidHand = (b: Body, side: HandSide, m: MidHand, base: number, 
   const s = side === 'right' ? 1 : -1, v = (q: V3): V3 => [s * q[0], q[1], q[2]];
   const S = bodyShoulder(b, side), k = b.def.height / 1.75, tone = toneFromSkin(b.def.head.skin);
   const o = m.thumb ? forwardFor(side, bodyDir(b, v(m.thumb)), bodyDir(b, v(m.b ?? [1, 0, 0]))) : {forward: bodyDir(b, v(m.f ?? [0, -1, 0])), back: bodyDir(b, v(m.b ?? [1, 0, 0]))};
-  const spec: HandSpec = {gesture: m.gesture, side, ...o, base, tone, size: size * (b.def.armScale ?? 1), ...(m.put ? {put: m.put} : {wrist: add3(S, sub3(bodyAt(b, scale3(v(m.w ?? [0, -0.5, 0]), k)), b.at))})};
+  const spec: HandSpec = {gesture: m.gesture, side, ...o, base, tone, size: size * (b.def.armScale ?? 1) * (m.scale ?? 1), ...(m.put ? {put: m.put} : {wrist: add3(S, sub3(bodyAt(b, scale3(v(m.w ?? [0, -0.5, 0]), k)), b.at))})};
   const hand = specHand(spec), l = BONE * (b.def.armScale ?? 1);
-  const E = elbowIK(S, hand.wrist, bodyDir(b, v([0.6, -1, -0.35])), l * 1.08, l * 1.05);
+  const E = elbowIK(S, hand.wrist, bodyDir(b, v(m.pole ?? MID_POLE)), l * 1.08, l * 1.05);
   return {hand, S, E, side};
 };
 

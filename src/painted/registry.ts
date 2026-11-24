@@ -46,12 +46,13 @@ import {edu26Shots} from './shots/edu26';
 import {edu26CoverShots} from './shots/edu26-covers';
 import {edu38Shots} from './shots/edu38';
 import {edu38CoverShots} from './shots/edu38-covers';
+import {edu42Shots} from './shots/edu42';
 
 /**
  * Painted plates by stable ID. A timeline selects them with `scene.painted.shots[].shot`; the validator rejects unknown
  * IDs. Add an episode's plates by appending its list here (one owner module per episode under `src/painted/shots/`).
  */
-const all: PaintedShot[] = [...edu38Shots, ...edu38CoverShots, ...edu35Shots, ...edu33Shots, ...edu32Shots, ...edu31Shots, ...edu32CoverShots, ...edu30Shots, ...edu26Shots, ...edu26CoverShots, ...edu22Shots, ...edu22CoverShots, ...edu21Shots, ...edu21CoverShots, ...edu20CoverShots, ...edu20Shots, ...edu19Shots, ...edu19CoverShots, ...edu18Shots, ...edu17Shots, ...edu16Shots, ...edu07Shots, ...edu08Shots, ...edu09Shots, ...edu11Shots, ...edu13Shots, ...edu14Shots, ...edu15Shots, ...shipwreckShots, ...worldfogShots, ...zcpaintShots, ...bloopShots, ...hanakoShots, ...kuchisakeShots, ...wendigoShots, ...kitShots, ...alvarengaShots, ...everyoneGoneShots, ...everyoneGoneEp02Shots, ...zc2Shots, ...edu01Shots, ...edu02Shots, ...edu03Shots, ...edu04Shots, ...edu05Shots, ...edu06Shots];
+const all: PaintedShot[] = [...edu42Shots, ...edu38Shots, ...edu38CoverShots, ...edu35Shots, ...edu33Shots, ...edu32Shots, ...edu31Shots, ...edu32CoverShots, ...edu30Shots, ...edu26Shots, ...edu26CoverShots, ...edu22Shots, ...edu22CoverShots, ...edu21Shots, ...edu21CoverShots, ...edu20CoverShots, ...edu20Shots, ...edu19Shots, ...edu19CoverShots, ...edu18Shots, ...edu17Shots, ...edu16Shots, ...edu07Shots, ...edu08Shots, ...edu09Shots, ...edu11Shots, ...edu13Shots, ...edu14Shots, ...edu15Shots, ...shipwreckShots, ...worldfogShots, ...zcpaintShots, ...bloopShots, ...hanakoShots, ...kuchisakeShots, ...wendigoShots, ...kitShots, ...alvarengaShots, ...everyoneGoneShots, ...everyoneGoneEp02Shots, ...zc2Shots, ...edu01Shots, ...edu02Shots, ...edu03Shots, ...edu04Shots, ...edu05Shots, ...edu06Shots];
 
 export const paintedShots: Readonly<Record<string, PaintedShot>> = Object.freeze(Object.fromEntries(all.map((shot) => [shot.id, shot])));
 if (Object.keys(paintedShots).length !== all.length) throw new Error('Duplicate painted shot ID in src/painted/registry.ts');
