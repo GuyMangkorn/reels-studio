@@ -1,0 +1,993 @@
+{
+  "deliverable": "EDU-EP42-SHORT",
+  "sceneSheets": "EDU-EP42-SCENE-R1",
+  "briefRevision": "EDU-EP42-BRIEF-R1.1",
+  "video": "src/videos/edu-ep42",
+  "sources": [
+  "src/videos/edu-ep42",
+  "scripts/edu-series/ep42/short/sound-mix.py"
+ ],
+  "fps": 30,
+  "durationFrames": 1731,
+  "cues": [
+    {
+      "cue": "AMB-T",
+      "shot": "B01-SH01",
+      "frame": 0,
+      "endFrame": 342,
+      "brief": "Dawn tent: close fabric ambience, soft wind swells on the tent skin, far muffled birds, fabric ticks; cosy, a little cramped",
+      "id": "room_tent-dawn-wind-birds_01",
+      "origin": "generated",
+      "file": "library/sound/ambience/room/room_tent-dawn-wind-birds_01.wav",
+      "durationFrames": 270,
+      "level": {
+        "layer": "ambience",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 0,
+          "endFrame": 342
+        },
+        {
+          "frame": 456,
+          "endFrame": 681
+        },
+        {
+          "frame": 1112,
+          "endFrame": 1519
+        },
+        {
+          "frame": 1574,
+          "endFrame": 1674
+        }
+      ],
+      "loop": true,
+      "note": "Loop 9 s (1 s crossfade). Swaps for AMB-C at G342-G456 and AMB-P at G1519-G1574; low in B02-SH01; B05-B06-SH01 under the door birds. Starts at G0 with no music. Generated, measured not listened."
+    },
+    {
+      "cue": "AMB-C",
+      "shot": "B02-SH02",
+      "frame": 342,
+      "endFrame": 456,
+      "brief": "Open campsite at dawn: bulbul and far barbet near and clear, breeze in grass, far kettle once, no traffic; wide, cool",
+      "id": "nature_campsite-dawn-birds_01",
+      "origin": "generated",
+      "file": "library/sound/ambience/nature/nature_campsite-dawn-birds_01.wav",
+      "durationFrames": 330,
+      "level": {
+        "layer": "ambience",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 342,
+          "endFrame": 456
+        },
+        {
+          "frame": 671,
+          "endFrame": 681
+        },
+        {
+          "frame": 909,
+          "endFrame": 1002
+        },
+        {
+          "frame": 1112,
+          "endFrame": 1519
+        },
+        {
+          "frame": 1574,
+          "endFrame": 1674
+        }
+      ],
+      "loop": true,
+      "note": "Loop 11 s. Full level at G342-G456 and G909-G1002 (B04-SH03); fades up from G671 (zip) in B03-SH03; low (Editor ~ -10 dB under AMB-T) through the door in B05, B06-SH01 and B06-SH03 until G1674. Generated, measured not listened."
+    },
+    {
+      "cue": "AMB-M",
+      "shot": "B04-SH01",
+      "frame": 681,
+      "endFrame": 909,
+      "brief": "Inside a mouth: outside gone, dim wet muffled room tone like inside a pillow, low rumble, no breath",
+      "id": "room_inside-mouth-muffled_01",
+      "origin": "generated",
+      "file": "library/sound/ambience/room/room_inside-mouth-muffled_01.wav",
+      "durationFrames": 270,
+      "level": {
+        "layer": "ambience",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 681,
+          "endFrame": 909
+        },
+        {
+          "frame": 1002,
+          "endFrame": 1112
+        }
+      ],
+      "loop": true,
+      "note": "Loop 9 s. Hard swap with AMB-C at G909 and back at G1002. Generated, measured not listened."
+    },
+    {
+      "cue": "AMB-P",
+      "shot": "B06-SH02",
+      "frame": 1519,
+      "endFrame": 1574,
+      "brief": "Pre-dawn tent: AMB-T bed darker, crickets, still air, very faint",
+      "id": "room_tent-predawn-crickets_01",
+      "origin": "generated",
+      "file": "library/sound/ambience/room/room_tent-predawn-crickets_01.wav",
+      "durationFrames": 210,
+      "level": {
+        "layer": "ambience",
+        "dV": 22
+      },
+      "loop": true,
+      "note": "Loop 7 s; very faint (the bed swaps for the pre-dawn flashback look). Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A1",
+      "shot": "B01-SH03",
+      "frame": 109,
+      "endFrame": 240,
+      "brief": "Dawn guitar A1: sweet, low, fingerpicked, phrase unresolved; enters under \"ฟ้า\", cut dead at G240 (no tail)",
+      "id": "bed_dawn-guitar-a1_01",
+      "origin": "generated",
+      "file": "library/sound/music/bed/bed_dawn-guitar-a1_01.wav",
+      "durationFrames": 131,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "Section cut from the 84 bpm nylon-guitar stem (library instrument/bed/bed_dawn-guitar-stem-84_01); 5 ms fade-in, 3 ms fade-out, no tail; ducked about 12 dB under VO. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A2",
+      "shot": "B02-SH01",
+      "frame": 245,
+      "endFrame": 342,
+      "brief": "Dawn guitar A2: returns low and romantic with reverb (Editor adds reverb), cut dead at G342",
+      "id": "bed_dawn-guitar-a2_01",
+      "origin": "generated",
+      "file": "library/sound/music/bed/bed_dawn-guitar-a2_01.wav",
+      "durationFrames": 97,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "Section cut from the 84 bpm nylon-guitar stem (library instrument/bed/bed_dawn-guitar-stem-84_01); 5 ms fade-in, 3 ms fade-out, no tail; ducked about 12 dB under VO. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A3",
+      "shot": "B03-SH01",
+      "frame": 512,
+      "endFrame": 586,
+      "brief": "Dawn guitar A3: a hair brighter under \"อายเหรอครับ\", cut dead on the cut G586",
+      "id": "bed_dawn-guitar-a3_01",
+      "origin": "generated",
+      "file": "library/sound/music/bed/bed_dawn-guitar-a3_01.wav",
+      "durationFrames": 74,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "Section cut from the 84 bpm nylon-guitar stem (library instrument/bed/bed_dawn-guitar-stem-84_01); 5 ms fade-in, 3 ms fade-out, no tail; ducked about 12 dB under VO. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A4",
+      "shot": "B06-SH01",
+      "frame": 1453,
+      "endFrame": 1574,
+      "brief": "Dawn guitar A4: brighter, fuller take, warm return for Fah; Editor low-passes it softer in B06-SH02",
+      "id": "bed_dawn-guitar-a4-bright_01",
+      "origin": "generated",
+      "file": "library/sound/music/bed/bed_dawn-guitar-a4-bright_01.wav",
+      "durationFrames": 121,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "Section cut from the 84 bpm nylon-guitar stem (library instrument/bed/bed_dawn-guitar-stem-84_01, bright stem for A4); 5 ms fade-in, 3 ms fade-out, no tail; ducked about 12 dB under VO. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A5",
+      "shot": "B06-SH03",
+      "frame": 1574,
+      "endFrame": 1616,
+      "brief": "Dawn guitar A5: lighter take under the first half of B06-SH03, cut dead at G1616",
+      "id": "bed_dawn-guitar-a5-light_01",
+      "origin": "generated",
+      "file": "library/sound/music/bed/bed_dawn-guitar-a5-light_01.wav",
+      "durationFrames": 42,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "Section cut from the 84 bpm nylon-guitar stem (library instrument/bed/bed_dawn-guitar-stem-84_01); 5 ms fade-in, 3 ms fade-out, no tail; ducked about 12 dB under VO. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-A6",
+      "shot": "B06-SH03",
+      "frame": 1682,
+      "endFrame": 1731,
+      "brief": "Ending (UT15): the held-back final major chord of the phrase, soft notes then the chord, rung out to silence by the last frame",
+      "id": "stinger_dawn-guitar-final-chord_01",
+      "origin": "generated",
+      "file": "library/sound/music/stinger/stinger_dawn-guitar-final-chord_01.wav",
+      "durationFrames": 49,
+      "level": {
+        "layer": "music",
+        "dV": 0
+      },
+      "note": "Ending sound (series ending sound slot, channel edu). Continued from the dawn stem with edit_audio, 1.633 s = 49 f, fade-out 1 s ending on the last frame. Measured shape: one soft note at +0, a short gap, then the chord at +0.4 s (G1694) ringing down; the brief two harmonics are NOT clearly present (one soft note only), chord onset taken from the generation, not forced; Editor aligns the chord onset to G1694 by +/-3 f if the onset check allows. Level: never above the voice (peak row). Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-B",
+      "shot": "B05-SH01",
+      "frame": 1112,
+      "endFrame": 1314,
+      "brief": "Comic quick-step pizzicato, 132 bpm, light and busy, confident-fool feel; stops dead at G1314",
+      "id": "comedy_pizzicato-quickstep-132_01",
+      "origin": "generated",
+      "file": "library/sound/music/comedy/comedy_pizzicato-quickstep-132_01.wav",
+      "durationFrames": 202,
+      "level": {
+        "layer": "music",
+        "dV": 19
+      },
+      "note": "6.733 s = 202 f exact, cut dead (3 ms fades). Library candidate stinger_pizz-shrug_01 rejected: a stinger, wrong shape. Generated, measured not listened."
+    },
+    {
+      "cue": "MUS-C",
+      "shot": "B04-SH01",
+      "frame": 764,
+      "endFrame": 904,
+      "brief": "The party on the tongue: squelchy muffled dim bassline with tiny cheers, low under Kore, thins at G904, stops dead at G1107",
+      "id": "comedy_muffled-party-bass-loop_01",
+      "origin": "generated",
+      "file": "library/sound/music/comedy/comedy_muffled-party-bass-loop_01.wav",
+      "durationFrames": 192,
+      "level": {
+        "layer": "music",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 764,
+          "endFrame": 904
+        },
+        {
+          "frame": 1002,
+          "endFrame": 1107
+        }
+      ],
+      "loop": true,
+      "note": "Loop 6.4 s (150 ms crossfade); Editor fades it out by G904 and cuts it dead at G1107. Generated, measured not listened."
+    },
+    {
+      "cue": "X01",
+      "shot": "B01-SH01",
+      "frame": 0,
+      "endFrame": 16,
+      "brief": "Wisp: tiny airy fff puff with a soft slightly wet lip release, close, dry",
+      "id": "foley_lip-wisp-puff_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_lip-wisp-puff_01.wav",
+      "durationFrames": 16,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "placements": [
+        {
+          "frame": 0,
+          "endFrame": 16
+        },
+        {
+          "frame": 150,
+          "endFrame": 166
+        }
+      ],
+      "note": "Second placement G150 is the softer repeat (Editor -6 dB). File trimmed 0.08 s so the attack sits on the first frame; 0.54 s, shorter than the brief 0.8 s because the generated puff is 0.3 s. Generated, measured not listened."
+    },
+    {
+      "cue": "X02",
+      "shot": "B01-SH02",
+      "frame": 50,
+      "endFrame": 68,
+      "brief": "Poof: soft cartoon air poof with one low tuba note, short, round, sad-funny",
+      "id": "comedy_poof-tuba-small_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_poof-tuba-small_01.wav",
+      "durationFrames": 18,
+      "level": {
+        "layer": "accent",
+        "dV": 12
+      },
+      "note": "Over speech at 12 dB or more, 0.6 s, ends G68. Generated, measured not listened."
+    },
+    {
+      "cue": "X03",
+      "shot": "B03-SH01",
+      "frame": 566,
+      "endFrame": 588,
+      "brief": "Bigger poof-and-tuba, fuller variant of X02",
+      "id": "comedy_poof-tuba-big_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_poof-tuba-big_01.wav",
+      "durationFrames": 22,
+      "level": {
+        "layer": "accent",
+        "dV": 12
+      },
+      "note": "Separate generation (bigger, longer low sag), 0.75 s, ends G588. Generated, measured not listened."
+    },
+    {
+      "cue": "X04",
+      "shot": "B02-SH01",
+      "frame": 246,
+      "endFrame": 342,
+      "brief": "Sparkle shimmer under the fantasy, very quiet, soft glass",
+      "id": "comedy_mint-sparkle-quiet_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_mint-sparkle-quiet_01.wav",
+      "durationFrames": 96,
+      "level": {
+        "layer": "texture",
+        "dV": 20
+      },
+      "note": "3.2 s = 96 f, 100 ms in, 400 ms out; the generated sparkle is audible about 2.4 s, then a quiet tail. Generated, measured not listened."
+    },
+    {
+      "cue": "X05",
+      "shot": "B02-SH03",
+      "frame": 505,
+      "endFrame": 521,
+      "brief": "Tiny two-note uh-oh pluck, high then low, dry",
+      "id": "comedy_uh-oh-pluck_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_uh-oh-pluck_01.wav",
+      "durationFrames": 16,
+      "level": {
+        "layer": "accent",
+        "dV": 12
+      },
+      "note": "0.52 s (brief 0.35 s); the contour high-low taken from candidate v1 by envelope, not heard. Generated, measured not listened."
+    },
+    {
+      "cue": "X06",
+      "shot": "B03-SH02",
+      "frame": 640,
+      "endFrame": 654,
+      "brief": "Strained hum through the nose, foley (optional)",
+      "id": "foley_strained-nose-hum_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_strained-nose-hum_01.wav",
+      "durationFrames": 14,
+      "level": {
+        "layer": "texture",
+        "dV": 20
+      },
+      "note": "Optional per the sheet; 0.45 s. Generated, measured not listened."
+    },
+    {
+      "cue": "X07",
+      "shot": "B03-SH03",
+      "frame": 662,
+      "endFrame": 681,
+      "brief": "Fast double nylon tent zip, close: rip then second pull",
+      "id": "foley_tent-zip-double-fast_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_tent-zip-double-fast_01.wav",
+      "durationFrames": 20,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "One file holds both pulls (rip about G662-G669, second pull from about G675), 20 f; the brief lists starts G662 and G669 for the two pulls. Generated, measured not listened."
+    },
+    {
+      "cue": "X08",
+      "shot": "B03-SH03",
+      "frame": 669,
+      "endFrame": 681,
+      "brief": "Tent flap rustle, nylon-light, not heavy canvas",
+      "id": "foley_tent-flap-nylon-light_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_tent-flap-nylon-light_01.wav",
+      "durationFrames": 12,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "Library candidate foley_tent-flap-rustle_01 rejected: its sidecar says stiff canvas, 1.3 s, not nylon-light; trimming would not change the material. Generated new, 0.4 s = 12 f. Generated, measured not listened."
+    },
+    {
+      "cue": "X09",
+      "shot": "B04-SH01",
+      "frame": 700,
+      "endFrame": 730,
+      "brief": "Tiny cartoon snore-whistle from a water-drop maid (not a human snore)",
+      "id": "comedy_drop-maid-snore-whistle_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_drop-maid-snore-whistle_01.wav",
+      "durationFrames": 30,
+      "level": {
+        "layer": "texture",
+        "dV": 22
+      },
+      "note": "1 s = 30 f, ends G730, low under the VO. Generated, measured not listened."
+    },
+    {
+      "cue": "X10",
+      "shot": "B04-SH02",
+      "frame": 812,
+      "endFrame": 822,
+      "brief": "Tiny cartoon party cheers, muffled, three hits",
+      "id": "comedy_tiny-cheer-muffled_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_tiny-cheer-muffled_01.wav",
+      "durationFrames": 10,
+      "level": {
+        "layer": "texture",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 812,
+          "endFrame": 822
+        },
+        {
+          "frame": 837,
+          "endFrame": 847
+        },
+        {
+          "frame": 854,
+          "endFrame": 864
+        }
+      ],
+      "note": "One burst file placed three times (spacing 25 f and 17 f), 0.34 s each. Generated, measured not listened."
+    },
+    {
+      "cue": "X11",
+      "shot": "B04-SH02",
+      "frame": 878,
+      "endFrame": 886,
+      "brief": "Three soft small pff puffs of pale gas",
+      "id": "comedy_gas-pff-puff_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_gas-pff-puff_01.wav",
+      "durationFrames": 8,
+      "level": {
+        "layer": "texture",
+        "dV": 20
+      },
+      "placements": [
+        {
+          "frame": 878,
+          "endFrame": 886
+        },
+        {
+          "frame": 886,
+          "endFrame": 894
+        },
+        {
+          "frame": 894,
+          "endFrame": 902
+        }
+      ],
+      "note": "One puff file placed three times at 8 f spacing, 0.26 s = 8 f each. Generated, measured not listened."
+    },
+    {
+      "cue": "X12",
+      "shot": "B04-SH03",
+      "frame": 912,
+      "endFrame": 930,
+      "brief": "A small bird flutters off, wing flutter, open air",
+      "id": "nature_bird-wing-flutter-off_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/nature/nature_bird-wing-flutter-off_01.wav",
+      "durationFrames": 18,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "0.6 s = 18 f. Generated, measured not listened."
+    },
+    {
+      "cue": "X13",
+      "shot": "B04-SH04",
+      "frame": 1107,
+      "endFrame": 1129,
+      "brief": "One bright small bell ting, the wow after the confirmation",
+      "id": "ui_bright-bell-ting_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/ui/ui_bright-bell-ting_01.wav",
+      "durationFrames": 22,
+      "level": {
+        "layer": "accent",
+        "dV": 0
+      },
+      "note": "0.75 s (brief 0.6 s) so the ring carries over the cut into B05 at G1112; sits in the gap after \"จริง ๆ\". Generated, measured not listened."
+    },
+    {
+      "cue": "X14",
+      "shot": "B05-SH01",
+      "frame": 1118,
+      "endFrame": 1124,
+      "brief": "Three small foil pops as chewing-gum pellets leave the pack",
+      "id": "foley_gum-foil-pop_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_gum-foil-pop_01.wav",
+      "durationFrames": 6,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "placements": [
+        {
+          "frame": 1118,
+          "endFrame": 1124
+        },
+        {
+          "frame": 1126,
+          "endFrame": 1132
+        },
+        {
+          "frame": 1134,
+          "endFrame": 1140
+        }
+      ],
+      "note": "One pop file placed three times (8 f spacing), 0.2 s = 6 f. Generated, measured not listened."
+    },
+    {
+      "cue": "X15",
+      "shot": "B05-SH01",
+      "frame": 1138,
+      "endFrame": 1230,
+      "brief": "Fast wet gum chewing, close, low under VO",
+      "id": "foley_gum-chewing-fast_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_gum-chewing-fast_01.wav",
+      "durationFrames": 92,
+      "level": {
+        "layer": "texture",
+        "dV": 20
+      },
+      "note": "3.07 s = 92 f exact; 20 ms in, 80 ms out; not a seamless loop. Generated, measured not listened."
+    },
+    {
+      "cue": "X16",
+      "shot": "B05-SH02",
+      "frame": 1184,
+      "endFrame": 1230,
+      "brief": "Soft minty glass shimmer that dims and stops on \"แป๊บเดียว\"",
+      "id": "comedy_mint-shimmer-fading_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_mint-shimmer-fading_01.wav",
+      "durationFrames": 46,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "1.53 s = 46 f, 600 ms fade-out to silence at G1230. Generated, measured not listened."
+    },
+    {
+      "cue": "X16b",
+      "shot": "B06-SH01",
+      "frame": 1470,
+      "endFrame": 1519,
+      "brief": "The same shimmer, brighter, not fading, on Fah's smile",
+      "id": "comedy_mint-shimmer-bright_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_mint-shimmer-bright_01.wav",
+      "durationFrames": 48,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "Separate generation (brighter, warmer), 1.6 s = 48 f, 400 ms out; not a pitch-shifted X16. Generated, measured not listened."
+    },
+    {
+      "cue": "X17",
+      "shot": "B05-SH03",
+      "frame": 1240,
+      "endFrame": 1261,
+      "brief": "A short pour of coffee from a steel thermos into an enamel mug",
+      "id": "water_coffee-pour-mug_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/water/water_coffee-pour-mug_01.wav",
+      "durationFrames": 21,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "0.7 s = 21 f. Generated, measured not listened."
+    },
+    {
+      "cue": "X18",
+      "shot": "B05-SH03",
+      "frame": 1278,
+      "endFrame": 1300,
+      "brief": "A careful sip from a metal camp mug, then a soft satisfied ah (taste only, O2)",
+      "id": "foley_mug-sip-and-ah_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_mug-sip-and-ah_01.wav",
+      "durationFrames": 22,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "0.72 s = 22 f, longer than the sheet window G1278-G1289 (11 f): sip first 0.2 s, ah from about +0.26 s. Open question for Film/Editor: let the ah run to G1300 or trim. Generated, measured not listened."
+    },
+    {
+      "cue": "X19",
+      "shot": "B05-SH03",
+      "frame": 1314,
+      "endFrame": 1323,
+      "brief": "A light enamel tap of a mug set on a groundsheet; no sting on the coffee",
+      "id": "foley_enamel-mug-tap_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_enamel-mug-tap_01.wav",
+      "durationFrames": 9,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "0.3 s = 9 f. Generated, measured not listened."
+    },
+    {
+      "cue": "X20",
+      "shot": "B05-SH04",
+      "frame": 1339,
+      "endFrame": 1353,
+      "brief": "A breath into a cupped palm then a short nasal sniff, dry, very close",
+      "id": "foley_palm-breath-sniff_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/foley/foley_palm-breath-sniff_01.wav",
+      "durationFrames": 14,
+      "level": {
+        "layer": "texture",
+        "dV": 18
+      },
+      "note": "0.46 s = 14 f (breath, then sniff at about +0.25 s); fits the sheet window G1339-G1352 (13 f). Editor may start it earlier inside the silence G1327-G1351 if the sniff should be more audible. Generated, measured not listened."
+    },
+    {
+      "cue": "X21",
+      "shot": "B05-SH04",
+      "frame": 1352,
+      "endFrame": 1370,
+      "brief": "One low sad trombone-like note, timed to his face (O2)",
+      "id": "comedy_sad-low-trombone-note_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/comedy/comedy_sad-low-trombone-note_01.wav",
+      "durationFrames": 18,
+      "level": {
+        "layer": "accent",
+        "dV": 12
+      },
+      "note": "0.6 s = 18 f; ducks 12 dB under the first \"ใคร\" per the sheet. Library stinger_wahwah-fail_01 rejected: a full fail sting, too big. Generated, measured not listened."
+    },
+    {
+      "cue": "X22",
+      "shot": "B06-SH02",
+      "frame": 1528,
+      "endFrame": 1534,
+      "brief": "A tiny headlamp click",
+      "id": "electric_headlamp-click_01",
+      "origin": "generated",
+      "file": "library/sound/sfx/electric/electric_headlamp-click_01.wav",
+      "durationFrames": 6,
+      "level": {
+        "layer": "accent",
+        "dV": 12
+      },
+      "note": "Mono, 0.2 s = 6 f. Generated, measured not listened."
+    }
+  ],
+  "swaps": [],
+  "exempt": [{"src": "audio/edu/EDU-EP42-SHORT-draft-stem-v1.wav", "reason": "stem baked by short/sound-mix.py from this sheet"}],
+  "levels": {
+    "stems": {
+      "voice": "out/stems/voice.wav",
+      "music": "out/stems/music.wav",
+      "ambience": "out/stems/ambience.wav",
+      "texture": "out/stems/texture.wav",
+      "accent": "out/stems/accent.wav"
+    },
+    "checks": [
+      {
+        "beat": "B01",
+        "fromSec": 0.0,
+        "toSec": 8.0,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B01",
+        "fromSec": 0.0,
+        "toSec": 8.0,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B01",
+        "fromSec": 0.0,
+        "toSec": 8.0,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B01",
+        "fromSec": 0.0,
+        "toSec": 8.0,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B01",
+        "fromSec": 0.0,
+        "toSec": 8.0,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B02",
+        "fromSec": 8.0,
+        "toSec": 16.97,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B02",
+        "fromSec": 8.0,
+        "toSec": 16.97,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B02",
+        "fromSec": 8.0,
+        "toSec": 16.97,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B02",
+        "fromSec": 8.0,
+        "toSec": 16.97,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B02",
+        "fromSec": 8.0,
+        "toSec": 16.97,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B03",
+        "fromSec": 16.97,
+        "toSec": 22.7,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B03",
+        "fromSec": 16.97,
+        "toSec": 22.7,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B03",
+        "fromSec": 16.97,
+        "toSec": 22.7,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B03",
+        "fromSec": 16.97,
+        "toSec": 22.7,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B03",
+        "fromSec": 16.97,
+        "toSec": 22.7,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B04",
+        "fromSec": 22.7,
+        "toSec": 37.07,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B04",
+        "fromSec": 22.7,
+        "toSec": 37.07,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B04",
+        "fromSec": 22.7,
+        "toSec": 37.07,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B04",
+        "fromSec": 22.7,
+        "toSec": 37.07,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B04",
+        "fromSec": 22.7,
+        "toSec": 37.07,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B05",
+        "fromSec": 37.07,
+        "toSec": 48.43,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B05",
+        "fromSec": 37.07,
+        "toSec": 48.43,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B05",
+        "fromSec": 37.07,
+        "toSec": 48.43,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B05",
+        "fromSec": 37.07,
+        "toSec": 48.43,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B05",
+        "fromSec": 37.07,
+        "toSec": 48.43,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B06",
+        "fromSec": 48.43,
+        "toSec": 57.7,
+        "layer": "background",
+        "when": "speech",
+        "min": 15
+      },
+      {
+        "beat": "B06",
+        "fromSec": 48.43,
+        "toSec": 57.7,
+        "layer": "music",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B06",
+        "fromSec": 48.43,
+        "toSec": 57.7,
+        "layer": "ambience",
+        "when": "speech",
+        "warnAbove": 20
+      },
+      {
+        "beat": "B06",
+        "fromSec": 48.43,
+        "toSec": 57.7,
+        "layer": "texture",
+        "when": "speech",
+        "min": 18
+      },
+      {
+        "beat": "B06",
+        "fromSec": 48.43,
+        "toSec": 57.7,
+        "layer": "accent",
+        "when": "speech",
+        "min": 12
+      },
+      {
+        "beat": "B01",
+        "layer": "music",
+        "when": "drop",
+        "min": 30,
+        "fromSec": 0.0,
+        "toSec": 3.6
+      },
+      {
+        "beat": "B03",
+        "layer": "music",
+        "when": "drop",
+        "min": 30,
+        "fromSec": 19.53,
+        "toSec": 22.03
+      },
+      {
+        "beat": "B05",
+        "layer": "music",
+        "when": "drop",
+        "min": 30,
+        "fromSec": 43.87,
+        "toSec": 48.43
+      },
+      {
+        "beat": "B06",
+        "layer": "music",
+        "when": "drop",
+        "min": 30,
+        "fromSec": 53.87,
+        "toSec": 54.23
+      },
+      {
+        "beat": "B04",
+        "layer": "accent",
+        "when": "peak",
+        "min": -6,
+        "max": 3,
+        "fromSec": 36.9,
+        "toSec": 37.3
+      },
+      {
+        "beat": "B06",
+        "layer": "music",
+        "when": "peak",
+        "min": 0,
+        "fromSec": 56.07,
+        "toSec": 57.7
+      }
+    ]
+  }
+}

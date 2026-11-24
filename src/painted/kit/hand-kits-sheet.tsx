@@ -10,7 +10,9 @@ import {BrushCanvas} from '../BrushCanvas';
 import {hardFill} from './draw';
 import {handFacing} from './hand-gestures';
 import {inkLine, macroSkeleton, type HandMacro} from './hands';
-import {MID_ACTIONS, MID_ACTION_IDS, MID_VIEWS, midCell, midHands3D, paintMidCell, type MidActionId} from './mid-hands';
+import {MID_ACTIONS, MID_ACTION_IDS, MID_HAND_SIZE, MID_VIEWS, midCell, midHands3D, paintMidCell, type MidActionId} from './mid-hands';
+import {PEOPLE, type PersonId} from './people';
+import {PLAIN_ARM, type CastDef} from './cast';
 import {makePainter, type Painter, type Pt} from './painter';
 import {POV_ACTIONS, POV_ACTION_IDS, POV_SHOULDER, POV_TONE, paintPovRoom, paintPovScene, povCam, povElbow, povReach, type PovActionId} from './pov-hands';
 import {Hands3D, type Hand3DArm} from './hand3d';
@@ -88,9 +90,39 @@ const MidStill = ({action, engine = 'three', debug = false}: {action: MidActionI
   );
 };
 
+// KIT-HAND-SIZE (hand size check sheet, 24 Nov 2026): one front cell of the close-shot kit per still (1080 x 1120, the cell plus 130 px below it so a child's hands at rest stay in)
+// on one cast. Props: `size` = close-shot hand size before the cast's arm scale (default `MID_HAND_SIZE`), `foreScale` = painted forearm width
+// scale (`FigPose.foreScale`, default 1), `label` = a candidate name for the header, `dist` = camera distance. Numbers: scripts/hand-size.mjs. Render: scripts/stills.mjs per cell.
+const HandSizeStill = ({action, person = 'man-crop', size = MID_HAND_SIZE, foreScale, label, dist}: {action: MidActionId; person?: PersonId; size?: number; foreScale?: number; label?: string; dist?: number}) => {
+  const def = PEOPLE[person] as CastDef;
+  const k = def.height / 1.75, c0 = midCell(action, 'front', 0, person, {handSize: size, foreScale});
+  // The kit camera is set for an adult; a shorter cast gets the same thigh-up framing (camera height and distance times k).
+  const c = {...c0, cam: {...c0.cam, y: c0.cam.y * k, z: c0.cam.z * k}, box: [0, 160, 1080, 830] as [number, number, number, number]};
+  // Opt-in camera distance (24 Nov 2026): `dist` metres from the figure (times k). Under 1 m the camera aims at the right wrist and forearm (a third of the way to the elbow; at 0.5 m and 0.3 m just past the wrist toward the hand so the fingertips stay in) so hand, wrist and forearm stay in frame.
+  let toWrist = false;
+  if (dist) {
+    const q = c.placed[0], w = q.hand.wrist, e = q.E, t = dist < 0.4 ? -0.3 : dist < 0.6 ? -0.1 : 0.33, aim: [number, number, number] = [w[0] + (e[0] - w[0]) * t, w[1] + (e[1] - w[1]) * t, w[2] + (e[2] - w[2]) * t];
+    // A hand held out in front (the cup) would reach the lens: then the distance is taken from the wrist, not the body.
+    toWrist = dist < 1 && w[2] > 0.2;
+    c.cam = {...c.cam, z: toWrist ? w[2] + dist * k : dist * k, ...(dist < 1 ? {x: aim[0], y: aim[1]} : {})};
+  }
+  const wrist = PLAIN_ARM.wrist * (foreScale ?? 1), abs = size * (def.armScale ?? 1);
+  return (
+    <AbsoluteFill style={{background: '#e9dfcb', ...font}}>
+      <BrushCanvas paint={({brush}) => paintMidCell(makePainter(brush, {t: 0, frame: 0}), c, {hands: false})} />
+      <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920}}>{(() => { const m = midHands3D(c); return <><Hands3D cam={c.cam} {...m.behind} /><Hands3D cam={c.cam} {...m.front} /></>; })()}</div>
+      <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 150, background: '#e9dfcb', padding: '18px 36px', boxSizing: 'border-box'}}>
+        <div style={{fontSize: 50, fontWeight: 700}}>{label ? `${label} · ` : ''}hand {abs.toFixed(2)} · wrist {wrist.toFixed(3)} m</div>
+        <div style={{fontSize: 30, marginTop: 6}}>{person} · {action} · k {k.toFixed(2)}{dist ? ` · camera ${dist} m${toWrist ? ' (from the wrist)' : ''}` : ''}</div>
+      </div>
+    </AbsoluteFill>
+  );
+};
+
 const comp = (id: string, component: ComponentType<never>, defaultProps: Record<string, unknown>) =>
   createElement(Composition as unknown as ComponentType<Record<string, unknown>>, {id, component, defaultProps, width: 1080, height: 1920, fps: 30, durationInFrames: 1});
 registerRoot(() => createElement(Fragment, null,
   comp('KIT-POV-HANDS', PovStill as ComponentType<never>, {action: POV_ACTION_IDS[0]}),
   comp('KIT-MID-HANDS', MidStill as ComponentType<never>, {action: MID_ACTION_IDS[0]}),
+  createElement(Composition as unknown as ComponentType<Record<string, unknown>>, {id: 'KIT-HAND-SIZE', component: HandSizeStill, defaultProps: {action: 'idle', person: 'man-crop'}, width: 1080, height: 1120, fps: 30, durationInFrames: 1}),
 ));

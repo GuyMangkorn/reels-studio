@@ -1,0 +1,142 @@
+{
+  "public/audio/bed/bed_dawn-guitar-a1_01.wav": {
+    "store": "library/sound/music/bed/bed_dawn-guitar-a1_01.wav",
+    "sha256": "4ef6a3ebf2492cd3436b2ed93b37f30c0d665bf8726cae9376c80bcf07f8add4"
+  },
+  "public/audio/bed/bed_dawn-guitar-a2_01.wav": {
+    "store": "library/sound/music/bed/bed_dawn-guitar-a2_01.wav",
+    "sha256": "57e5a4a05a8eaf2b870621976db5919ded30d5a549ee4e76fe4ba718c37ed645"
+  },
+  "public/audio/bed/bed_dawn-guitar-a3_01.wav": {
+    "store": "library/sound/music/bed/bed_dawn-guitar-a3_01.wav",
+    "sha256": "177bbe3fb6a9cedb019fb5a4c95aeb70cbe1d27cf7c0c95637f865e9cc960096"
+  },
+  "public/audio/bed/bed_dawn-guitar-a4-bright_01.wav": {
+    "store": "library/sound/music/bed/bed_dawn-guitar-a4-bright_01.wav",
+    "sha256": "64c3e2ea1065a1547d162a4849222910814c712dc060fcde8ea0bd1b704ca6dd"
+  },
+  "public/audio/bed/bed_dawn-guitar-a5-light_01.wav": {
+    "store": "library/sound/music/bed/bed_dawn-guitar-a5-light_01.wav",
+    "sha256": "c1fd63468f1e0e98950cce2a5efb01f3322bf18b4251e8cee97554b08809395d"
+  },
+  "public/audio/comedy/comedy_muffled-party-bass-loop_01.wav": {
+    "store": "library/sound/music/comedy/comedy_muffled-party-bass-loop_01.wav",
+    "sha256": "2160646769fcae30a3509338790c637446cc6786c2e7e09dc0562cc446e025f1"
+  },
+  "public/audio/comedy/comedy_pizzicato-quickstep-132_01.wav": {
+    "store": "library/sound/music/comedy/comedy_pizzicato-quickstep-132_01.wav",
+    "sha256": "4932d3919763c754bec129b9c3acdc6c24c9179c0405a2c18e7206a3a282a41b"
+  },
+  "public/audio/nature/nature_campsite-dawn-birds_01.wav": {
+    "store": "library/sound/ambience/nature/nature_campsite-dawn-birds_01.wav",
+    "sha256": "d26fa629656d86c4d7789dfe9e44e2955766d97bb7bf8e88a422a01b78df86ed"
+  },
+  "public/audio/room/room_inside-mouth-muffled_01.wav": {
+    "store": "library/sound/ambience/room/room_inside-mouth-muffled_01.wav",
+    "sha256": "b71f696d75ac6d0993a81629f07b6d3aa38a3614646c5ffda7fa2a139ce0778f"
+  },
+  "public/audio/room/room_tent-dawn-wind-birds_01.wav": {
+    "store": "library/sound/ambience/room/room_tent-dawn-wind-birds_01.wav",
+    "sha256": "38eb3c59a0230e950dc429716ec19066d24924c6b2a28d8de66efcce696426c5"
+  },
+  "public/audio/room/room_tent-predawn-crickets_01.wav": {
+    "store": "library/sound/ambience/room/room_tent-predawn-crickets_01.wav",
+    "sha256": "bd41b3b991227464f544f1274f6ca2c723c4eaeecfb2d6e3693fde33d3b0a9f4"
+  },
+  "public/audio/stinger/stinger_dawn-guitar-final-chord_01.wav": {
+    "store": "library/sound/music/stinger/stinger_dawn-guitar-final-chord_01.wav",
+    "sha256": "4c089d7ddcb2a0d42a3c8adc5b75eed36affe1c9349c1add0fd941e241c97f5b"
+  },
+  "public/sfx/comedy/comedy_drop-maid-snore-whistle_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_drop-maid-snore-whistle_01.wav",
+    "sha256": "e4b37f390a11b6a02dec26d5e65be3363c2c75bef1f30d0c51c6b04f0842fc33"
+  },
+  "public/sfx/comedy/comedy_gas-pff-puff_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_gas-pff-puff_01.wav",
+    "sha256": "4555d620a8fc7324208994cc22d6e14ae17a7000c0d4c0a2ad0f99e188f16b45"
+  },
+  "public/sfx/comedy/comedy_mint-shimmer-bright_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_mint-shimmer-bright_01.wav",
+    "sha256": "d7d85881c4964e47d4f7a077ca39b11ce2b47ec0e274b6da7a8411e1610d4b9b"
+  },
+  "public/sfx/comedy/comedy_mint-shimmer-fading_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_mint-shimmer-fading_01.wav",
+    "sha256": "12224e38aca5e83fb7954cf3f12a0c44de518bec7ed601c4178832636eb7e7aa"
+  },
+  "public/sfx/comedy/comedy_mint-sparkle-quiet_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_mint-sparkle-quiet_01.wav",
+    "sha256": "55c5b014ab84dda23be60d20596321fe3c3caca43c4481a710371da15ab97a4f"
+  },
+  "public/sfx/comedy/comedy_poof-tuba-big_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_poof-tuba-big_01.wav",
+    "sha256": "b2891afd366c7a20b2bbbcec0f10e24ec81e47c8299b26ba51faf1ad21b2a758"
+  },
+  "public/sfx/comedy/comedy_poof-tuba-small_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_poof-tuba-small_01.wav",
+    "sha256": "9b4a27b516fd674b8e9156481635ce0f1c3adcb50bfdc9785b6dc6928974aa46"
+  },
+  "public/sfx/comedy/comedy_sad-low-trombone-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_sad-low-trombone-note_01.wav",
+    "sha256": "f8a7392079909718f194df8a6901ce75bc1551b2b8a7a0e525011d54a6865bc6"
+  },
+  "public/sfx/comedy/comedy_tiny-cheer-muffled_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_tiny-cheer-muffled_01.wav",
+    "sha256": "58317de4531865a2f5eb645fad0ec248f2a204cd2df7e43741936ac7cb811f39"
+  },
+  "public/sfx/comedy/comedy_uh-oh-pluck_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_uh-oh-pluck_01.wav",
+    "sha256": "5f9ed19fa22cd9e5900c6f06ad565a1ce42c37b353d44fdf23371766abc2cdc7"
+  },
+  "public/sfx/electric/electric_headlamp-click_01.wav": {
+    "store": "library/sound/sfx/electric/electric_headlamp-click_01.wav",
+    "sha256": "c563b4a832e7cba33b294a02fa2a9bf09198aa31d29e818f0b4835110709106c"
+  },
+  "public/sfx/foley/foley_enamel-mug-tap_01.wav": {
+    "store": "library/sound/sfx/foley/foley_enamel-mug-tap_01.wav",
+    "sha256": "d4035f36322e9db74888da9450dfee86cb82df361e92410162088c2c20620f26"
+  },
+  "public/sfx/foley/foley_gum-chewing-fast_01.wav": {
+    "store": "library/sound/sfx/foley/foley_gum-chewing-fast_01.wav",
+    "sha256": "a1c298f782c4e18f40260b760e159781932f02aa6b858479d4f0e60a0a26ba24"
+  },
+  "public/sfx/foley/foley_gum-foil-pop_01.wav": {
+    "store": "library/sound/sfx/foley/foley_gum-foil-pop_01.wav",
+    "sha256": "12a6c97c93524c6be75c0bd3bba997502fb6472b00891b0b7f274613d5492428"
+  },
+  "public/sfx/foley/foley_lip-wisp-puff_01.wav": {
+    "store": "library/sound/sfx/foley/foley_lip-wisp-puff_01.wav",
+    "sha256": "23d3422fb0ba5ad81b3f32b2d58da181bf264ef6255d00b7bc6d6e527d559165"
+  },
+  "public/sfx/foley/foley_mug-sip-and-ah_01.wav": {
+    "store": "library/sound/sfx/foley/foley_mug-sip-and-ah_01.wav",
+    "sha256": "e5c8662a03d18725b070ef31915387f3f6232e0db06b4f792a3bff53551e0829"
+  },
+  "public/sfx/foley/foley_palm-breath-sniff_01.wav": {
+    "store": "library/sound/sfx/foley/foley_palm-breath-sniff_01.wav",
+    "sha256": "5590de83af4142598a9ea72454d6ba3f8d11d42339762efbb44b345eb99fc216"
+  },
+  "public/sfx/foley/foley_strained-nose-hum_01.wav": {
+    "store": "library/sound/sfx/foley/foley_strained-nose-hum_01.wav",
+    "sha256": "edcb2c2a2286a829d7a8fc4493d0fbab8d259947d6a3531a083c314d52fd4e3f"
+  },
+  "public/sfx/foley/foley_tent-flap-nylon-light_01.wav": {
+    "store": "library/sound/sfx/foley/foley_tent-flap-nylon-light_01.wav",
+    "sha256": "33abd4b901e39b8afb1a653ac9dd083ddf4b1d326f37a1b0ccaea5c3088ad582"
+  },
+  "public/sfx/foley/foley_tent-zip-double-fast_01.wav": {
+    "store": "library/sound/sfx/foley/foley_tent-zip-double-fast_01.wav",
+    "sha256": "eb5e05fb9ece057672d9ea9cd24d100ccab91248e0b583e6e23e5dc617d8ab1d"
+  },
+  "public/sfx/nature/nature_bird-wing-flutter-off_01.wav": {
+    "store": "library/sound/sfx/nature/nature_bird-wing-flutter-off_01.wav",
+    "sha256": "e6f14b8f278d103d53aeb019e8f8959255e8ddd3556970d8a5db5000a0ae95a0"
+  },
+  "public/sfx/ui/ui_bright-bell-ting_01.wav": {
+    "store": "library/sound/sfx/ui/ui_bright-bell-ting_01.wav",
+    "sha256": "05ae140f020eb86e5bcd205ebe0da4002637e82d5052749d323bcf2d20a547e6"
+  },
+  "public/sfx/water/water_coffee-pour-mug_01.wav": {
+    "store": "library/sound/sfx/water/water_coffee-pour-mug_01.wav",
+    "sha256": "027d4ed6b5e7883f5e9ee3cd81b39019cb775677b0b8c9589af082b14fe06b24"
+  }
+}

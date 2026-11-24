@@ -197,6 +197,11 @@ export type FigPose = {
   /** Neck in the face skin tone with a soft jaw shade and no outline, flaring into the collar (default absent = the VD18 shaded neck block, grey beside a lit face). EDU-EP01 W5.4. */
   softNeck?: boolean;
   /**
+   * Unshaped arm only (no `light`, not `toCam`; KIT-HAND-SIZE child candidate c, 24 Nov 2026): multiplies the forearm's elbow and wrist
+   * widths (`PLAIN_ARM.foreElbow`, `PLAIN_ARM.wrist`), e.g. a child's height / 1.75. Absent = 1, the forearm as before. Opt-in, no default user.
+   */
+  foreScale?: number;
+  /**
    * Profile only: paint the far arm BEFORE the legs, so the near thigh and the torso hide a hanging far hand (default absent: after
    * the legs, as the WFOG cast always drew it, which leaves a hand floating over the thigh). The pose library sets it in every profile.
    */
@@ -222,6 +227,12 @@ export const H = 0.425; // one head, m
 export {QUARTER_DEPTH};
 /** Upper-arm and forearm length, m (both bones; the pose library and its test use it). */
 export const BONE = 0.26;
+/**
+ * Widths (body m, not scaled by a child's height) of the unshaped capsule arm `drawFigure` paints when no `light` is set, the arm of every
+ * close-shot hand (`mid-hands.ts`): sleeve at the shoulder and the elbow, forearm at the elbow and the wrist. The forearm has no belly, so its
+ * widest point is `foreElbow`. Measured by `scripts/hand-size.mjs` (KIT-HAND-SIZE).
+ */
+export const PLAIN_ARM = {shoulder: 0.08, elbow: 0.068, foreElbow: 0.066, wrist: 0.056} as const;
 type V3 = [number, number, number];
 /**
  * Front and three-quarter run arm pump (KIT-RUN-ARMS, user 13 Nov 2026): elbow and wrist offsets from the shoulder in metres for the adult
@@ -781,8 +792,9 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
       strokes(R0.creases);
       return [A.T[0] + ux * 0.045 * hu, A.T[1] + uy * 0.045 * hu] as Pt;
     }
-    const upper = () => fillA(slc, capsule(A.Sh, A.E, 0.08 * unit, (cam ? 0.068 + 0.03 * cam : 0.068) * unit), true);
-    const fore = () => fillA(o.longSleeves ? slc : skinHand, capsule(A.E, A.T, (cam ? 0.066 + 0.04 * cam : 0.066) * unit, (cam ? 0.056 + 0.06 * cam : 0.056) * unit), true);
+    const fs = cam ? 1 : pose.foreScale ?? 1, W = PLAIN_ARM;
+    const upper = () => fillA(slc, capsule(A.Sh, A.E, W.shoulder * unit, (cam ? W.elbow + 0.03 * cam : W.elbow) * unit), true);
+    const fore = () => fillA(o.longSleeves ? slc : skinHand, capsule(A.E, A.T, (cam ? W.foreElbow + 0.04 * cam : W.foreElbow * fs) * unit, (cam ? W.wrist + 0.06 * cam : W.wrist * fs) * unit), true);
     // Elbow joint (KIT-ARM-DEPTH D, 13 Nov 2026): a whole arm paints the forearm first and the sleeve over it, so the sleeve's round end
     // (0.068 U) covers the forearm's start cap (0.066 U) on the same elbow point: one round elbow, no skin cap and outline over the cloth.
     // The brush seeds of both parts are the ones they had before. An arm at the lens (`cam`) keeps its nearer forearm on top; a split arm

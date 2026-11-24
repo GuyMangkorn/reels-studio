@@ -1,0 +1,398 @@
+{
+ "build": "voice-lock-build.py",
+ "gap_s": 0.2,
+ "zip_silence_s": 0.6,
+ "sniff_silence_s": 0.8,
+ "hold_s": 2.0,
+ "fade_ms": 8.0,
+ "pause_cap_s": 0.3,
+ "narr_read_s": 32.76,
+ "line_spans_in_read_s": {
+  "L00": [
+   0.18,
+   2.23
+  ],
+  "L04": [
+   2.95,
+   5.96
+  ],
+  "L05": [
+   6.45,
+   11.8
+  ],
+  "L07": [
+   12.19,
+   14.63
+  ],
+  "L08": [
+   15.38,
+   18.99
+  ],
+  "L09": [
+   19.14,
+   22.85
+  ],
+  "L11": [
+   23.22,
+   26.6
+  ],
+  "L13": [
+   27.4,
+   28.86
+  ],
+  "L17": [
+   29.42,
+   32.55
+  ]
+ },
+ "passages": {
+  "n1": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 2.11
+  },
+  "n2": {
+   "natural_gaps_between_lines_s": [
+    0.49
+   ],
+   "capped": 1,
+   "dur_native_s": 8.72
+  },
+  "n3": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 2.5
+  },
+  "n4": {
+   "natural_gaps_between_lines_s": [
+    0.15
+   ],
+   "capped": 0,
+   "dur_native_s": 7.53
+  },
+  "n5": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 3.44
+  },
+  "n6": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 1.52
+  },
+  "n7": {
+   "natural_gaps_between_lines_s": [],
+   "capped": 0,
+   "dur_native_s": 3.19
+  }
+ },
+ "track-x0.95": {
+  "lines": {
+   "L00": {
+    "start": 0.03,
+    "end": 2.19,
+    "who": "NARR"
+   },
+   "L01": {
+    "start": 2.41,
+    "end": 3.58,
+    "who": "FAH"
+   },
+   "L02": {
+    "start": 3.77,
+    "end": 6.46,
+    "who": "OHM"
+   },
+   "L03": {
+    "start": 6.66,
+    "end": 8.31,
+    "who": "FAH"
+   },
+   "L04": {
+    "start": 8.53,
+    "end": 11.7,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 12.02,
+    "end": 17.65,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 17.87,
+    "end": 20.29,
+    "who": "OHM"
+   },
+   "L07": {
+    "start": 20.51,
+    "end": 23.08,
+    "who": "NARR"
+   },
+   "L08": {
+    "start": 23.77,
+    "end": 27.57,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 27.73,
+    "end": 31.63,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 31.86,
+    "end": 34.9,
+    "who": "FAH"
+   },
+   "L11": {
+    "start": 35.11,
+    "end": 38.67,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 38.9,
+    "end": 41.22,
+    "who": "OHM"
+   },
+   "L13": {
+    "start": 41.44,
+    "end": 42.98,
+    "who": "NARR"
+   },
+   "L14": {
+    "start": 43.2,
+    "end": 46.32,
+    "who": "OHM"
+   },
+   "L15": {
+    "start": 47.15,
+    "end": 50.64,
+    "who": "OHM"
+   },
+   "L16": {
+    "start": 50.81,
+    "end": 54.79,
+    "who": "FAH"
+   },
+   "L17": {
+    "start": 55.01,
+    "end": 58.31,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 58.33,
+  "total_with_hold": 60.33,
+  "first_narr_L00_onset": 0.03,
+  "first_character_line_L01_onset": 2.41,
+  "dialogue_share_letters": 0.361,
+  "dialogue_share_seconds": 0.446,
+  "narr_syllable_rate_note": "see narr_read_s and narrator letters",
+  "zip_s": 0.69,
+  "sniff_s": 0.83
+ },
+ "track-x1.00": {
+  "lines": {
+   "L00": {
+    "start": 0.03,
+    "end": 2.08,
+    "who": "NARR"
+   },
+   "L01": {
+    "start": 2.31,
+    "end": 3.42,
+    "who": "FAH"
+   },
+   "L02": {
+    "start": 3.62,
+    "end": 6.17,
+    "who": "OHM"
+   },
+   "L03": {
+    "start": 6.37,
+    "end": 7.94,
+    "who": "FAH"
+   },
+   "L04": {
+    "start": 8.17,
+    "end": 11.18,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 11.48,
+    "end": 16.83,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 17.06,
+    "end": 19.37,
+    "who": "OHM"
+   },
+   "L07": {
+    "start": 19.6,
+    "end": 22.04,
+    "who": "NARR"
+   },
+   "L08": {
+    "start": 22.7,
+    "end": 26.31,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 26.46,
+    "end": 30.17,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 30.4,
+    "end": 33.29,
+    "who": "FAH"
+   },
+   "L11": {
+    "start": 33.52,
+    "end": 36.9,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 37.13,
+    "end": 39.34,
+    "who": "OHM"
+   },
+   "L13": {
+    "start": 39.57,
+    "end": 41.03,
+    "who": "NARR"
+   },
+   "L14": {
+    "start": 41.26,
+    "end": 44.22,
+    "who": "OHM"
+   },
+   "L15": {
+    "start": 45.02,
+    "end": 48.33,
+    "who": "OHM"
+   },
+   "L16": {
+    "start": 48.53,
+    "end": 52.31,
+    "who": "FAH"
+   },
+   "L17": {
+    "start": 52.54,
+    "end": 55.67,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 55.7,
+  "total_with_hold": 57.7,
+  "first_narr_L00_onset": 0.03,
+  "first_character_line_L01_onset": 2.31,
+  "dialogue_share_letters": 0.361,
+  "dialogue_share_seconds": 0.446,
+  "narr_syllable_rate_note": "see narr_read_s and narrator letters",
+  "zip_s": 0.66,
+  "sniff_s": 0.8
+ },
+ "track-x1.05": {
+  "lines": {
+   "L00": {
+    "start": 0.03,
+    "end": 1.98,
+    "who": "NARR"
+   },
+   "L01": {
+    "start": 2.21,
+    "end": 3.26,
+    "who": "FAH"
+   },
+   "L02": {
+    "start": 3.47,
+    "end": 5.9,
+    "who": "OHM"
+   },
+   "L03": {
+    "start": 6.12,
+    "end": 7.61,
+    "who": "FAH"
+   },
+   "L04": {
+    "start": 7.84,
+    "end": 10.71,
+    "who": "NARR"
+   },
+   "L05": {
+    "start": 10.99,
+    "end": 16.09,
+    "who": "NARR"
+   },
+   "L06": {
+    "start": 16.32,
+    "end": 18.51,
+    "who": "OHM"
+   },
+   "L07": {
+    "start": 18.74,
+    "end": 21.07,
+    "who": "NARR"
+   },
+   "L08": {
+    "start": 21.69,
+    "end": 25.13,
+    "who": "NARR"
+   },
+   "L09": {
+    "start": 25.27,
+    "end": 28.81,
+    "who": "NARR"
+   },
+   "L10": {
+    "start": 29.04,
+    "end": 31.8,
+    "who": "FAH"
+   },
+   "L11": {
+    "start": 32.01,
+    "end": 35.23,
+    "who": "NARR"
+   },
+   "L12": {
+    "start": 35.46,
+    "end": 37.56,
+    "who": "OHM"
+   },
+   "L13": {
+    "start": 37.8,
+    "end": 39.19,
+    "who": "NARR"
+   },
+   "L14": {
+    "start": 39.41,
+    "end": 42.23,
+    "who": "OHM"
+   },
+   "L15": {
+    "start": 43.01,
+    "end": 46.16,
+    "who": "OHM"
+   },
+   "L16": {
+    "start": 46.34,
+    "end": 49.94,
+    "who": "FAH"
+   },
+   "L17": {
+    "start": 50.17,
+    "end": 53.15,
+    "who": "NARR"
+   }
+  },
+  "speech_end": 53.18,
+  "total_with_hold": 55.18,
+  "first_narr_L00_onset": 0.03,
+  "first_character_line_L01_onset": 2.21,
+  "dialogue_share_letters": 0.361,
+  "dialogue_share_seconds": 0.446,
+  "narr_syllable_rate_note": "see narr_read_s and narrator letters",
+  "zip_s": 0.62,
+  "sniff_s": 0.78
+ }
+}
