@@ -39,7 +39,8 @@ export const rigHands = (body: Body, hands: Partial<Record<'right' | 'left', Mid
   (['right', 'left'] as const).forEach((side, j) => {
     const m = hands[side];
     if (!m) return;
-    const q = placeMidHand(body, side, m, base + j * 240), pole = o.pole?.[side];
+    // Pinned at the delivered hand size (1.5 x height / 1.75, user 24 Nov 2026): the kit default is 1.1 x armScale since KIT-HAND-SIZE.
+    const q = placeMidHand(body, side, m, base + j * 240, (1.5 * body.def.height) / 1.75 / (body.def.armScale ?? 1)), pole = o.pole?.[side];
     if (pole) {
       const s = side === 'right' ? 1 : -1;
       q.E = elbowIK(q.S, q.hand.wrist, bodyDir(body, [s * pole[0], pole[1], pole[2]]), dist3(q.S, q.E), dist3(q.E, q.hand.wrist));

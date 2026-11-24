@@ -33,7 +33,7 @@ const pointRig = (c: ReturnType<typeof camAt>, frame: number) => {
   const inBody = (d: V3): V3 => [dot3(d, body.x), dot3(d, body.y), dot3(d, body.z)];
   const mix = (a: V3, b: V3): V3 => norm3([0, 1, 2].map((i) => a[i] + (b[i] - a[i]) * k) as V3);
   const placed = placeMidHand(body, 'right', {gesture: 'point', put: {landmark: LANDMARKS.indexTip, at: tip},
-    f: mix([0, 1, .2], inBody(aim)), b: mix([.85, 0, .5], [.5, .8, .3])}, 33004);
+    f: mix([0, 1, .2], inBody(aim)), b: mix([.85, 0, .5], [.5, .8, .3])}, 33004, (1.5 * body.def.height) / 1.75 / (body.def.armScale ?? 1)); // pinned at the delivered hand size (user, 24 Nov 2026; kit default is 1.1 since KIT-HAND-SIZE)
   return placed;
 };
 
