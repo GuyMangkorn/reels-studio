@@ -1,0 +1,219 @@
+{
+ "deliverable": "EDU-EP44-SHORT",
+ "script": "EDU-EP44-SCRIPT-R1.3",
+ "timingStatus": "audio-measured, narrator + characters (MC, LEK, YAI), assembled track; by-ear check NOT done (agent cannot listen); not user-approved (W4.3 open)",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts)",
+ "style": "warm, friendly, smiling storyteller, speaking rapidly",
+ "pace": "atempo 0.95 (user RV pick, 24 Nov 2026: 'rapidly 0.95')",
+ "text": "Narrator lines L00A, L02, L05, L06, L08, L11, L14, L16 joined by single spaces in one request; ellipses written as commas (out/ep44/voice/tts-lines.json). Bold marks and character lines removed.",
+ "apiCalls": {
+  "thisPass": 16,
+  "narratorEarlier": 1,
+  "note": "16 calls: 15 batch (10 lines, extra takes L07 x3, L15 x2, L10 x2, L12 x2) + 1 L04 re-take; 3 other cache entries dated today (RV samples, narrator)"
+ },
+ "files": {
+  "raw": "out/ep44/voice/ep44-narr-kore-rapid-raw.wav",
+  "x0.95": "out/ep44/voice/ep44-narr-kore-rapid-x0.95.wav",
+  "store": "~/ReelsStore/projects/edu/EDU/voice/ (ep44-narr-kore-rapid-raw.wav, ep44-narr-kore-rapid-x0.95.wav)"
+ },
+ "durationSec": {
+  "raw": 25.2,
+  "x0.95": 26.52
+ },
+ "speechSumSec": 23.25,
+ "loudness": {
+  "integratedLUFS": -16.0,
+  "LRA": 1.6,
+  "samplePeakDBFS": -1.7
+ },
+ "method": "line start = end of the silence (-26 dB, >= 0.10 s) before the line, line end = start of the silence after it; cross-checked against faster-whisper word times (large-v3-turbo, Thai; +-0.2 s; Whisper mis-hears several words but the line order and gaps agree). Seconds in the x0.95 read, narrator-only (the read has no character lines in it). Frames = round(s*30) are Film's job at W5.1 after the character lines are placed.",
+ "lines_x0.95": {
+  "L00A": {
+   "start": 0.24,
+   "end": 2.03
+  },
+  "L02": {
+   "start": 2.37,
+   "end": 4.94
+  },
+  "L05": {
+   "start": 5.31,
+   "end": 9.71
+  },
+  "L06": {
+   "start": 10.04,
+   "end": 11.06
+  },
+  "L08": {
+   "start": 11.45,
+   "end": 14.21
+  },
+  "L11": {
+   "start": 14.46,
+   "end": 17.96
+  },
+  "L14": {
+   "start": 18.51,
+   "end": 21.73
+  },
+  "L16": {
+   "start": 22.16,
+   "end": 26.15
+  }
+ },
+ "gapsBetweenLinesSec": {
+  "L00A|L02": 0.34,
+  "L02|L05": 0.37,
+  "L05|L06": 0.33,
+  "L06|L08": 0.39,
+  "L08|L11": 0.25,
+  "L11|L14": 0.55,
+  "L14|L16": 0.43,
+  "tail": 0.37
+ },
+ "inLinePausesSec": "0.10-0.25 (commas: L00A 0.19, L08 0.21, L11 0.26); none above 0.3",
+ "checks": "no clipping (sample peak -1.7 dBFS); no pause above 0.56 s; no late speed drift (consonants/s per line 7.3-10.9, no trend with position); L06 12.8/s is a 1 s line, L14 10.9/s is the fastest long line",
+ "lengthCheck": {
+  "totalSec": 58.39,
+  "target": "55-60 s",
+  "limit": "63.0 s",
+  "verdict": "inside the target (58.39 s), 4.6 s under the limit; speech ends 56.39 s"
+ },
+ "revision": "EDU-EP44-VOICE-R1 (supersedes the narrator-only R0 kept in out/ep44/voice/voice-measure-R0-narrator.json and the store)",
+ "casting": {
+  "NARR": "Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking rapidly\", atempo 0.95",
+  "MC": "Puck, styles \"excited fair announcer shouting through a loudspeaker, fast and cheerful\" (L00) / \"warm cheerful ... consoling, upbeat\" (L13); PA treatment (band-limit, slight distortion, ~90 ms slap) NOT applied in this track, Editor mix at W6",
+  "LEK": "Algenib (EP30 farmer, EP33 precedent), loud proud middle-aged-to-elderly uncle styles per line; L04 has a yelp in the style, L07 t2 has a <heavy breath> tag as the wheeze",
+  "YAI": "designed elderly-female voice voice_nqsi4rcuz5im (voice library elder-f, created 2026-10-30), style \"calm dry deadpan elderly grandmother, slow, quiet, never raised\"",
+  "basis": "project defaults (Kore narrator; prebuilt voices from the library/precedent; designed elder voice already filed); no audition round (fast lane, user approves the whole voice at W4.3 R2)"
+ },
+ "picks": {
+  "L00": "L00_MC_t1",
+  "L01": "L01_LEK_t1",
+  "L03": "L03_LEK_t1",
+  "L04": "L04_LEK_t2 (t1 had a long hiss and Whisper lost the word)",
+  "L07": "L07_LEK_t2 (3 takes; t2 is the one Whisper reads exactly, 4.14 s; t1 is 3.10 s but \"หมักแล้ว\" read as \"หมากแล้ว\")",
+  "L09": "L09_LEK_t1",
+  "L10": "L10_YAI_t2",
+  "L12": "L12_YAI_t2 (t1 Whisper-garbled)",
+  "L13": "L13_MC_t1",
+  "L15": "L15_LEK_t1 (t2 same length 1.72 s)"
+ },
+ "track": {
+  "file": "out/ep44/voice/ep44-voice-track-x0.95.wav",
+  "order": "script order, 0.20 s gap between lines (0.30 s on L05|L06 as contiguous narration), bell gap 0.20+0.60+0.20 s silent, end hold 2.0 s; narrator lines cut from the one read at the R0 times; character clips trimmed to speech edges, dry, natural pace",
+  "build": "scripts/edu-series/ep44/short/voice-lock-build.py",
+  "speechEndSec": 56.39,
+  "totalSec": 58.39,
+  "characterSpeechSec": 27.76,
+  "narratorSpeechSec": 23.25,
+  "dialogueShare": 0.544,
+  "firstCharacterLineSec": 2.08,
+  "samplePeak": 0.841,
+  "integratedLUFS": -15.9,
+  "truePeakDBFS": -1.5,
+  "lines": {
+   "L00A": {
+    "who": "NARR",
+    "start": 0.03,
+    "end": 1.82
+   },
+   "L00": {
+    "who": "MC",
+    "start": 2.08,
+    "end": 4.17
+   },
+   "L01": {
+    "who": "LEK",
+    "start": 4.43,
+    "end": 6.63
+   },
+   "L02": {
+    "who": "NARR",
+    "start": 6.89,
+    "end": 9.46
+   },
+   "L03": {
+    "who": "LEK",
+    "start": 9.72,
+    "end": 11.55
+   },
+   "L04": {
+    "who": "LEK",
+    "start": 11.81,
+    "end": 13.45
+   },
+   "L05": {
+    "who": "NARR",
+    "start": 13.71,
+    "end": 18.11
+   },
+   "L06": {
+    "who": "NARR",
+    "start": 18.47,
+    "end": 19.49
+   },
+   "L07": {
+    "who": "LEK",
+    "start": 19.75,
+    "end": 23.88
+   },
+   "L08": {
+    "who": "NARR",
+    "start": 24.14,
+    "end": 26.9
+   },
+   "L09": {
+    "who": "LEK",
+    "start": 27.16,
+    "end": 30.0
+   },
+   "L10": {
+    "who": "YAI",
+    "start": 30.26,
+    "end": 33.96
+   },
+   "L11": {
+    "who": "NARR",
+    "start": 34.22,
+    "end": 37.72
+   },
+   "bell": {
+    "start": 37.95,
+    "end": 38.55
+   },
+   "L12": {
+    "who": "YAI",
+    "start": 38.78,
+    "end": 43.51
+   },
+   "L13": {
+    "who": "MC",
+    "start": 43.77,
+    "end": 46.7
+   },
+   "L14": {
+    "who": "NARR",
+    "start": 46.96,
+    "end": 50.18
+   },
+   "L15": {
+    "who": "LEK",
+    "start": 50.44,
+    "end": 52.11
+   },
+   "L16": {
+    "who": "NARR",
+    "start": 52.37,
+    "end": 56.36
+   }
+  }
+ },
+ "er16": {
+  "dialogueShareOfSpeechTime": 0.544,
+  "trial": "30-40 %",
+  "verdict": "OVER: 54.4 % by time (script syllable share 37 %): character clips speak slower than the rapid 0.95 narrator and carry breaths/pauses",
+  "firstCharacterLineSec": 2.08,
+  "firstLineVerdict": "MC L00 at 2.08 s, inside 4 s"
+ }
+}

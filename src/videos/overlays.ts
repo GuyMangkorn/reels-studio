@@ -8,6 +8,7 @@ import {Edu31Chrome} from './edu-ep31/chrome';
 import {Edu33Chrome} from './edu-ep33/chrome';
 import {Edu32Chrome} from './edu-ep32/chrome';
 import {Edu38Chrome} from './edu-ep38/chrome';
+import {Edu44Chrome} from './edu-ep44/chrome';
 import {Edu42Chrome} from './edu-ep42/chrome';
 import {Edu35Chrome} from './edu-ep35/chrome';
 
@@ -16,4 +17,4 @@ import {Edu35Chrome} from './edu-ep35/chrome';
  * serialised between the bundle and the renderer and a function does not survive that. One entry per episode that
  * draws SVG chrome above its scenes on the composition clock.
  */
-export const overlays: Readonly<Record<string, ComponentType<any>>> = {wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu35: Edu35Chrome};
+export const overlays: Readonly<Record<string, ComponentType<any>>> = {wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome};

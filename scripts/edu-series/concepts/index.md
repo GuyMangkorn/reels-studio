@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C154**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C160**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -114,5 +114,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C151 | ทำไมเห็นคนหาว แล้วเราหาวตาม (CAT04) | pitched | - | R26 | [C151.md](C151.md) |
 | C152 | ทำไมหิวแล้ว ถึงหงุดหงิดใส่คนที่รัก (CAT04) | pitched | - | R26 | [C152.md](C152.md) |
 | C153 | ทำไมกางเกงยีนส์ มีกระเป๋าจิ๋วที่ใส่อะไรไม่ได้ (CAT02) | picked | EDU-EP43-SHORT | R26 | [C153.md](C153.md) |
+| C154 | ทำไมกินสับปะรดแล้วลิ้นแสบ: สับปะรดกำลังกินคุณกลับ (CAT01) | picked | EDU-EP44-SHORT | R27 | [C154.md](C154.md) |
+| C155 | กดชักโครกไม่ปิดฝา แปรงสีฟันคุณโดนฝนตกใส่ (CAT01) | pitched | - | R27 | [C155.md](C155.md) |
+| C156 | คนที่โดนฟ้าผ่าเจ็ดครั้ง แล้วยังรอด (CAT02) | pitched | - | R27 | [C156.md](C156.md) |
+| C157 | ถ้าเจาะรูทะลุโลกแล้วกระโดดลงไป (what-if trial) | pitched | - | R27 | [C157.md](C157.md) |
+| C158 | หมีน้ำบินไปดวงจันทร์ แล้วยานตก (wild card) (CAT01) | pitched | - | R27 | [C158.md](C158.md) |
+| C159 | ปุ่มกดข้ามถนนที่ไม่ได้ต่อกับอะไรเลย (CAT04) | pitched | - | R27 | [C159.md](C159.md) |
 
-Pitch lessons from past rounds: [lessons.md](lessons.md).
+Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
