@@ -95,6 +95,7 @@ Every agent reads AGENTS.md plus its **core** documents, and any other document 
 | [hand-drawing skill](.claude/skills/hand-drawing/SKILL.md) | Any hand, arm gesture or hand close-up: arm side per view, the thumb rule, the gesture kit, the POV and close-shot hand kits, the thumb check | on trigger (F, S, E) |
 | [anatomy-check skill](.claude/skills/anatomy-check/SKILL.md) | Any character posed or moved to do an action (hold, reach, lift, push, sit, walk): action line, blind read and fault list AN01–AN12 on rendered frames before the frame is reported | on trigger (F, S, E) |
 | [painted-2d skill](.claude/skills/painted-2d/SKILL.md) | Any painted 2D shot, asset or review. Default look: the [painted 3D camera](docs/film-visual-brief-workflow.md#painted-3d-camera) (user, 5 Nov 2026) | on trigger (F, S, E) |
+| [cards-3d skill](.claude/skills/cards-3d/SKILL.md) | Any cards-in-3D shot, card character, set or review, when the delivery record names that [visual engine](docs/delivery-workflow.md#visual-engine): the measured card, work order per role, frame check CD01–CD20 | on trigger (F, S, E) |
 | [dev-findings](docs/dev-findings.md) | Choosing medium, camera, light or technique; recording a blocker (index first) | on trigger |
 | [planned-visual-components](docs/planned-visual-components.md) | RuleCard, PhoneChat, POV | on trigger |
 | [contributing](docs/contributing.md) | Issues, branches, checks, commits, PRs; [TL/DP](docs/contributing.md#tools-and-document-improvements) | when delivering |

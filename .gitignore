@@ -26,3 +26,5 @@ public/images/hanako/
 
 # Plate gallery cache (filled from the asset store by scripts/painted-kit/plates.ts)
 public/kit-plates/
+# Cards Stage ground texture cache (filled from the asset store by scripts/store.py fetch kit-cards)
+public/look-cards3d/
