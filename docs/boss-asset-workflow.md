@@ -3,7 +3,7 @@
 
 Boss is the team's programmer for shared 2D/3D assets, rigs, props, backgrounds, scene-renderer capabilities and visual bug fixes in their owning modules. Agent configs: `.claude/agents/boss.md` and `.codex/agents/boss.toml`. Preaw owns scripts, Boat owns facts, [Film owns the visual/technical brief](film-visual-brief-workflow.md), Film owns detailed scene sheets, and [Editor](editor-workflow.md) owns scene/timeline integration and editing. Boss supplies reusable assets, shared capabilities and affected-consumer runtime evidence.
 
-For Blender creation, editing, import/export or rendered shots, read [blender-mcp-workflow.md](blender-mcp-workflow.md). Boss owns shared sources/scripts/manifests, export contracts and Remotion integration. Verify the actual connection before changing a scene; report source → export → runtime → visual status separately.
+Boss owns shared sources/scripts/manifests, export contracts and Remotion integration. Report source → export → runtime → visual status separately.
 
 Example requests:
 
