@@ -89,6 +89,18 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 - Tests: [beast-joints](../tests/beast-joints.test.ts), [beast-air](../tests/beast-air.test.ts)
 - References: store `projects/shared/KIT/references/web/2026-11-14_raptor-*`
 
+## Cards kit (cards in 3D, shared)
+
+**Read when:** an episode uses the cards-in-3D look of the fiction channel (flat inked cut-out characters with stick limbs on cards in a low-poly three.js set) instead of painted 2D.
+
+- Source: `src/cards/` is the shared [reels-kit](https://github.com/GuyMangkorn/reels-kit) Git submodule pinned in [.gitmodules](../.gitmodules), also mounted in `reels-fiction`. Run `git submodule update --init` in a fresh checkout or worktree; commit and push kit changes inside `src/cards/` first, then commit the new pin here. Overview: [src/cards/README.md](../src/cards/README.md)
+- Docs: [cards kit README](../src/cards/kit/README.md) (catalog ids, casting line, modules), [set library README](../src/cards/sets/README.md) (`StageSet`, Stage capabilities)
+- Code: [kit/](../src/cards/kit/card.ts) (`cardTexture`, `castCard`), [sets/](../src/cards/sets/types.ts), [stage/scene.tsx](../src/cards/stage/scene.tsx) (`Stage`), [shot.ts](../src/cards/shot.ts) (`CardsShot`, `validateCardsShot`, `stageSets`), [shot-view.tsx](../src/cards/shot-view.tsx) (`CardsShotView`, `StageSetsContext`)
+- Runtime hooks: `Scene.cards3d` in [scenes/types.ts](../src/scenes/types.ts), checked in [timeline.ts](../src/scenes/timeline.ts) and [videos/registry.ts](../src/videos/registry.ts) (`EpisodeVideos.sets`), drawn by [SceneRenderer.tsx](../src/scenes/SceneRenderer.tsx), sets provided in [Root.tsx](../src/Root.tsx); the two computed-source exceptions in [render-inputs.ts](../scripts/render-inputs.ts)
+- Compositions: [kit-cards](../src/videos/kit-cards/index.ts) `KIT-CARDS` (character catalog; its [lock](../src/videos/kit-cards/assets.lock.json) holds the Stage ground texture `public/look-cards3d/cobble.png`), [kit-crime](../src/videos/kit-crime/index.ts) `KIT-CRIME` (reference sets drawn through `Stage`)
+- Tests: [cards-kit](../tests/cards-kit.test.ts), [cards-shot](../tests/cards-shot.test.ts), [cards-surfaces](../tests/cards-surfaces.test.ts), [cards-water](../tests/cards-water.test.ts) (copies of the `reels-fiction` tests without the blocks that need that repository's episodes and caption layout)
+- Status (24 Nov 2026): `exists-unintegrated` for production here. No edu episode uses it, no set exists beyond the kit's crime reference sets, and the visual engine list does not name it yet.
+
 ## Painted 2D engine
 
 **Read when:** any p5.brush shot, plate, kit module or painted review.

@@ -1,6 +1,7 @@
 import type {Ending} from '../scenes/endings';
 import type {Narration} from '../scenes/SceneRenderer';
 import type {AudioTrack, CaptionStyle, ChromeStyle, Timeline} from '../scenes/types';
+import type {CrimeSet} from '../cards/sets/types';
 
 /** Canvas presets from docs/production-requirements.md; a video selects one instead of repeating sizes. */
 export const FORMATS = {
@@ -44,5 +45,7 @@ export type EpisodeVideos = {
   episode: string;
   /** The episode's channel; sets the mark of every video that does not set `chrome.channelLabel` itself. Absent = `edu`. */
   channel?: ChannelId;
+  /** Cards sets this episode's `Scene.cards3d` shots may select by id (beside the kit's reference sets); ids are global. */
+  sets?: CrimeSet[];
   videos: VideoDefinition[];
 };

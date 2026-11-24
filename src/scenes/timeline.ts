@@ -6,6 +6,7 @@ import {PHYSICAL_ACTOR_SPECS} from '../rig/physicalScale';
 import type {Actor, Scene, ScenePropSpec, Timeline} from './types';
 import {validateSceneMedia} from './media';
 import {validateScenePainted} from './painted';
+import {validateCardsShot} from '../cards/shot';
 const bgNames = ['forest', 'city', 'room', 'sea', 'nightSky'];
 const animalPoses = ['idle', 'walk', 'sit', 'wave'];
 const stimulusVariants = ['square', 'kanizsa', 'outward-control'];
@@ -22,6 +23,7 @@ export function validateTimeline(value: unknown, fps = 30): asserts value is Tim
     if (!finite(s.durationSec) || s.durationSec <= 0) fail(`${path}.durationSec`, 'must be positive');
     if (!bgNames.includes(String(s.bg)) && s.bg !== 'none') fail(`${path}.bg`, 'unknown background');
     if (s.projection !== undefined && s.bg !== 'room') fail(`${path}.bg`, 'background has no implementation for the physical metre stage');
+    if (s.cards3d !== undefined) validateCardsShot(s.cards3d, `${path}.cards3d`);
     if (s.time !== undefined && !['day', 'night'].includes(String(s.time))) fail(`${path}.time`, 'expected day or night');
     if (typeof s.subtitle !== 'string') fail(`${path}.subtitle`, 'expected text');
     for (const key of ['title', 'eyebrow']) if (s[key] !== undefined && typeof s[key] !== 'string') fail(`${path}.${key}`, 'expected text');

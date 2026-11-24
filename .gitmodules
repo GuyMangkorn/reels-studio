@@ -1,0 +1,3 @@
+[submodule "src/cards"]
+	path = src/cards
+	url = https://github.com/GuyMangkorn/reels-kit.git
