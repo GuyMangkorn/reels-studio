@@ -25,6 +25,7 @@ import {EDU31_COVER_STYLE, EDU31_COVERS, EDU31_PICS} from './edu-ep31';
 import {EDU32_COVER_STYLE, EDU32_COVERS, EDU32_PICS} from './edu-ep32';
 import {EDU35_COVER_STYLE, EDU35_COVERS, EDU35_PICS} from './edu-ep35';
 import {EDU33_COVER_STYLE, EDU33_COVERS, EDU33_PICS} from './edu-ep33';
+import {EDU44_COVER_STYLE, EDU44_COVERS, EDU44_PICS} from './edu-ep44';
 import {EDU38_COVER_STYLE, EDU38_COVERS, EDU38_PICS} from './edu-ep38';
 import {EG_COVER_STYLE, EG_COVERS} from './everyone-gone';
 import {EG2_A_LAYOUT, EG2_A_TYPE, EG2_COVER_STYLE, EG2_COVERS} from './everyone-gone-ep02';
@@ -101,6 +102,8 @@ const covers: EpisodeVideos = {
     coversVideo('EDU-EP19-SHORT-V2', EDU19_COVERS_V2, EDU19_COVER_STYLE_V2),
     coversVideo('EDU-EP35-SHORT-PIC', EDU35_PICS, EDU35_COVER_STYLE),
     coversVideo('EDU-EP35-SHORT', EDU35_COVERS, EDU35_COVER_STYLE),
+    coversVideo('EDU-EP44-SHORT-PIC', EDU44_PICS, EDU44_COVER_STYLE),
+    coversVideo('EDU-EP44-SHORT', EDU44_COVERS, EDU44_COVER_STYLE),
   ],
 };
 export default covers;

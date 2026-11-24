@@ -115,6 +115,9 @@ export const PLATES: PlateEntry[] = [
   {id: 'PL-EDU-32-CORRIDOR', episode: 'EDU', title: '1960s corridor with an ajar timber door and checker lino', kind: 'interior', time: 'lamp-lit', mood: ['clinical', 'quiet'], palette: ['#272b28', '#3b3c35', '#48604f', '#969c8a', '#bbc3b5'], kitLayers: [], shot: 'EDU32-B04-SH02', t: 0},
   {id: 'PL-EDU-32-OFFICE', episode: 'EDU', title: 'Night office with a typewriter and desk lamp', kind: 'interior', time: 'lamp-lit', mood: ['quiet', 'historic'], palette: ['#1a222f', '#363235', '#4d463e', '#565652', '#9e927e'], kitLayers: [], shot: 'EDU32-B05-SH01', t: 0},
   {id: 'PL-EDU-32-MEMO', episode: 'EDU', title: 'Close memo page with typescript, red underline and stamp', kind: 'diagram', time: 'lamp-lit', mood: ['paper', 'historic'], palette: ['#353536', '#425342', '#7e7166', '#c1b59d', '#e9e3c3'], kitLayers: [], shot: 'EDU32-B05-SH03', t: 2.7},
+  {id: 'PL-EDU-44-FAIR-TENT', episode: 'EDU', title: 'Thai temple-fair contest tent: trestle table, pineapple stacks, MC with a mic', kind: 'exterior', time: 'day', mood: ['warm', 'comic'], palette: ['#553a3b', '#bc3d2e', '#8e737c', '#c39f7a', '#e2cdac'], kitLayers: [], shot: 'EDU44-B01-SH03', t: 0.1},
+  {id: 'PL-EDU-44-STACKS-CLOSE', episode: 'EDU', title: 'Fair table close: aluminium tray with stacked pineapple slices and a salt saucer', kind: 'exterior', time: 'day', mood: ['warm', 'comic'], palette: ['#a0403a', '#bb7b65', '#e4ba6a', '#c9d7ce', '#f1d296'], kitLayers: [], shot: 'EDU44-B01-SH02', t: 0.4},
+  {id: 'PL-EDU-44-SCOOTER-CRATE', episode: 'EDU', title: 'Fair tent with the red prize scooter and a can crate behind the table', kind: 'exterior', time: 'day', mood: ['warm', 'comic'], palette: ['#c04838', '#507490', '#a9895d', '#ccbda2', '#dadab7'], kitLayers: [], shot: 'EDU44-B05-SH04', t: 0.1},
 ];
 
 export type PlateQuery = Partial<{episode: string; kind: PlateKind; time: PlateTime; mood: string; layer: string}>;
