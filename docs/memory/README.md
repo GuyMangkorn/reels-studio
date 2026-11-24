@@ -22,7 +22,7 @@
 - [Gemini TTS quota](gemini-tts-quota-tier1.md) — Tier 1: 100 req/day; voice library batch --max 50/day (2 Nov 2026)
 - [KIT-ARM-DEPTH declined items](kit-arm-depth-approvals.md) — B back-view depth + E walk swing seen and declined; knees unchanged (13 Nov 2026)
 - [Fiction repo split](fiction-repo-split.md) — fiction = ~/Developer/reels-fiction (private, no Boat) since 17 Nov 2026; reels-studio = edu + legacy
-- [Dialogue share test](dialogue-share-test.md) — next 3 edu Shorts: character dialogue 30–40%, first line before 4 s, measure after 7 days (user, 22 Nov 2026)
+- [Dialogue share rule removed](dialogue-share-test.md) — edu Shorts: no required share of character dialogue, no 4 s first-line limit; ER16 trial ended (user, 24 Nov 2026)
 - [Hook first seconds test](hook-first-seconds-test.md) — next edu Shorts: odd word in the caption and a picture change within 1.5 s; target Studio "Stayed to watch" 75%+ (user, 22 Nov 2026)
 - [Body stakes pitch line](body-stakes-pitch-line.md) — edu ideation: concepts where the viewer's body is in the situation are listed first; a score, not a gate (user, 22 Nov 2026)
 - [Edu free topic](edu-free-topic.md) — edu ideation: no category pick, ER08 not a gate at the pitch, hook judged at the script (user, 23 Nov 2026)
