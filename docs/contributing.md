@@ -88,3 +88,13 @@ The PR description includes:
 - New/changed reusable assets, including 3D sets and cameras; write "none" for documentation-only changes.
 - For sequence work: foundation/dependency PRs, executable timeline/input props, handoff revision and scene/shot mapping, placeholder status and adjacent-scene QA evidence. State missing or unverified boundaries explicitly.
 - Verification results: typecheck, relevant tests and composition/frame ranges rendered. State why a render is unnecessary when no runtime or visuals changed. Identify scene handoff shots covered by visual checks when applicable.
+
+<a id="context-budget-evidence"></a>
+## Context budget evidence
+
+**Reference.** The measurements behind [CB01–CB05](../AGENTS.md#context-budget), kept here so the rules stay short. Re-measure with `python3 -I scripts/usage-report.py`.
+
+- **CB (27–29 Oct 2026):** everything an agent reads is paid for again on every later call.
+- **CB01 hard caps (usage review, 16 Nov 2026):** over two weeks `grep`, `sed -n` and `cat` returned 84M characters (grep 18,191 calls averaging 2.5K, `sed -n` averaging 6.3K), about twice every other tool together.
+- **CB01 index before searching (usage review, 23 Nov 2026):** in runs over 100 calls, 17–23 Nov 2026, half of all tool calls were lookups, 59 % of them inside a file the agent already knew, and the most-opened file was opened 7 times.
+- **CB02 (ZCPAINT, 30 Oct 2026):** a Mark run reached 412k context with no images, from unbounded output and whole-file reads.

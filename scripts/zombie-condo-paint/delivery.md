@@ -4,6 +4,8 @@
 
 **Selection:** unchanged from ZCONDO: Short only, Thai and English, POV second person, comment-prompt cliffhanger, 60–80 s (aim ≈65–70 s). All ZCONDO user decisions on story, voice, music, chrome, gore level and ending carry over; see the [ZCONDO record](../zombie-condo/delivery.md). Decisions that named Blender, Eevee or 3D rigs do not apply.
 
+**English version (user, 31 Oct 2026):** paused with no plans soon, so the Thai cut is finished first. Make Thai-only edits; the EN files, including the "Comment below." line, stay as they are until the user reopens EN.
+
 **Script (carried over):** `ZCONDO-SHORT-TH-R3` and `ZCONDO-SHORT-EN-R3`, user-approved 28 Oct 2026 (“อนุมัติ R3”), copied unchanged into [short/](short/) with [research.md](research.md) and Boat's R3 [fact-check](short/fact-check.md#recheck-r3). Boat research, Preaw script and Boat fact-check are not rerun (user: script can be skipped).
 
 **Visual baseline:** the ZCONDO brief and scene sheets are copied unchanged into [storyboards/zombie-condo-paint/short/](../../storyboards/zombie-condo-paint/short/index.md) as the starting point. Beats, timing, clues and sound intent carry over; medium, look, light, camera and assets are superseded until Film and Mark revise them.

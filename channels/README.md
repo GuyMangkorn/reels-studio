@@ -24,7 +24,7 @@ Each file is created when the channel has a rule to put in it. A missing file me
 
 - **CH01 — One channel per deliverable.** `delivery.md` names the channel ID in the [style profile](../docs/delivery-workflow.md#style-profile) block. When the request does not make the channel clear, the coordinator asks in the selection call. An episode of an existing series keeps its series' channel without a question.
 - **CH02 — Channel over shared default.** Where a channel file sets a value, it replaces the shared Default for that channel's deliverables without a recorded reason per episode. A shared **Requirement** (safety, licensing, Thai readability, deterministic output, render and store rules) is not a channel's to override.
-- **CH03 — One home.** A rule that only one channel follows lives in that channel's folder; a rule both channels follow lives in `docs/`. When a rule turns out to be channel-specific, move it and leave the old anchor pointing to the new home.
+- **CH03 — One home.** A rule that only one channel follows lives in that channel's folder; a rule every channel follows lives in `docs/`. When a rule turns out to be channel-specific, move it and leave the old anchor pointing to the new home.
 - **CH04 — Paths, not memory.** The coordinator passes the channel folder's files to each role by path and revision with the other inputs ([AI11](../docs/delivery-workflow.md#agent-invocation)). A role reads `channel.md` and the file for its own stage.
 - **CH05 — Taste and evidence stay with their channel.** A user note or a retention lesson from one channel does not steer the other unless the user says so. [User taste](../docs/user-taste.md) keeps the notes that hold for both.
 
