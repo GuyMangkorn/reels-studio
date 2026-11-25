@@ -1,0 +1,55 @@
+SH01@in: cloth_tl=(73,239) | cloth_br=(956,967) | cloth_c=(540,624)
+SH01@out: cloth_tl=(24,166) | cloth_br=(993,967) | cloth_c=(540,592)
+SH02@in: ch: h=1062 headW=408 x=571 top=291 chin=699 feet=1353 | stack_top=(206,607) | knot=(568,946)
+SH02@out: ch: h=1176 headW=453 x=554 top=244 chin=698 feet=1420 | stack_top=(149,595) | knot=(552,971)
+SH03@in: da: h=866 headW=330 x=530 top=527 chin=854 feet=1393
+SH03@out: da: h=920 headW=351 x=534 top=503 chin=850 feet=1423
+SH04@in: ch: h=735 headW=281 x=742 top=423 chin=703 feet=1158 | da: h=223 headW=84 x=73 top=560 chin=643 feet=783 | post=(1376,921 OUT)
+SH04@out: ch: h=917 headW=352 x=540 top=321 chin=673 feet=1238 | da: h=245 headW=92 x=221 top=522 chin=614 feet=767 | post=(1417,852 OUT)
+SH05@in: foot=(704,714) | tile1=(-78,413 OUT)
+SH05@out: foot=(723,716) | tile1=(-102,403 OUT)
+SH06@stand: da: h=999 headW=378 x=482 top=259 chin=635 feet=1258
+SH06@seat: da: h=796 headW=408 x=540 top=271 chin=680 lap=936 seat=1067
+SH07@run: ch: h=1018 headW=392 x=540 top=283 chin=675 feet=1301
+SH07@seat: ch: h=769 headW=402 x=540 top=280 chin=682 lap=926 seat=1049 | da: h=220 headW=111 x=165 top=322 chin=434 lap=505 seat=542
+SH10@in: da: h=757 headW=390 x=540 top=316 chin=706 lap=949 seat=1073
+SH10@out: da: h=815 headW=420 x=540 top=266 chin=687 lap=948 seat=1081
+SH11@in: da: h=809 headW=418 x=540 top=270 chin=690 lap=948 seat=1079
+SH11@out: da: h=830 headW=430 x=540 top=252 chin=684 lap=948 seat=1082
+SH12@in: sign_top=(495,176) | sign_hit=(496,987)
+SH12@out: sign_top=(488,-19 OUT) | sign_hit=(490,863)
+SH13@in: heap=(540,601) | board_edge=(578,987) | front_l=(57,963) | front_r=(1077,934)
+SH13@out: heap=(540,502) | board_edge=(585,992) | front_l=(-79,959 OUT) | front_r=(1218,923 OUT)
+SH14@in: ea: h=550 headW=554 x=540 top=291 chin=841 | bowl=(519,1025) | hand=(663,850)
+SH14@out: ea: h=593 headW=596 x=540 top=239 chin=832 | bowl=(524,1030) | hand=(681,840)
+SH16@in: ch: h=689 headW=366 x=586 top=404 chin=765 lap=983 seat=1093 | da: h=298 headW=151 x=237 top=295 chin=447 lap=543 seat=593
+SH16@out: ch: h=488 headW=278 x=640 top=698 chin=954 lap=1108 seat=1186 | da: h=288 headW=149 x=340 top=298 chin=446 lap=538 seat=586 | post=(1446,225 OUT)
+SH17@in: ch: h=795 headW=416 x=540 top=304 chin=720 lap=972 seat=1099 | da: h=352 headW=179 x=178 top=319 chin=500 lap=613 seat=671
+SH17@out: ch: h=846 headW=446 x=540 top=273 chin=718 lap=985 seat=1119 | da: h=372 headW=189 x=169 top=289 chin=480 lap=600 seat=661
+SH18@in: knot=(558,721) | lap_l=(138,799) | lap_r=(955,729) | knee=(632,888)
+SH18@out: knot=(560,697) | lap_l=(91,785) | lap_r=(1001,706)
+SH19@in: ch: h=538 headW=277 x=139 top=534 chin=809 lap=982 seat=1072 | post_foot=(928,1029) | post_mid=(934,695) | globe=(940,389)
+SH19@out: ch: h=556 headW=287 x=116 top=520 chin=804 lap=983 seat=1076 | post_foot=(932,1031) | post_mid=(939,686) | globe=(945,370)
+SH20@in: ch: h=749 headW=390 x=540 top=309 chin=700 lap=938 seat=1058 | da: h=411 headW=210 x=173 top=335 chin=546 lap=678 seat=746 | bubble_anchor=(540,228)
+SH20@out: ch: h=786 headW=410 x=540 top=288 chin=699 lap=948 seat=1074 | da: h=441 headW=225 x=179 top=315 chin=542 lap=684 seat=756 | bubble_anchor=(540,202)
+SH21@in: ch: h=737 headW=381 x=452 top=321 chin=703 lap=938 seat=1058 | post_l=(1231,1056 OUT)
+SH21@out: ch: h=811 headW=421 x=462 top=268 chin=690 lap=948 seat=1079
+SH22@in: ch: h=785 headW=414 x=540 top=311 chin=723 lap=972 seat=1096 | da: h=474 headW=244 x=155 top=295 chin=540 lap=691 seat=769
+SH22@out: ch: h=848 headW=448 x=540 top=271 chin=717 lap=985 seat=1119 | da: h=532 headW=274 x=159 top=268 chin=543 lap=713 seat=800
+SH23@in: ch: h=806 headW=454 x=540 top=264 chin=701 lap=949 seat=1070 | cloth_c=(569,975)
+SH23@out: ch: h=833 headW=472 x=540 top=251 chin=705 lap=960 seat=1084 | cloth_c=(571,990)
+SH24@in: ch: h=682 headW=354 x=621 top=495 chin=845 lap=1064 seat=1177 | cloth_hi=(350,242)
+SH24@out: ch: h=593 headW=307 x=727 top=649 chin=952 lap=1143 seat=1242 | cloth_hi=(163,146)
+SH25@in: cloth_c=(540,724)
+SH25@out: cloth_c=(540,633)
+SH26@in: seat0=(379,958) | seat1=(463,957) | ruler0=(139,973) | ruler1=(952,962) | post_foot=(3134,459 OUT)
+SH26@hold: seat0=(361,961) | seat1=(453,960) | ruler0=(96,978) | ruler1=(993,968) | post_foot=(3308,412 OUT)
+SH26@pullback: ch: h=556 headW=287 x=127 top=520 chin=804 lap=983 seat=1076 | post_foot=(932,1031) | post_mid=(939,686) | globe=(945,370)
+SH27@in: da: h=780 headW=400 x=509 top=250 chin=650 lap=901 seat=1030 | heel=(776,995)
+SH27@out: da: h=818 headW=419 x=527 top=240 chin=660 lap=923 seat=1058 | heel=(788,1022)
+SH28@in: ch: h=828 headW=428 x=754 top=349 chin=776 lap=1041 seat=1177 | da: h=827 headW=428 x=330 top=349 chin=776 lap=1041 seat=1176 | cloth_land=(329,309)
+SH28@out: ch: h=921 headW=479 x=779 top=299 chin=777 lap=1071 seat=1220 | da: h=921 headW=478 x=305 top=299 chin=777 lap=1070 seat=1220 | cloth_land=(304,254)
+SH29@in: ch: h=861 headW=450 x=832 top=283 chin=733 lap=1006 seat=1144 | da: h=843 headW=440 x=392 top=286 chin=726 lap=994 seat=1129
+SH29@out: ch: h=937 headW=491 x=898 top=237 chin=729 lap=1025 seat=1174 | da: h=916 headW=479 x=415 top=240 chin=721 lap=1011 seat=1156
+SH30@in: ch: h=716 headW=372 x=697 top=350 chin=721 lap=950 seat=1066 | da: h=715 headW=372 x=329 top=350 chin=721 lap=949 seat=1065 | basket=(1034,1063)
+SH30@out: ch: h=806 headW=419 x=731 top=284 chin=704 lap=960 seat=1090 | da: h=805 headW=419 x=314 top=284 chin=704 lap=960 seat=1089 | basket=(852,1023)

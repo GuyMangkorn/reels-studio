@@ -1,0 +1,24 @@
+{
+ "crop": {
+  "y0": 280,
+  "x0": 55
+ },
+ "jobs": [
+  {
+   "src": "out/ep45/cover/pics/C1-cloth-sky.png",
+   "out": "out/ep45/cover/pics-cropped/C1-cloth-sky.png"
+  },
+  {
+   "src": "out/ep45/cover/pics/C2-shock-face.png",
+   "out": "out/ep45/cover/pics-cropped/C2-shock-face.png"
+  },
+  {
+   "src": "out/ep45/cover/pics/C3-knot-shorts.png",
+   "out": "out/ep45/cover/pics-cropped/C3-knot-shorts.png"
+  },
+  {
+   "src": "out/ep45/cover/pics/C4-da-sits-serene.png",
+   "out": "out/ep45/cover/pics-cropped/C4-da-sits-serene.png"
+  }
+ ]
+}

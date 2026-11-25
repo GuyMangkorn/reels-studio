@@ -14,6 +14,7 @@ import {Edu38Chrome} from './edu-ep38/chrome';
 import {Edu44Chrome} from './edu-ep44/chrome';
 import {Edu42Chrome} from './edu-ep42/chrome';
 import {Edu35Chrome} from './edu-ep35/chrome';
+import {Edu45Chrome} from './edu-ep45/chrome';
 
 /**
  * Episode chrome layers by name (`VideoDefinition.overlay`). A name, not a component, because composition props are

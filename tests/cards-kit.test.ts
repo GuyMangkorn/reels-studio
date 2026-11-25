@@ -485,3 +485,43 @@ test('F19 whisper r5: the forearm is short (elbow to hand under 165 px, the 1.8x
   const side = POSES['hug-self'].side!.near;
   assert.ok(Math.hypot(side.h[0] - side.e[0], side.h[1] - side.e[1]) < 80, 'hug-self side forearm under 80 px');
 });
+
+test('EDU-EP45 floor legs: absent = unchanged, seated on the card bottom, kick driven by the gait phase', () => {
+  const base = {build: 'thin', hair: 'crop'} as const;
+  assert.equal(cardSvg(base), cardSvg({...base, legs: undefined}));
+  for (const build of ids.BUILD_IDS) for (const legs of ids.LEGS_IDS) for (const view of ['front', 'right', 'left'] as const) {
+    const spec = {build, legs, view, gait: {kind: 'run', phase: 1}} as const, a = cardAnchors(spec);
+    wellFormed(cardSvg(spec));
+    for (const [, y] of a.feet) assert.ok(y <= 1280, `${build} ${legs} ${view} foot above the card bottom`);
+    if (legs !== 'floor-kick') assert.ok(a.feet.every(([, y]) => 1280 - y < 13), `${build} ${legs} ${view} soles on the floor`);
+  }
+  for (const build of ['adult', 'thin', 'heavy'] as const) assert.ok(Math.abs((1280 - cardAnchors({build, legs: 'floor'}).head[1]) / 640 - 0.97) <= 0.04, `${build} seated head centre`);
+  assert.notEqual(cardSvg({legs: 'floor-kick', gait: {kind: 'run', phase: 0}}), cardSvg({legs: 'floor-kick', gait: {kind: 'run', phase: 2}}));
+  assert.throws(() => cardSvg({legs: 'floor', view: 'back'}), /no back view/);
+  assert.throws(() => cardSvg({legs: 'floor', pose: 'sit'}), /standing pose/);
+  assert.throws(() => cardSvg({legs: 'floor-kick'}), /gait phase/);
+});
+
+test('EDU-EP45 pass B: `scoop` (front and side, forearms level) and the `shrug` profile; front shrug arms unchanged', () => {
+  assert.deepEqual([...POSE_VIEWS.scoop], ['front', 'right', 'left']);
+  assert.deepEqual([...POSE_VIEWS.shrug], ['front', 'right', 'left', 'back']);
+  const near = POSES.scoop.side!.near;
+  assert.ok(Math.abs(near.h[1] - near.e[1]) <= 8 && near.h[0] - near.e[0] > 100, 'scoop profile forearm level and forward');
+  assert.deepEqual(POSES.shrug.r, {e: [84, 70], h: [128, 16], hand: 'palm', dir: 55});
+  for (const view of ['front', 'right'] as const) for (const pose of ['scoop', 'shrug'] as const) {
+    const spec = {legs: 'floor', pose, view} as const, a = cardAnchors(spec);
+    wellFormed(cardSvg(spec));
+    if (pose === 'scoop') assert.ok(a.hands.every(([, y]) => Math.abs((1280 - y) / 640 - 0.33) < 0.05), `scoop ${view} hands about 0.33 m up on a floor-seated card`);
+  }
+});
+
+test('EDU-EP45 pass C: `drape-hold` profile hand on the back skirt of a head drape, inside the seated reach; bones as `raise`', () => {
+  assert.deepEqual([...POSE_VIEWS['drape-hold']], ['front', 'right', 'left']);
+  const near = POSES['drape-hold'].side!.near, raise = POSES.raise.side!.near, len = (p: readonly number[]) => Math.hypot(p[0], p[1]);
+  assert.equal(near.slot, 'N');
+  for (const [a, b] of [[len(near.e), len(raise.e)], [len([near.h[0] - near.e[0], near.h[1] - near.e[1]]), len([raise.h[0] - raise.e[0], raise.h[1] - raise.e[1]])]]) assert.ok(Math.abs(a / b - 1) < 0.05, 'upper arm and forearm within 5 % of `raise`');
+  const spec = {legs: 'floor-cross', pose: 'drape-hold', view: 'right'} as const, a = cardAnchors(spec), [hx, hy] = a.hands[1];
+  wellFormed(cardSvg(spec));
+  assert.ok(Math.abs((1280 - hy) / 640 - 0.74) < 0.05, 'hand about 0.74 m up on a floor-seated card');
+  assert.ok(hx < a.head[0] - 100 && Math.hypot(hx - a.head[0], hy - a.head[1]) < a.headR * 1.15, 'hand behind the head centre, on the drape skirt (drape 1.13 x the head disc)');
+});
