@@ -1,0 +1,22 @@
+{
+  "crop": {"y0": 280, "x0": 55},
+  "grade": {"size": 760, "opacity": 0.72},
+  "jobs": [
+    {"src": "out/ep45/cover/pics/C5-da-looms.png", "out": "out/ep45/cover/texts/T1-escape-bet.png",
+     "lines": [{"text": "หนีรอด", "y": 1235, "size": 235},
+               {"text": "มั้ย?", "y": 1520, "size": 235, "sticker": "#E3262B"}]},
+    {"src": "out/ep45/cover/pics/C5-da-looms.png", "out": "out/ep45/cover/texts/T2-you-throw.png",
+     "lines": [{"text": "ถ้าเป็นคุณ", "y": 1250, "size": 190, "fill": "#fff"},
+               {"text": "โยนอะไร?", "y": 1470, "size": 215, "fill": "#FFD521"}]},
+    {"src": "out/ep45/cover/pics/C5-da-looms.png", "out": "out/ep45/cover/texts/T3-ten-seconds.png",
+     "lines": [{"text": "ฝืดหาย", "y": 1215, "size": 170},
+               {"text": "10 วิ", "y": 1520, "size": 270, "sticker": "#E3262B"}]},
+    {"src": "out/ep45/cover/pics/C5-da-looms.png", "out": "out/ep45/cover/texts/T4-cant-run.png",
+     "lines": [{"text": "วิ่งหนี", "y": 1235, "size": 200},
+               {"text": "ไม่ได้!", "y": 1510, "size": 250, "sticker": "#E3262B"}],
+     "over": "<g stroke-linecap='round'><path d='M70 1085 L210 1205 M210 1085 L70 1205' stroke='#111' stroke-width='62'/><path d='M70 1085 L210 1205 M210 1085 L70 1205' stroke='#E3262B' stroke-width='40'/></g>"},
+    {"src": "out/ep45/cover/pics/C5-da-looms.png", "out": "out/ep45/cover/texts/T5-she-sat.png",
+     "lines": [{"text": "เจ๊ไม่ได้ล้ม", "y": 1235, "size": 165, "fill": "#fff"},
+               {"text": "เจ๊นั่งมา!", "y": 1500, "size": 235, "fill": "#FFD521"}]}
+  ]
+}

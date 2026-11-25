@@ -1,0 +1,387 @@
+SH01@in f0 g0: bstack=box[-134,1177..138,1732] | post OUT | cloth_tl=(73,239) | cloth_br=(956,967)
+SH01@in+6 f6 g6: bstack=box[-136,1177..137,1734] | post OUT | cloth_tl=(71,236) | cloth_br=(958,967)
+SH01@in+12 f12 g12: bstack=box[-138,1178..136,1737] | post OUT | cloth_tl=(69,232) | cloth_br=(960,967)
+SH01@in+18 f18 g18: bstack=box[-140,1178..135,1739] | post OUT | cloth_tl=(66,228) | cloth_br=(962,967)
+SH01@in+24 f24 g24: bstack=box[-142,1179..134,1741] | post OUT | cloth_tl=(64,225) | cloth_br=(963,967)
+SH01@out f29 g29: bstack=box[-144,1179..133,1743] | post OUT | cloth_tl=(62,222) | cloth_br=(965,967)
+SH02@in f0 g30: ch[stand]: h=1062 headW=408 head=(571,494) r=216 x=571 top=291 chin=699 feet=1353 | bstack=box[-27,611..415,1434] | knot=(568,946)
+SH02@in+6 f6 g36: ch[stand]: h=1069 headW=411 head=(570,492) r=218 x=571 top=288 chin=699 feet=1357 | bstack=box[-32,610..414,1439] | knot=(568,947)
+SH02@in+12 f12 g42: ch[stand]: h=1076 headW=414 head=(570,491) r=219 x=570 top=285 chin=699 feet=1361 | bstack=box[-37,609..412,1444] | knot=(567,949)
+SH02@in+18 f18 g48: ch[stand]: h=1084 headW=417 head=(570,489) r=221 x=570 top=281 chin=698 feet=1365 | bstack=box[-42,608..410,1449] | knot=(567,950)
+SH02@in+24 f24 g54: ch[stand]: h=1091 headW=420 head=(569,487) r=223 x=569 top=278 chin=698 feet=1369 | bstack=box[-47,607..409,1454] | knot=(566,951)
+SH02@in+30 f30 g60: ch[stand]: h=1099 headW=423 head=(568,485) r=224 x=569 top=274 chin=697 feet=1373 | bstack=box[-52,606..407,1459] | knot=(566,953)
+SH02@in+36 f36 g66: ch[stand]: h=1107 headW=426 head=(568,483) r=226 x=568 top=271 chin=697 feet=1378 | bstack=box[-57,605..406,1464] | knot=(565,954)
+SH02@in+42 f42 g72: ch[stand]: h=1115 headW=429 head=(568,481) r=227 x=567 top=267 chin=697 feet=1382 | bstack=box[-63,604..404,1469] | knot=(565,956)
+SH02@in+48 f48 g78: ch[stand]: h=1122 headW=432 head=(567,479) r=229 x=567 top=264 chin=696 feet=1386 | bstack=box[-68,603..402,1474] | knot=(564,957)
+SH02@tug f52 g82: ch[stand]: h=1128 headW=434 head=(566,478) r=230 x=567 top=261 chin=696 feet=1389 | bstack=box[-72,602..401,1478] | knot=(564,958)
+SH02@tug+6 f58 g88: ch[stand]: h=1134 headW=437 head=(564,477) r=232 x=565 top=259 chin=696 feet=1393 | bstack=box[-77,602..399,1483] | knot=(562,960)
+SH02@tug+12 f64 g94: ch[stand]: h=1140 headW=439 head=(564,476) r=233 x=563 top=257 chin=696 feet=1397 | bstack=box[-82,601..397,1488] | knot=(561,961)
+SH02@tug+18 f70 g100: ch[stand]: h=1146 headW=441 head=(562,475) r=234 x=562 top=255 chin=697 feet=1401 | bstack=box[-88,601..394,1492] | knot=(559,963)
+SH02@tug+24 f76 g106: ch[stand]: h=1152 headW=444 head=(560,474) r=235 x=560 top=253 chin=697 feet=1405 | bstack=box[-94,601..392,1497] | knot=(558,965)
+SH02@tug+30 f82 g112: ch[stand]: h=1159 headW=446 head=(558,473) r=236 x=558 top=250 chin=697 feet=1409 | bstack=box[-99,600..389,1502] | knot=(556,966)
+SH02@tug+36 f88 g118: ch[stand]: h=1165 headW=449 head=(556,472) r=238 x=557 top=248 chin=697 feet=1413 | bstack=box[-105,600..387,1507] | knot=(554,968)
+SH02@tug+42 f94 g124: ch[stand]: h=1171 headW=451 head=(554,471) r=239 x=555 top=246 chin=698 feet=1417 | bstack=box[-111,600..384,1512] | knot=(553,970)
+SH02@out f98 g128: ch[stand]: h=1176 headW=453 head=(554,470) r=240 x=554 top=244 chin=698 feet=1420 | bstack=box[-115,600..382,1516] | knot=(552,971)
+SH03@in f0 g129: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+6 f6 g135: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+12 f12 g141: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+18 f18 g147: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+24 f24 g153: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+30 f30 g159: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+36 f36 g165: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+42 f42 g171: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+48 f48 g177: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+54 f54 g183: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+60 f60 g189: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@in+66 f66 g195: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH03@out f71 g200: da[stand]: h=866 headW=330 head=(530,688) r=191 x=530 top=527 chin=854 feet=1393
+SH04@in f0 g201: ch[stand]: h=734 headW=280 head=(221,561) r=148 x=219 top=422 chin=702 feet=1156 | da[stand]: h=219 headW=82 head=(462,600) r=48 x=462 top=560 chin=642 feet=779 | exc OUT(head 1402,644) | bstack=box[107,639..355,1152] | post OUT | oboard OUT | ncounter=box[1080,752..1448,979]
+SH04@in+6 f6 g207: ch[stand]: h=733 headW=280 head=(222,561) r=148 x=220 top=423 chin=702 feet=1156 | da[stand]: h=221 headW=83 head=(466,602) r=48 x=466 top=561 chin=644 feet=782 | exc OUT(head 1404,645) | bstack=box[108,639..356,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@in+12 f12 g213: ch[stand]: h=732 headW=280 head=(223,562) r=148 x=220 top=424 chin=703 feet=1156 | da[stand]: h=223 headW=83 head=(470,603) r=48 x=469 top=562 chin=645 feet=785 | exc OUT(head 1406,647) | bstack=box[109,640..356,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@in+18 f18 g219: ch[stand]: h=731 headW=279 head=(224,563) r=148 x=221 top=425 chin=703 feet=1156 | da[stand]: h=225 headW=84 head=(473,605) r=49 x=473 top=563 chin=647 feet=788 | exc OUT(head 1406,648) | bstack=box[110,641..357,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@in+24 f24 g225: ch[stand]: h=730 headW=279 head=(224,563) r=148 x=222 top=426 chin=703 feet=1156 | da[stand]: h=227 headW=85 head=(476,606) r=49 x=476 top=564 chin=649 feet=791 | exc OUT(head 1408,649) | bstack=box[111,642..358,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@in+30 f30 g231: ch[stand]: h=730 headW=278 head=(225,564) r=147 x=223 top=426 chin=704 feet=1156 | da[stand]: h=229 headW=86 head=(480,608) r=50 x=480 top=565 chin=651 feet=794 | exc OUT(head 1410,650) | bstack=box[112,642..359,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@in+36 f36 g237: ch[stand]: h=729 headW=278 head=(226,565) r=147 x=224 top=427 chin=704 feet=1156 | da[stand]: h=231 headW=86 head=(484,609) r=50 x=484 top=566 chin=653 feet=797 | exc OUT(head 1411,651) | bstack=box[113,643..360,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@dash f39 g240: ch[stand]: h=728 headW=278 head=(226,565) r=147 x=224 top=428 chin=705 feet=1156 | da[stand]: h=231 headW=87 head=(486,610) r=50 x=485 top=567 chin=653 feet=798 | exc OUT(head 1412,652) | bstack=box[114,644..361,1152] | post OUT | oboard OUT | ncounter OUT
+SH04@dash+6 f45 g246: ch[stand]: h=755 headW=288 head=(262,555) r=153 x=260 top=412 chin=700 feet=1167 | da[stand]: h=232 headW=88 head=(447,602) r=51 x=447 top=560 chin=647 feet=792 | exc OUT(head 1368,645) | HEAD-TOUCH(da<ch,0.13) | bstack=box[72,636..321,1146] | post OUT | oboard=box[1066,769..1449,1034] | ncounter=box[1050,752..1412,977]
+SH04@dash+12 f51 g252: ch[stand]: h=818 headW=313 head=(356,531) r=166 x=354 top=376 chin=689 feet=1194 | da[stand]: h=237 headW=88 head=(356,586) r=51 x=356 top=542 chin=631 feet=779 | exc OUT(head 1266,628) | HEAD-OCC(da<ch,1.00) | bstack=box[-26,619..229,1132] | post OUT | oboard=box[971,751..1345,1014] | ncounter=box[955,734..1310,957]
+SH04@dash+18 f57 g258: ch[stand]: h=887 headW=341 head=(476,506) r=181 x=475 top=337 chin=677 feet=1224 | da[stand]: h=241 headW=91 head=(256,569) r=53 x=256 top=524 chin=614 feet=765 | exc[stool]: h=316 headW=161 head=(1158,610) r=85 x=1161 top=529 chin=691 seat=845 | HEAD-TOUCH(da<ch,0.05) | bstack=box[-134,601..128,1118] | post OUT | oboard=box[869,732..1236,993] | ncounter=box[854,715..1202,937]
+SH04@arrive f63 g264: ch[stand]: h=921 headW=354 head=(540,494) r=188 x=540 top=318 chin=672 feet=1239 | da[stand]: h=242 headW=91 head=(208,561) r=53 x=207 top=516 chin=607 feet=758 | exc[stool]: h=315 headW=160 head=(1107,602) r=85 x=1110 top=521 chin=682 seat=836 | bstack=box[-188,593..79,1112] | post OUT | oboard=box[820,723..1184,983] | ncounter=box[805,707..1150,928]
+SH04@arrive+6 f69 g270: ch[stand]: h=919 headW=354 head=(540,494) r=188 x=540 top=319 chin=672 feet=1238 | da[stand]: h=244 headW=92 head=(213,562) r=53 x=212 top=517 chin=609 feet=761 | exc[stool]: h=315 headW=159 head=(1110,603) r=84 x=1112 top=522 chin=684 seat=837 | bstack=box[-185,594..80,1113] | post OUT | oboard=box[822,724..1185,985] | ncounter=box[807,708..1152,929]
+SH04@arrive+12 f75 g276: ch[stand]: h=919 headW=352 head=(540,495) r=187 x=540 top=319 chin=672 feet=1238 | da[stand]: h=247 headW=93 head=(218,564) r=54 x=216 top=518 chin=611 feet=765 | exc[stool]: h=315 headW=160 head=(1112,605) r=85 x=1114 top=524 chin=685 seat=839 | bstack=box[-183,595..82,1113] | post OUT | oboard=box[824,726..1187,986] | ncounter=box[810,710..1154,931]
+SH04@arrive+18 f81 g282: ch[stand]: h=918 headW=352 head=(540,495) r=187 x=540 top=320 chin=673 feet=1238 | da[stand]: h=248 headW=93 head=(222,566) r=54 x=221 top=520 chin=613 feet=768 | exc[stool]: h=314 headW=160 head=(1114,606) r=85 x=1117 top=526 chin=687 seat=840 | bstack=box[-181,596..84,1113] | post OUT | oboard=box[826,727..1189,987] | ncounter=box[812,712..1156,932]
+SH04@out f85 g286: ch[stand]: h=917 headW=352 head=(540,496) r=187 x=540 top=321 chin=673 feet=1238 | da[stand]: h=250 headW=94 head=(225,567) r=55 x=224 top=521 chin=614 feet=771 | exc[stool]: h=314 headW=159 head=(1116,607) r=84 x=1118 top=527 chin=688 seat=841 | bstack=box[-180,597..85,1113] | post OUT | oboard=box[828,728..1190,987] | ncounter=box[814,713..1158,933]
+SH05@in f0 g287: foot=(704,714)
+SH05@in+6 f6 g293: foot=(708,716)
+SH05@out f11 g298: foot=(711,717)
+SH06@stand f0 g299: da[stand]: h=999 headW=378 head=(483,445) r=219 x=482 top=259 chin=635 feet=1258
+SH06@pop f1 g300: da[stand]: h=1001 headW=379 head=(482,410) r=220 x=482 top=224 chin=600 feet=1225
+SH06@fall f7 g306: da[stand]: h=999 headW=378 head=(483,445) r=219 x=482 top=259 chin=635 feet=1258
+SH06@seat8 f8 g307: da[floor]: h=737 headW=376 head=(483,732) r=218 x=483 top=549 chin=920 lap=1163 seat=1286
+SH06@seat8+6 f14 g313: da[floor]: h=798 headW=406 head=(536,486) r=235 x=536 top=284 chin=691 lap=951 seat=1082
+SH06@seat f16 g315: da[floor]: h=802 headW=408 head=(540,468) r=237 x=540 top=265 chin=674 lap=936 seat=1067
+SH07@run f0 g316: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=206 headW=104 head=(171,637) r=60 x=170 top=586 chin=690 lap=758 seat=792 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@run+6 f6 g322: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=208 headW=105 head=(172,638) r=61 x=171 top=586 chin=691 lap=759 seat=794 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@run+12 f12 g328: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=210 headW=107 head=(174,638) r=62 x=172 top=586 chin=692 lap=761 seat=796 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@run+18 f18 g334: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=211 headW=107 head=(174,639) r=62 x=174 top=586 chin=693 lap=762 seat=797 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@run+24 f24 g340: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=213 headW=108 head=(176,639) r=63 x=175 top=586 chin=693 lap=764 seat=799 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@run+30 f30 g346: ch[stand]: h=1018 headW=392 head=(540,478) r=208 x=540 top=283 chin=675 feet=1301 | da[floor]: h=215 headW=109 head=(178,640) r=63 x=176 top=586 chin=694 lap=765 seat=801 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@drop f31 g347: ch[floor]: h=743 headW=386 head=(540,775) r=205 x=540 top=586 chin=966 lap=1208 seat=1329 | da[floor]: h=215 headW=109 head=(178,640) r=63 x=176 top=586 chin=695 lap=765 seat=801 | exc[stool]: h=328 headW=166 head=(1098,602) r=88 x=1101 top=517 chin=685 seat=845 | exd[stool]: h=358 headW=182 head=(-38,603) r=96 x=-41 top=511 chin=694 seat=869 | bstack=box[-266,590..26,1154] | post OUT | oboard=box[806,728..1191,1003] | ncounter=box[783,711..1147,943]
+SH07@drop+6 f37 g353: ch[floor]: h=754 headW=392 head=(540,651) r=208 x=540 top=457 chin=844 lap=1089 seat=1211 | da[floor]: h=221 headW=112 head=(176,531) r=65 x=175 top=476 chin=587 lap=660 seat=697 | exc[stool]: h=333 headW=168 head=(1105,487) r=89 x=1108 top=401 chin=573 seat=734 | exd[stool]: h=364 headW=184 head=(-45,488) r=98 x=-49 top=394 chin=581 seat=758 | bstack=box[-279,468..22,1040] | post OUT | oboard=box[808,615..1198,892] | ncounter=box[785,599..1153,832]
+SH07@drop+12 f43 g359: ch[floor]: h=764 headW=396 head=(540,558) r=210 x=540 top=361 chin=755 lap=1002 seat=1125 | da[floor]: h=227 headW=114 head=(175,450) r=66 x=173 top=393 chin=508 lap=582 seat=620 | exc[stool]: h=338 headW=170 head=(1110,403) r=90 x=1115 top=315 chin=489 seat=653 | exd[stool]: h=369 headW=186 head=(-51,403) r=99 x=-56 top=307 chin=497 seat=676 | bstack=box[-290,377..19,956] | post OUT | oboard=box[809,531..1204,810] | ncounter=box[786,517..1158,752]
+SH07@drop+18 f49 g365: ch[floor]: h=772 headW=400 head=(540,500) r=212 x=540 top=299 chin=699 lap=948 seat=1071 | da[floor]: h=231 headW=116 head=(174,399) r=67 x=172 top=341 chin=458 lap=533 seat=572 | exc[stool]: h=341 headW=171 head=(1114,349) r=91 x=1119 top=261 chin=437 seat=602 | exd[stool]: h=375 headW=187 head=(-56,348) r=99 x=-61 top=251 chin=444 seat=625 | bstack=box[-297,319..17,904] | post OUT | oboard=box[811,478..1208,759] | ncounter=box[787,465..1162,701]
+SH07@drop+24 f55 g371: ch[floor]: h=775 headW=402 head=(540,476) r=213 x=540 top=275 chin=677 lap=927 seat=1050 | da[floor]: h=232 headW=116 head=(174,378) r=67 x=172 top=320 chin=437 lap=514 seat=552 | exc[stool]: h=344 headW=172 head=(1116,328) r=91 x=1121 top=238 chin=415 seat=581 | exd[stool]: h=376 headW=188 head=(-57,327) r=100 x=-63 top=229 chin=423 seat=604 | bstack=box[-300,295..16,883] | post OUT | oboard=box[811,457..1210,738] | ncounter=box[788,444..1163,680]
+SH07@seat f56 g372: ch[floor]: h=775 headW=402 head=(540,476) r=213 x=540 top=274 chin=676 lap=926 seat=1049 | da[floor]: h=232 headW=116 head=(174,378) r=67 x=172 top=320 chin=437 lap=513 seat=552 | exc[stool]: h=344 headW=172 head=(1116,327) r=91 x=1121 top=238 chin=415 seat=581 | exd[stool]: h=377 headW=188 head=(-57,326) r=100 x=-63 top=228 chin=422 seat=604 | bstack=box[-301,295..16,882] | post OUT | oboard=box[811,457..1210,738] | ncounter=box[788,443..1163,680]
+SH10@in f0 g512: da[floor]: h=763 headW=390 head=(540,504) r=226 x=540 top=310 chin=700 lap=949 seat=1073 | exa OUT(head 2580,353) | exb OUT(head 2300,406)
+SH10@in+6 f6 g518: da[floor]: h=766 headW=392 head=(540,502) r=227 x=540 top=307 chin=699 lap=949 seat=1073 | exa OUT(head 2525,350) | exb OUT(head 2231,403)
+SH10@in+12 f12 g524: da[floor]: h=770 headW=394 head=(540,500) r=229 x=540 top=304 chin=698 lap=949 seat=1074 | exa OUT(head 2470,348) | exb OUT(head 2160,401)
+SH10@in+18 f18 g530: da[floor]: h=773 headW=396 head=(540,498) r=230 x=540 top=301 chin=697 lap=948 seat=1074 | exa OUT(head 2414,346) | exb OUT(head 2090,399)
+SH10@in+24 f24 g536: da[floor]: h=777 headW=396 head=(540,496) r=230 x=540 top=298 chin=696 lap=948 seat=1075 | exa OUT(head 2357,344) | exb OUT(head 2018,397)
+SH10@in+30 f30 g542: da[floor]: h=780 headW=398 head=(540,494) r=231 x=540 top=295 chin=695 lap=948 seat=1075 | exa OUT(head 2301,342) | exb OUT(head 1947,395)
+SH10@in+36 f36 g548: da[floor]: h=784 headW=400 head=(540,492) r=232 x=540 top=292 chin=693 lap=948 seat=1076 | exa OUT(head 2244,339) | exb OUT(head 1875,392)
+SH10@in+42 f42 g554: da[floor]: h=787 headW=402 head=(540,490) r=233 x=540 top=289 chin=692 lap=948 seat=1076 | exa OUT(head 2187,337) | exb OUT(head 1802,390)
+SH10@in+48 f48 g560: da[floor]: h=791 headW=404 head=(540,488) r=234 x=540 top=286 chin=691 lap=948 seat=1077 | exa OUT(head 2130,335) | exb OUT(head 1730,388)
+SH10@in+54 f54 g566: da[floor]: h=794 headW=406 head=(540,486) r=235 x=540 top=283 chin=690 lap=948 seat=1077 | exa OUT(head 2072,332) | exb OUT(head 1656,386)
+SH10@in+60 f60 g572: da[floor]: h=798 headW=408 head=(540,484) r=237 x=540 top=280 chin=689 lap=948 seat=1078 | exa OUT(head 2014,330) | exb OUT(head 1583,383)
+SH10@in+66 f66 g578: da[floor]: h=801 headW=410 head=(540,481) r=238 x=540 top=277 chin=687 lap=948 seat=1078 | exa OUT(head 1956,328) | exb OUT(head 1509,381)
+SH10@in+72 f72 g584: da[floor]: h=806 headW=412 head=(540,479) r=239 x=540 top=273 chin=686 lap=948 seat=1079 | exa OUT(head 1898,325) | exb OUT(head 1434,379)
+SH10@in+78 f78 g590: da[floor]: h=809 headW=414 head=(540,477) r=240 x=540 top=270 chin=685 lap=948 seat=1079 | exa OUT(head 1840,323) | exb OUT(head 1360,376)
+SH10@in+84 f84 g596: da[floor]: h=813 headW=416 head=(540,475) r=241 x=540 top=267 chin=684 lap=948 seat=1080 | exa OUT(head 1780,320) | exb OUT(head 1284,374)
+SH10@in+90 f90 g602: da[floor]: h=816 headW=418 head=(540,473) r=242 x=540 top=264 chin=682 lap=948 seat=1080 | exa OUT(head 1721,318) | exb[stool]: h=612 headW=309 head=(1208,371) r=164 x=1215 top=212 chin=528 seat=823
+SH10@in+96 f96 g608: da[floor]: h=821 headW=420 head=(540,470) r=244 x=540 top=260 chin=681 lap=948 seat=1081 | exa OUT(head 1662,315) | exb[stool]: h=612 headW=309 head=(1132,369) r=164 x=1138 top=209 chin=526 seat=821
+SH10@out f97 g609: da[floor]: h=821 headW=420 head=(540,470) r=244 x=540 top=260 chin=681 lap=948 seat=1081 | exa OUT(head 1652,315) | exb[stool]: h=612 headW=309 head=(1120,369) r=164 x=1125 top=209 chin=526 seat=821
+SH11@in f0 g610: da[floor]: h=815 headW=420 head=(540,474) r=244 x=540 top=264 chin=684 lap=948 seat=1079 | exb OUT(head 9808,-824) | exc OUT(head 22204,-1022) | exd OUT(head -22051,-6341)
+SH11@in+6 f6 g616: da[floor]: h=816 headW=420 head=(540,473) r=244 x=540 top=263 chin=684 lap=948 seat=1079 | exb OUT(head 7248,-478) | exc OUT(head 15692,-582) | exd OUT(head -7212,-1828)
+SH11@in+12 f12 g622: da[floor]: h=818 headW=420 head=(540,473) r=244 x=540 top=261 chin=683 lap=948 seat=1079 | exb OUT(head 5775,-280) | exc OUT(head 12168,-344) | exd OUT(head -4212,-916)
+SH11@in+18 f18 g628: da[floor]: h=819 headW=422 head=(540,472) r=245 x=540 top=260 chin=683 lap=948 seat=1079 | exb OUT(head 4819,-151) | exc OUT(head 9958,-195) | exd OUT(head -2921,-525)
+SH11@in+24 f24 g634: da[floor]: h=820 headW=422 head=(540,471) r=245 x=540 top=259 chin=683 lap=948 seat=1079 | exb OUT(head 4148,-61) | exc OUT(head 8444,-93) | exd OUT(head -2202,-307)
+SH11@in+30 f30 g640: da[floor]: h=822 headW=422 head=(540,470) r=245 x=540 top=258 chin=682 lap=948 seat=1080 | exb OUT(head 3653,5) | exc OUT(head 7341,-19) | exd OUT(head -1744,-169)
+SH11@in+36 f36 g646: da[floor]: h=823 headW=424 head=(540,469) r=246 x=540 top=257 chin=682 lap=948 seat=1080 | exb OUT(head 3271,56) | exc OUT(head 6502,37) | exd OUT(head -1426,-74)
+SH11@in+42 f42 g652: da[floor]: h=824 headW=424 head=(540,469) r=246 x=540 top=256 chin=681 lap=948 seat=1080 | exb OUT(head 2968,97) | exc OUT(head 5843,81) | exd OUT(head -1192,-4)
+SH11@in+48 f48 g658: da[floor]: h=826 headW=424 head=(540,468) r=246 x=540 top=254 chin=681 lap=948 seat=1080 | exb OUT(head 2722,129) | exc OUT(head 5311,116) | exd OUT(head -1014,49)
+SH11@in+54 f54 g664: da[floor]: h=827 headW=426 head=(540,467) r=247 x=540 top=253 chin=680 lap=948 seat=1080 | exb OUT(head 2518,156) | exc OUT(head 4874,145) | exd OUT(head -871,91)
+SH11@in+60 f60 g670: da[floor]: h=829 headW=426 head=(540,466) r=247 x=540 top=252 chin=680 lap=948 seat=1081 | exb OUT(head 2347,179) | exc OUT(head 4506,169) | exd OUT(head -756,125)
+SH11@in+66 f66 g676: da[floor]: h=830 headW=428 head=(540,465) r=248 x=540 top=251 chin=679 lap=948 seat=1081 | exb OUT(head 2201,198) | exc OUT(head 4196,190) | exd OUT(head -661,152)
+SH11@in+72 f72 g682: da[floor]: h=831 headW=428 head=(540,465) r=248 x=540 top=250 chin=679 lap=948 seat=1081 | exb OUT(head 2075,214) | exc OUT(head 3928,207) | exd OUT(head -580,175)
+SH11@in+78 f78 g688: da[floor]: h=833 headW=428 head=(540,464) r=248 x=540 top=248 chin=679 lap=948 seat=1081 | exb OUT(head 1965,229) | exc OUT(head 3694,222) | exd OUT(head -512,195)
+SH11@in+84 f84 g694: da[floor]: h=834 headW=430 head=(540,463) r=249 x=540 top=247 chin=678 lap=948 seat=1081 | exb OUT(head 1869,241) | exc OUT(head 3490,235) | exd OUT(head -452,212)
+SH11@in+90 f90 g700: da[floor]: h=835 headW=430 head=(540,462) r=249 x=540 top=246 chin=678 lap=948 seat=1081 | exb OUT(head 1784,252) | exc OUT(head 3310,247) | exd OUT(head -400,226)
+SH11@out f96 g706: da[floor]: h=837 headW=430 head=(540,461) r=249 x=540 top=245 chin=677 lap=948 seat=1082 | exb OUT(head 1708,262) | exc OUT(head 3150,257) | exd OUT(head -354,239)
+SH12@in f0 g707: sign_top=(495,176) | sign_floor=(486,1999 OUT)
+SH12@in+6 f6 g713: sign_top=(494,147) | sign_floor=(485,1991 OUT)
+SH12@in+12 f12 g719: sign_top=(493,118) | sign_floor=(484,1982 OUT)
+SH12@in+18 f18 g725: sign_top=(492,87) | sign_floor=(483,1973 OUT)
+SH12@in+24 f24 g731: sign_top=(491,57) | sign_floor=(482,1964 OUT)
+SH12@in+30 f30 g737: sign_top=(490,25) | sign_floor=(481,1954 OUT)
+SH12@in+36 f36 g743: sign_top=(489,-8 OUT) | sign_floor=(479,1945 OUT)
+SH12@out f38 g745: sign_top=(488,-19 OUT) | sign_floor=(479,1942 OUT)
+SH13@in f0 g746: exa[stand]: h=1000 headW=384 head=(535,550) r=204 x=535 top=360 chin=743 feet=1360 | heap=(540,826) | front_l=(163,1025) | front_r=(925,1023)
+SH13@in+6 f6 g752: exa[stand]: h=1008 headW=387 head=(534,548) r=205 x=535 top=356 chin=742 feet=1364 | heap=(540,825) | front_l=(160,1025) | front_r=(928,1024)
+SH13@in+12 f12 g758: exa[stand]: h=1015 headW=390 head=(535,545) r=207 x=535 top=352 chin=740 feet=1367 | heap=(540,824) | front_l=(156,1026) | front_r=(932,1024)
+SH13@in+18 f18 g764: exa[stand]: h=1022 headW=393 head=(534,542) r=208 x=535 top=348 chin=739 feet=1370 | heap=(540,823) | front_l=(152,1026) | front_r=(936,1024)
+SH13@in+24 f24 g770: exa[stand]: h=1029 headW=395 head=(534,539) r=209 x=535 top=344 chin=738 feet=1373 | heap=(540,821) | front_l=(149,1026) | front_r=(939,1025)
+SH13@in+30 f30 g776: exa[stand]: h=1037 headW=399 head=(534,537) r=211 x=534 top=339 chin=736 feet=1376 | heap=(540,820) | front_l=(145,1027) | front_r=(943,1025)
+SH13@in+36 f36 g782: exa[stand]: h=1045 headW=401 head=(534,534) r=213 x=534 top=335 chin=735 feet=1380 | heap=(540,819) | front_l=(141,1027) | front_r=(947,1026)
+SH13@in+42 f42 g788: exa[stand]: h=1052 headW=404 head=(534,531) r=214 x=534 top=331 chin=734 feet=1383 | heap=(540,818) | front_l=(137,1028) | front_r=(951,1026)
+SH13@in+48 f48 g794: exa[stand]: h=1060 headW=407 head=(534,528) r=216 x=534 top=326 chin=732 feet=1386 | heap=(540,816) | front_l=(133,1028) | front_r=(956,1026)
+SH13@out f50 g796: exa[stand]: h=1062 headW=408 head=(534,527) r=216 x=534 top=325 chin=732 feet=1387 | heap=(540,816) | front_l=(132,1028) | front_r=(957,1027)
+SH14@in f0 g797: ea[kneel]: h=551 headW=554 head=(540,560) r=294 x=540 top=282 chin=833 | bowl=(519,1025) | hand=(663,850)
+SH14@in+6 f6 g803: ea[kneel]: h=555 headW=558 head=(540,557) r=296 x=540 top=277 chin=832 | bowl=(519,1025) | hand=(664,849)
+SH14@in+12 f12 g809: ea[kneel]: h=559 headW=562 head=(540,555) r=298 x=540 top=272 chin=831 | bowl=(520,1026) | hand=(666,848)
+SH14@in+18 f18 g815: ea[kneel]: h=563 headW=566 head=(540,552) r=300 x=540 top=267 chin=830 | bowl=(520,1026) | hand=(668,847)
+SH14@in+24 f24 g821: ea[kneel]: h=567 headW=570 head=(540,549) r=302 x=540 top=262 chin=829 | bowl=(520,1027) | hand=(670,846)
+SH14@in+30 f30 g827: ea[kneel]: h=571 headW=574 head=(540,546) r=304 x=540 top=257 chin=828 | bowl=(521,1027) | hand=(671,845)
+SH14@in+36 f36 g833: ea[kneel]: h=576 headW=578 head=(540,543) r=306 x=540 top=252 chin=828 | bowl=(521,1028) | hand=(673,844)
+SH14@in+42 f42 g839: ea[kneel]: h=581 headW=582 head=(540,540) r=308 x=540 top=246 chin=827 | bowl=(522,1029) | hand=(675,843)
+SH14@in+48 f48 g845: ea[kneel]: h=585 headW=586 head=(540,537) r=311 x=540 top=241 chin=826 | bowl=(522,1029) | hand=(677,842)
+SH14@in+54 f54 g851: ea[kneel]: h=589 headW=592 head=(540,534) r=314 x=540 top=236 chin=825 | bowl=(523,1030) | hand=(679,841)
+SH14@in+60 f60 g857: ea[kneel]: h=594 headW=596 head=(540,531) r=316 x=540 top=230 chin=824 | bowl=(523,1030) | hand=(681,840)
+SH14@out f61 g858: ea[kneel]: h=595 headW=596 head=(540,530) r=316 x=540 top=229 chin=824 | bowl=(524,1030) | hand=(681,840)
+SH16@in f0 g939: ch[floor]: h=694 headW=366 head=(486,619) r=194 x=485 top=438 chin=799 lap=1022 seat=1132 | da[floor]: h=316 headW=160 head=(151,418) r=93 x=148 top=339 chin=499 lap=603 seat=655 | exb[stool]: h=334 headW=168 head=(552,357) r=89 x=552 top=270 chin=443 seat=604 | exc[stool]: h=327 headW=164 head=(998,355) r=87 x=1002 top=270 chin=439 seat=597 | exd OUT(head -130,366) | exe[stand]: h=357 headW=133 head=(412,288) r=90 x=412 top=220 chin=356 feet=577 | HEAD-TOUCH(exb<ch,0.07) | HEAD-TOUCH(exe<exb,0.13) | bstack OUT | post OUT | oboard=box[713,490..1088,770] | ncounter=box[687,461..1043,700] | orange_floor_a=(667,778) | orange_floor_b=(674,698) | sign1_floor=(658,697)
+SH16@in+6 f6 g945: ch[floor]: h=691 headW=364 head=(488,622) r=193 x=487 top=442 chin=801 lap=1023 seat=1133 | da[floor]: h=316 headW=159 head=(154,418) r=92 x=150 top=338 chin=499 lap=602 seat=654 | exb[stool]: h=333 headW=168 head=(554,357) r=89 x=554 top=271 chin=443 seat=604 | exc[stool]: h=326 headW=163 head=(998,355) r=86 x=1002 top=270 chin=438 seat=596 | exd OUT(head -128,366) | exe[stand]: h=356 headW=133 head=(414,287) r=90 x=413 top=220 chin=355 feet=576 | HEAD-TOUCH(exb<ch,0.05) | HEAD-TOUCH(exe<exb,0.13) | bstack OUT | post OUT | oboard=box[714,490..1088,770] | ncounter=box[688,460..1044,699] | orange_floor_a=(668,778) | orange_floor_b=(675,697) | sign1_floor=(659,697)
+SH16@in+12 f12 g951: ch[floor]: h=682 headW=360 head=(493,630) r=191 x=492 top=452 chin=806 lap=1025 seat=1134 | da[floor]: h=315 headW=160 head=(160,418) r=93 x=157 top=338 chin=499 lap=602 seat=653 | exb[stool]: h=332 headW=167 head=(558,357) r=89 x=558 top=271 chin=442 seat=603 | exc[stool]: h=325 headW=163 head=(1000,355) r=86 x=1004 top=270 chin=438 seat=595 | exd OUT(head -120,367) | exe[stand]: h=356 headW=133 head=(418,285) r=90 x=418 top=218 chin=353 feet=574 | HEAD-TOUCH(exe<exb,0.12) | bstack OUT | post OUT | oboard=box[717,490..1089,769] | ncounter=box[692,459..1045,698] | orange_floor_a=(671,778) | orange_floor_b=(678,697) | sign1_floor=(662,696)
+SH16@in+18 f18 g957: ch[floor]: h=667 headW=354 head=(501,641) r=188 x=500 top=468 chin=814 lap=1029 seat=1135 | da[floor]: h=313 headW=159 head=(170,418) r=92 x=167 top=339 chin=498 lap=601 seat=652 | exb[stool]: h=329 headW=165 head=(564,358) r=87 x=564 top=272 chin=442 seat=601 | exc[stool]: h=322 headW=162 head=(1003,355) r=86 x=1007 top=271 chin=437 seat=593 | exd OUT(head -108,368) | exe[stand]: h=354 headW=132 head=(425,283) r=89 x=424 top=216 chin=351 feet=570 | HEAD-TOUCH(exe<exb,0.11) | bstack=box[-291,403..5,955] | post OUT | oboard=box[721,491..1090,769] | ncounter=box[696,458..1047,697] | orange_floor_a=(676,779) | orange_floor_b=(683,696) | sign1_floor=(667,694)
+SH16@in+24 f24 g963: ch[floor]: h=651 headW=346 head=(510,656) r=183 x=510 top=486 chin=824 lap=1034 seat=1137 | da[floor]: h=312 headW=158 head=(182,419) r=92 x=179 top=340 chin=499 lap=601 seat=652 | exb[stool]: h=326 headW=163 head=(570,359) r=86 x=571 top=274 chin=442 seat=600 | exc[stool]: h=319 headW=160 head=(1006,356) r=85 x=1010 top=273 chin=438 seat=592 | exd[stool]: h=352 headW=177 head=(-94,371) r=94 x=-100 top=279 chin=461 seat=630 | exe[stand]: h=351 headW=130 head=(433,281) r=88 x=432 top=215 chin=348 feet=566 | HEAD-TOUCH(exe<exb,0.09) | bstack=box[-268,412..22,956] | post OUT | oboard=box[726,492..1091,769] | ncounter=box[702,457..1050,695] | orange_floor_a=(681,779) | orange_floor_b=(688,695) | sign1_floor=(673,693)
+SH16@in+30 f30 g969: ch[floor]: h=632 headW=336 head=(520,672) r=178 x=520 top=508 chin=836 lap=1040 seat=1140 | da[floor]: h=310 headW=157 head=(196,421) r=91 x=192 top=343 chin=500 lap=602 seat=653 | exb[stool]: h=322 headW=162 head=(578,361) r=86 x=578 top=277 chin=444 seat=599 | exc[stool]: h=315 headW=158 head=(1009,358) r=84 x=1013 top=276 chin=439 seat=591 | exd[stool]: h=348 headW=175 head=(-78,374) r=93 x=-84 top=284 chin=463 seat=631 | exe[stand]: h=348 headW=129 head=(442,280) r=87 x=441 top=214 chin=347 feet=562 | HEAD-TOUCH(exe<exb,0.08) | bstack=box[-242,423..40,958] | post OUT | oboard=box[732,494..1092,770] | ncounter=box[708,457..1052,695] | orange_floor_a=(687,781) | orange_floor_b=(694,695) | sign1_floor=(679,693)
+SH16@in+36 f36 g975: ch[floor]: h=613 headW=328 head=(530,689) r=174 x=530 top=530 chin=848 lap=1046 seat=1143 | da[floor]: h=307 headW=156 head=(209,425) r=90 x=206 top=347 chin=503 lap=604 seat=654 | exb[stool]: h=317 headW=160 head=(586,364) r=85 x=586 top=282 chin=446 seat=599 | exc[stool]: h=311 headW=156 head=(1012,361) r=83 x=1016 top=280 chin=441 seat=591 | exd[stool]: h=342 headW=172 head=(-61,379) r=91 x=-67 top=290 chin=467 seat=631 | exe[stand]: h=344 headW=129 head=(450,280) r=87 x=450 top=215 chin=346 feet=559 | HEAD-TOUCH(exe<exb,0.07) | bstack=box[-216,436..59,961] | post OUT | oboard=box[737,498..1092,771] | ncounter=box[713,458..1054,695] | orange_floor_a=(693,784) | orange_floor_b=(700,696) | sign1_floor=(685,694)
+SH16@in+42 f42 g981: ch[floor]: h=596 headW=319 head=(540,706) r=169 x=540 top=551 chin=860 lap=1052 seat=1147 | da[floor]: h=305 headW=155 head=(222,429) r=90 x=220 top=352 chin=507 lap=607 seat=657 | exb[stool]: h=313 headW=158 head=(593,369) r=84 x=593 top=287 chin=449 seat=600 | exc[stool]: h=308 headW=155 head=(1014,365) r=82 x=1019 top=284 chin=443 seat=592 | exd[stool]: h=338 headW=171 head=(-44,384) r=91 x=-51 top=296 chin=471 seat=633 | exe[stand]: h=341 headW=127 head=(458,281) r=86 x=458 top=216 chin=346 feet=557 | HEAD-TOUCH(exe<exb,0.05) | bstack=box[-191,449..78,965] | post OUT | oboard=box[742,502..1092,774] | ncounter=box[719,460..1055,696] | orange_floor_a=(698,787) | orange_floor_b=(705,698) | sign1_floor=(691,695)
+SH16@in+48 f48 g987: ch[floor]: h=578 headW=311 head=(548,722) r=165 x=549 top=572 chin=872 lap=1058 seat=1150 | da[floor]: h=303 headW=155 head=(236,435) r=90 x=233 top=358 chin=512 lap=611 seat=661 | exb[stool]: h=309 headW=156 head=(600,373) r=83 x=600 top=293 chin=453 seat=602 | exc[stool]: h=305 headW=153 head=(1016,369) r=81 x=1021 top=290 chin=447 seat=594 | exd[stool]: h=333 headW=169 head=(-30,390) r=90 x=-35 top=304 chin=475 seat=636 | exe[stand]: h=338 headW=127 head=(466,282) r=86 x=466 top=218 chin=347 feet=556 | HEAD-TOUCH(exe<exb,0.04) | bstack=box[-167,461..95,968] | post OUT | oboard=box[746,507..1092,776] | ncounter=box[724,462..1056,698] | orange_floor_a=(703,790) | orange_floor_b=(710,700) | sign1_floor=(696,697)
+SH16@in+54 f54 g993: ch[floor]: h=564 headW=304 head=(556,737) r=161 x=556 top=590 chin=882 lap=1064 seat=1154 | da[floor]: h=301 headW=154 head=(247,440) r=89 x=244 top=364 chin=517 lap=616 seat=665 | exb[stool]: h=305 headW=155 head=(606,378) r=82 x=606 top=299 chin=457 seat=604 | exc[stool]: h=300 headW=152 head=(1018,374) r=81 x=1022 top=296 chin=451 seat=596 | exd[stool]: h=328 headW=166 head=(-16,396) r=88 x=-22 top=311 chin=480 seat=638 | exe[stand]: h=335 headW=125 head=(474,284) r=84 x=473 top=221 chin=349 feet=556 | HEAD-TOUCH(exe<exb,0.03) | bstack=box[-146,473..110,972] | post OUT | oboard=box[750,512..1091,780] | ncounter=box[728,465..1057,700] | orange_floor_a=(707,794) | orange_floor_b=(715,702) | sign1_floor=(700,699)
+SH16@in+60 f60 g999: ch[floor]: h=551 headW=297 head=(562,749) r=157 x=563 top=606 chin=891 lap=1069 seat=1157 | da[floor]: h=299 headW=152 head=(257,446) r=88 x=254 top=370 chin=522 lap=620 seat=669 | exb[stool]: h=303 headW=153 head=(610,383) r=81 x=611 top=304 chin=460 seat=607 | exc[stool]: h=298 headW=150 head=(1019,378) r=80 x=1024 top=301 chin=455 seat=598 | exd[stool]: h=325 headW=165 head=(-4,402) r=87 x=-10 top=317 chin=485 seat=641 | exe[stand]: h=332 headW=124 head=(479,287) r=84 x=479 top=224 chin=350 feet=556 | HEAD-TOUCH(exe<exb,0.01) | bstack=box[-129,483..123,975] | post OUT | oboard=box[753,516..1090,782] | ncounter=box[732,468..1057,702] | orange_floor_a=(711,798) | orange_floor_b=(718,705) | sign1_floor=(704,702)
+SH16@in+66 f66 g1005: ch[floor]: h=542 headW=292 head=(567,758) r=155 x=567 top=617 chin=898 lap=1073 seat=1159 | da[floor]: h=297 headW=152 head=(264,450) r=88 x=262 top=375 chin=526 lap=624 seat=672 | exb[stool]: h=300 headW=152 head=(614,387) r=81 x=615 top=309 chin=464 seat=609 | exc[stool]: h=295 headW=149 head=(1020,382) r=79 x=1024 top=305 chin=458 seat=600 | exd[stool]: h=321 headW=163 head=(4,406) r=86 x=-1 top=323 chin=489 seat=643 | exe[stand]: h=329 headW=123 head=(484,289) r=83 x=483 top=227 chin=352 feet=556 | HEAD-TOUCH(exe<exb,0.00) | bstack=box[-115,491..132,978] | post OUT | oboard=box[756,520..1090,785] | ncounter=box[734,470..1057,704] | orange_floor_a=(713,801) | orange_floor_b=(721,707) | sign1_floor=(707,704)
+SH16@in+72 f72 g1011: ch[floor]: h=536 headW=290 head=(570,764) r=154 x=571 top=625 chin=903 lap=1075 seat=1161 | da[floor]: h=297 headW=152 head=(269,453) r=88 x=267 top=378 chin=529 lap=626 seat=675 | exb[stool]: h=298 headW=151 head=(616,389) r=80 x=617 top=312 chin=466 seat=610 | exc[stool]: h=295 headW=148 head=(1020,385) r=78 x=1025 top=308 chin=460 seat=602 | exd[stool]: h=320 headW=162 head=(10,409) r=86 x=4 top=326 chin=491 seat=645 | exe[stand]: h=329 headW=123 head=(486,290) r=83 x=486 top=228 chin=353 feet=557 | bstack=box[-107,497..138,980] | post OUT | oboard=box[757,522..1089,787] | ncounter=box[736,472..1057,705] | orange_floor_a=(715,802) | orange_floor_b=(723,709) | sign1_floor=(708,705)
+SH16@out f78 g1017: ch[floor]: h=533 headW=288 head=(571,766) r=153 x=572 top=628 chin=904 lap=1076 seat=1161 | da[floor]: h=297 headW=152 head=(271,454) r=88 x=268 top=379 chin=530 lap=627 seat=676 | exb[stool]: h=297 headW=151 head=(618,390) r=80 x=618 top=313 chin=467 seat=610 | exc[stool]: h=294 headW=148 head=(1020,386) r=78 x=1025 top=309 chin=461 seat=602 | exd[stool]: h=319 headW=162 head=(12,410) r=86 x=6 top=327 chin=492 seat=645 | exe[stand]: h=328 headW=123 head=(488,291) r=83 x=487 top=229 chin=354 feet=557 | bstack=box[-104,498..141,980] | post OUT | oboard=box[758,523..1089,787] | ncounter=box[736,473..1057,706] | orange_floor_a=(716,803) | orange_floor_b=(723,709) | sign1_floor=(709,706)
+SH17@in f0 g1018: ch[floor]: h=801 headW=416 head=(540,507) r=220 x=540 top=298 chin=714 lap=972 seat=1099 | da[floor]: h=354 headW=178 head=(181,406) r=103 x=178 top=317 chin=497 lap=613 seat=671 | exc[stool]: h=345 headW=173 head=(1058,333) r=92 x=1062 top=244 chin=422 seat=589 | exd OUT(head -134,334) | bstack OUT | post OUT | oboard=box[760,466..1166,753] | ncounter=box[728,449..1109,691]
+SH17@in+6 f6 g1024: ch[floor]: h=809 headW=422 head=(540,504) r=224 x=540 top=293 chin=713 lap=974 seat=1102 | da[floor]: h=360 headW=181 head=(182,403) r=105 x=178 top=312 chin=495 lap=613 seat=672 | exc[stool]: h=347 headW=174 head=(1059,329) r=92 x=1063 top=239 chin=418 seat=586 | exd OUT(head -137,329) | bstack OUT | post OUT | oboard=box[761,462..1169,751] | ncounter=box[728,446..1111,689]
+SH17@in+12 f12 g1030: ch[floor]: h=817 headW=426 head=(540,502) r=226 x=540 top=288 chin=713 lap=976 seat=1105 | da[floor]: h=366 headW=184 head=(182,400) r=107 x=179 top=307 chin=493 lap=613 seat=673 | exc[stool]: h=348 headW=175 head=(1060,325) r=93 x=1065 top=234 chin=414 seat=582 | exd OUT(head -142,325) | bstack OUT | post OUT | oboard=box[761,458..1172,749] | ncounter=box[728,442..1113,686]
+SH17@in+18 f18 g1036: ch[floor]: h=825 headW=430 head=(540,499) r=228 x=540 top=283 chin=713 lap=978 seat=1108 | da[floor]: h=370 headW=187 head=(182,396) r=108 x=179 top=303 chin=491 lap=613 seat=673 | exc[stool]: h=350 headW=175 head=(1062,320) r=93 x=1067 top=229 chin=410 seat=579 | exd OUT(head -146,320) | bstack OUT | post OUT | oboard=box[762,455..1175,747] | ncounter=box[728,438..1115,683]
+SH17@in+24 f24 g1042: ch[floor]: h=833 headW=434 head=(540,496) r=230 x=540 top=278 chin=712 lap=980 seat=1111 | da[floor]: h=376 headW=190 head=(183,393) r=110 x=180 top=298 chin=489 lap=613 seat=674 | exc[stool]: h=352 headW=176 head=(1064,315) r=93 x=1069 top=224 chin=405 seat=576 | exd OUT(head -150,316) | bstack OUT | post OUT | oboard=box[762,451..1177,745] | ncounter=box[729,434..1117,680]
+SH17@in+30 f30 g1048: ch[floor]: h=842 headW=440 head=(540,494) r=233 x=540 top=273 chin=712 lap=982 seat=1115 | da[floor]: h=382 headW=194 head=(184,390) r=113 x=181 top=293 chin=488 lap=613 seat=675 | exc[stool]: h=353 headW=177 head=(1066,311) r=94 x=1070 top=219 chin=401 seat=572 | exd OUT(head -154,311) | bstack OUT | post OUT | oboard=box[763,447..1180,743] | ncounter=box[729,429..1119,677]
+SH17@in+36 f36 g1054: ch[floor]: h=851 headW=444 head=(540,491) r=235 x=540 top=267 chin=711 lap=984 seat=1118 | da[floor]: h=389 headW=197 head=(184,386) r=114 x=181 top=287 chin=486 lap=613 seat=676 | exc[stool]: h=356 headW=178 head=(1067,306) r=94 x=1072 top=213 chin=397 seat=569 | exd OUT(head -158,306) | bstack OUT | post OUT | oboard=box[763,442..1183,741] | ncounter=box[729,425..1121,674]
+SH17@out f38 g1056: ch[floor]: h=853 headW=446 head=(540,490) r=236 x=540 top=266 chin=711 lap=985 seat=1119 | da[floor]: h=391 headW=198 head=(185,385) r=115 x=181 top=286 chin=485 lap=613 seat=677 | exc[stool]: h=357 headW=178 head=(1068,304) r=94 x=1073 top=211 chin=395 seat=567 | exd OUT(head -160,305) | bstack OUT | post OUT | oboard=box[763,441..1184,740] | ncounter=box[729,424..1122,673]
+SH18@in f0 g1057: collar=(540,236) | lap_l=(61,799) | lap_r=(1031,731) | chin=(540,198)
+SH18@in+6 f6 g1063: collar=(540,227) | lap_l=(54,799) | lap_r=(1038,729) | chin=(540,188)
+SH18@in+12 f12 g1069: collar=(540,218) | lap_l=(46,799) | lap_r=(1045,728) | chin=(540,178)
+SH18@in+18 f18 g1075: collar=(540,209) | lap_l=(38,799) | lap_r=(1053,727) | chin=(540,168)
+SH18@in+24 f24 g1081: collar=(540,199) | lap_l=(30,799) | lap_r=(1061,726) | chin=(540,158)
+SH18@in+30 f30 g1087: collar=(540,189) | lap_l=(22,799) | lap_r=(1069,724) | chin=(540,147)
+SH18@out f31 g1088: collar=(540,187) | lap_l=(20,799) | lap_r=(1070,724) | chin=(540,145)
+SH19@in f0 g1089: ch[floor]: h=542 headW=277 head=(142,666) r=147 x=139 top=530 chin=804 lap=982 seat=1072 | da OUT(head -1706,666) | post=box[878,380..994,1036] | bveg=box[191,859..354,1000] hidden | globe=(939,428)
+SH19@in+6 f6 g1095: ch[floor]: h=543 headW=278 head=(140,665) r=147 x=137 top=529 chin=804 lap=982 seat=1072 | da OUT(head -1692,665) | post=box[878,379..994,1036] | bveg=box[190,859..353,1000] hidden | globe=(940,427)
+SH19@in+12 f12 g1101: ch[floor]: h=545 headW=278 head=(138,665) r=147 x=135 top=528 chin=804 lap=982 seat=1073 | da OUT(head -1680,665) | post=box[878,377..995,1036] | bveg=box[188,859..352,1000] hidden | globe=(940,425)
+SH19@in+18 f18 g1107: ch[floor]: h=546 headW=279 head=(136,664) r=148 x=134 top=527 chin=803 lap=982 seat=1073 | da OUT(head -1666,664) | post=box[878,376..995,1037] | bveg=box[187,858..351,1000] hidden | globe=(940,424)
+SH19@in+24 f24 g1113: ch[floor]: h=547 headW=280 head=(135,663) r=148 x=132 top=526 chin=803 lap=983 seat=1073 | da OUT(head -1653,663) | post=box[878,375..996,1037] | bveg=box[186,858..351,1000] hidden | globe=(941,423)
+SH19@in+30 f30 g1119: ch[floor]: h=548 headW=280 head=(133,662) r=148 x=131 top=525 chin=803 lap=983 seat=1073 | da OUT(head -1640,662) | post=box[879,373..996,1037] | bveg=box[185,858..350,1000] hidden | globe=(941,422)
+SH19@in+36 f36 g1125: ch[floor]: h=550 headW=281 head=(132,662) r=149 x=129 top=524 chin=802 lap=983 seat=1074 | da OUT(head -1626,662) | post=box[879,372..997,1037] | bveg=box[184,857..349,1000] hidden | globe=(941,420)
+SH19@in+42 f42 g1131: ch[floor]: h=551 headW=282 head=(130,661) r=149 x=127 top=523 chin=802 lap=983 seat=1074 | da OUT(head -1614,661) | post=box[879,370..997,1037] | bveg=box[183,857..348,1000] hidden | globe=(942,419)
+SH19@in+48 f48 g1137: ch[floor]: h=553 headW=283 head=(128,660) r=150 x=126 top=521 chin=802 lap=983 seat=1074 | da OUT(head -1600,660) | post=box[879,369..998,1037] | bveg=box[181,857..348,1000] hidden | globe=(942,418)
+SH19@in+54 f54 g1143: ch[floor]: h=555 headW=283 head=(126,660) r=150 x=124 top=520 chin=801 lap=983 seat=1075 | da OUT(head -1586,660) | post=box[879,368..999,1037] | bveg=box[180,856..347,1000] hidden | globe=(943,416)
+SH19@in+60 f60 g1149: ch[floor]: h=556 headW=284 head=(125,659) r=151 x=122 top=519 chin=801 lap=983 seat=1075 | da OUT(head -1573,659) | post=box[880,366..999,1037] | bveg=box[179,856..346,1000] hidden | globe=(943,415)
+SH19@in+66 f66 g1155: ch[floor]: h=557 headW=285 head=(124,658) r=151 x=121 top=518 chin=801 lap=983 seat=1075 | da OUT(head -1560,658) | post=box[880,365..1000,1038] | bveg=box[178,856..345,1000] hidden | globe=(943,414)
+SH19@in+72 f72 g1161: ch[floor]: h=558 headW=285 head=(122,657) r=151 x=119 top=517 chin=800 lap=983 seat=1075 | da OUT(head -1546,657) | post=box[880,363..1000,1038] | bveg=box[177,855..345,1000] hidden | globe=(944,413)
+SH19@in+78 f78 g1167: ch[floor]: h=560 headW=286 head=(120,657) r=152 x=117 top=516 chin=800 lap=983 seat=1076 | da OUT(head -1532,657) | post=box[880,362..1001,1038] | bveg=box[176,855..344,1000] hidden | globe=(944,411)
+SH19@out f83 g1172: ch[floor]: h=561 headW=287 head=(118,656) r=152 x=116 top=515 chin=799 lap=983 seat=1076 | da OUT(head -1521,656) | post=box[880,361..1001,1038] | bveg=box[175,855..343,1000] hidden | globe=(944,410)
+SH20@in f0 g1173: ch[floor]: h=755 headW=392 head=(540,499) r=208 x=540 top=303 chin=694 lap=938 seat=1058 | da[floor]: h=421 headW=214 head=(184,438) r=124 x=181 top=331 chin=546 lap=683 seat=752 | exc[stool]: h=332 headW=166 head=(953,355) r=88 x=956 top=268 chin=439 seat=600 | exd OUT(head -199,353) | bstack OUT | post OUT | oboard=box[680,480..1069,754] | ncounter=box[639,467..1007,698]
+SH20@in+6 f6 g1179: ch[floor]: h=759 headW=392 head=(540,498) r=208 x=540 top=301 chin=694 lap=939 seat=1060 | da[floor]: h=424 headW=215 head=(186,437) r=125 x=182 top=330 chin=546 lap=685 seat=754 | exc[stool]: h=332 headW=166 head=(953,353) r=88 x=956 top=267 chin=438 seat=599 | exd OUT(head -202,352) | bstack OUT | post OUT | oboard=box[680,479..1070,753] | ncounter=box[639,466..1008,697]
+SH20@in+12 f12 g1185: ch[floor]: h=762 headW=394 head=(540,498) r=209 x=540 top=300 chin=694 lap=940 seat=1062 | da[floor]: h=428 headW=217 head=(186,437) r=126 x=183 top=328 chin=546 lap=686 seat=756 | exc[stool]: h=333 headW=167 head=(954,352) r=89 x=957 top=266 chin=437 seat=599 | exd OUT(head -204,351) | bstack OUT | post OUT | oboard=box[680,478..1071,753] | ncounter=box[638,465..1008,697]
+SH20@in+18 f18 g1191: ch[floor]: h=765 headW=396 head=(540,497) r=210 x=540 top=298 chin=694 lap=941 seat=1063 | da[floor]: h=431 headW=218 head=(188,436) r=126 x=184 top=327 chin=547 lap=687 seat=758 | exc[stool]: h=334 headW=167 head=(954,351) r=89 x=957 top=264 chin=436 seat=598 | exd OUT(head -205,349) | bstack OUT | post OUT | oboard=box[680,477..1072,753] | ncounter=box[638,464..1009,696]
+SH20@in+24 f24 g1197: ch[floor]: h=768 headW=398 head=(540,496) r=211 x=540 top=297 chin=695 lap=942 seat=1065 | da[floor]: h=435 headW=220 head=(189,436) r=128 x=186 top=325 chin=547 lap=689 seat=760 | exc[stool]: h=334 headW=167 head=(954,350) r=89 x=958 top=263 chin=435 seat=597 | exd OUT(head -207,348) | bstack OUT | post OUT | oboard=box[680,476..1073,752] | ncounter=box[638,463..1009,696]
+SH20@out f28 g1201: ch[floor]: h=770 headW=398 head=(540,496) r=211 x=540 top=296 chin=695 lap=943 seat=1066 | da[floor]: h=437 headW=222 head=(190,435) r=129 x=186 top=324 chin=547 lap=689 seat=761 | exc[stool]: h=334 headW=168 head=(955,349) r=89 x=958 top=262 chin=434 seat=596 | exd OUT(head -208,347) | bstack OUT | post OUT | oboard=box[680,475..1073,752] | ncounter=box[638,462..1010,695]
+SH21@in f0 g1202: ch[floor]: h=743 headW=381 head=(454,506) r=202 x=452 top=315 chin=697 lap=938 seat=1058 | da OUT(head -1622,506) | bveg=box[437,751..630,935] hidden | bubble_anchor=(452,242)
+SH21@in+6 f6 g1208: ch[floor]: h=752 headW=385 head=(454,502) r=204 x=453 top=309 chin=695 lap=939 seat=1061 | da OUT(head -1618,502) | bveg=box[438,749..633,935] hidden | bubble_anchor=(453,235)
+SH21@in+12 f12 g1214: ch[floor]: h=760 headW=391 head=(456,498) r=207 x=455 top=303 chin=694 lap=941 seat=1063 | da OUT(head -1614,498) | bveg=box[439,748..636,935] hidden | bubble_anchor=(454,228)
+SH21@in+18 f18 g1220: ch[floor]: h=770 headW=396 head=(457,494) r=210 x=456 top=296 chin=692 lap=942 seat=1066 | da OUT(head -1610,494) | bveg=box[441,746..639,935] hidden | bubble_anchor=(455,220)
+SH21@in+24 f24 g1226: ch[floor]: h=780 headW=400 head=(458,490) r=212 x=457 top=289 chin=690 lap=943 seat=1069 | da OUT(head -1606,490) | bveg=box[442,744..642,935] hidden | bubble_anchor=(457,212)
+SH21@in+30 f30 g1232: ch[floor]: h=789 headW=405 head=(460,485) r=215 x=458 top=282 chin=689 lap=944 seat=1071 | da OUT(head -1601,486) | bveg=box[443,742..645,935] hidden | bubble_anchor=(458,205)
+SH21@in+36 f36 g1238: ch[floor]: h=799 headW=410 head=(461,481) r=217 x=460 top=275 chin=687 lap=946 seat=1074 | da OUT(head -1596,481) | bveg=box[445,740..649,935] hidden | bubble_anchor=(459,196)
+SH21@in+42 f42 g1244: ch[floor]: h=809 headW=416 head=(462,477) r=220 x=461 top=268 chin=685 lap=947 seat=1077 | da OUT(head -1592,477) | bveg=box[446,738..652,935] hidden | bubble_anchor=(461,188)
+SH21@out f47 g1249: ch[floor]: h=817 headW=421 head=(464,473) r=223 x=462 top=262 chin=684 lap=948 seat=1079 | da OUT(head -1588,473) | bveg=box[447,736..655,935] hidden | bubble_anchor=(462,181)
+SH22@in f0 g1250: ch[floor]: h=800 headW=420 head=(540,554) r=223 x=540 top=345 chin=761 lap=1019 seat=1145 | da[floor]: h=469 headW=240 head=(204,450) r=139 x=200 top=330 chin=570 lap=723 seat=799 | exc[stool]: h=342 headW=172 head=(970,341) r=91 x=974 top=252 chin=428 seat=594 | exd OUT(head -224,345) | HEAD-TOUCH(da<ch,0.04) | bstack OUT | post OUT | oboard=box[688,476..1093,767] | ncounter=box[645,455..1026,700]
+SH22@in+6 f6 g1256: ch[floor]: h=807 headW=422 head=(540,552) r=224 x=540 top=341 chin=761 lap=1020 seat=1148 | da[floor]: h=477 headW=243 head=(208,449) r=141 x=204 top=328 chin=572 lap=727 seat=805 | exc[stool]: h=344 headW=172 head=(970,339) r=91 x=974 top=249 chin=427 seat=593 | exd OUT(head -228,343) | HEAD-TOUCH(da<ch,0.06) | bstack OUT | post OUT | oboard=box[687,474..1094,766] | ncounter=box[644,453..1027,699]
+SH22@in+12 f12 g1262: ch[floor]: h=814 headW=426 head=(540,549) r=226 x=540 top=336 chin=760 lap=1022 seat=1150 | da[floor]: h=486 headW=248 head=(211,449) r=144 x=207 top=325 chin=574 lap=732 seat=811 | exc[stool]: h=345 headW=173 head=(970,336) r=92 x=974 top=247 chin=425 seat=592 | exd OUT(head -232,340) | HEAD-TOUCH(da<ch,0.09) | bstack OUT | post OUT | oboard=box[687,472..1096,766] | ncounter=box[643,451..1028,698]
+SH22@in+18 f18 g1268: ch[floor]: h=821 headW=430 head=(540,547) r=228 x=540 top=332 chin=760 lap=1023 seat=1153 | da[floor]: h=495 headW=252 head=(215,449) r=146 x=211 top=322 chin=576 lap=737 seat=817 | exc[stool]: h=346 headW=174 head=(971,334) r=92 x=975 top=244 chin=423 seat=590 | exd OUT(head -236,338) | HEAD-TOUCH(da<ch,0.12) | bstack OUT | post OUT | oboard=box[687,470..1097,765] | ncounter=box[643,450..1028,697]
+SH22@in+24 f24 g1274: ch[floor]: h=827 headW=434 head=(540,545) r=230 x=540 top=328 chin=759 lap=1025 seat=1155 | da[floor]: h=505 headW=258 head=(219,448) r=150 x=215 top=319 chin=578 lap=742 seat=824 | exc[stool]: h=348 headW=174 head=(971,332) r=92 x=975 top=241 chin=421 seat=589 | exd OUT(head -240,336) | HEAD-TOUCH(da<ch,0.15) | bstack OUT | post OUT | oboard=box[686,468..1098,764] | ncounter=box[642,448..1029,696]
+SH22@in+30 f30 g1280: ch[floor]: h=835 headW=438 head=(540,542) r=232 x=540 top=323 chin=758 lap=1026 seat=1158 | da[floor]: h=513 headW=262 head=(223,448) r=152 x=219 top=317 chin=580 lap=747 seat=830 | exc[stool]: h=349 headW=175 head=(972,330) r=93 x=976 top=239 chin=419 seat=588 | exd OUT(head -245,333) | HEAD-TOUCH(da<ch,0.18) | bstack OUT | post OUT | oboard=box[686,466..1100,764] | ncounter=box[641,446..1030,695]
+SH22@out f34 g1284: ch[floor]: h=840 headW=440 head=(540,541) r=233 x=540 top=320 chin=758 lap=1028 seat=1160 | da[floor]: h=520 headW=266 head=(226,448) r=154 x=222 top=315 chin=582 lap=751 seat=835 | exc[stool]: h=350 headW=175 head=(972,328) r=93 x=976 top=237 chin=418 seat=587 | exd OUT(head -248,331) | HEAD-TOUCH(da<ch,0.19) | bstack OUT | post OUT | oboard=box[686,465..1101,763] | ncounter=box[641,445..1030,695]
+SH23@in f0 g1285: ch[floor]: h=807 headW=464 head=(540,486) r=246 x=540 top=260 chin=699 lap=949 seat=1067 | da[floor]: h=548 headW=283 head=(506,97) r=164 x=506 top=-49 chin=240 lap=414 seat=499 | exb OUT(head 954,-167) | exc OUT(head 1526,-162) | exd OUT(head 142,-157) | exe OUT(head 842,-310) | HEAD-TOUCH(da<ch,0.06) | cloth_c=(545,987)
+SH23@in+6 f6 g1291: ch[floor]: h=813 headW=470 head=(540,487) r=249 x=540 top=259 chin=702 lap=953 seat=1072 | da[floor]: h=559 headW=290 head=(507,100) r=168 x=506 top=-50 chin=246 lap=423 seat=509 | exb OUT(head 956,-176) | exc OUT(head 1531,-170) | exd OUT(head 140,-165) | exe OUT(head 844,-320) | HEAD-TOUCH(da<ch,0.09) | cloth_c=(545,993)
+SH23@in+12 f12 g1297: ch[floor]: h=819 headW=474 head=(540,488) r=251 x=540 top=258 chin=704 lap=958 seat=1077 | da[floor]: h=570 headW=296 head=(507,103) r=172 x=506 top=-50 chin=252 lap=433 seat=520 | exb OUT(head 957,-185) | exc OUT(head 1536,-179) | exd OUT(head 136,-174) | exe OUT(head 844,-330) | HEAD-TOUCH(da<ch,0.11) | cloth_c=(545,999)
+SH23@out f15 g1300: ch[floor]: h=822 headW=478 head=(540,489) r=253 x=540 top=257 chin=706 lap=960 seat=1079 | da[floor]: h=575 headW=300 head=(507,105) r=174 x=506 top=-49 chin=255 lap=438 seat=526 | exb OUT(head 958,-190) | exc OUT(head 1538,-184) | exd OUT(head 134,-179) | exe OUT(head 844,-335) | HEAD-TOUCH(da<ch,0.12) | cloth_c=(545,1002)
+SH24@in f0 g1301: ch[floor]: h=687 headW=354 head=(620,664) r=188 x=621 top=490 chin=840 lap=1064 seat=1177 | da OUT(head -610,662) | bveg=box[612,881..796,1059] hidden | cloth_rel=(591,896) | cloth_hi=(486,241)
+SH24@in+6 f6 g1307: ch[floor]: h=661 headW=340 head=(698,702) r=180 x=699 top=535 chin=871 lap=1088 seat=1196 | da OUT(head -449,700) | bveg=box[668,910..848,1083] hidden | cloth_rel=(670,925) | cloth_hi=(570,295)
+SH24@in+12 f12 g1313: ch[floor]: h=638 headW=328 head=(770,737) r=174 x=772 top=576 chin=900 lap=1109 seat=1214 | da OUT(head -297,735) | bveg=box[720,936..897,1104] hidden | cloth_rel=(743,952) | cloth_hi=(647,346)
+SH24@in+18 f18 g1319: ch[floor]: h=617 headW=316 head=(837,769) r=167 x=839 top=614 chin=927 lap=1129 seat=1231 | da[floor]: h=604 headW=310 head=(-153,767) r=180 x=-158 top=616 chin=922 lap=1120 seat=1220 | bveg=box[767,961..944,1125] hidden | cloth_rel=(812,977) | cloth_hi=(720,393)
+SH24@out f23 g1324: ch[floor]: h=600 headW=308 head=(889,795) r=163 x=892 top=644 chin=948 lap=1144 seat=1244 | da[floor]: h=589 headW=303 head=(-40,793) r=176 x=-43 top=645 chin=944 lap=1137 seat=1234 | bveg=box[804,981..981,1141] hidden | cloth_exit=(734,-286 OUT)
+SH25@in f0 g1325: bstack=box[-261,1352..52,2035] | post OUT | cloth_c=(540,724)
+SH25@in+6 f6 g1331: bstack=box[-242,1334..68,2002] | post OUT | cloth_c=(540,706)
+SH25@in+12 f12 g1337: bstack=box[-223,1317..83,1970] | post OUT | cloth_c=(540,690)
+SH25@in+18 f18 g1343: bstack=box[-204,1302..98,1941] | post OUT | cloth_c=(540,674)
+SH25@in+24 f24 g1349: bstack=box[-185,1288..112,1913] | post OUT | cloth_c=(540,660)
+SH25@in+30 f30 g1355: bstack=box[-167,1276..125,1887] | post OUT | cloth_c=(540,647)
+SH25@in+36 f36 g1361: bstack=box[-150,1265..137,1863] | post OUT | cloth_c=(540,635)
+SH25@out f37 g1362: bstack=box[-147,1264..139,1859] | post OUT | cloth_c=(540,633)
+SH26@in f0 g1363: seat0=(379,958) | seat1=(463,957) | ruler0=(139,973) | ruler1=(952,962)
+SH26@in+6 f6 g1369: seat0=(376,959) | seat1=(461,958) | ruler0=(131,974) | ruler1=(960,963)
+SH26@in+12 f12 g1375: seat0=(372,959) | seat1=(459,958) | ruler0=(123,975) | ruler1=(967,964)
+SH26@in+18 f18 g1381: seat0=(369,960) | seat1=(457,959) | ruler0=(114,976) | ruler1=(976,965)
+SH26@in+24 f24 g1387: seat0=(365,961) | seat1=(455,960) | ruler0=(105,977) | ruler1=(984,967)
+SH26@hold f30 g1393: seat0=(361,961) | seat1=(453,960) | ruler0=(96,978) | ruler1=(993,968)
+SH26@hold+6 f36 g1399: seat0=(260,1051) | seat1=(292,1051) | ruler0=(167,1055) | ruler1=(479,1054)
+SH26@hold+12 f42 g1405: seat0=(239,1073) | seat1=(259,1073) | ruler0=(183,1074) | ruler1=(372,1074)
+SH26@hold+18 f48 g1411: seat0=(230,1082) | seat1=(244,1082) | ruler0=(190,1083) | ruler1=(325,1083)
+SH26@pullback f54 g1417: ch[floor]: h=561 headW=287 head=(130,656) r=152 x=127 top=515 chin=799 lap=983 seat=1076 | da OUT(head -250,656) | post=box[880,361..1001,1038] | bveg=box[175,855..343,1000] hidden | globe=(944,410)
+SH27@in f0 g1418: da[floor]: h=779 headW=396 head=(249,577) r=230 x=248 top=382 chin=775 lap=1031 seat=1161 | ch[floor]: h=779 headW=396 head=(1005,577) r=210 x=1007 top=382 chin=775 lap=1031 seat=1161 | bveg=box[826,898..1051,1078] hidden | heel=(519,1125 CAP)
+SH27@in+6 f6 g1424: da[floor]: h=783 headW=399 head=(282,575) r=231 x=281 top=379 chin=774 lap=1031 seat=1162 | ch[floor]: h=783 headW=398 head=(997,575) r=211 x=1000 top=379 chin=774 lap=1031 seat=1162 | bveg=box[820,898..1045,1078] hidden | heel=(554,1126 CAP)
+SH27@in+12 f12 g1430: da[floor]: h=787 headW=401 head=(316,573) r=233 x=315 top=376 chin=773 lap=1032 seat=1163 | ch[floor]: h=787 headW=401 head=(990,573) r=213 x=992 top=376 chin=773 lap=1032 seat=1163 | bveg=box[814,897..1040,1079] hidden | heel=(589,1127 CAP)
+SH27@in+18 f18 g1436: da[floor]: h=791 headW=403 head=(350,570) r=234 x=350 top=373 chin=772 lap=1032 seat=1164 | ch[floor]: h=791 headW=402 head=(982,570) r=213 x=984 top=373 chin=772 lap=1032 seat=1164 | bveg=box[808,897..1034,1079] hidden | heel=(624,1128 CAP)
+SH27@in+24 f24 g1442: da[floor]: h=796 headW=405 head=(386,568) r=235 x=384 top=369 chin=771 lap=1033 seat=1165 | ch[floor]: h=796 headW=404 head=(974,568) r=214 x=976 top=369 chin=771 lap=1033 seat=1165 | bveg=box[802,896..1028,1079] hidden | heel=(659,1129 CAP)
+SH27@in+30 f30 g1448: da[floor]: h=800 headW=407 head=(420,566) r=236 x=420 top=366 chin=770 lap=1033 seat=1166 | ch[floor]: h=800 headW=407 head=(966,566) r=216 x=968 top=366 chin=770 lap=1033 seat=1166 | bveg=box[795,896..1022,1080] hidden | heel=(695,1130 CAP)
+SH27@skid f32 g1450: da[floor]: h=801 headW=408 head=(432,565) r=237 x=431 top=365 chin=770 lap=1033 seat=1166 | ch[floor]: h=801 headW=408 head=(963,565) r=216 x=965 top=365 chin=770 lap=1033 seat=1166 | bveg=box[793,896..1020,1080] hidden | heel=(707,1130 CAP)
+SH27@skid+6 f38 g1456: da[floor]: h=806 headW=410 head=(452,563) r=238 x=451 top=362 chin=769 lap=1034 seat=1168 | ch[floor]: h=806 headW=410 head=(955,563) r=217 x=957 top=362 chin=769 lap=1034 seat=1168 | bveg=box[787,895..1015,1080] hidden | heel=(723,1131 CAP)
+SH27@skid+12 f44 g1462: da[floor]: h=811 headW=413 head=(472,561) r=240 x=471 top=358 chin=768 lap=1034 seat=1169 | ch[floor]: h=811 headW=413 head=(948,561) r=219 x=950 top=358 chin=768 lap=1034 seat=1169 | bveg=box[781,895..1009,1080] hidden | heel=(740,1132 CAP)
+SH27@skid+18 f50 g1468: da[floor]: h=815 headW=415 head=(492,559) r=241 x=492 top=355 chin=767 lap=1034 seat=1170 | ch[floor]: h=815 headW=415 head=(940,559) r=220 x=942 top=355 chin=767 lap=1034 seat=1170 | HEAD-TOUCH(da<ch,0.03) | bveg=box[775,894..1003,1081] hidden | heel=(756,1133 CAP)
+SH27@out f54 g1472: da[floor]: h=818 headW=416 head=(505,557) r=241 x=505 top=353 chin=766 lap=1035 seat=1171 | ch[floor]: h=818 headW=416 head=(934,557) r=220 x=936 top=353 chin=766 lap=1035 seat=1171 | HEAD-TOUCH(da<ch,0.07) | bveg=box[771,894..999,1081] hidden | heel=(767,1134 CAP)
+SH28@in f0 g1473: ch[floor]: h=784 headW=403 head=(744,568) r=214 x=747 top=368 chin=769 lap=1025 seat=1152 | da[floor]: h=784 headW=403 head=(330,568) r=234 x=327 top=368 chin=769 lap=1025 seat=1152 | HEAD-TOUCH(da<ch,0.07) | bveg=box[641,831..852,1022] hidden | cloth_land=(327,336)
+SH28@in+6 f6 g1479: ch[floor]: h=795 headW=408 head=(747,565) r=216 x=750 top=362 chin=769 lap=1028 seat=1157 | da[floor]: h=795 headW=408 head=(327,565) r=237 x=324 top=362 chin=769 lap=1028 seat=1157 | HEAD-TOUCH(da<ch,0.07) | bveg=box[642,831..855,1024] hidden | cloth_land=(324,330)
+SH28@in+12 f12 g1485: ch[floor]: h=805 headW=414 head=(750,562) r=219 x=753 top=357 chin=769 lap=1031 seat=1162 | da[floor]: h=805 headW=414 head=(324,562) r=240 x=321 top=357 chin=769 lap=1031 seat=1162 | HEAD-TOUCH(da<ch,0.07) | bveg=box[643,831..858,1026] hidden | cloth_land=(321,324)
+SH28@in+18 f18 g1491: ch[floor]: h=817 headW=420 head=(753,559) r=223 x=756 top=351 chin=769 lap=1035 seat=1168 | da[floor]: h=817 headW=419 head=(320,559) r=243 x=318 top=351 chin=769 lap=1035 seat=1168 | HEAD-TOUCH(da<ch,0.07) | bveg=box[644,831..862,1028] hidden | cloth_land=(317,318)
+SH28@in+24 f24 g1497: ch[floor]: h=829 headW=426 head=(756,556) r=226 x=759 top=344 chin=769 lap=1038 seat=1173 | da[floor]: h=829 headW=425 head=(318,556) r=246 x=315 top=344 chin=769 lap=1038 seat=1173 | HEAD-TOUCH(da<ch,0.07) | bveg=box[645,830..865,1030] hidden | cloth_land=(314,311)
+SH28@in+30 f30 g1503: ch[floor]: h=840 headW=432 head=(759,553) r=229 x=762 top=338 chin=769 lap=1042 seat=1178 | da[floor]: h=840 headW=432 head=(314,553) r=251 x=311 top=338 chin=769 lap=1042 seat=1178 | HEAD-TOUCH(da<ch,0.07) | bveg=box[646,830..868,1032] hidden | cloth_land=(311,304)
+SH28@in+36 f36 g1509: ch[floor]: h=852 headW=439 head=(762,550) r=233 x=765 top=332 chin=769 lap=1046 seat=1184 | da[floor]: h=852 headW=438 head=(311,550) r=254 x=308 top=332 chin=769 lap=1046 seat=1184 | HEAD-TOUCH(da<ch,0.07) | bveg=box[647,830..872,1034] hidden | cloth_land=(307,297)
+SH28@in+42 f42 g1515: ch[floor]: h=865 headW=445 head=(766,547) r=236 x=769 top=325 chin=769 lap=1050 seat=1190 | da[floor]: h=865 headW=445 head=(308,547) r=258 x=304 top=325 chin=769 lap=1050 seat=1190 | HEAD-TOUCH(da<ch,0.07) | bveg=box[648,829..876,1036] hidden | cloth_land=(304,290)
+SH28@out f43 g1516: ch[floor]: h=867 headW=447 head=(766,546) r=237 x=770 top=324 chin=769 lap=1051 seat=1191 | da[floor]: h=867 headW=446 head=(307,546) r=259 x=304 top=324 chin=769 lap=1051 seat=1191 | HEAD-TOUCH(da<ch,0.07) | bveg=box[648,829..876,1037] hidden | cloth_land=(303,288)
+SH29@in f0 g1517: ch[floor]: h=867 headW=450 head=(827,521) r=238 x=832 top=296 chin=745 lap=1025 seat=1163 | da[floor]: h=848 headW=439 head=(372,519) r=255 x=369 top=299 chin=738 lap=1012 seat=1147 | HEAD-TOUCH(da<ch,0.07) | bveg=box[782,774..1007,992] hidden | hand_drape=(407,438) | ch_reach=(1209,886 OUT)
+SH29@in+6 f6 g1523: ch[floor]: h=871 headW=452 head=(830,521) r=240 x=835 top=295 chin=746 lap=1027 seat=1166 | da[floor]: h=852 headW=440 head=(373,519) r=255 x=370 top=298 chin=739 lap=1014 seat=1150 | HEAD-TOUCH(da<ch,0.07) | bveg=box[784,774..1010,993] hidden | hand_drape=(408,437) | ch_reach=(1214,887 OUT)
+SH29@in+12 f12 g1529: ch[floor]: h=875 headW=454 head=(833,521) r=241 x=839 top=294 chin=747 lap=1029 seat=1169 | da[floor]: h=855 headW=442 head=(374,519) r=256 x=371 top=297 chin=740 lap=1016 seat=1152 | HEAD-TOUCH(da<ch,0.07) | bveg=box[786,775..1013,995] hidden | hand_drape=(410,437) | ch_reach=(1219,889 OUT)
+SH29@in+18 f18 g1535: ch[floor]: h=878 headW=455 head=(836,521) r=241 x=842 top=293 chin=748 lap=1031 seat=1171 | da[floor]: h=859 headW=445 head=(376,519) r=258 x=372 top=296 chin=741 lap=1018 seat=1155 | HEAD-TOUCH(da<ch,0.07) | bveg=box[788,775..1016,996] hidden | hand_drape=(411,436) | ch_reach=(1224,890 OUT)
+SH29@in+24 f24 g1541: ch[floor]: h=883 headW=458 head=(840,521) r=243 x=845 top=291 chin=749 lap=1034 seat=1174 | da[floor]: h=863 headW=447 head=(376,519) r=259 x=373 top=295 chin=741 lap=1020 seat=1158 | HEAD-TOUCH(da<ch,0.07) | bveg=box[790,776..1019,997] hidden | hand_drape=(412,436) | ch_reach=(1229,892 OUT)
+SH29@in+30 f30 g1547: ch[floor]: h=887 headW=460 head=(843,521) r=244 x=849 top=290 chin=750 lap=1036 seat=1177 | da[floor]: h=866 headW=449 head=(378,519) r=260 x=374 top=294 chin=742 lap=1022 seat=1160 | HEAD-TOUCH(da<ch,0.07) | bveg=box[792,776..1022,999] hidden | hand_drape=(413,435) | ch_reach=(1234,894 OUT)
+SH29@in+36 f36 g1553: ch[floor]: h=891 headW=462 head=(846,521) r=245 x=852 top=289 chin=751 lap=1038 seat=1180 | da[floor]: h=870 headW=451 head=(378,519) r=262 x=375 top=293 chin=743 lap=1024 seat=1163 | HEAD-TOUCH(da<ch,0.07) | bveg=box[794,777..1024,1000] hidden | hand_drape=(415,435) | ch_reach=(1239,895 OUT)
+SH29@in+42 f42 g1559: ch[floor]: h=894 headW=464 head=(850,521) r=246 x=856 top=288 chin=752 lap=1040 seat=1182 | da[floor]: h=875 headW=453 head=(380,518) r=263 x=377 top=291 chin=744 lap=1026 seat=1166 | HEAD-TOUCH(da<ch,0.07) | bveg=box[797,778..1027,1002] hidden | hand_drape=(416,434) | ch_reach=(1244,897 OUT)
+SH29@in+48 f48 g1565: ch[floor]: h=898 headW=466 head=(853,520) r=247 x=859 top=287 chin=753 lap=1042 seat=1185 | da[floor]: h=878 headW=455 head=(380,518) r=264 x=378 top=290 chin=745 lap=1028 seat=1168 | HEAD-TOUCH(da<ch,0.07) | bveg=box[799,778..1030,1003] hidden | hand_drape=(417,434) | ch_reach=(1249,898 OUT)
+SH29@in+54 f54 g1571: ch[floor]: h=903 headW=469 head=(856,520) r=249 x=863 top=285 chin=754 lap=1045 seat=1188 | da[floor]: h=882 headW=458 head=(382,518) r=266 x=379 top=289 chin=746 lap=1030 seat=1171 | HEAD-TOUCH(da<ch,0.07) | bveg=box[801,779..1033,1004] hidden | hand_drape=(419,433) | ch_reach=(1254,900 OUT)
+SH29@in+60 f60 g1577: ch[floor]: h=907 headW=471 head=(860,520) r=250 x=866 top=284 chin=755 lap=1047 seat=1191 | da[floor]: h=886 headW=460 head=(383,518) r=267 x=380 top=288 chin=747 lap=1033 seat=1174 | HEAD-TOUCH(da<ch,0.07) | bveg=box[803,779..1036,1006] hidden | hand_drape=(420,433) | ch_reach=(1259,902 OUT)
+SH29@in+66 f66 g1583: ch[floor]: h=911 headW=473 head=(864,520) r=251 x=870 top=283 chin=756 lap=1049 seat=1194 | da[floor]: h=890 headW=462 head=(384,518) r=268 x=381 top=286 chin=748 lap=1035 seat=1176 | HEAD-TOUCH(da<ch,0.07) | bveg=box[805,780..1039,1007] hidden | hand_drape=(421,432) | ch_reach=(1265,904 OUT)
+SH29@in+72 f72 g1589: ch[floor]: h=916 headW=476 head=(867,520) r=252 x=873 top=281 chin=756 lap=1051 seat=1197 | da[floor]: h=894 headW=464 head=(385,518) r=269 x=382 top=285 chin=749 lap=1037 seat=1179 | HEAD-TOUCH(da<ch,0.07) | bveg=box[807,780..1042,1009] hidden | hand_drape=(423,432) | ch_reach=(1270,905 OUT)
+SH29@in+78 f78 g1595: ch[floor]: h=920 headW=478 head=(871,520) r=253 x=877 top=280 chin=758 lap=1054 seat=1200 | da[floor]: h=898 headW=467 head=(386,518) r=271 x=384 top=284 chin=750 lap=1039 seat=1182 | HEAD-TOUCH(da<ch,0.07) | bveg=box[810,781..1046,1010] hidden | hand_drape=(424,431) | ch_reach=(1276,907 OUT)
+SH29@in+84 f84 g1601: ch[floor]: h=924 headW=480 head=(874,520) r=254 x=881 top=279 chin=759 lap=1056 seat=1203 | da[floor]: h=902 headW=468 head=(388,517) r=271 x=385 top=283 chin=751 lap=1041 seat=1185 | HEAD-TOUCH(da<ch,0.07) | bveg=box[812,782..1049,1012] hidden | hand_drape=(425,430) | ch_reach=(1281,909 OUT)
+SH29@in+90 f90 g1607: ch[floor]: h=929 headW=482 head=(878,520) r=255 x=885 top=277 chin=760 lap=1059 seat=1206 | da[floor]: h=907 headW=470 head=(389,517) r=273 x=386 top=281 chin=752 lap=1044 seat=1188 | HEAD-TOUCH(da<ch,0.07) | bveg=box[814,782..1052,1013] hidden | hand_drape=(427,430) | ch_reach=(1287,910 OUT)
+SH29@in+96 f96 g1613: ch[floor]: h=933 headW=485 head=(882,519) r=257 x=888 top=276 chin=761 lap=1061 seat=1209 | da[floor]: h=911 headW=473 head=(390,517) r=274 x=387 top=280 chin=753 lap=1046 seat=1191 | HEAD-TOUCH(da<ch,0.07) | bveg=box[816,783..1055,1015] hidden | hand_drape=(428,429) | ch_reach=(1292,912 OUT)
+SH29@in+102 f102 g1619: ch[floor]: h=937 headW=487 head=(886,519) r=258 x=892 top=275 chin=762 lap=1063 seat=1212 | da[floor]: h=915 headW=475 head=(392,517) r=276 x=388 top=279 chin=754 lap=1048 seat=1194 | HEAD-TOUCH(da<ch,0.07) | bveg=box[818,783..1058,1016] hidden | hand_drape=(430,429) | ch_reach=(1298,914 OUT)
+SH29@in+108 f108 g1625: ch[floor]: h=942 headW=490 head=(889,519) r=260 x=896 top=273 chin=763 lap=1066 seat=1215 | da[floor]: h=919 headW=477 head=(392,517) r=277 x=390 top=277 chin=755 lap=1051 seat=1196 | HEAD-TOUCH(da<ch,0.07) | bveg=box[821,784..1061,1017] hidden | hand_drape=(431,428) | ch_reach=(1304,916 OUT)
+SH29@out f109 g1626: ch[floor]: h=942 headW=490 head=(890,519) r=260 x=897 top=273 chin=763 lap=1066 seat=1215 | da[floor]: h=920 headW=478 head=(393,517) r=277 x=390 top=277 chin=755 lap=1051 seat=1197 | HEAD-TOUCH(da<ch,0.07) | bveg=box[821,784..1062,1018] hidden | hand_drape=(431,428) | ch_reach=(1305,916 OUT)
+SH30@in f0 g1627: ch[floor]: h=722 headW=372 head=(695,530) r=197 x=697 top=344 chin=716 lap=950 seat=1066 | da[floor]: h=721 headW=372 head=(312,530) r=216 x=309 top=344 chin=715 lap=949 seat=1065 | HEAD-TOUCH(da<ch,0.07) | bveg=box[619,747..813,931]
+SH30@in+6 f6 g1633: ch[floor]: h=695 headW=357 head=(692,534) r=189 x=694 top=355 chin=712 lap=938 seat=1050 | da[floor]: h=726 headW=374 head=(312,538) r=217 x=308 top=351 chin=725 lap=960 seat=1077 | HEAD-TOUCH(ch<da,0.07) | bveg=box[620,757..816,942]
+SH30@in+12 f12 g1639: ch[floor]: h=669 headW=344 head=(689,538) r=182 x=691 top=366 chin=710 lap=927 seat=1035 | da[floor]: h=730 headW=377 head=(312,546) r=219 x=308 top=358 chin=734 lap=971 seat=1088 | HEAD-TOUCH(ch<da,0.06) | bveg=box[622,766..818,952]
+SH30@in+18 f18 g1645: ch[floor]: h=645 headW=331 head=(686,542) r=175 x=687 top=377 chin=708 lap=917 seat=1022 | da[floor]: h=735 headW=379 head=(312,554) r=220 x=308 top=365 chin=743 lap=981 seat=1100 | HEAD-TOUCH(ch<da,0.06) | bveg=box[623,775..821,962]
+SH30@in+24 f24 g1651: ch[floor]: h=623 headW=320 head=(683,546) r=170 x=685 top=387 chin=706 lap=909 seat=1010 | da[floor]: h=740 headW=383 head=(312,561) r=222 x=308 top=371 chin=752 lap=992 seat=1111 | HEAD-TOUCH(ch<da,0.06) | bveg=box[624,784..824,972]
+SH30@in+30 f30 g1657: ch[floor]: h=603 headW=309 head=(680,551) r=164 x=682 top=397 chin=705 lap=902 seat=1000 | da[floor]: h=746 headW=385 head=(312,569) r=223 x=308 top=377 chin=761 lap=1003 seat=1123 | HEAD-TOUCH(ch<da,0.05) | bveg=box[626,793..826,982]
+SH30@hooked f36 g1663: ch[floor]: h=583 headW=299 head=(678,556) r=158 x=679 top=407 chin=705 lap=895 seat=990 | da[floor]: h=751 headW=388 head=(311,576) r=225 x=308 top=383 chin=769 lap=1013 seat=1134 | HEAD-TOUCH(ch<da,0.05) | bveg=box[820,813..1047,1011] | hand_l=(909,817)
+SH30@hooked+6 f42 g1669: ch[floor]: h=585 headW=300 head=(679,556) r=159 x=681 top=407 chin=706 lap=897 seat=992 | da[floor]: h=754 headW=389 head=(312,576) r=226 x=308 top=383 chin=770 lap=1015 seat=1137 | HEAD-TOUCH(ch<da,0.05) | bveg=box[821,814..1049,1013] | hand_l=(910,818)
+SH30@hooked+12 f48 g1675: ch[floor]: h=587 headW=301 head=(680,556) r=160 x=682 top=407 chin=707 lap=898 seat=994 | da[floor]: h=758 headW=391 head=(312,577) r=227 x=308 top=382 chin=772 lap=1017 seat=1140 | HEAD-TOUCH(ch<da,0.05) | bveg=box[823,815..1052,1015] | hand_l=(912,819)
+SH30@hooked+18 f54 g1681: ch[floor]: h=589 headW=301 head=(682,557) r=160 x=683 top=407 chin=708 lap=900 seat=996 | da[floor]: h=760 headW=393 head=(312,577) r=228 x=308 top=382 chin=773 lap=1020 seat=1142 | HEAD-TOUCH(ch<da,0.05) | bveg=box[824,816..1054,1017] | hand_l=(915,820)
+SH30@hooked+24 f60 g1687: ch[floor]: h=590 headW=302 head=(683,557) r=160 x=684 top=407 chin=709 lap=901 seat=997 | da[floor]: h=764 headW=395 head=(312,577) r=229 x=308 top=381 chin=774 lap=1022 seat=1145 | HEAD-TOUCH(ch<da,0.05) | bveg=box[826,818..1057,1019] | hand_l=(917,822)
+SH30@hooked+30 f66 g1693: ch[floor]: h=592 headW=304 head=(684,558) r=161 x=686 top=407 chin=710 lap=903 seat=999 | da[floor]: h=767 headW=396 head=(312,578) r=230 x=308 top=381 chin=775 lap=1024 seat=1148 | HEAD-TOUCH(ch<da,0.06) | bveg=box[828,819..1060,1020] | hand_l=(919,823)
+SH30@hooked+36 f72 g1699: ch[floor]: h=594 headW=305 head=(686,558) r=162 x=687 top=407 chin=711 lap=904 seat=1001 | da[floor]: h=770 headW=398 head=(312,578) r=231 x=308 top=380 chin=776 lap=1026 seat=1150 | HEAD-TOUCH(ch<da,0.06) | bveg=box[829,820..1062,1022] | hand_l=(921,824)
+SH30@hooked+42 f78 g1705: ch[floor]: h=596 headW=306 head=(687,558) r=162 x=688 top=407 chin=711 lap=906 seat=1003 | da[floor]: h=773 headW=400 head=(312,578) r=232 x=308 top=380 chin=777 lap=1028 seat=1153 | HEAD-TOUCH(ch<da,0.06) | bveg=box[831,821..1065,1024] | hand_l=(923,825)
+SH30@hooked+48 f84 g1711: ch[floor]: h=598 headW=306 head=(688,559) r=162 x=690 top=407 chin=712 lap=907 seat=1005 | da[floor]: h=777 headW=401 head=(312,579) r=233 x=309 top=379 chin=779 lap=1031 seat=1156 | HEAD-TOUCH(ch<da,0.05) | bveg=box[833,823..1067,1026] | hand_l=(925,827)
+SH30@hooked+54 f90 g1717: ch[floor]: h=600 headW=307 head=(690,559) r=163 x=691 top=407 chin=713 lap=909 seat=1007 | da[floor]: h=780 headW=403 head=(312,579) r=234 x=309 top=379 chin=780 lap=1033 seat=1159 | HEAD-TOUCH(ch<da,0.06) | bveg=box[834,824..1070,1028] | hand_l=(927,828)
+SH30@hooked+60 f96 g1723: ch[floor]: h=602 headW=309 head=(690,560) r=164 x=692 top=407 chin=714 lap=910 seat=1009 | da[floor]: h=783 headW=404 head=(312,579) r=234 x=309 top=378 chin=781 lap=1035 seat=1161 | HEAD-TOUCH(ch<da,0.06) | bveg=box[836,825..1073,1030] | hand_l=(929,829)
+SH30@hooked+66 f102 g1729: ch[floor]: h=604 headW=310 head=(692,560) r=164 x=694 top=407 chin=715 lap=912 seat=1011 | da[floor]: h=787 headW=406 head=(312,580) r=235 x=309 top=377 chin=782 lap=1037 seat=1164 | HEAD-TOUCH(ch<da,0.06) | bveg=box[838,827..1076,1032] | hand_l=(931,831)
+SH30@hooked+72 f108 g1735: ch[floor]: h=607 headW=311 head=(694,561) r=165 x=695 top=406 chin=716 lap=914 seat=1013 | da[floor]: h=790 headW=408 head=(312,580) r=237 x=309 top=377 chin=783 lap=1040 seat=1167 | HEAD-TOUCH(ch<da,0.06) | bveg=box[840,828..1078,1034] | hand_l=(933,832)
+SH30@hooked+78 f114 g1741: ch[floor]: h=608 headW=312 head=(695,561) r=165 x=696 top=406 chin=717 lap=915 seat=1014 | da[floor]: h=794 headW=410 head=(312,580) r=238 x=309 top=376 chin=785 lap=1042 seat=1170 | HEAD-TOUCH(ch<da,0.06) | bveg=box[841,829..1081,1037] | hand_l=(935,833)
+SH30@hooked+84 f120 g1747: ch[floor]: h=610 headW=313 head=(696,561) r=166 x=698 top=406 chin=718 lap=917 seat=1016 | da[floor]: h=797 headW=412 head=(312,581) r=239 x=309 top=376 chin=786 lap=1044 seat=1173 | HEAD-TOUCH(ch<da,0.06) | bveg=box[843,831..1084,1039] | hand_l=(937,835)
+SH30@hooked+90 f126 g1753: ch[floor]: h=612 headW=313 head=(698,562) r=166 x=699 top=406 chin=719 lap=919 seat=1018 | da[floor]: h=801 headW=414 head=(312,581) r=240 x=309 top=375 chin=787 lap=1047 seat=1176 | HEAD-TOUCH(ch<da,0.06) | bveg=box[845,832..1087,1041] | hand_l=(940,836)
+SH30@hooked+96 f132 g1759: ch[floor]: h=614 headW=315 head=(698,562) r=167 x=701 top=406 chin=720 lap=920 seat=1020 | da[floor]: h=805 headW=416 head=(312,581) r=241 x=309 top=374 chin=788 lap=1049 seat=1179 | HEAD-TOUCH(ch<da,0.06) | bveg=box[847,833..1089,1043] | hand_l=(942,837)
+SH30@out f135 g1762: ch[floor]: h=615 headW=315 head=(700,563) r=167 x=701 top=406 chin=720 lap=921 seat=1021 | da[floor]: h=806 headW=417 head=(312,581) r=242 x=309 top=374 chin=789 lap=1050 seat=1180 | HEAD-TOUCH(ch<da,0.06) | bveg=box[700,855..945,1082]
+SUMMARY step 6 | keys/samples 296
+SUMMARY HEAD-OCC: 1
+  SH04 f51 g252: HEAD-OCC(da<ch,1.00)
+SUMMARY HEAD-TOUCH: 82
+  SH04 f45 g246: HEAD-TOUCH(da<ch,0.13)
+  SH04 f57 g258: HEAD-TOUCH(da<ch,0.05)
+  SH16 f0 g939: HEAD-TOUCH(exb<ch,0.07)
+  SH16 f0 g939: HEAD-TOUCH(exe<exb,0.13)
+  SH16 f6 g945: HEAD-TOUCH(exb<ch,0.05)
+  SH16 f6 g945: HEAD-TOUCH(exe<exb,0.13)
+  SH16 f12 g951: HEAD-TOUCH(exe<exb,0.12)
+  SH16 f18 g957: HEAD-TOUCH(exe<exb,0.11)
+  SH16 f24 g963: HEAD-TOUCH(exe<exb,0.09)
+  SH16 f30 g969: HEAD-TOUCH(exe<exb,0.08)
+  SH16 f36 g975: HEAD-TOUCH(exe<exb,0.07)
+  SH16 f42 g981: HEAD-TOUCH(exe<exb,0.05)
+  SH16 f48 g987: HEAD-TOUCH(exe<exb,0.04)
+  SH16 f54 g993: HEAD-TOUCH(exe<exb,0.03)
+  SH16 f60 g999: HEAD-TOUCH(exe<exb,0.01)
+  SH16 f66 g1005: HEAD-TOUCH(exe<exb,0.00)
+  SH22 f0 g1250: HEAD-TOUCH(da<ch,0.04)
+  SH22 f6 g1256: HEAD-TOUCH(da<ch,0.06)
+  SH22 f12 g1262: HEAD-TOUCH(da<ch,0.09)
+  SH22 f18 g1268: HEAD-TOUCH(da<ch,0.12)
+  SH22 f24 g1274: HEAD-TOUCH(da<ch,0.15)
+  SH22 f30 g1280: HEAD-TOUCH(da<ch,0.18)
+  SH22 f34 g1284: HEAD-TOUCH(da<ch,0.19)
+  SH23 f0 g1285: HEAD-TOUCH(da<ch,0.06)
+  SH23 f6 g1291: HEAD-TOUCH(da<ch,0.09)
+  SH23 f12 g1297: HEAD-TOUCH(da<ch,0.11)
+  SH23 f15 g1300: HEAD-TOUCH(da<ch,0.12)
+  SH27 f50 g1468: HEAD-TOUCH(da<ch,0.03)
+  SH27 f54 g1472: HEAD-TOUCH(da<ch,0.07)
+  SH28 f0 g1473: HEAD-TOUCH(da<ch,0.07)
+  SH28 f6 g1479: HEAD-TOUCH(da<ch,0.07)
+  SH28 f12 g1485: HEAD-TOUCH(da<ch,0.07)
+  SH28 f18 g1491: HEAD-TOUCH(da<ch,0.07)
+  SH28 f24 g1497: HEAD-TOUCH(da<ch,0.07)
+  SH28 f30 g1503: HEAD-TOUCH(da<ch,0.07)
+  SH28 f36 g1509: HEAD-TOUCH(da<ch,0.07)
+  SH28 f42 g1515: HEAD-TOUCH(da<ch,0.07)
+  SH28 f43 g1516: HEAD-TOUCH(da<ch,0.07)
+  SH29 f0 g1517: HEAD-TOUCH(da<ch,0.07)
+  SH29 f6 g1523: HEAD-TOUCH(da<ch,0.07)
+  SH29 f12 g1529: HEAD-TOUCH(da<ch,0.07)
+  SH29 f18 g1535: HEAD-TOUCH(da<ch,0.07)
+  SH29 f24 g1541: HEAD-TOUCH(da<ch,0.07)
+  SH29 f30 g1547: HEAD-TOUCH(da<ch,0.07)
+  SH29 f36 g1553: HEAD-TOUCH(da<ch,0.07)
+  SH29 f42 g1559: HEAD-TOUCH(da<ch,0.07)
+  SH29 f48 g1565: HEAD-TOUCH(da<ch,0.07)
+  SH29 f54 g1571: HEAD-TOUCH(da<ch,0.07)
+  SH29 f60 g1577: HEAD-TOUCH(da<ch,0.07)
+  SH29 f66 g1583: HEAD-TOUCH(da<ch,0.07)
+  SH29 f72 g1589: HEAD-TOUCH(da<ch,0.07)
+  SH29 f78 g1595: HEAD-TOUCH(da<ch,0.07)
+  SH29 f84 g1601: HEAD-TOUCH(da<ch,0.07)
+  SH29 f90 g1607: HEAD-TOUCH(da<ch,0.07)
+  SH29 f96 g1613: HEAD-TOUCH(da<ch,0.07)
+  SH29 f102 g1619: HEAD-TOUCH(da<ch,0.07)
+  SH29 f108 g1625: HEAD-TOUCH(da<ch,0.07)
+  SH29 f109 g1626: HEAD-TOUCH(da<ch,0.07)
+  SH30 f0 g1627: HEAD-TOUCH(da<ch,0.07)
+  SH30 f6 g1633: HEAD-TOUCH(ch<da,0.07)
+  SH30 f12 g1639: HEAD-TOUCH(ch<da,0.06)
+  SH30 f18 g1645: HEAD-TOUCH(ch<da,0.06)
+  SH30 f24 g1651: HEAD-TOUCH(ch<da,0.06)
+  SH30 f30 g1657: HEAD-TOUCH(ch<da,0.05)
+  SH30 f36 g1663: HEAD-TOUCH(ch<da,0.05)
+  SH30 f42 g1669: HEAD-TOUCH(ch<da,0.05)
+  SH30 f48 g1675: HEAD-TOUCH(ch<da,0.05)
+  SH30 f54 g1681: HEAD-TOUCH(ch<da,0.05)
+  SH30 f60 g1687: HEAD-TOUCH(ch<da,0.05)
+  SH30 f66 g1693: HEAD-TOUCH(ch<da,0.06)
+  SH30 f72 g1699: HEAD-TOUCH(ch<da,0.06)
+  SH30 f78 g1705: HEAD-TOUCH(ch<da,0.06)
+  SH30 f84 g1711: HEAD-TOUCH(ch<da,0.05)
+  SH30 f90 g1717: HEAD-TOUCH(ch<da,0.06)
+  SH30 f96 g1723: HEAD-TOUCH(ch<da,0.06)
+  SH30 f102 g1729: HEAD-TOUCH(ch<da,0.06)
+  SH30 f108 g1735: HEAD-TOUCH(ch<da,0.06)
+  SH30 f114 g1741: HEAD-TOUCH(ch<da,0.06)
+  SH30 f120 g1747: HEAD-TOUCH(ch<da,0.06)
+  SH30 f126 g1753: HEAD-TOUCH(ch<da,0.06)
+  SH30 f132 g1759: HEAD-TOUCH(ch<da,0.06)
+  SH30 f135 g1762: HEAD-TOUCH(ch<da,0.06)
+SUMMARY CTR-HIT: 0
+SUMMARY LABEL-HIT: 0
+SUMMARY CHIN-IN-CAP: 0
+SUMMARY POLE-FACE: 0
+SUMMARY HERO-IN-CAP: 0

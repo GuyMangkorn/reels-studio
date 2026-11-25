@@ -1,0 +1,484 @@
+{
+ "deliverable": "EDU-EP45-SHORT",
+ "script": "EDU-EP45-SCRIPT-R1.2",
+ "revision": "EDU-EP45-VOICE-R2 (W4.2, L08 re-read for script R1.2; not user-approved; W4.3 open)",
+ "timingStatus": "audio-measured, narrator + characters (CHOET, DA), assembled track; by-ear check NOT done (agent cannot listen); not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking rapidly\", atempo 0.95 (user RV pick, 24 Nov 2026)",
+ "casting": {
+  "NARR": "Kore",
+  "CHOET": "Fenrir (prebuilt male, Excitable)",
+  "DA": "Gacrux (prebuilt female, Mature; voice library Gacrux)"
+ },
+ "track": {
+  "file": "out/ep45/voice/ep45-voice-track-r2-x0.95.wav",
+  "r1File": "out/ep45/voice/ep45-voice-track-x0.95.wav (kept)",
+  "store": "~/ReelsStore/projects/edu/EDU/voice/",
+  "build": "scripts/edu-series/ep45/short/voice-lock-build.py",
+  "gaps": {
+   "between lines": 0.2,
+   "slip after L10 (extra)": 0.8,
+   "look after L13 (extra)": 0.51,
+   "end hold": 2.0
+  },
+  "speechEndSec": 56.77,
+  "totalSec": 58.77,
+  "characterSpeechSec": 12.97,
+  "narratorSpeechSec": 38.01,
+  "innerPausesShortened": {
+   "L03": [
+    [
+     0.53,
+     0.44,
+     0.22
+    ]
+   ],
+   "L08": [
+    [
+     1.33,
+     0.33,
+     0.22
+    ],
+    [
+     3.01,
+     0.39,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     1.31,
+     0.39,
+     0.22
+    ],
+    [
+     2.82,
+     0.42,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     1.0,
+     0.31,
+     0.22
+    ]
+   ],
+   "L15": [
+    [
+     0.75,
+     0.51,
+     0.22
+    ]
+   ],
+   "L16": [
+    [
+     0.56,
+     0.38,
+     0.22
+    ],
+    [
+     1.6,
+     0.36,
+     0.22
+    ],
+    [
+     2.45,
+     0.48,
+     0.22
+    ]
+   ],
+   "L18": [
+    [
+     0.92,
+     0.46,
+     0.22
+    ]
+   ]
+  },
+  "declickSec": [],
+  "samplePeak": 0.841,
+  "loudness": {
+   "integratedLUFS": -15.6,
+   "LRA": 3.2,
+   "truePeakDBFS": -1.5
+  }
+ },
+ "apiCalls": {
+  "total": 12,
+  "note": "R2: 1 narrator call (L06+L08+L09, take 1 accepted); R1: 11 = narrator read 1; character first takes 7 (L02 L04 L07 L10 L13 L14 L17); retakes 3 (L10 t2 picked, L04 t2, L04 t3 not picked: Whisper still heard ค่ะ for ขา, L04 t1 kept)"
+ },
+ "picks": {
+  "L02": "L02_DA_t1",
+  "L04": "L04_CHOET_t1",
+  "L07": "L07_DA_t1",
+  "L10": "L10_CHOET_t2",
+  "L13": "L13_CHOET_t1",
+  "L14": "L14_CHOET_t1",
+  "L17": "L17_DA_t1"
+ },
+ "narratorRead": {
+  "r2L08": "take1: Kore read of L06+L08(R1.2)+L09, x0.95, out/ep45/voice/r2/take1-x0.95.wav, L08 cut at (3.78, 8.86); other narrator lines unchanged from the R1 read",
+  "rawSec": 41.72,
+  "x0.95Sec": 43.9,
+  "speechSumSec": 38.01,
+  "text": "R1 read: out/ep45/voice/tts-lines.json joined by single spaces, ellipses as commas"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 4.04
+  },
+  "L02": {
+   "who": "DA",
+   "start": 4.3,
+   "end": 6.43
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 6.69,
+   "end": 10.28
+  },
+  "L04": {
+   "who": "CHOET",
+   "start": 10.54,
+   "end": 12.18
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 12.44,
+   "end": 16.79
+  },
+  "L06": {
+   "who": "NARR",
+   "start": 17.05,
+   "end": 20.08
+  },
+  "L07": {
+   "who": "DA",
+   "start": 20.34,
+   "end": 23.32
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 23.58,
+   "end": 28.38
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 28.64,
+   "end": 33.66
+  },
+  "L10": {
+   "who": "CHOET",
+   "start": 33.92,
+   "end": 35.23
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 36.29,
+   "end": 38.84
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 39.1,
+   "end": 41.94
+  },
+  "L13": {
+   "who": "CHOET",
+   "start": 42.2,
+   "end": 43.36
+  },
+  "L14": {
+   "who": "CHOET",
+   "start": 44.13,
+   "end": 44.45
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 44.71,
+   "end": 47.0
+  },
+  "L16": {
+   "who": "NARR",
+   "start": 47.26,
+   "end": 50.29
+  },
+  "L17": {
+   "who": "DA",
+   "start": 50.55,
+   "end": 53.98
+  },
+  "L18": {
+   "who": "NARR",
+   "start": 54.24,
+   "end": 56.74
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ฝืด",
+    "onsetSec": 0.3,
+    "match": 0.67
+   },
+   {
+    "line": "L01",
+    "word": "สิบวินาที",
+    "onsetSec": 0.98,
+    "match": 0.67
+   },
+   {
+    "line": "L01",
+    "word": "เอว",
+    "onsetSec": 2.72,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "สมมุติ",
+    "onsetSec": 6.68,
+    "match": 0.83
+   },
+   {
+    "line": "L03",
+    "word": "หนีหนี้",
+    "onsetSec": 8.2,
+    "match": 0.71
+   },
+   {
+    "line": "L03",
+    "word": "ลื่นสนิท",
+    "onsetSec": 9.56,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L05",
+    "word": "พื้นต่างหาก",
+    "onsetSec": 13.06,
+    "match": 0.73
+   },
+   {
+    "line": "L05",
+    "word": "พื้นลาออก",
+    "onsetSec": 15.42,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ไหลมา",
+    "onsetSec": 18.4,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L08",
+    "word": "กองส้ม",
+    "onsetSec": 24.86,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ตะเกียบ",
+    "onsetSec": 26.55,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "หลุดมือ",
+    "onsetSec": 26.98,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ปม",
+    "onsetSec": 28.6,
+    "match": 0.5
+   },
+   {
+    "line": "L09",
+    "word": "ตะปู",
+    "onsetSec": 28.98,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "น็อต",
+    "onsetSec": 29.62,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ความเชื่อ",
+    "onsetSec": 33.02,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L11",
+    "word": "ดวงจันทร์",
+    "onsetSec": 38.24,
+    "match": 0.67
+   },
+   {
+    "line": "L12",
+    "word": "โยนของ",
+    "onsetSec": 39.06,
+    "match": 0.83
+   },
+   {
+    "line": "L12",
+    "word": "จรวด",
+    "onsetSec": 41.44,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ผ้าขาวม้า",
+    "onsetSec": 44.92,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "นิ้วเดียว",
+    "onsetSec": 46.43,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L16",
+    "word": "ครบสิบวิ",
+    "onsetSec": 47.11,
+    "match": 0.5
+   },
+   {
+    "line": "L16",
+    "word": "ครูดเอี๊ยด",
+    "onsetSec": 48.08,
+    "match": 0.7
+   },
+   {
+    "line": "L16",
+    "word": "จมูกชนจมูก",
+    "onsetSec": 49.49,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "ความฝืดกลับมา",
+    "onsetSec": 54.1,
+    "match": 0.92
+   },
+   {
+    "line": "L18",
+    "word": "ไม่กลับ",
+    "onsetSec": 56.04,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ถ้าความฝืดหายไปสิบวินาที, ผ้าที่ผูกเอวอยู่ก็ไปด้วย",
+   "whisper": "ถ้าความฝืนหายไป10วินาทีผ้าที่ผูกเอวอยู่ก็ไปด้วย",
+   "ratio": 0.93
+  },
+  "L02": {
+   "expected": "เชิด! เงินเจ๊ล่ะ!",
+   "whisper": "เชิดเงินเจ๊ล่ะส",
+   "ratio": 0.97
+  },
+  "L03": {
+   "expected": "สมมุตินะ, พอน้าเชิดจะวิ่งหนีหนี้ ทุกอย่างก็ลื่นสนิท",
+   "whisper": "มมุตินะพ่อนเชิดจะวิ่งหนีนี่ทุกอย่างก็ลื่นสนิทว",
+   "ratio": 0.91
+  },
+  "L04": {
+   "expected": "วิ่งสิขา! วิ่ง!",
+   "whisper": "่งสิคะวิ่ง",
+   "ratio": 0.36
+  },
+  "L05": {
+   "expected": "เวลาเดิน พื้นต่างหากที่ดันเราไปข้างหน้า, ตอนนี้พื้นลาออกแล้ว",
+   "whisper": "วลาเดินพื้นตั้งหักที่ดันออกไปข้างหน้าตอนนี้พื้นลาออกแล้วส",
+   "ratio": 0.88
+  },
+  "L06": {
+   "expected": "ส่วนเจ๊ดาล้ม แต่ยังไหลมาเร็วแทบเท่าตอนเดิน",
+   "whisper": "่วนเจ๊ดานล้มแต่ยังไหลมาเร็วแทบเท่าตอนเดิน",
+   "ratio": 0.98
+  },
+  "L07": {
+   "expected": "เจ๊ไม่ได้ล้ม, เจ๊นั่งมา",
+   "whisper": "เจ๊ไม่ได้ล้มเจ๊นั่งมาป",
+   "ratio": 0.98
+  },
+  "L08": {
+   "expected": "ป้ายที่ผูกไว้ร่วง กองส้มแผ่เหมือนน้ำ ตะเกียบหลุดมือคนกินก๋วยเตี๋ยว",
+   "whisper": "้ายที่ผูกไว้ร่วงกองส้มแผลเหมือนน้ำตะเกียบหลุดมือคนกินก๋วยเตี๋ยวป",
+   "ratio": 0.97
+  },
+  "L09": {
+   "expected": "ปม ตะปู น็อต ยึดได้เพราะความฝืด, ทั้งตลาดอยู่กันด้วยความฝืดกับความเชื่อ",
+   "whisper": "มตะปูน็อตยึดได้เพราะความฝืดทั้งตลาดอยู่กันด้วยความฝืดกับความเชื่อ",
+   "ratio": 0.99
+  },
+  "L10": {
+   "expected": "เดี๋ยว, ปมเหรอ",
+   "whisper": "เดี๋ยวปมเหรอ",
+   "ratio": 1.0
+  },
+  "L11": {
+   "expected": "เสาให้เกาะห่างสองเมตร, ไกลเหมือนดวงจันทร์",
+   "whisper": "เสาให้เกาะหางสองเมตรไกลเหมือนดวงจันโ",
+   "ratio": 0.93
+  },
+  "L12": {
+   "expected": "โยนของไปข้างหลังสิ ตัวจะไหลไปข้างหน้า แบบจรวด",
+   "whisper": "ยนของไปข้างหลังสิตัวจะไหลไปข้างหน้าแบบจรวดฉ",
+   "ratio": 0.98
+  },
+  "L13": {
+   "expected": "ชั้นมีอะไรให้โยนล่ะ!",
+   "whisper": "ันมีอะไรให้โยนล่ะ",
+   "ratio": 0.94
+  },
+  "L14": {
+   "expected": "เอาวะ!",
+   "whisper": "าวะจ",
+   "ratio": 0.67
+  },
+  "L15": {
+   "expected": "จรวดผ้าขาวม้า, ไปได้ราว ๆ นิ้วเดียว",
+   "whisper": "ะหลวดผ้าขาวม้าไปได้ราวๆนิ้วเดียวค",
+   "ratio": 0.91
+  },
+  "L16": {
+   "expected": "ครบสิบวิ! เจ๊ดาครูดเอี๊ยด, จมูกชนจมูก",
+   "whisper": "รบ10วิเจ๊ด่าครูดอียะจมูกชนจมูกไ",
+   "ratio": 0.81
+  },
+  "L17": {
+   "expected": "ไม่มีเงิน, งั้นผ้านี่ เจ๊ยึด",
+   "whisper": "ม่มีเงินงั้นผ้านี่เจ๊ยึดค",
+   "ratio": 0.96
+  },
+  "L18": {
+   "expected": "ความฝืดกลับมาแล้ว, แต่ผ้าขาวม้าไม่กลับ",
+   "whisper": "วามฝืดกลับมาแล้วแต่ผ้าขาวม้าไม่กลับ",
+   "ratio": 0.99
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 58.77,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "method": "line starts/ends from the assembly (speech edges, 30 ms pad removed); anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; Whisper mis-hears Thai words, match < 0.6 means the anchor is a guess); frames = round(s*30) are Film's job at W5.1."
+}

@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C160**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C166**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -120,5 +120,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C157 | ถ้าเจาะรูทะลุโลกแล้วกระโดดลงไป (what-if trial) | pitched | - | R27 | [C157.md](C157.md) |
 | C158 | หมีน้ำบินไปดวงจันทร์ แล้วยานตก (wild card) (CAT01) | pitched | - | R27 | [C158.md](C158.md) |
 | C159 | ปุ่มกดข้ามถนนที่ไม่ได้ต่อกับอะไรเลย (CAT04) | pitched | - | R27 | [C159.md](C159.md) |
+| C160 | ตัดขาเสร็จแล้ว คนไข้เพิ่งถามว่าจะเริ่มเมื่อไหร่ (CAT02) | pitched | - | R28 | [C160.md](C160.md) |
+| C161 | แค่มาจดรายงานประชุม โดนโยนออกหน้าต่างสูงยี่สิบเมตร (CAT02) | pitched | - | R28 | [C161.md](C161.md) |
+| C162 | ควันท่วมห้อง แต่ไม่มีใครลุก เพราะไม่มีใครลุก (CAT04) | pitched | - | R28 | [C162.md](C162.md) |
+| C163 | ถ้าความฝืดหายไปสิบวินาที สิ่งแรกที่ไปคือผ้าขาวม้า (what-if trial, wild card) | picked | EDU-EP45-SHORT | R28 | [C163.md](C163.md) |
+| C164 | ยุคที่ไม่ใส่หมวก ห้ามขึ้นอำเภอ (CAT02) | pitched | - | R28 | [C164.md](C164.md) |
+| C165 | ซื้อชุดทหารมือสอง แล้วปล้นที่ว่าการทั้งเมือง (CAT08) | pitched | - | R28 | [C165.md](C165.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
