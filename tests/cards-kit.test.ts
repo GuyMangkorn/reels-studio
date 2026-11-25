@@ -90,7 +90,7 @@ test('validation rejects unknown ids, bad colours, bad phases and missing views'
   assert.throws(() => cardSvg({hair: 'mohawk' as never}), /unknown hair "mohawk"/);
   assert.throws(() => cardSvg({colors: {main: 'red'}}), /not #rrggbb/);
   assert.throws(() => cardSvg({gait: {kind: 'walk', phase: 4 as never}}), /phase 4/);
-  assert.throws(() => cardSvg({pose: 'hips', view: 'right'}), /no right view/);
+  assert.throws(() => cardSvg({pose: 'write', view: 'right'}), /no right view/); // hips and shrug have a side since the baseline (24 Nov 2026)
   assert.throws(() => cardSvg({pose: 'sit', gait: {kind: 'walk', phase: 0}}), /no gait/);
 });
 
@@ -364,7 +364,7 @@ test('headView: absent = view (byte-identical), head turned on a front body, own
   assert.throws(() => parseCardCasting('knight, up/right'), /unknown view "up"/);
   assert.throws(() => parseCardCasting('knight, front, front/right'), /not a pose, expression or view in order/);
   assert.throws(() => parseCardCasting('knight, front/right, neutral'), /not a pose, expression or view in order/);
-  assert.throws(() => cardSvg(castCard('knight, hips, neutral, right/front')), /no right view/);
+  assert.throws(() => cardSvg(castCard('knight, write, neutral, right/front')), /no right view/);
   for (const line of HEAD_VIEW_LINES) assert.ok(SHEETS.find((s) => s.title.startsWith('Head views'))!.cells.some((c) => JSON.stringify(c.spec) === JSON.stringify(castCard(line))), `head-view sheet shows ${line}`);
 });
 

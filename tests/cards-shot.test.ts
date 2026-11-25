@@ -60,7 +60,7 @@ test('cards3d validation: structure, key order, cast looks, registered set and s
   assert.throws(() => validateCardsShot(shot({camera: [{f: 0, eye: [0, 1, 1], look: [0, 1, 0], fov: 30}]}), 's'), /first key needs/);
   assert.throws(() => validateCardsShot(shot({camera: [{f: 5, eye: [0, 1, 1], look: [0, 1, 0], fov: 30, fstop: 2}, {f: 5}]}), 's'), /must increase/);
   assert.throws(() => validateCardsShot(shot({cast: [{key: 'a', line: 'nobody', path: [{f: 0, pos: [0, 0, 0]}]}]}), 's'), /unknown person/);
-  assert.throws(() => validateCardsShot(shot({cast: [{key: 'a', line: 'office-man, hips, neutral, right', path: [{f: 0, pos: [0, 0, 0]}]}]}), 's'), /cast\[0\]/);
+  assert.throws(() => validateCardsShot(shot({cast: [{key: 'a', line: 'office-man, write, neutral, right', path: [{f: 0, pos: [0, 0, 0]}]}]}), 's'), /cast\[0\]/);
   const sets = stageSets();
   assert.doesNotThrow(() => validateCardsShotSet(shot(), sets, 's'));
   assert.throws(() => validateCardsShotSet(shot({set: 'SET-NOPE'}), sets, 's'), /unknown set/);
