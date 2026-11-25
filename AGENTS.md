@@ -96,12 +96,13 @@ Every agent reads AGENTS.md plus its **core** documents, and any other document 
 | [anatomy-check skill](.claude/skills/anatomy-check/SKILL.md) | Any character posed or moved to do an action (hold, reach, lift, push, sit, walk): action line, blind read and fault list AN01–AN12 on rendered frames before the frame is reported | on trigger (F, S, E) |
 | [painted-2d skill](.claude/skills/painted-2d/SKILL.md) | Any painted 2D shot, asset or review. Default look: the [painted 3D camera](docs/film-visual-brief-workflow.md#painted-3d-camera) (user, 5 Nov 2026) | on trigger (F, S, E) |
 | [cards-3d skill](.claude/skills/cards-3d/SKILL.md) | Any cards-in-3D shot, card character, set or review, when the delivery record names that [visual engine](docs/delivery-workflow.md#visual-engine): the measured card, work order per role, frame check CD01–CD20 | on trigger (F, S, E) |
+| [blender-mcp-workflow](docs/blender-mcp-workflow.md#cards-route) | A cards-in-3D deliverable whose record names [`Cards renderer: Blender`](docs/delivery-workflow.md#cards-renderer): modelling the set, EEVEE renders | on trigger (F, S, E) |
 | [dev-findings](docs/dev-findings.md) | Choosing medium, camera, light or technique; recording a blocker (index first) | on trigger |
 | [planned-visual-components](docs/planned-visual-components.md) | RuleCard, PhoneChat, POV | on trigger |
 | [contributing](docs/contributing.md) | Issues, branches, checks, commits, PRs; [TL/DP](docs/contributing.md#tools-and-document-improvements) | when delivering |
 | [README: videos and parallel work](README.md#videos-and-parallel-work) | Registering a composition, output paths, parallel videos (never edit `src/Root.tsx` per episode) | on trigger |
 
-**Legacy, read only if the user reactivates them:** [asset-engineering-principles](docs/asset-engineering-principles.md) (3D), [character-toolkit](docs/character-toolkit.md) (`src/rig`), [blender-mcp-workflow](docs/blender-mcp-workflow.md) (deactivated 30 Oct 2026).
+**Legacy, read only if the user reactivates them:** [asset-engineering-principles](docs/asset-engineering-principles.md) (3D), [character-toolkit](docs/character-toolkit.md) (`src/rig`).
 
 <a id="working-boundaries"></a>
 ## Handoff and working boundaries

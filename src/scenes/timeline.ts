@@ -24,6 +24,7 @@ export function validateTimeline(value: unknown, fps = 30): asserts value is Tim
     if (!bgNames.includes(String(s.bg)) && s.bg !== 'none') fail(`${path}.bg`, 'unknown background');
     if (s.projection !== undefined && s.bg !== 'room') fail(`${path}.bg`, 'background has no implementation for the physical metre stage');
     if (s.cards3d !== undefined) validateCardsShot(s.cards3d, `${path}.cards3d`);
+    if (s.cardsVideo !== undefined && (typeof s.cardsVideo !== 'string' || !s.cardsVideo.endsWith('.mp4') || s.cards3d === undefined)) fail(`${path}.cardsVideo`, 'expected an .mp4 path under public/ beside cards3d');
     if (s.time !== undefined && !['day', 'night'].includes(String(s.time))) fail(`${path}.time`, 'expected day or night');
     if (typeof s.subtitle !== 'string') fail(`${path}.subtitle`, 'expected text');
     for (const key of ['title', 'eyebrow']) if (s[key] !== undefined && typeof s[key] !== 'string') fail(`${path}.${key}`, 'expected text');

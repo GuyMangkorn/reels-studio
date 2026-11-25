@@ -1,7 +1,7 @@
 ---
 name: boss-apply
 description: "Boss apply: Boss's child for builds whose values are already decided; the easy batch, sets and props, fixlist fix passes, shared renderer work and its tests, kit intake copies."
-tools: Read, Write, Edit, Bash, ToolSearch, Monitor
+tools: Read, Write, Edit, Bash, ToolSearch, Monitor, mcp__Blender__execute_blender_code, mcp__Blender__get_objects_summary, mcp__Blender__get_screenshot_of_area_as_image
 model: claude-sonnet-5-5
 effort: medium
 ---

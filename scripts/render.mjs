@@ -38,6 +38,7 @@ import {describeLoudness, normalizeLoudness} from './loudness.mjs';
 import {endingsFor, parseRenderArgs} from './render-options.mjs';
 import {pinsFile, readJson, renderSegmented, unpinnedScenes, variantOf} from './segments.mjs';
 import {withRenderLog} from './render-log.mjs';
+import {requireCardsVideos} from './cards-blender/ready.mjs';
 
 const {ids, stills, covers: coversOnly, frames, endings: requestedEndings, gl, timeoutInMilliseconds, concurrency, draft, noCache, range, keepPinned, repaint, unreviewed, rows: rowsPath} = parseRenderArgs(process.argv.slice(2));
 if (!ids.length) throw new Error('Name at least one composition ID, e.g. npm run render -- CATBOX-C01-Short');
@@ -77,6 +78,7 @@ try {
       continue;
     }
     const base = await selectComposition({serveUrl, id, puppeteerInstance: browser, ...shared});
+    requireCardsVideos(id, base.props.timeline, !draft && !range);
     const endings = endingsFor(requestedEndings, base.props);
     if (!draft && !range) {
       const pins = await readJson(pinsFile(id), {});

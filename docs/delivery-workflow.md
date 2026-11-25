@@ -15,7 +15,7 @@ The coordinator resolves the selection, records it in `scripts/<episode>/deliver
 | Channel | `edu` ([channels](../channels/README.md)); asked in the selection call when the request does not make it clear, and an existing series keeps its channel; the channel file sets that channel's mark, voice, script rules and other values ([CH01–CH02](../channels/README.md#rules)) |
 | Genre / purpose | the [channel file](../channels/README.md)'s genre (`edu`: educational), which a request may narrow; other values for one-off work: mystery-educational, comedy, explainer/tutorial, vlog or documentary cut, news/recap, review, ad/promo, music/lyric video, slideshow/photo story, screen recording, motivational |
 | Visual medium | illustrated 2D/3D/hybrid (existing library), user footage, stock/licensed footage, still images, typography/kinetic text, screen recording, mixed |
-| Visual engine | for illustrated/animated media: painted 2D (p5.brush) with the [painted 3D camera](film-visual-brief-workflow.md#painted-3d-camera) + Remotion SVG (project default), cards in 3D (three.js; opt-in per episode), a mix of these, Film's choice, or the user's own answer ([visual engine](#visual-engine)) |
+| Visual engine | for illustrated/animated media: painted 2D (p5.brush) with the [painted 3D camera](film-visual-brief-workflow.md#painted-3d-camera) + Remotion SVG (project default), cards in 3D (opt-in per episode; three.js or Blender EEVEE, the [cards renderer](#cards-renderer)), a mix of these, Film's choice, or the user's own answer ([visual engine](#visual-engine)) |
 | Voice | Gemini TTS ([project default](#project-defaults)), Niwat TTS (male, Edge), Premwadee TTS (female, Edge), user-supplied recording, on-camera audio, no voice |
 | Music / SFX | none, user-supplied, licensed library (record the license), generated for the shot by Ton or a fitting shared-library file ([fit beats reuse](sound-generation-workflow.md#fit-beats-reuse)), sparse SFX; ducking under voice |
 | Captions | outline (default), box, none; position; burned-in or SRT only |
@@ -58,13 +58,26 @@ The [voice sample](#style-profile) requirement still applies: a default voice is
 
 | Option | Meaning | Runtime status (checkout `733808f`) |
 | --- | --- | --- |
-| Blender 3D | Rendered 3D shots and assets ([Blender workflow](blender-mcp-workflow.md)) | `deactivated` (user decision, 30 Oct 2026): not offered; code and assets are kept |
 | Painted 2D (p5.brush) | Hand-painted watercolour and boiling ink, drawn per frame in `src/painted/BrushCanvas.tsx`, sets seen through the kit yaw camera by default ([painted 3D camera](film-visual-brief-workflow.md#painted-3d-camera)); method in the [painted-2d skill](../.claude/skills/painted-2d/SKILL.md) | `existing-integrated` (30 Oct 2026, `main` 59f8cee): painted scene type `src/scenes/painted.ts` with plates by ID in `src/painted/registry.ts`; shipped in WORLD FOG EP01 |
-| Cards in 3D (three.js) | Flat inked 2D cut-out characters with stick limbs on cards that turn to the lens, in a low-poly three.js set; the look of the fiction channel. Opt-in per episode: used only when the user or the delivery record names it, never as a default. Kit, sets and `Stage` are in the shared `reels-kit` Git submodule (`src/kit/`, cards engine in `src/kit/cards/`); method in the [cards-3d skill](../.claude/skills/cards-3d/SKILL.md) ([context map](context-map.md#cards-kit-cards-in-3d-shared)) | `exists-unintegrated` (24 Nov 2026): `Scene.cards3d` is wired into the timeline, registry and `SceneRenderer`; catalogs `KIT-CARDS` and `KIT-CRIME` render byte-identical to `reels-fiction`. Missing: a set for an edu story, a cards shot rendered inside a timeline with narration and captions, and a caption legibility check on the 3D picture. These are a Boss dependency before the first episode |
+| Cards in 3D | Flat inked 2D cut-out characters with stick limbs on cards that turn to the lens, in a low-poly 3D set; the look of the fiction channel. Opt-in per episode: used only when the user or the delivery record names it, never as a default. Drawn by three.js or by Blender EEVEE, the user's choice ([cards renderer](#cards-renderer)). Kit, sets and `Stage` are in the shared `reels-kit` Git submodule (`src/kit/`, cards engine in `src/kit/cards/`); method in the [cards-3d skill](../.claude/skills/cards-3d/SKILL.md) ([context map](context-map.md#cards-kit-cards-in-3d-shared)) | `existing-integrated` (25 Nov 2026): three.js shipped in EDU-EP45; Blender EEVEE renders `Scene.cards3d` shots (`scripts/cards-blender.mjs`, reference `KIT-BLENDER`) and has not shipped an episode yet |
 | Remotion rig 2D | The legacy vector joint rig (`src/rig/`; [character toolkit](character-toolkit.md)); painted work casts from `src/painted/kit` instead | `retired` (user decision, 1 Nov 2026): not offered; no video imports `src/rig`; code is kept |
 | Let Film choose | Film picks per scene or element and records the reasons in the brief | — |
 
 Selecting several options means a mix; the brief then states which engine owns each set, character, prop and effect. The harness's free-text answer covers any engine the user names themself. An engine marked `exists-unintegrated` makes its integration a Boss dependency, recorded before Editor work. Re-check the runtime status in the active checkout before relying on this table.
+
+<a id="cards-renderer"></a>
+**Cards renderer (Requirement; user, 25 Nov 2026).** A cards-in-3D deliverable is drawn by **three.js** or by **Blender**, and the user picks which. The coordinator asks in the same selection call that names the engine and records `Cards renderer: three | Blender` in `delivery.md`; with no answer it is three.js. The choice covers the whole deliverable; a shot on the other renderer is a recorded exception. Blender is not offered for any other engine.
+
+| | three.js | Blender |
+| --- | --- | --- |
+| Set | code, kit `StageSet` | modelled in Blender (`BlendSet.blend`), or any existing `StageSet` as it is |
+| Picture | live in Remotion | **EEVEE only**, headless, 32 samples (draft: half size, 16), then a video in `public/blender/` played under captions, tags and chrome |
+| Cast, poses, camera, grade, timing | `Scene.cards3d` | the same `Scene.cards3d` |
+| After a change | nothing to run | `node scripts/cards-blender.mjs <ID>`; changed shots only |
+| Render time (this Mac, EP45 SH30 and KIT-BLENDER, 1080x1920) | a scene render | about 2 s a frame (a 60 s Short: about 1 hour), 0.65 s in draft, before the scene render |
+| Not drawn | - | rain, motion blur, `grade` chroma, band, weave and soft: the render stops and names the shot |
+
+Method and file layout: [Blender workflow, cards route](blender-mcp-workflow.md#cards-route).
 
 **Cards in 3D episodes (Default; user, 24 Nov 2026).** An episode on this engine takes its character builds, views, poses and hands from the [cards kit spec](../src/kit/cards/kit/README.md#spec) instead of the painted rows of the [project defaults](#project-defaults), and casts with the cards kit casting line under [story first](../AGENTS.md#story-first). The painted-2d skill and the painted kit catalog do not apply to its shots. The fiction channel's taste notes stay with that channel ([CH05](../channels/README.md#rules)); taste for edu cards episodes is recorded from the first pilot. Kit changes are committed in `src/kit/` first, then the pin here; a piece only one episode needs stays in that episode's folder.
 
