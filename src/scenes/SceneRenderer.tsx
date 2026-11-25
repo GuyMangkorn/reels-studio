@@ -16,6 +16,7 @@ import {AudioTracks, EntryTransition, MediaLayer, QuadTextLayer, SceneSounds} fr
 import {visualAt} from '../assets/visuals/types';
 import {VisualStage} from '../assets/visuals/VisualStage';
 import {PaintedStage} from '../painted/PaintedStage';
+import {CardsVideoView} from './CardsVideoView';
 import {CardsShotView} from '../kit/cards/shot-view';
 
 export type Narration = {src: string; amplitude: readonly number[]; fps: number; startFrame?: number};
@@ -100,7 +101,7 @@ const SceneView = ({scene, index, total, previous, start, narration, ending, end
   return <AbsoluteFill style={{backgroundColor: scene.painted ? 'transparent' : night ? '#424668' : '#f6e8d5', opacity: final ? state.opacity : 1, overflow: 'hidden', fontFamily: 'Noto Sans Thai, sans-serif'}}>
     {scene.projection ? <ProjectedSceneStage scene={scene} previous={previous} poseFrame={poseFrame} width={width} height={height} fps={fps} mouth={mouth}/> : <div style={{position: 'absolute', inset: 0, transform: `translate3d(${pictureMove.x * width}px, ${pictureMove.y * height}px, 0) scale(${pictureMove.scale})`, transformOrigin: '50% 50%', willChange: 'transform'}}>
       {scene.bg !== 'none' && <Background kind={scene.bg} time={scene.time}/>}
-      {scene.cards3d && <CardsShotView shot={scene.cards3d} frame={sceneFrame}/>}
+      {scene.cards3d && (scene.cardsVideo ? <CardsVideoView shot={scene.cards3d} src={scene.cardsVideo} frame={sceneFrame}/> : <CardsShotView shot={scene.cards3d} frame={sceneFrame}/>)}
       <MediaLayer clips={scene.media} layer="back" frame={sceneFrame}/>
       {renderProps('back')}
       {scene.actors.map((actor, i) => {

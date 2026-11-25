@@ -24,6 +24,7 @@
 // Defaults to --gl=angle; per-run timings and cache counts are written to out/logs/render-clips-*.jsonl.
 import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';
+import {requireCardsVideos} from '../cards-blender/ready.mjs';
 import {mkdir, readFile, writeFile} from 'node:fs/promises';
 import path from 'node:path';
 import {ffmpeg, manifestFile, readJson, renderSegmented, sceneRanges, scenesInRange, variantOf} from '../segments.mjs';
@@ -60,6 +61,7 @@ const dir = `out/${id}/clips`;
 await mkdir(dir, {recursive: true});
 try {
   const base = await selectComposition({serveUrl, id, puppeteerInstance: browser, chromiumOptions});
+  requireCardsVideos(id, base.props.timeline, false);
   const inputProps = {ending: base.props.ending ?? 'A_fade', ...(draft ? {paintDraft: true, paintScale: scale} : {})};
   const composition = await selectComposition({serveUrl, id, puppeteerInstance: browser, chromiumOptions, inputProps});
   metrics.event('composition', {id, width: composition.width, height: composition.height, fps: composition.fps, frames: composition.durationInFrames});

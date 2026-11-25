@@ -126,6 +126,8 @@ export type Scene = {
   /** Cards-in-3D shot drawn as the scene picture (set by id, cast by kit casting line, camera and grade keys on the
    * scene-local frame); `bg` should be `none`. Shape and validation: src/kit/cards/shot.ts (the shared reels-kit submodule). */
   cards3d?: CardsShot;
+  /** `public/` video of this `cards3d` shot rendered in Blender EEVEE (scripts/cards-blender.mjs); absent = drawn live in three.js. */
+  cardsVideo?: string;
   painted?: PaintedScene;
 };
 export type Timeline = Scene[];

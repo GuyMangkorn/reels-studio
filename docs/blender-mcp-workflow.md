@@ -1,6 +1,23 @@
 # Blender MCP: assets and rendered shots for Remotion
 
-> **Status: deactivated (user decision, 30 Oct 2026).** Blender used too many resources. The project's visual stack is painted 2D (p5.brush) + Remotion SVG (and Rive if its [feasibility spike](dev-findings.md) passes). Film does not select Blender or plan Blender shots and Boss does not build Blender assets unless the user reactivates it. This document and `assets/blender/` stay as they are. The Blender MCP tools are removed from the Film and Boss tool lists; reactivating means restoring them in `.claude/agents/film.md` and `boss.md`, connecting the Blender MCP server in the user's own settings (it is not in the project's `.mcp.json`), and rechecking this workflow.
+> **Status: active for cards in 3D only (user decision, 25 Nov 2026).** When the delivery record names `Cards renderer: Blender` ([cards renderer](delivery-workflow.md#cards-renderer)), Boss builds and renders by the [cards route](#cards-route) below. Blender 3D as an engine of its own (30 Oct 2026: too many resources) stays off: the sections after the cards route are the earlier general workflow and apply only where the cards route links to them.
+
+<a id="cards-route"></a>
+## Cards route (EEVEE)
+
+**Requirement** for a deliverable with `Cards renderer: Blender`. EEVEE is the only engine; Cycles is not used.
+
+1. **Film** plans as for any cards shot ([cards-3d skill](../.claude/skills/cards-3d/SKILL.md)): set plan in metres, marks, camera keys, no rain, no motion blur.
+2. **Boss models the set** with a repeatable `assets/blender/<asset-id>/build.py` that saves `source.blend` beside it, plus a `manifest.md` ([contract](#2-shared-source-และ-export-contract)). Run it headless (`Blender -b --factory-startup --python build.py`) or through the Blender MCP for interactive work; save the `.blend` before any render in the Blender window (it crashed once on a first render, 25 Nov 2026).
+   - three.js (x, y, z) is Blender (x, -z, y); metres; apply rotations and scales.
+   - Flat colours on Principled BSDF with roughness 1 and specular 0. Ink is an Emission material on separate objects named `<part>_ink` (they cast no shadow). No lights, camera or world in the file: they come from `build()` and the shot.
+   - Objects are named by part, so `CardsShot.hide` drops `name`, `name-*` and `name_*`. Objects of one state only sit in a collection `state-<state>`.
+3. **Register** the set as a `BlendSet` (`src/scenes/cardsVideo.ts`) in `EpisodeVideos.sets` and wrap the timeline in `onBlender(timeline, '<episode>')`. Reference: `src/videos/kit-blender/index.ts`. A `StageSet` without `blend` renders as it is. With `blend`, `build().shapes` are drawn together with the `.blend` objects (its `ground` is not), so [library props](../src/kit/cards/sets/props/README.md) go in either kind of set; they carry no ink outline.
+4. **Render** `node scripts/cards-blender.mjs <ID> --stills=<frames> --shots=<id>` for the frame check, `--draft` for the draft cut, then without flags for the final. `render.mjs` and `storyboard-page/clips.mjs` stop when a shot video is missing or out of date; a delivery render also refuses drafts.
+5. **Keep**: file each shot video with `store.py put` and lock it with `store.py use`, as for any `public/` media.
+
+<a id="general-workflow"></a>
+## General workflow (earlier; not offered)
 
 Read this when Film selects Blender or plans Blender-produced shots, or Boss creates, edits or exports Blender work. The user authorized Blender in the workflow on 26 October 2026; the installation in progress at that time still required a live connection check. This document defines a workflow; it adds no renderer, loader or scene JSON fields. Verify session capabilities before claiming availability.
 

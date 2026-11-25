@@ -44,4 +44,4 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-24, 
   - [x] W8.1 Assembled from the cache, picture lock
   - [x] W8.2 user approved Final 25 Nov 2026; publish/edu/EDU/EDU-EP45-SHORT/ (MP4, cover T4, copy); narration and stem locked
   - [x] W8.3 YouTube scheduled 27 Nov 2026 19:00 (+07), id pltEZm7mha0; IG/FB/TikTok not posted
-  - [x] W8.4 Filed in src/kit/cards/kit/README.md (EDU-EP45 additions): hair perm-short, legs, poses folded/scoop/drape-hold/rim-hold/profile shrug, outfits choet-market(-loose)/choet-shorts/da-blouse, people ep45-choet/ep45-da with casting lines; props/set/extras not filed (episode code or existing templates); film-brief new: lines replaced
+  - [x] W8.4 Filed in src/kit/cards/kit/README.md (EDU-EP45 additions): hair perm-short, legs, poses folded/scoop/drape-hold/rim-hold/profile shrug, outfits choet-market(-loose)/choet-shorts/da-blouse, people ep45-choet/ep45-da with casting lines; props/extras not filed (episode code or existing templates); set props filed 25 Nov 2026 at the user's request in src/kit/cards/sets/props/ (19 copies, see its README Source); film-brief new: lines replaced

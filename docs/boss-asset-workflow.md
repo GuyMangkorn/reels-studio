@@ -19,7 +19,7 @@ This table is the authoritative home for the user's rules, updated 26 October 20
 
 > **Painted 3D camera (user, 5 Nov 2026):** every new set is built in world metres on the kit yaw camera (`kit/ycam.ts`: `camPoly` near-plane clip, `orbitYCam`), so Film's camera lines ([painted 3D camera](film-visual-brief-workflow.md#painted-3d-camera)) render as true parallax; characters use the four views with `squareToCam` (`kit/views.ts`). Existing EG and WFOG sets (`proj`, no yaw) stay as they are and are not retrofitted.
 >
-> **Engine status (2 Nov 2026):** painted 2D (p5.brush) plus Remotion SVG is the project default ([visual engine](delivery-workflow.md#visual-engine)); Blender 3D and the `src/rig` SVG rig are retired and Three.js is unused. Rows about 3D lighting, emissive caps and world-space cut-outs apply only if the user reactivates a 3D engine; the painted rows, lead size, shot movement and visual QA apply now.
+> **Engine status (2 Nov 2026):** painted 2D (p5.brush) plus Remotion SVG is the project default ([visual engine](delivery-workflow.md#visual-engine)); the `src/rig` SVG rig is retired; three.js and Blender EEVEE draw only [cards in 3D](delivery-workflow.md#cards-renderer). Rows about 3D lighting, emissive caps and world-space cut-outs apply only if the user reactivates a 3D engine; the painted rows, lead size, shot movement and visual QA apply now.
 
 | Requirement | Implementation and evidence |
 | --- | --- |
