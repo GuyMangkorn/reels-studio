@@ -1,0 +1,120 @@
+{
+ "jobs": [
+  {
+   "src": "/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/EDU-EP46-SHORT/cover-cv1/r2/CV1-R2-content_f0.png",
+   "out": "out/ep46/cover/texts/T1-survive-bet.png",
+   "under": "<defs><linearGradient id=\"t\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3a0d10\" stop-opacity=\"0.62\"/><stop offset=\"0.7\" stop-color=\"#3a0d10\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#3a0d10\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"url(#t)\"/>",
+   "lines": [
+    {
+     "text": "รอดสามลำ",
+     "y": 392,
+     "size": 170
+    },
+    {
+     "text": "จริงมั้ย?",
+     "y": 595,
+     "size": 185,
+     "sticker": "#d62828"
+    },
+    {
+     "text": "เรื่องเล่า",
+     "x": 800,
+     "y": 815,
+     "size": 66,
+     "rotate": -5,
+     "fill": "#fff"
+    }
+   ]
+  },
+  {
+   "src": "/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/EDU-EP46-SHORT/cover-cv1/r2/CV1-R2-content_f0.png",
+   "out": "out/ep46/cover/texts/T2-you.png",
+   "under": "<defs><linearGradient id=\"t\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3a0d10\" stop-opacity=\"0.62\"/><stop offset=\"0.7\" stop-color=\"#3a0d10\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#3a0d10\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"url(#t)\"/>",
+   "lines": [
+    {
+     "text": "คุณจะนอน",
+     "y": 392,
+     "size": 170
+    },
+    {
+     "text": "เรือลำไหน?",
+     "y": 595,
+     "size": 165,
+     "stroke": "#111",
+     "fill": "#ffd23c"
+    }
+   ]
+  },
+  {
+   "src": "/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/EDU-EP46-SHORT/cover-cv1/r2/CV1-R2-content_f0.png",
+   "out": "out/ep46/cover/texts/T3-number.png",
+   "under": "<defs><linearGradient id=\"t\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3a0d10\" stop-opacity=\"0.62\"/><stop offset=\"0.7\" stop-color=\"#3a0d10\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#3a0d10\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"url(#t)\"/>",
+   "lines": [
+    {
+     "text": "นอนเรือ",
+     "y": 392,
+     "size": 170
+    },
+    {
+     "text": "จม 3 ลำ?",
+     "y": 595,
+     "size": 185,
+     "sticker": "#d62828"
+    },
+    {
+     "text": "เรื่องเล่า",
+     "x": 800,
+     "y": 815,
+     "size": 66,
+     "rotate": -5,
+     "fill": "#fff"
+    }
+   ]
+  },
+  {
+   "src": "/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/EDU-EP46-SHORT/cover-cv1/r2/CV1-R2-content_f0.png",
+   "out": "out/ep46/cover/texts/T4-myth.png",
+   "under": "<defs><linearGradient id=\"t\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3a0d10\" stop-opacity=\"0.62\"/><stop offset=\"0.7\" stop-color=\"#3a0d10\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#3a0d10\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"url(#t)\"/>",
+   "lines": [
+    {
+     "text": "ตำนานแมว",
+     "y": 392,
+     "size": 170
+    },
+    {
+     "text": "จริงแค่ไหน?",
+     "y": 595,
+     "size": 160,
+     "stroke": "#111",
+     "fill": "#ffd23c"
+    }
+   ]
+  },
+  {
+   "src": "/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/EDU-EP46-SHORT/cover-cv1/r2/CV1-R2-content_f0.png",
+   "out": "out/ep46/cover/texts/T5-contradiction.png",
+   "under": "<defs><linearGradient id=\"t\" x1=\"0\" y1=\"0\" x2=\"0\" y2=\"1\"><stop offset=\"0\" stop-color=\"#3a0d10\" stop-opacity=\"0.62\"/><stop offset=\"0.7\" stop-color=\"#3a0d10\" stop-opacity=\"0.3\"/><stop offset=\"1\" stop-color=\"#3a0d10\" stop-opacity=\"0\"/></linearGradient></defs><rect x=\"0\" y=\"0\" width=\"1080\" height=\"700\" fill=\"url(#t)\"/>",
+   "lines": [
+    {
+     "text": "อยากนอนอุ่น",
+     "y": 392,
+     "size": 160
+    },
+    {
+     "text": "ลำไหนก็จม",
+     "y": 595,
+     "size": 175,
+     "sticker": "#d62828"
+    },
+    {
+     "text": "เรื่องเล่า",
+     "x": 800,
+     "y": 815,
+     "size": 66,
+     "rotate": -5,
+     "fill": "#fff"
+    }
+   ]
+  }
+ ]
+}

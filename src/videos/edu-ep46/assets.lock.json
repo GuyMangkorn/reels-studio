@@ -1,0 +1,106 @@
+{
+  "public/audio/bed/bed_musicbox-glockenspiel-hopeful_01.wav": {
+    "store": "library/sound/music/bed/bed_musicbox-glockenspiel-hopeful_01.wav",
+    "sha256": "3b0f82eafccf32fdf0619f2f8e90c5b4c38fbc55bdd03173653faa16bfb54983"
+  },
+  "public/audio/bed/bed_musicbox-last-phrase-chime_01.wav": {
+    "store": "library/sound/music/bed/bed_musicbox-last-phrase-chime_01.wav",
+    "sha256": "534dcbbd24f7740601cb9e644a23019ad4bc766ef1e1e3681d0bf0e1ee8e3f28"
+  },
+  "public/audio/bed/bed_musicbox-lullaby-resolved_01.wav": {
+    "store": "library/sound/music/bed/bed_musicbox-lullaby-resolved_01.wav",
+    "sha256": "57b2018b1ca5773118386b521a78cc4096213fb89b4617cdbf068228e4422ce7"
+  },
+  "public/audio/bed/bed_musicbox-lullaby-theme_01.wav": {
+    "store": "library/sound/music/bed/bed_musicbox-lullaby-theme_01.wav",
+    "sha256": "0ab33c58e3a57aeca48a3079e7da978215df9186635077f70f7ed071376bc579"
+  },
+  "public/audio/bed/bed_musicbox-lullaby-warm_01.wav": {
+    "store": "library/sound/music/bed/bed_musicbox-lullaby-warm_01.wav",
+    "sha256": "2b2341d4cde9537de058a82e41ecd9f885fbbdebdfa5930229ef4f35ccfa49ac"
+  },
+  "public/audio/comedy/comedy_pluck-bend-down-two-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_pluck-bend-down-two-note_01.wav",
+    "sha256": "7af5e4fd1bb0143eb80d139f6287222964b7c0fb07b959c1e69070e0b5e239c6"
+  },
+  "public/audio/creature/creature_cat-purr-contented_01.wav": {
+    "store": "library/sound/sfx/creature/creature_cat-purr-contented_01.wav",
+    "sha256": "7a9740205509f0a66e188da71f2180bf100027e8dcfc4ab29b71cff44d79b76c"
+  },
+  "public/audio/creature/creature_cat-purr-old-slow_01.wav": {
+    "store": "library/sound/sfx/creature/creature_cat-purr-old-slow_01.wav",
+    "sha256": "9ff4a3f93e1eea70cabb299e5324f99ac2bb572fd4a80d665e0ed67eed4e9cb2"
+  },
+  "public/audio/foley/foley_cat-cushion-rustle_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cat-cushion-rustle_01.wav",
+    "sha256": "86795fb9748e8b1bd2db8e6e501048af1ac6ce97c670854ef768442dbf82513f"
+  },
+  "public/audio/foley/foley_cat-wool-flop_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cat-wool-flop_01.wav",
+    "sha256": "7183894f044016db156b871d5a61b04686da750e91d827a50929a82648ab8b92"
+  },
+  "public/audio/foley/foley_claw-scratch-wet-wood_01.wav": {
+    "store": "library/sound/sfx/foley/foley_claw-scratch-wet-wood_01.wav",
+    "sha256": "d1c6245f8e5de4ebc8cc97e8dfffa5e490e7b45694132f6008f8c7ab992dd9b8"
+  },
+  "public/audio/foley/foley_feather-cushion-pfff_01.wav": {
+    "store": "library/sound/sfx/foley/foley_feather-cushion-pfff_01.wav",
+    "sha256": "5f1fff27c00a82fe1b57b3edde087e300fd7e848b9cdedecb9887394f47d0e60"
+  },
+  "public/audio/foley/foley_soap-bubble-pop_01.wav": {
+    "store": "library/sound/sfx/foley/foley_soap-bubble-pop_01.wav",
+    "sha256": "c6e26a5e756a67abf6e80353dfbc24b6d4d66f095c0fea44661be32fddffaf4a"
+  },
+  "public/audio/mechanical/mechanical_engine-room-warm_01.wav": {
+    "store": "library/sound/ambience/mechanical/mechanical_engine-room-warm_01.wav",
+    "sha256": "e056dc009a2d6de7991b92bdddf7fce319cd48ca3879b4e4a87eca860145323c"
+  },
+  "public/audio/nature/nature_open-sea-plank_01.wav": {
+    "store": "library/sound/ambience/nature/nature_open-sea-plank_01.wav",
+    "sha256": "03ac2de17e4534b0bfa05f9789e626d3dd60159363428ec000bd0940dca63281"
+  },
+  "public/audio/outdoor/outdoor_steel-deck-cold-wind_01.wav": {
+    "store": "library/sound/ambience/outdoor/outdoor_steel-deck-cold-wind_01.wav",
+    "sha256": "cdf0acbe71104b5036a803b296c0b529f3f24bfb7637ba292363df99dd376d91"
+  },
+  "public/audio/outdoor/outdoor_warship-deck-dusk_01.wav": {
+    "store": "library/sound/ambience/outdoor/outdoor_warship-deck-dusk_01.wav",
+    "sha256": "ebb4d456de53f481ab2c10164169dd67321987f649988ce5b77dc6ea964339e9"
+  },
+  "public/audio/room/room_carrier-hangar-steady_01.wav": {
+    "store": "library/sound/ambience/room/room_carrier-hangar-steady_01.wav",
+    "sha256": "d8f075abf296d338e5e7b068bf7cd6251147146b2f25f330de89aabc36a2ed43"
+  },
+  "public/audio/room/room_fire-clock-cosy_01.wav": {
+    "store": "library/sound/ambience/room/room_fire-clock-cosy_01.wav",
+    "sha256": "80cf75ffee71cb99116a509f7163a7a1479a673f4d363e7f03db00f28f50d8c0"
+  },
+  "public/audio/stinger/stinger_musicbox-sag-note_01.wav": {
+    "store": "library/sound/music/stinger/stinger_musicbox-sag-note_01.wav",
+    "sha256": "b976bcfc3f159628656109a4c71bfd233dfad3ac554df2989920da0c72d70586"
+  },
+  "public/audio/tension/tension_ship-alarm-far-short_01.wav": {
+    "store": "library/sound/sfx/tension/tension_ship-alarm-far-short_01.wav",
+    "sha256": "965df8d4e93d36c614685b57c24e4f2113816fde335c3f1899a78cfe43826108"
+  },
+  "public/audio/tension/tension_ship-alarm-far_01.wav": {
+    "store": "library/sound/sfx/tension/tension_ship-alarm-far_01.wav",
+    "sha256": "51f921d422f26b46abdfdcdd7b9ab89f40ac6f18e5d010c360b41b4011f44064"
+  },
+  "public/audio/ui/ui_teleprinter-key-tick_01.wav": {
+    "store": "library/sound/sfx/ui/ui_teleprinter-key-tick_01.wav",
+    "sha256": "b20cce4ce035e8d942621ffdd4349457b70744eb4fef77c8d61fa0a7819481dd"
+  },
+  "public/audio/water/water_single-drip-stream_01.wav": {
+    "store": "library/sound/sfx/water/water_single-drip-stream_01.wav",
+    "sha256": "2313ecefe7a4194d6469bbff2141d3d7291d7f39671da9c1ce13fe997e1d3300"
+  },
+  "public/audio/water/water_sour-drip-plink_01.wav": {
+    "store": "library/sound/sfx/water/water_sour-drip-plink_01.wav",
+    "sha256": "e5b485d43f93cd3530a9cf595ce71d220bd84ce3430bab6dd189ef2615b6732b"
+  },
+  "public/audio/water/water_wet-cat-drip-patter_01.wav": {
+    "store": "library/sound/sfx/water/water_wet-cat-drip-patter_01.wav",
+    "sha256": "706a64f63a10b16c774cc27d7e760d34a626110805bf71d81a0cc5be9c4c1566"
+  }
+}

@@ -121,6 +121,47 @@ test('computed staticFile paths bypass reuse when their inputs cannot be proven'
   } finally {f.dispose();}
 });
 
+test('cards kit pictures computed by cardTexture and animalTexture keep reuse; elsewhere they bypass it', () => {
+  const body = "declare const Img: any; declare const cardTexture: any, animalTexture: any; export const a = <Img src={cardTexture({})}/>; export const b = <Img src={animalTexture({kind: 'cat'})}/>;";
+  const f = fixture();
+  try {
+    f.put('src/shared.ts', "import './kit/baseline-sheet';");
+    f.put('src/kit/baseline-sheet.tsx', body);
+    assert.equal(f.hash(), null);
+    f.put('src/shared.ts', "import './kit/cards/kit/baseline-sheet';");
+    f.put('src/kit/cards/kit/baseline-sheet.tsx', body);
+    assert.notEqual(f.hash(), null);
+    f.put('src/kit/cards/kit/baseline-sheet.tsx', body.replace("animalTexture({kind: 'cat'})", "somethingElse({})"));
+    assert.equal(f.hash(), null);
+  } finally {f.dispose();}
+});
+
+test('every pure cards kit picture call keeps reuse, a local from one too; any other computed source still bypasses', () => {
+  const head = 'declare const Img: any; declare const cardTexture: any, cardOverTexture: any, animalTexture: any, armsDownTexture: any, shipTexture: any, smokeTexture: any, other: any;';
+  const f = fixture();
+  try {
+    f.put('src/shared.ts', "import './kit/cards/kit/sheet';");
+    const sheet = (jsx: string, pre = '') => f.put('src/kit/cards/kit/sheet.tsx', `${head} export const a = (spec: any, id: any) => { ${pre} return ${jsx}; };`);
+    sheet("<Img src={armsDownTexture('x')}/>");
+    assert.notEqual(f.hash(), null);
+    sheet('<Img src={shipTexture(id)}/>');
+    assert.notEqual(f.hash(), null);
+    sheet('<Img src={smokeTexture()}/>');
+    assert.notEqual(f.hash(), null);
+    sheet('<Img src={over}/>', 'const over = cardOverTexture(spec);');
+    assert.notEqual(f.hash(), null);
+    sheet('<Img src={over}/>', 'const over = other(spec);');
+    assert.equal(f.hash(), null);
+    sheet('<Img src={over}/>', 'const over = cardOverTexture(spec); const x = 1; ');
+    assert.notEqual(f.hash(), null);
+    sheet('<Img src={other(spec)}/>');
+    assert.equal(f.hash(), null);
+    f.put('src/shared.ts', "import './kit/sheet';");
+    f.put('src/kit/sheet.tsx', `${head} export const a = (spec: any) => <Img src={shipTexture(spec)}/>;`);
+    assert.equal(f.hash(), null);
+  } finally {f.dispose();}
+});
+
 test('readonly local picture metadata resolves without bypassing project reuse', () => {
   const f = fixture();
   try {

@@ -195,6 +195,20 @@ async function digest({root: requestedRoot, id, props}: Request) {
       }
       walk(dependency.file);
     }
+    const KIT_PICTURES = new Set(['cardTexture', 'cardOverTexture', 'animalTexture', 'armsDownTexture', 'shipTexture', 'smokeTexture']);
+    const pureKitPicture = (value: ts.Expression): boolean => {
+      if (ts.isCallExpression(value)) return KIT_PICTURES.has(value.expression.getText(source));
+      if (!ts.isIdentifier(value)) return false;
+      let found = false, other = false;
+      const scan = (node: ts.Node): void => {
+        if (ts.isVariableDeclaration(node) && ts.isIdentifier(node.name) && node.name.text === value.text) {
+          if (node.initializer && ts.isCallExpression(node.initializer) && KIT_PICTURES.has(node.initializer.expression.getText(source))) found = true; else other = true;
+        }
+        ts.forEachChild(node, scan);
+      };
+      scan(source);
+      return found && !other;
+    };
     const visit = (node: ts.Node): void => {
       if (ts.isStringLiteralLike(node)) addMedia(node.text, false);
       if (ts.isJsxAttribute(node) && ['src', 'href'].includes(node.name.getText(source))) {
@@ -204,9 +218,11 @@ async function digest({root: requestedRoot, id, props}: Request) {
           if (value && ts.isStringLiteralLike(value)) addMedia(value.text, true);
           else if (file !== path.join(root, 'src/scenes/MediaLayers.tsx') &&
             !(value && ts.isCallExpression(value) && (staticFileNames.has(value.expression.getText(source)) || value.expression.getText(source).endsWith('.staticFile'))) &&
-            // cardTexture(spec) is a pure function of its spec and the kit source (a data-URI SVG drawn in src/kit/cards/kit); that
-            // source is reached through this file's imports and hashed, so the picture needs no file of its own.
-            !(file === path.join(root, 'src/kit/cards/kit/catalog.tsx') && value && ts.isCallExpression(value) && value.expression.getText(source) === 'cardTexture')) {
+            // The cards kit pictures (src/kit/cards/**) are pure functions of their arguments and the kit source: memoised data-URI SVGs
+            // (cardTexture, cardOverTexture, animalTexture, armsDownTexture, shipTexture, smokeTexture; no clock, random or file read).
+            // That source is reached through this file's imports and hashed, so the picture needs no file of its own. A local
+            // variable assigned from one of those calls (`over = cardOverTexture(spec)`) counts the same. Anything else stays computed.
+            !(file.startsWith(path.join(root, 'src/kit/cards') + path.sep) && value && pureKitPicture(value))) {
             fail(`Computed picture source in ${path.relative(root, file)}`);
           }
         }
@@ -221,7 +237,10 @@ async function digest({root: requestedRoot, id, props}: Request) {
             (file === path.join(root, 'src/scenes/media.ts') && argument?.getText(source) === 'src') ||
             // textureUrl(t) of the cards Stage: `data:` cards are drawn from hashed kit source; a public path is a string
             // literal in set/kit source (picked up by the string-literal scan) or a media string in the effective props.
-            (file === path.join(root, 'src/kit/cards/stage/scene.tsx') && argument?.getText(source) === 't'))) {
+            (file === path.join(root, 'src/kit/cards/stage/scene.tsx') && argument?.getText(source) === 't') ||
+            // ep46 news insert: `pic` is a prop whose default is the string literal 'ep46-looks/l1.png' (scanned and hashed like any
+            // literal); overlayProps carry no pic, and a media string there would be picked up from the effective props.
+            (file === path.join(root, 'src/videos/ep46-sets/news.tsx') && argument?.getText(source) === 'pic'))) {
             fail(`Computed staticFile path in ${path.relative(root, file)}`);
           }
         }

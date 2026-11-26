@@ -11,7 +11,7 @@ import {POP_FADE_OUT_FRAMES, POP_FROM_SCALE, POP_IN_FRAMES, POP_OPACITY_FRAMES, 
  * captions (EC04 size 71.4 px, EC05 pop) and an EC02 box per card. A card is [from, to, text, box opacity]; 0 = stroke alone (EC01).
  */
 export type Edu45Card = readonly [number, number, string, number];
-export type Edu45ChromeProps = {/** VD45-12 rocket bubbles: [from, to) composition frames */ bubbles?: readonly (readonly [number, number])[]; cards?: readonly Edu45Card[]; /** counter ticks: [frame, number]; from the first tick on */ ticks?: readonly (readonly [number, number])[]; out?: number; text?: boolean; box?: boolean; /** flat SVG shots under the chrome: [from, to, id, shot frame at `from`] */ diagrams?: readonly (readonly [number, number, Edu45Diagram, number])[]};
+export type Edu45ChromeProps = {/** VD45-12 rocket bubbles: [from, to) composition frames */ bubbles?: readonly (readonly [number, number])[]; cards?: readonly Edu45Card[]; /** counter ticks: [frame, number]; from the first tick on */ ticks?: readonly (readonly [number, number])[]; out?: number; text?: boolean; box?: boolean; /** label under the mark (EDU-EP46 look frames reuse this chrome: `เรื่องเล่า · ภาพประกอบ`); absent = `เรื่องสมมุติ` */ label?: string; /** flat SVG shots under the chrome: [from, to, id, shot frame at `from`] */ diagrams?: readonly (readonly [number, number, Edu45Diagram, number])[]};
 /** Flat SVG shots: `push` = DG-PUSH look frame L6, `push-sh08` / `push-sh09` = DG-PUSH on the SH08 / SH09 beats, `trio` = DG-TRIO (SH15). */
 export type Edu45Diagram = 'push' | 'push-sh08' | 'push-sh09' | 'trio';
 const FONT = 'Noto Sans Thai', SIZE = CAPTION_FONT_PORTRAIT * 1.4, STROKE = 14, PAD = 16, MAX_INK = 768 - 2 * PAD;
@@ -89,14 +89,14 @@ const useFontReady = () => {
   }, [cancelRender, continueRender, delayRender]);
   return ok;
 };
-export const Edu45Chrome = ({cards = [], ticks = [], out, text = true, box = true, diagrams = [], bubbles = []}: Edu45ChromeProps) => {
+export const Edu45Chrome = ({cards = [], ticks = [], out, text = true, box = true, diagrams = [], bubbles = [], label = 'เรื่องสมมุติ'}: Edu45ChromeProps) => {
   const frame = useCurrentFrame(), card = cards.find(([a, b]) => a <= frame && frame < b), dg = diagrams.find(([a, b]) => a <= frame && frame < b);
   const fontOk = useFontReady();
   if (!fontOk) return null;
   return <AbsoluteFill style={{pointerEvents: 'none', fontFamily: "'Noto Sans Thai', sans-serif"}}>
     {dg && (dg[2] === 'trio' ? <TrioDiagram f={dg[3] + frame - dg[0]}/> : <PushDiagram f={dg[3] + frame - dg[0]} mode={PUSH_MODE[dg[2]]}/>)}
     <span lang="th" style={{...mark, top: 128}}>NG Story</span>
-    <span lang="th" style={{...mark, top: 160, left: 124, fontSize: 40, fontWeight: 700, lineHeight: 1.4}}>เรื่องสมมุติ</span>
+    <span lang="th" style={{...mark, top: 160, left: 124, fontSize: 40, fontWeight: 700, lineHeight: 1.4}}>{label}</span>
     {bubbles.filter(([a, z]) => a <= frame && frame < z).map(([a]) => <Bubble key={a} k={frame - a}/>)}
     <Counter frame={frame} ticks={ticks} out={out}/>
     {card && <Caption card={card} frame={frame} followed={cards.some(([s]) => s === card[1])} showText={text} showBox={box}/>}
