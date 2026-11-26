@@ -1,6 +1,6 @@
 ---
 name: anatomy-check
-description: Body check for a character doing an action, on rendered frames before a frame is reported: the action line, the blind read, and the fault list AN01–AN12 (proportions against the cast card, arm and leg chains, joint direction, hand on the object, effort, balance, planted feet, motion between frames). Section 4a adds the forearm turn and the arm at rest (AN13–AN14) and four-legged animals (AQ01–AQ06). Use when posing, animating, reviewing or fixing a character that holds, reaches, lifts, pushes, sits, walks or does any other action (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ).
+description: Body check for a character doing an action, on rendered frames before a frame is reported: the action line, the blind read, and the fault list AN01–AN12 (proportions against the cast card, arm and leg chains, joint direction, hand on the object, effort, balance, planted feet, motion between frames). Section 4a adds the forearm turn, the arm at rest and the knee and elbow join (AN13–AN15) and four-legged animals (AQ01–AQ06). Use when posing, animating, reviewing or fixing a character that holds, reaches, lifts, pushes, sits, walks or does any other action (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ).
 ---
 
 # Anatomy check
@@ -57,13 +57,14 @@ Answer every item for every posed figure on every frame of the sheet.
 
 ## 4a. Arm turn, arm at rest and animals (Requirement; user, 23 Nov 2026)
 
-Added after the user kept asking for arm checks by hand (forearm twisted on a pestle grip, arms "placed oddly", a cat's front leg). Answer AN13–AN14 for every person and AQ01–AQ06 for every four-legged animal, on the same sheet as section 4. Angles are working limits for a drawn figure, not measurements.
+Added after the user kept asking for arm checks by hand (forearm twisted on a pestle grip, arms "placed oddly", a cat's front leg). Answer AN13–AN15 for every person and AQ01–AQ06 for every four-legged animal, on the same sheet as section 4. Angles are working limits for a drawn figure, not measurements.
 
 | ID | Passes when |
 | --- | --- |
 | **Arms (people)** | |
 | AN13 Forearm turn | Trace the thumb edge from the thumb to the elbow: it stays on one edge of the forearm and never crosses it. Against the elbow crease the palm turns at most half a turn (palm up to palm down); anything more is made by moving the elbow, so palm up or toward the face has the elbow down near the ribs, and palm down or pushing away has the elbow out or behind the wrist. The wrist bends at most about 70° forward or back and about 30° sideways; a sharper hand angle is fixed by moving the elbow. On a handle, stick or pestle the tool crosses the palm, the forearm lines up behind the knuckles along the push or strike, and the arm comes round from its own shoulder: the hand reaches across the chest no further than the opposite shoulder. |
 | AN14 Arm at rest | An arm with no action hangs from the shoulder along the side of the torso with the elbow slightly bent: wrist at crotch height, fingertips at mid-thigh ([CP-L](../../../docs/character-proportion-principles.md#cp-l-landmarks)), hand beside or just in front of the hip, showing the face [hand-drawing section 3](../hand-drawing/SKILL.md#3-which-face-shows) gives for the view. The gap between arm and torso is at most one arm width unless the pose says otherwise (hand on hip, in a pocket). A seated or leaning figure's idle hand rests on something: the thigh, the table, the armrest. In a three-quarter view the far arm is partly overlapped by the torso and the two arms do not mirror each other. |
+| AN15 Knee and elbow join | On every bent knee and elbow, the outside of the bend is one round curve: no corner, notch, gap or line across the joint where the two segments meet, in every view and on every frame of a motion. Judge it on a 2x crop of the joint, not the 270 px sheet. The kit draws both round (elbow caps; knee disc and arc since 26 Nov 2026), so a fault there is a kit bug for Boss in `src/painted/kit/cast.ts` (or `back.ts` for the back view); an episode-built limb follows the same rule (user, 26 Nov 2026). |
 | **Four-legged animals (dog, cat)** | |
 | AQ01 Front leg | The shoulder blade lies flat on the side of the chest. The elbow sits at the chest's underline, close to the body, and points backward. The joint halfway down the leg is the wrist: it folds the paw backward only and is straight when the leg carries weight. The animal stands on its toes, pads down. |
 | AQ02 Hind leg | The knee is high at the flank and points forward. The hock (the heel) is the raised joint below it and points backward. Below the hock the foot runs straight to the toes. The hind leg's zigzag is the reverse of the front leg's. |
@@ -78,6 +79,6 @@ For an animal the action line and the blind read name the four legs: `front R: s
 
 1. Send each fault to its owner: a kit pose or rig fault to the kit module (Boss), a staging fault to the shot. Restage before stretching a limb.
 2. Re-render and repeat sections 3 and 4 on the new sheet.
-3. Record one line per figure in the QA notes: `anatomy check: <shot> <character>: reads as <blind read>; AN01–AN12 ok; sheet <path>`. From 23 Nov 2026 the line also carries `AN13–AN14 ok` for a person and `AQ01–AQ06 ok` for an animal (section 4a). An item left open is written `AN<nn> open: <what and why>` and travels in the handoff as a limitation.
+3. Record one line per figure in the QA notes: `anatomy check: <shot> <character>: reads as <blind read>; AN01–AN12 ok; sheet <path>`. From 23 Nov 2026 the line also carries `AN13–AN14 ok` for a person (from 26 Nov 2026 `AN13–AN15 ok`) and `AQ01–AQ06 ok` for an animal (section 4a). An item left open is written `AN<nn> open: <what and why>` and travels in the handoff as a limitation.
 
 Done when every figure posed or moved in every changed shot has that line, citing a sheet viewed after the last change, and the handoff returns the sheet paths.
