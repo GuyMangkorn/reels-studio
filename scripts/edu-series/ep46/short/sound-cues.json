@@ -1,0 +1,1178 @@
+{
+ "deliverable": "EDU-EP46-SHORT",
+ "sceneSheets": "EDU-EP46-SCENES-R1",
+ "video": "src/videos/edu-ep46",
+ "sources": [
+  "src/videos/edu-ep46",
+  "scripts/edu-series/ep46/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1770,
+ "frameClock": "composition-global frames at 30 fps. `frame` = FILE START frame (placement); `anchorFrame` = the picture event it serves; `onsetSec` = seconds from file start to the attack, so start = anchor - round(onsetSec*30). `fileOffsetSec` = start the file this many seconds in (ambience bed offsets: SH01, SH11, SH17 all use 0). gainDb are starting values against filed masters (sfx peak -1 dBFS, music/ambience about -14 LUFS unless noted); gainEnvelope = [frame, dB] points, linear, -90 = silent; Editor mixes to levels.checks. Voice is not masked: file 59.00 s track out/ep46/voice/ep46-voice-track-x1.00-R2.wav.",
+ "voice": "out/ep46/voice/ep46-voice-track-x1.00-R2.wav",
+ "cueCount": 37,
+ "cues": [
+  {
+   "cue": "AMB-SEA-SH01",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "anchorFrame": 0,
+   "onsetSec": 0,
+   "brief": "Open-sea wind, small water slaps against wood, close and dry, steady; alone and wet in a big open space.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "ambience",
+   "durationFrames": 274,
+   "fileOffsetSec": 0.0,
+   "note": "File 18.5 s, loop. Runs f0-f274 under SH01-SH04 from file offset 0 (the repeated bed: SH11 and SH17 restart at offset 0). Lift the wind about +4 dB across SH03 f93-f141 as the camera rises (no whoosh); out at the SH04 dream pop only by the shot cut to SH05.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     0,
+     -18
+    ],
+    [
+     93,
+     -18
+    ],
+    [
+     130,
+     -14
+    ],
+    [
+     258,
+     -14
+    ],
+    [
+     274,
+     -18
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-02-a",
+   "shot": "B01-SH02",
+   "frame": 65,
+   "anchorFrame": 66,
+   "onsetSec": 0.04,
+   "brief": "One claw scratch on wet wood, three short raspy strokes in 0.25 s, close, dry, small; the cat keeping score.",
+   "id": "foley_claw-scratch-wet-wood_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "texture",
+   "durationFrames": 12,
+   "note": "File 0.4 s; strokes at about 0.04, 0.14 and 0.20 s (three bursts measured on a 10 ms envelope).",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-01",
+   "shot": "B01-SH02",
+   "frame": 74,
+   "anchorFrame": 74,
+   "onsetSec": 0.0,
+   "brief": "One small water drop from a whisker onto wet wood, a tiny bright plink, close, dry, 0.3 s; pathetic, funny.",
+   "id": "water_sour-drip-plink_01",
+   "origin": "library",
+   "gainDb": -20,
+   "layer": "texture",
+   "durationFrames": 5,
+   "fit": "Auditioned: a single 0.13 s bright plink with no tail or repeat, peak -1.1 dBFS, which is the single tiny plink the brief asks for (brief says 0.3 s; the shorter plink reads as a smaller drop, which suits 'pathetic'). Not a loop, no music-like tone. Not listened.",
+   "note": "Library file 0.13 s, peak -1.1, one event.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-01",
+   "shot": "B01-SH04",
+   "frame": 137,
+   "anchorFrame": 151,
+   "onsetSec": 0.72,
+   "brief": "Warm-bed theme: small music box in 3/4 at 84 BPM, gentle lullaby, close, soft; a tiny cosy wish. Stops dead at f258.",
+   "id": "bed_musicbox-lullaby-theme_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "bed",
+   "durationFrames": 121,
+   "note": "File 4.0 s, first note at 0.72 s: start f137 puts the note on f159 (about 8 f after l10). Beats at 0.714 s (84 BPM grid). Hard stop at f258 together with SFX-03.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     137,
+     -20
+    ],
+    [
+     257,
+     -20
+    ],
+    [
+     258,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-03",
+   "shot": "B01-SH04",
+   "frame": 258,
+   "anchorFrame": 258,
+   "onsetSec": 0.0,
+   "brief": "A soft dry soap-bubble pop, 0.15 s, close; the dream is gone.",
+   "id": "foley_soap-bubble-pop_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture",
+   "durationFrames": 12,
+   "note": "File 0.4 s, instant attack, decay under 0.1 s. Same frame as the MUS-01 stop.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-DECK-COLD",
+   "shot": "B02-SH05",
+   "frame": 274,
+   "anchorFrame": 274,
+   "onsetSec": 0,
+   "brief": "Cold open-air wind across steel, one slow low steel creak at l12, mid distance; hard and cold, not cosy.",
+   "id": "outdoor_steel-deck-cold-wind_01",
+   "origin": "generated",
+   "gainDb": -19,
+   "layer": "ambience",
+   "durationFrames": 36,
+   "note": "File 3.0 s trimmed from a 12 s take. Creak at l12 (f286) was not verified: the take has two loud wind swells at about 1 s and 2.7 s; Ton did not hear a creak. Fades out under the SH06 sea bed.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     274,
+     -19
+    ],
+    [
+     305,
+     -19
+    ],
+    [
+     310,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-SEA-DUSK",
+   "shot": "B02-SH06",
+   "frame": 305,
+   "anchorFrame": 305,
+   "onsetSec": 0,
+   "brief": "Dusk wind and water under Bismarck sinking and the rescue; the same sea family, lower and colder.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "ambience",
+   "durationFrames": 115,
+   "fileOffsetSec": 2.0,
+   "note": "Same file as AMB-SEA-SH01, started at file offset 2.0 s so it does not read as the SH01 bed. f305-f420 (SH06-SH07). Out at f420 where AMB-DECK-DUSK carries SH08.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     305,
+     -20
+    ],
+    [
+     405,
+     -20
+    ],
+    [
+     420,
+     -45
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-04",
+   "shot": "B02-SH06",
+   "frame": 325,
+   "anchorFrame": 328,
+   "onsetSec": 0.1,
+   "brief": "One distant muffled low ship alarm, a single falling two-tone blare across water, 0.9 s, far and dull, no explosion.",
+   "id": "tension_ship-alarm-far_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "durationFrames": 42,
+   "note": "File 1.4 s, sounding about 0.1-1.0 s, pitch measured falling from about 150 to 129 Hz, then a 0.4 s decay. A single falling tone; whether it reads as 'two-tone' was not verified by ear.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-DECK-DUSK",
+   "shot": "B02-SH07",
+   "frame": 349,
+   "anchorFrame": 349,
+   "onsetSec": 0,
+   "brief": "Dusk wind on the deck, a distant engine thrum, rail creak once at l60 of SH08; mid distance; safe now.",
+   "id": "outdoor_warship-deck-dusk_01",
+   "origin": "generated",
+   "gainDb": -26,
+   "layer": "ambience",
+   "durationFrames": 188,
+   "note": "Loop 10.5 s. Starts low under the sea in SH07 (f349) and rises to its SH08 level by f420; runs to f537 (SH09 AMB-ENGINE). The rail creak at SH08 l60 (f480) was not verified in this take.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     349,
+     -30
+    ],
+    [
+     420,
+     -19
+    ],
+    [
+     525,
+     -19
+    ],
+    [
+     537,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-02",
+   "shot": "B02-SH07",
+   "frame": 377,
+   "anchorFrame": 377,
+   "onsetSec": 0.02,
+   "brief": "The theme returns softly, slower phrase, warmer.",
+   "id": "bed_musicbox-lullaby-warm_01",
+   "origin": "generated",
+   "gainDb": -21,
+   "layer": "bed",
+   "durationFrames": 255,
+   "note": "File 10 s; the notes sit on the 84 BPM grid (beats 0.72 s). Runs f377 to f632 and cuts dead on the alarm SFX-04b. Soft under voice SH08-SH09.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     377,
+     -21
+    ],
+    [
+     600,
+     -21
+    ],
+    [
+     631,
+     -21
+    ],
+    [
+     632,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-05",
+   "shot": "B02-SH07",
+   "frame": 389,
+   "anchorFrame": 389,
+   "onsetSec": 0.0,
+   "brief": "Water streaming and dripping off a lifted wet cat, light patter onto plank and sea, close, 0.7 s; soggy rescue.",
+   "id": "water_wet-cat-drip-patter_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "texture",
+   "durationFrames": 27,
+   "note": "File 0.9 s (150 ms fade), steady patter for about 0.7 s.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-ENGINE",
+   "shot": "B02-SH09",
+   "frame": 537,
+   "anchorFrame": 537,
+   "onsetSec": 0,
+   "brief": "Warm low engine drone, slow, soft ticking of hot pipes, close room; the warmest, safest moment.",
+   "id": "mechanical_engine-room-warm_01",
+   "origin": "generated",
+   "gainDb": -19,
+   "layer": "ambience",
+   "durationFrames": 95,
+   "note": "Loop 10.5 s; f537-f632. The drone drops out under the alarm SFX-04b (f632).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     537,
+     -60
+    ],
+    [
+     545,
+     -19
+    ],
+    [
+     626,
+     -19
+    ],
+    [
+     632,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-06",
+   "shot": "B02-SH09",
+   "frame": 540,
+   "anchorFrame": 540,
+   "onsetSec": 0.0,
+   "brief": "A contented cat purr, close, soft, rhythmic, 1.0 s with a gentle fade at both ends; total bliss (the L06 slot).",
+   "id": "creature_cat-purr-contented_01",
+   "origin": "generated",
+   "gainDb": -3,
+   "layer": "accent",
+   "durationFrames": 30,
+   "note": "Fills the silent L06 slot (f540-f570, 18.01-19.01 s): no voice there, so it is the line. File 1.0 s with 150/200 ms fades; low rhythmic modulation could not be confirmed by analysis. Judge on the ear that it is a purr and not a rumble.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-04b",
+   "shot": "B02-SH09",
+   "frame": 629,
+   "anchorFrame": 632,
+   "onsetSec": 0.1,
+   "brief": "The same muffled alarm motif as SFX-04, played flat, 0.8 s; MUS-02 cuts on it; the engine drone drops out under it.",
+   "id": "tension_ship-alarm-far_01",
+   "origin": "generated",
+   "gainDb": -14,
+   "layer": "texture",
+   "durationFrames": 23,
+   "note": "Same file as SFX-04, first 0.8 s (brief 0.8 s), stopped by the f652 silence under the word with a 5 f fade (so the tail is shorter than the file).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     629,
+     -14
+    ],
+    [
+     646,
+     -14
+    ],
+    [
+     651,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-SEA-DUSK-B",
+   "shot": "B02-SH10",
+   "frame": 636,
+   "anchorFrame": 636,
+   "onsetSec": 0,
+   "brief": "Wind and water after the alarm: low, then cut to silence under the word 'จม', then return low.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -30,
+   "layer": "ambience",
+   "durationFrames": 38,
+   "fileOffsetSec": 2.0,
+   "note": "Same sea file at file offset 2.0 s. Silence f652-f663 (21.73-22.10 s) per the scene sheet: nothing at all plays (the Cossack word). Returns low at f664 and hands over to AMB-SEA-SH11 at f674.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     636,
+     -30
+    ],
+    [
+     650,
+     -30
+    ],
+    [
+     652,
+     -90
+    ],
+    [
+     663,
+     -90
+    ],
+    [
+     664,
+     -30
+    ],
+    [
+     674,
+     -24
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-SEA-SH11",
+   "shot": "B02-SH11",
+   "frame": 674,
+   "anchorFrame": 674,
+   "onsetSec": 0,
+   "brief": "Exactly the SH01 bed from the same loop point (the joke repeats).",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "ambience",
+   "durationFrames": 151,
+   "fileOffsetSec": 0.0,
+   "note": "File offset 0, identical to SH01 f0. Runs through SH12 (day) to f825. SH12 brightens by gain only (+2 dB from f777).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     674,
+     -18
+    ],
+    [
+     777,
+     -16
+    ],
+    [
+     820,
+     -16
+    ],
+    [
+     825,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-02-b",
+   "shot": "B02-SH11",
+   "frame": 730,
+   "anchorFrame": 731,
+   "onsetSec": 0.04,
+   "brief": "The same claw scratch as SFX-02 (deliberate repeat) at l57.",
+   "id": "foley_claw-scratch-wet-wood_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "texture",
+   "durationFrames": 12,
+   "note": "Same file as SFX-02-a: the repeat is the joke.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-ENGINE-HUM",
+   "shot": "B03-SH12",
+   "frame": 777,
+   "anchorFrame": 777,
+   "onsetSec": 0,
+   "brief": "A deeper, larger engine hum layer under the day sea; the carrier is bigger.",
+   "id": "mechanical_engine-room-warm_01",
+   "origin": "generated",
+   "gainDb": -30,
+   "layer": "ambience",
+   "durationFrames": 48,
+   "fileOffsetSec": 1.0,
+   "note": "Same file as AMB-ENGINE, very low (gain only: the file is a warm small-room drone, not a deeper one; unverified by ear that it reads as 'larger').",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     777,
+     -34
+    ],
+    [
+     800,
+     -26
+    ],
+    [
+     825,
+     -26
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-03",
+   "shot": "B03-SH12",
+   "frame": 780,
+   "anchorFrame": 780,
+   "onsetSec": 0.02,
+   "brief": "The theme a little bigger with a soft glockenspiel, same 84 BPM; hopeful, the best bed yet.",
+   "id": "bed_musicbox-glockenspiel-hopeful_01",
+   "origin": "generated",
+   "gainDb": -21,
+   "layer": "bed",
+   "durationFrames": 216,
+   "note": "File 10 s, beats exactly 0.72 s apart. The glockenspiel layer is taken from the prompt and was not verified by ear. Under voice until the dead cut at f996 ('ไม่ถึงเดือน').",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     780,
+     -21
+    ],
+    [
+     917,
+     -24
+    ],
+    [
+     995,
+     -24
+    ],
+    [
+     996,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-HANGAR",
+   "shot": "B03-SH13",
+   "frame": 825,
+   "anchorFrame": 825,
+   "onsetSec": 0,
+   "brief": "A big steel room tone with a long soft reverb tail, a distant deep engine; huge, sheltered.",
+   "id": "room_carrier-hangar-steady_01",
+   "origin": "generated",
+   "gainDb": -19,
+   "layer": "ambience",
+   "durationFrames": 190,
+   "note": "7.8 s file, steady (no loop). f825-f1015 would need 6.3 s: fits. Fades out f1000-f1015 as the wind comes in.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     825,
+     -19
+    ],
+    [
+     1000,
+     -19
+    ],
+    [
+     1015,
+     -70
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-07",
+   "shot": "B03-SH13",
+   "frame": 842,
+   "anchorFrame": 845,
+   "onsetSec": 0.1,
+   "brief": "A soft wool thump as the cat flops down, 0.2 s, close, muffled; cosy.",
+   "id": "foley_cat-wool-flop_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture",
+   "durationFrames": 15,
+   "note": "File 0.5 s, thump at 0.1 s.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-06b",
+   "shot": "B03-SH14",
+   "frame": 877,
+   "anchorFrame": 877,
+   "onsetSec": 0.0,
+   "brief": "A very faint purr under the voice (the SH09 purr file, lower); happy.",
+   "id": "creature_cat-purr-contented_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "texture",
+   "durationFrames": 30,
+   "note": "Same file as SFX-06 at -24 dB; one pass (1.0 s), not looped, ends f907 against the brief's l45 (f911) with a 4 f shortfall.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-04c",
+   "shot": "B03-SH16",
+   "frame": 1015,
+   "anchorFrame": 1015,
+   "onsetSec": 0.1,
+   "brief": "The muffled alarm, shorter (0.5 s), then wind.",
+   "id": "tension_ship-alarm-far-short_01",
+   "origin": "generated",
+   "gainDb": -16,
+   "layer": "texture",
+   "durationFrames": 18,
+   "note": "File 0.6 s cut of the SFX-04 take. The wind fades in through AMB-SEA-WIND at f1017.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-SEA-WIND",
+   "shot": "B03-SH16",
+   "frame": 1017,
+   "anchorFrame": 1017,
+   "onsetSec": 0,
+   "brief": "The alarm's sea wind comes back under the MUS-03 cut, into SH17.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -40,
+   "layer": "ambience",
+   "durationFrames": 20,
+   "fileOffsetSec": 6.0,
+   "note": "File offset 6.0 s, fades in to the SH17 level so the SH17 bed (offset 0) starts at f1036 without a hole.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1017,
+     -45
+    ],
+    [
+     1036,
+     -22
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-SEA-SH17",
+   "shot": "B03-SH17",
+   "frame": 1036,
+   "anchorFrame": 1036,
+   "onsetSec": 0,
+   "brief": "The SH01 bed again (the plank again).",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "ambience",
+   "durationFrames": 96,
+   "fileOffsetSec": 0.0,
+   "note": "File offset 0, identical to SH01 f0 and SH11 f674. Ducked low from f1058 under the news tick (SH18).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1036,
+     -18
+    ],
+    [
+     1056,
+     -18
+    ],
+    [
+     1062,
+     -28
+    ],
+    [
+     1132,
+     -28
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-08",
+   "shot": "B03-SH18",
+   "frame": 1059,
+   "anchorFrame": 1060,
+   "onsetSec": 0.03,
+   "brief": "One clean bright 'news' tick, a generic teleprinter-like key strike, 0.2 s, close, dry; it became official.",
+   "id": "ui_teleprinter-key-tick_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "texture",
+   "durationFrames": 9,
+   "note": "File 0.3 s, single strike, no ringing tail (decay 0.3 s). Sea ducked under it (AMB-SEA-SH17 envelope).",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-SEA-SH20",
+   "shot": "B04-SH20",
+   "frame": 1132,
+   "anchorFrame": 1132,
+   "onsetSec": 0,
+   "brief": "Near silence under the bold line L15: sea about 18 dB lower than normal.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -36,
+   "layer": "ambience",
+   "durationFrames": 138,
+   "fileOffsetSec": 0.0,
+   "note": "Offset 0; -18 dB below the normal bed, per scene sheet. No drip loop.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1132,
+     -30
+    ],
+    [
+     1140,
+     -36
+    ],
+    [
+     1265,
+     -36
+    ],
+    [
+     1270,
+     -18
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-04",
+   "shot": "B04-SH20",
+   "frame": 1135,
+   "anchorFrame": 1135,
+   "onsetSec": 0.04,
+   "brief": "One detuned music-box note that sags in pitch and dies, 1.2 s.",
+   "id": "stinger_musicbox-sag-note_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "bed",
+   "durationFrames": 42,
+   "note": "File 1.4 s, one onset at 0.04 s. Sag in pitch was NOT verified: pitch tracking was inconclusive, listen. News tick and every other sound are gone at f1135.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-09",
+   "shot": "B04-SH20",
+   "frame": 1135,
+   "anchorFrame": 1135,
+   "onsetSec": 0.0,
+   "brief": "A single small water drip, close, dry, one only, no loop.",
+   "id": "water_single-drip-stream_01",
+   "origin": "library",
+   "gainDb": -18,
+   "layer": "texture",
+   "durationFrames": 5,
+   "fit": "Auditioned: 0.175 s, one event, peak -1.0 dBFS, no loop, no tail: it is the single small drip the brief asks for. Not listened.",
+   "note": "Library file 0.175 s, peak -1.0.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-SEA-SH21",
+   "shot": "B04-SH21",
+   "frame": 1270,
+   "anchorFrame": 1270,
+   "onsetSec": 0,
+   "brief": "AMB-SEA returns at normal level.",
+   "id": "nature_open-sea-plank_01",
+   "origin": "generated",
+   "gainDb": -18,
+   "layer": "ambience",
+   "durationFrames": 99,
+   "fileOffsetSec": 0.0,
+   "note": "File offset 0; stops at the SH22 cut (no sea from f1369 to the end).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1270,
+     -24
+    ],
+    [
+     1275,
+     -18
+    ],
+    [
+     1360,
+     -18
+    ],
+    [
+     1369,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-10",
+   "shot": "B04-SH21",
+   "frame": 1346,
+   "anchorFrame": 1346,
+   "onsetSec": 0.0,
+   "brief": "One dry 'downgrade' pluck, two notes bending down, 0.5 s, close; deflated, a shrug.",
+   "id": "comedy_pluck-bend-down-two-note_01",
+   "origin": "library",
+   "gainDb": -16,
+   "layer": "texture",
+   "durationFrames": 25,
+   "fit": "Auditioned: a dry two-note plucked bend-down, peak -1.0, decays naturally in 0.8 s; the shape (a short pluck that droops) is what the brief names, and it is 0.34 s longer than briefed, so the cue ends it with a fade. Not listened: whether it is two notes was not confirmed by ear.",
+   "note": "Library file 0.84 s (brief 0.5 s): pitch measured falling 161 to 144 Hz, then a faint low part; decays to -27 dB by 0.8 s. Editor fades it at f1361 (15 f in).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1346,
+     -16
+    ],
+    [
+     1358,
+     -16
+    ],
+    [
+     1368,
+     -45
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-HOME",
+   "shot": "B05-SH22",
+   "frame": 1369,
+   "anchorFrame": 1369,
+   "onsetSec": 0,
+   "brief": "A crackling small fireplace and a slow soft wooden mantel clock tick about once a second, close warm room; home, safe, old.",
+   "id": "room_fire-clock-cosy_01",
+   "origin": "generated",
+   "gainDb": -11,
+   "layer": "ambience",
+   "durationFrames": 401,
+   "note": "File 13.9 s (loop, 1.5 s seam), measured LUFS -21.75 because the clock ticks are peak-limited; the hearth and clock are the only sound after MUS-05 drops at f1599. Gain -11 aims dV about 18; lower to -17 under L19 if Editor wants (levels.checks B05).",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1369,
+     -14
+    ],
+    [
+     1380,
+     -11
+    ],
+    [
+     1600,
+     -11
+    ],
+    [
+     1608,
+     -15
+    ],
+    [
+     1709,
+     -15
+    ],
+    [
+     1735,
+     -9
+    ],
+    [
+     1770,
+     -9
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-05",
+   "shot": "B05-SH22",
+   "frame": 1372,
+   "anchorFrame": 1372,
+   "onsetSec": 0.02,
+   "brief": "The theme resolved, warm and complete, slower; relief.",
+   "id": "bed_musicbox-lullaby-resolved_01",
+   "origin": "generated",
+   "gainDb": -21,
+   "layer": "bed",
+   "durationFrames": 227,
+   "note": "File 10 s (eighths at 0.36 s on the 84 BPM grid). Drops out at f1599 (half a beat of silence before L19): hard cut with a 4 f fade.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1372,
+     -21
+    ],
+    [
+     1595,
+     -21
+    ],
+    [
+     1599,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-11",
+   "shot": "B05-SH23",
+   "frame": 1502,
+   "anchorFrame": 1502,
+   "onsetSec": 0.0,
+   "brief": "A tiny fabric rustle of the cat shifting on the cushion, 0.3 s, very close and soft; it heard its name.",
+   "id": "foley_cat-cushion-rustle_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "texture",
+   "durationFrames": 18,
+   "note": "File 0.6 s, rustle for about 0.5 s (brief 0.3 s). The file is hot (peak-normalised from -17), so the gain is low.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-12",
+   "shot": "B05-SH24",
+   "frame": 1658,
+   "anchorFrame": 1658,
+   "onsetSec": 0.0,
+   "brief": "A soft cushion squash, a slow feather-cushion 'pfff' exhale with a fabric creak, 0.4 s, close; comfy and funny.",
+   "id": "foley_feather-cushion-pfff_01",
+   "origin": "generated",
+   "gainDb": -24,
+   "layer": "texture",
+   "durationFrames": 36,
+   "note": "File 1.2 s: the exhale swells to full by 0.3 s and ends at about 1.0 s (brief 0.4 s). Longer than briefed, so a slow pfff, not a short squash; a fabric creak was not verified.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-06",
+   "shot": "B05-SH24",
+   "frame": 1669,
+   "anchorFrame": 1735,
+   "onsetSec": 2.19,
+   "brief": "The music box's last phrase, slow, ending on a soft final chime at about f1735 that rings to the end.",
+   "id": "bed_musicbox-last-phrase-chime_01",
+   "origin": "generated",
+   "gainDb": -20,
+   "layer": "bed",
+   "durationFrames": 101,
+   "note": "File 4.15 s cut from an 8 s take: the final ringing note is at 2.19 s, so start f1669 puts it on f1735. About 70 BPM (a deliberate slow-down). Gain -20 under L19, up to -6 at the chime (gap after f1709); the tail rings to f1770. Chime pitch and 'final' character not verified by ear.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1669,
+     -20
+    ],
+    [
+     1707,
+     -20
+    ],
+    [
+     1733,
+     -6
+    ],
+    [
+     1770,
+     -6
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-13",
+   "shot": "B05-SH24",
+   "frame": 1716,
+   "anchorFrame": 1716,
+   "onsetSec": 0.0,
+   "brief": "One soft, slower, older purr, 1.0 s, close; its tail sits over the chime.",
+   "id": "creature_cat-purr-old-slow_01",
+   "origin": "generated",
+   "gainDb": -6,
+   "layer": "accent",
+   "durationFrames": 30,
+   "note": "File 1.0 s, 200/300 ms fades; ends f1746 over the MUS-06 chime (f1735).",
+   "listened": "no"
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/edu/EDU-EP46-SHORT-draft-stem-v1.wav",
+   "reason": "stem baked by short/sound-mix.py from this sheet"
+  }
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/ep46/stems/voice.wav",
+   "bed": "out/ep46/stems/bed.wav",
+   "ambience": "out/ep46/stems/ambience.wav",
+   "texture": "out/ep46/stems/texture.wav",
+   "accent": "out/ep46/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.03,
+    "toSec": 9.15
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.03,
+    "toSec": 9.15
+   },
+   {
+    "beat": "B01",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.03,
+    "toSec": 9.15
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 0.03,
+    "toSec": 9.15
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 9.41,
+    "toSec": 25.74
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 9.41,
+    "toSec": 25.74
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 9.41,
+    "toSec": 25.74
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 9.41,
+    "toSec": 25.74
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 26.0,
+    "toSec": 37.56
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 26.0,
+    "toSec": 37.56
+   },
+   {
+    "beat": "B03",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 26.0,
+    "toSec": 37.56
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 26.0,
+    "toSec": 37.56
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 37.82,
+    "toSec": 45.48
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 37.82,
+    "toSec": 45.48
+   },
+   {
+    "beat": "B04",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 37.82,
+    "toSec": 45.48
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 37.82,
+    "toSec": 45.48
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 45.74,
+    "toSec": 56.97
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 45.74,
+    "toSec": 56.97
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 45.74,
+    "toSec": 56.97
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 45.74,
+    "toSec": 56.97
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 20,
+    "fromSec": 37.82,
+    "toSec": 42.17,
+    "note": "L15 bold line: near silence under it (AMB-SEA-SH20 -18 dB)"
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "peak",
+    "min": 30,
+    "fromSec": 21.73,
+    "toSec": 22.1,
+    "note": "silence under 'จม' (SH10 f652-f663): ambience, music and sfx all out"
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "peak",
+    "min": 30,
+    "fromSec": 21.73,
+    "toSec": 22.1
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "peak",
+    "min": -6,
+    "max": 3,
+    "fromSec": 18.0,
+    "toSec": 19.0,
+    "note": "SFX-06 purr in the silent L06 slot (f540-f570): the sound is the line"
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "min": -9,
+    "max": 3,
+    "fromSec": 57.2,
+    "toSec": 58.2,
+    "note": "SFX-13 older purr in the gap after L19, softer than the chime"
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "peak",
+    "min": 0,
+    "fromSec": 57.0,
+    "toSec": 58.7,
+    "note": "MUS-06 final chime f1735 (57.8 s): release return, not above the voice"
+   }
+  ]
+ }
+}

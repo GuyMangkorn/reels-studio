@@ -1,0 +1,40 @@
+SH01/SH11/SH17/SH20 K-SEA-CLOSE [in] eye (0.21, 0.62, 1.62) look (0.05, 0.36, 0) fov 42 f 2500.9: cat_head (848,827); cat_top (540,670); cat_feet (467,1366)
+SH01/SH11/SH17/SH20 K-SEA-CLOSE [out] eye (0.2, 0.6, 1.5) look (0.05, 0.36, 0) fov 42 f 2500.9: cat_head (873,816); cat_top (540,646); cat_feet (461,1398)
+SH02 swipe insert [in] eye (0.62, 0.55, 1.05) look (0.36, 0.02, 0.08) fov 40 f 2637.6: paw_contact (515,874); paw_top (512,390); scratch1 (328,852); scratch3 (707,897); cat_head (439,-432) OUT
+SH02 swipe insert [out] eye (0.52, 0.55, 1.05) look (0.36, 0.02, 0.08) fov 40 f 2637.6: paw_contact (524,875); paw_top (522,382); scratch1 (328,860); scratch3 (723,889); cat_head (411,-462) OUT
+SH03 aerial [in] eye (0.3, 1.5, 2.6) look (0, 0.2, 0) fov 50 f 2058.7: cat_top (577,728); plank_l (5,1005); plank_r (1105,1065) OUT near-band; ring_l (-732,1009) OUT; ring_r (1998,1166) OUT BAND
+SH03 aerial [out] eye (0.6, 12, 3.0) look (0, 0, 0) fov 50 f 2058.7: cat_top (549,938); plank_l (409,931); plank_r (672,982); ring_l (217,897); ring_r (869,1024)
+SH04 bubble close [in] eye (0.05, 0.7, 1.6) look (-0.05, 0.55, 0) fov 42 f 2500.9: cat_head (615,952); cat_ears (616,661); cat_feet (613,1699); bubble_c (340,465); bubble_tl (129,301); bubble_br (551,628)
+SH04 bubble close [out] eye (0.05, 0.69, 1.5) look (-0.05, 0.55, 0) fov 42 f 2500.9: cat_head (620,951); cat_ears (621,640); cat_feet (618,1748); bubble_c (326,430); bubble_tl (101,256); bubble_br (552,605)
+SH05 deck bismarck [in] eye (0.35, 0.8, 2.4) look (0.05, 0.62, 0) fov 40 f 2637.6: cat_head (760,653); cat_top (485,477); tarp_l (-582,879) OUT; tarp_r (1577,892) OUT; barrel_tip (1459,37) OUT
+SH05 deck bismarck [out] eye (0.33, 0.79, 2.2) look (0.05, 0.62, 0) fov 40 f 2637.6: cat_head (780,624); cat_top (480,433); tarp_l (-689,872) OUT; tarp_r (1689,886) OUT; barrel_tip (1484,12) OUT
+SH06/SH10/SH12 K-SHIP-WIDE [in] eye (0, 1.4, 0) look (0, -2.27, -50) fov 42 f 2500.9: hull_l (40,847); hull_r (1040,847); card_top (540,605)
+SH06/SH10/SH12 K-SHIP-WIDE [out] eye (0, 1.4, -1.5) look (0, -2.27, -50) fov 42 f 2500.9: hull_l (24,843); hull_r (1056,843); card_top (540,593)
+SH07 lift [in] eye (0.21, 0.55, 1.85) look (0.05, 0.25, 0) fov 42 f 2500.9: cat_head_cling (742,789); cat_feet (475,1179) BAND; mitten_l (305,968); mitten_r (630,972); held_top_l64 (464,-563) OUT; hull_edge (574,-99) OUT
+SH07 lift [out] eye (0.21, 0.62, 1.75) look (0.05, 0.45, 0) fov 42 f 2500.9: cat_head_cling (752,1061) near-band; cat_feet (471,1469); mitten_l (292,1249) BAND; mitten_r (634,1256) BAND; held_top_l64 (463,-306) OUT; hull_edge (578,128) LABEL
+SH08 K-SAILOR-CARRY [in] eye (0.35, 1.2, 3.0) look (0.05, 1.08, 0) fov 42 f 2500.9: cap_top (498,274); face (499,519)
+SH08 K-SAILOR-CARRY [out] eye (0.15, 1.2, 3.0) look (0.05, 1.08, 0) fov 42 f 2500.9: cap_top (498,271); face (498,516)
+SH09 engine [in] eye (0.2, 1.15, 2.55) look (0.1, 0.9, 0) fov 40 f 2637.6: pipe_top (423,823); cat_head_est (754,813)
+SH09 engine [out] eye (0.18, 1.12, 2.3) look (0.1, 0.9, 0) fov 40 f 2637.6: pipe_top (410,807); cat_head_est (780,795)
+SH13 hangar pull-back [in] eye (0.25, 0.55, 3.0) look (0.0, 0.3, 0) fov 40 f 2637.6: cat_head (700,400); cat_ears (674,310); blanket_l (169,800); blanket_r (861,801); swordfish_top (871,277); wing_l (-94,361) OUT; wing_r (1895,337) OUT
+SH13 hangar pull-back [out] eye (0.9, 1.3, 7.0) look (-0.3, 0.85, -2) fov 40 f 2637.6: cat_head (619,968); cat_ears (608,931); blanket_l (400,1144) BAND; blanket_r (671,1149) BAND; swordfish_top (906,538); wing_l (120,605); wing_r (1757,586) OUT
+SH14 K-PAT (CD19 fix) [in] eye (0, 0.95, 3.3) look (-0.02, 0.78, 0) fov 40 f 2637.6: cap_top (815,248); cat_head (422,954); cat_chin (422,997); crate_top (405,1233) BAND
+SH14 K-PAT (CD19 fix) [out] eye (0, 0.94, 3.1) look (-0.02, 0.78, 0) fov 40 f 2637.6: cap_top (833,202); cat_head (415,954); cat_chin (415,1000); crate_top (395,1253) BAND
+SH15 hips [in] eye (-0.05, 1.0, 4.6) look (0.08, 0.85, 0) fov 40 f 2637.6: cap_top (678,309); face (678,483); feet (676,1443); cat_head (397,1016); crate_top (391,1190) BAND
+SH15 hips [out] eye (-0.05, 1.0, 4.3) look (0.08, 0.85, 0) fov 40 f 2637.6: cap_top (688,263); face (688,449); feet (686,1476); cat_head (388,1020); crate_top (381,1208) BAND
+SH16 cat close [in] eye (0.2, 0.9, 1.6) look (0.1, 0.74, 0) fov 40 f 2637.6: cat_head (788,830); cat_top (540,663); crate_front (292,1536)
+SH16 cat close [out] eye (0.19, 0.89, 1.48) look (0.1, 0.74, 0) fov 40 f 2637.6: cat_head (808,819); cat_top (540,639); crate_front (268,1596)
+SH21 tally insert [in] eye (0.3, 0.5, 2.2) look (0.08, 0.1, 0) fov 40 f 2637.6: scratch1 (773,1016); scratch3 (975,1019); qmark (776,867); cat_head (712,320); cat_ears (627,154); cat_feet (447,981)
+SH21 tally insert [out] eye (0.29, 0.5, 2.1) look (0.08, 0.1, 0) fov 40 f 2637.6: scratch1 (785,1020); scratch3 (997,1024); qmark (788,864); cat_head (720,289); cat_ears (631,114); cat_feet (443,982)
+SH22 K-HOME [in] eye (0.25, 0.75, 2.6) look (-0.05, 0.3, 0) fov 40 f 2637.6: cushion_front_top (531,1123) BAND; cat_head (843,822); fire (247,665)
+SH22 K-HOME [out] eye (0.24, 0.73, 2.42) look (-0.05, 0.3, 0) fov 40 f 2637.6: cushion_front_top (527,1141) BAND; cat_head (866,812); fire (238,647)
+SH23 newspaper close [in] eye (0.6, 0.5, 1.6) look (0.35, 0.16, 0.0) fov 40 f 2637.6: newspaper (967,1029); cat_head (360,493); cushion_front_top (64,961)
+SH23 newspaper close [out] eye (0.58, 0.49, 1.52) look (0.35, 0.16, 0.0) fov 40 f 2637.6: newspaper (981,1029); cat_head (350,467); cushion_front_top (33,966)
+SH24 squash push [in] eye (0.2, 0.4, 2.2) look (0.0, 0.12, 0) fov 40 f 2637.6: cushion_front_pre (470,858); cushion_front_post (471,1055); rim_post (16,1015); cat_head_pre (845,563); cat_head_post (843,726); cat_top_pre (534,375); cat_top_post (534,538)
+SH24 squash push [out] eye (0.18, 0.37, 1.95) look (0.0, 0.1, 0) fov 40 f 2637.6: cushion_front_pre (457,815); cushion_front_post (458,1046); rim_post (-65,997) OUT; cat_head_pre (887,482); cat_head_post (884,667); cat_top_pre (533,267); cat_top_post (534,454)
+R2 SH02 swipe insert [in] eye (0.53, 0.55, 1.05) look (0.27, 0.02, 0.08) fov 40 f 2637.6: paw_contact (415,742); paw_top (404,299); gouge_new (388,776); gouge_old (746,816)
+R2 SH02 swipe insert [out] eye (0.43, 0.55, 1.05) look (0.27, 0.02, 0.08) fov 40 f 2637.6: paw_contact (391,742); paw_top (378,291); gouge_new (372,779); gouge_old (743,805)
+R2 SH21 tally insert (= SH02 out) [in] eye (0.43, 0.55, 1.05) look (0.27, 0.02, 0.08) fov 40 f 2637.6: gouge_new (372,779); gouge_old (743,805); q_top (764,282); q_foot (754,532); sit_paw (216,731)
+R2 SH21 tally insert (= SH02 out) [out] eye (0.43, 0.55, 1.05) look (0.27, 0.02, 0.08) fov 40 f 2637.6: gouge_new (372,779); gouge_old (743,805); q_top (764,282); q_foot (754,532); sit_paw (216,731)
+R2 SH21-B loaf [in] eye (0.3, 0.5, 2.2) look (0.08, 0.1, 0) fov 40 f 2637.6: gouge_new (666,994); gouge_old (860,998); q_top (865,733); q_foot (863,855); loaf_head (745,594); tail_tip (47,951)
+R2 SH21-B loaf [out] eye (0.29, 0.5, 2.17) look (0.08, 0.1, 0) fov 40 f 2637.6: gouge_new (668,995); gouge_old (864,999); q_top (870,730); q_foot (867,853); loaf_head (748,589); tail_tip (40,951)

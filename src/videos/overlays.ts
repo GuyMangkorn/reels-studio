@@ -1,6 +1,7 @@
 import type {ComponentType} from 'react';
 import {CardsBaseline} from '../kit/cards/kit/baseline-sheet';
 import {CardsCatalog} from '../kit/cards/kit/catalog';
+import {ShipCatSheet} from '../kit/cards/kit/ship-cat-sheet';
 import {CrimeCatalog} from '../kit/cards/sets/crime/sheet';
 import {WendigoChrome} from './wendigo/chrome';
 import {CoverOverlay} from './cover-overlay';
@@ -15,10 +16,11 @@ import {Edu44Chrome} from './edu-ep44/chrome';
 import {Edu42Chrome} from './edu-ep42/chrome';
 import {Edu35Chrome} from './edu-ep35/chrome';
 import {Edu45Chrome} from './edu-ep45/chrome';
+import {Ep46Episode, Ep46News} from './ep46-sets/news';
 
 /**
  * Episode chrome layers by name (`VideoDefinition.overlay`). A name, not a component, because composition props are
  * serialised between the bundle and the renderer and a function does not survive that. One entry per episode that
  * draws SVG chrome above its scenes on the composition clock.
  */
-export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-crime': CrimeCatalog, wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome};
+export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome};
