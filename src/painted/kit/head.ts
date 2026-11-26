@@ -395,6 +395,9 @@ const browShape = (brow: FaceLook['brow'], xAt: (u: number) => number, inner: nu
 const browHairs = (brow: FaceLook['brow'], xAt: (u: number) => number, inner: number, outer: number, dir: number): Pt[][] =>
   browLine(brow, xAt, inner, outer, 14).slice(0, 12).map(({x, y, w}, i): Pt[] => [[x - dir * 0.01, y + w * (0.3 + 0.08 * (i % 2))], [x + dir * (0.03 + 0.006 * (i % 3)), y - w * (0.38 + 0.08 * ((i + 1) % 2))]]);
 
+/** Turn (radians) where the nose changes from the front marks to the turned nose at the cheek line; exactly one of them is drawn. */
+const NOSE_TURN = (45 * Math.PI) / 180;
+
 /** Front nose marks; shadow side is screen-right. */
 const lookNose = (lk: FaceLook, fill: Fill, ink: Ink, skin: string, line: string) => {
   const shade = mixColor(skin, '#7a4a38', 0.28);
@@ -601,8 +604,9 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
     const vs = [-0.2, 0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.12];
     const far = vs.map((v): Pt => [turnU(turn, -sg * headRho(v) * 0.995, v), v]);
     const inn = vs.map((v, i): Pt => [far[i][0] + sg * 0.36 * sn * Math.max(0.06, 1 - ((v - 0.45) / 0.85) ** 2), v]).reverse();
-    // Late turn: the far cheek edge has swung to the middle of the head and the shade read as a stripe down it; it fades out by 75 deg.
-    const cheekOp = 95 * (1 - quarterLate((turn * 180) / Math.PI));
+    // Late turn: the far cheek edge swings toward the middle of the head and the shade reads as a stripe down the face, splitting it in two
+    // halves (KIT-ANGLES check, user 26 Nov 2026); it fades from 45 deg and is gone by 60 (was 60-75 via quarterLate).
+    const cheekOp = 95 * (1 - smooth01(45, 60, Math.abs((turn * 180) / Math.PI)));
     if (cheekOp > 1) glaze(p, 7_650_000 + seed, mixColor(skin, '#6a3f2c', 0.3), cheekOp, R([...far, ...inn]), {border: 0.3, bleed: 0.1});
     // Chewing: the facing cheek swells (a warm round shade over the cheek and a short crease round its lower edge).
     const chewT = Math.min(1, face.chew ?? 0);
@@ -611,13 +615,15 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
       glaze(p, 7_660_000 + seed, mixColor(skin, '#d9806a', 0.4), 70 + 60 * chewT, R(bulge), {border: 0.3, bleed: 0.08});
       inkLine(p, seed * 100 + 97, R(Array.from({length: 7}, (_, i): Pt => [cc + sg * (0.04 + 0.17 * Math.cos(0.4 + (i / 6) * 1.7)), 0.52 + 0.17 * Math.sin(0.4 + (i / 6) * 1.7)])), {weight: 0.7 + 0.3 * chewT, curve: 0.5, closed: false, color: mixColor(lineOf(skin, L), '#a4504a', 0.3)});
     }
-    // The tip stands at most 0.09 past the cheek line (0.14 past 50 deg, where it is the only nose; VA04): unchanged up to 45 deg, no beak at 60.
-    const u0 = turnU(turn, 0, 0.3), tip = sg * Math.min(Math.abs(u0 + sg * (0.2 + 0.2 * sn)), headRho(0.36) + (Math.abs(turn) > (50 * Math.PI) / 180 ? 0.14 : 0.09));
-    const nose: Pt[] = [[u0, 0.14], [tip, 0.36], [tip - sg * 0.05, 0.42], [u0 + sg * 0.04, 0.45]];
-    solid(p, seed * 100 + 98, skin, R(nose), 3, L ? 0 : 0.04, 0.2);
-    inkLine(p, seed * 100 + 98, R(nose.slice(1)), {weight: 0.9, curve: 0.3, closed: false, color: lineOf(skin, L)});
-    // Past 50 deg the front nose marks are off (above): the turned nose carries a nostril, as the profile nose does.
-    if (Math.abs(turn) > (50 * Math.PI) / 180) inkLine(p, seed * 100 + 99, R([[tip - sg * 0.1, 0.39], [tip - sg * 0.18, 0.415]]), {weight: 0.9, curve: 0.3, closed: false, color: lineOf(skin, L)});
+    // One nose per angle (user, 26 Nov 2026: up to 45 deg the turned tip drew a second nose line beside the front marks). Up to NOSE_TURN the
+    // front marks (below) are the nose; past it the turned nose stands at most 0.14 past the cheek line with a nostril, as the profile nose does (VA04).
+    if (Math.abs(turn) > NOSE_TURN) {
+      const u0 = turnU(turn, 0, 0.3), tip = sg * Math.min(Math.abs(u0 + sg * (0.2 + 0.2 * sn)), headRho(0.36) + 0.14);
+      const nose: Pt[] = [[u0, 0.14], [tip, 0.36], [tip - sg * 0.05, 0.42], [u0 + sg * 0.04, 0.45]];
+      solid(p, seed * 100 + 98, skin, R(nose), 3, L ? 0 : 0.04, 0.2);
+      inkLine(p, seed * 100 + 98, R(nose.slice(1)), {weight: 0.9, curve: 0.3, closed: false, color: lineOf(skin, L)});
+      inkLine(p, seed * 100 + 99, R([[tip - sg * 0.1, 0.39], [tip - sg * 0.18, 0.415]]), {weight: 0.9, curve: 0.3, closed: false, color: lineOf(skin, L)});
+    }
   };
   if (turn) {
     paintTurnedShell();
@@ -700,8 +706,8 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
   if (lk) {
     part = 56;
     line = 56;
-    // Past 50 deg the turned nose at the cheek line is the nose (VA04): the front marks would sit inside it as a second nose.
-    if (Math.abs(turn) <= (50 * Math.PI) / 180) {
+    // Past NOSE_TURN the turned nose at the cheek line is the nose (VA04): the front marks would sit inside it as a second nose.
+    if (Math.abs(turn) <= NOSE_TURN) {
       if (det) {
         // sideDetail (18 Nov 2026): the look's nose 30% larger about its base and a faint bridge shade, so the front nose matches the profile nose.
         const S = (pts: Pt[]): Pt[] => pts.map(([u, v]): Pt => [u * 1.3, 0.4 + (v - 0.4) * 1.3]);

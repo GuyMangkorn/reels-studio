@@ -609,7 +609,21 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
       fillL(sockC, SLq(limb(at(0.84), [ankle[0], ankle[1] - 0.005], 0.07, 0.066)), true);
       fillL(legColor(far), SLq(limb(knee, at(0.16), 0.095, 0.1)), true);
     } else if (!hide) fillL(legColor(far), SLq(limb(knee, ankle, 0.095, 0.08)), true);
-    if (c > 0.2 || mode) fillL(legColor(far), SLq(ell(knee[0], knee[1], near ? 0.064 : hide || legsOver ? 0.056 : 0.05, near ? 0.064 : hide || legsOver ? 0.056 : 0.05, 12)), false);
+    // Round knee joint (user, 26 Nov 2026): a bent leg's two tubes met at a hard corner with a notch on the outside of the bend. A disc a little
+    // wider than the tube ends covers the join, and an ink arc on the outer side of the bend draws the knee round (walk and kicks included).
+    const ta = [knee[0] - hip[0], knee[1] - hip[1]], tb = [ankle[0] - knee[0], ankle[1] - knee[1]], la = Math.hypot(ta[0], ta[1]) || 1, lb = Math.hypot(tb[0], tb[1]) || 1;
+    const bendA = Math.acos(Math.max(-1, Math.min(1, (ta[0] * tb[0] + ta[1] * tb[1]) / (la * lb))));
+    // The part and line counters are put back where the old knee left them, so every later mark keeps its seed.
+    {
+      const part0 = part, kr = near ? 0.064 : hide || legsOver ? 0.056 : 0.05;
+      fillL(legColor(far), SLq(ell(knee[0], knee[1], kr, kr, 16)), false);
+      if (!(c > 0.2 || mode)) part = part0;
+      if (bendA > 0.03 && !sil) {
+        const ox = ta[0] / la - tb[0] / lb, oy = ta[1] / la - tb[1] / lb, th = Math.atan2(oy, ox), half = bendA / 2 + 0.12;
+        const arc = Array.from({length: 9}, (_, i): Pt => { const a = th - half + (2 * half * i) / 8; return [knee[0] + kr * Math.cos(a), knee[1] + kr * Math.sin(a)]; });
+        inkLine(p, seed * 1000 + line + 1, SLq(arc), {closed: false, weight: L ? palOf(L).lineOuter : 1.0, curve: 0.5, color: lineOf(toneOf(legColor(far), L), L)});
+      }
+    }
     if (hide || (pHem !== undefined && ankle[1] > pHem)) continue; // a foot lifted behind a skirt is under the cloth, not beside it
     if (c > 0.4) {
       // Crouched: the cloth bunches behind the knee (two short creases on the thigh just above it).
