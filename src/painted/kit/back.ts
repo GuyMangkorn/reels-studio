@@ -510,7 +510,12 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
     fill(hc2, H2([...arcBack(1.32, 1.46), [1.3, 0.55], [1.16, 1.12], [0.7, 1.3], [0, 1.34], [-0.7, 1.3], [-1.16, 1.12], [-1.3, 0.55]]), true, 8);
     stroke(hc2, H2([[0, -1.4], [0.04, -0.4], [0, 0.5], [0, 1.28]]), 1.0);
   } else if (cut === 'balding') {
-    hairFill(style.hair, [[-0.98, -0.1], [-0.92, 0.5], [-0.5, 0.88], [0.5, 0.88], [0.92, 0.5], [0.98, -0.1], [0.84, 0.3], [0.5, 0.62], [-0.5, 0.62], [-0.84, 0.3]]);
+    // Horseshoe fringe round the back of the skull: the outer edge follows the head outline from temple height down to the nape, the upper
+    // edge is one smooth arc (a thin angular band read as a moustache from behind; KIT-ANGLES check, user 26 Nov 2026).
+    const vs = [-0.15, 0.1, 0.35, 0.6, 0.8, 0.95];
+    const outer = vs.map((v): Pt => [rhoH(v) * 0.99, v]);
+    const upper: Pt[] = [[0.9, -0.05], [0.78, 0.24], [0.52, 0.42], [0.2, 0.5], [-0.2, 0.5], [-0.52, 0.42], [-0.78, 0.24], [-0.9, -0.05]];
+    hairFill(style.hair, [...outer.map(([u, v]): Pt => [-u, v]), ...outer.slice().reverse(), ...upper]);
   } else if (cut === 'bob') {
     hairFill(style.hair, [...arcBack(1.14, 1.16), [1.16, 0.7], [0.86, 0.84], [0, 0.88], [-0.86, 0.84], [-1.16, 0.7]], true);
   } else if (cut === 'long') {

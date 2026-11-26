@@ -601,8 +601,9 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
     const vs = [-0.2, 0, 0.2, 0.4, 0.6, 0.8, 1.0, 1.12];
     const far = vs.map((v): Pt => [turnU(turn, -sg * headRho(v) * 0.995, v), v]);
     const inn = vs.map((v, i): Pt => [far[i][0] + sg * 0.36 * sn * Math.max(0.06, 1 - ((v - 0.45) / 0.85) ** 2), v]).reverse();
-    // Late turn: the far cheek edge has swung to the middle of the head and the shade read as a stripe down it; it fades out by 75 deg.
-    const cheekOp = 95 * (1 - quarterLate((turn * 180) / Math.PI));
+    // Late turn: the far cheek edge swings toward the middle of the head and the shade reads as a stripe down the face, splitting it in two
+    // halves (KIT-ANGLES check, user 26 Nov 2026); it fades from 45 deg and is gone by 60 (was 60-75 via quarterLate).
+    const cheekOp = 95 * (1 - smooth01(45, 60, Math.abs((turn * 180) / Math.PI)));
     if (cheekOp > 1) glaze(p, 7_650_000 + seed, mixColor(skin, '#6a3f2c', 0.3), cheekOp, R([...far, ...inn]), {border: 0.3, bleed: 0.1});
     // Chewing: the facing cheek swells (a warm round shade over the cheek and a short crease round its lower edge).
     const chewT = Math.min(1, face.chew ?? 0);
