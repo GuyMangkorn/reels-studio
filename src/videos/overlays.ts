@@ -16,6 +16,7 @@ import {Edu44Chrome} from './edu-ep44/chrome';
 import {Edu42Chrome} from './edu-ep42/chrome';
 import {Edu35Chrome} from './edu-ep35/chrome';
 import {Edu45Chrome} from './edu-ep45/chrome';
+import {Edu47Chrome} from './edu-ep47/chrome';
 import {Ep46Episode, Ep46News} from './ep46-sets/news';
 
 /**
@@ -23,4 +24,4 @@ import {Ep46Episode, Ep46News} from './ep46-sets/news';
  * serialised between the bundle and the renderer and a function does not survive that. One entry per episode that
  * draws SVG chrome above its scenes on the composition clock.
  */
-export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome};
+export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, wendigo: WendigoChrome, covers: CoverOverlay, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome, edu47: Edu47Chrome};

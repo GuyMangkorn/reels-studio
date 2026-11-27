@@ -1,0 +1,30 @@
+{
+ "CK-DOCTOR": {
+  "hash": "5c2cfcd3597a807d",
+  "result": "pass"
+ },
+ "LF-BALL": {
+  "hash": "cbd5260e5aa42650",
+  "result": "pass"
+ },
+ "LF-BOOK": {
+  "hash": "c5c0e4cecc742906",
+  "result": "pass"
+ },
+ "LF-DUSK": {
+  "hash": "157ca1b6533c2ae9",
+  "result": "pass"
+ },
+ "LF-QUAY": {
+  "hash": "2c3f863388d28efd",
+  "result": "pass"
+ },
+ "LF-SHOP": {
+  "hash": "b0846d88497f4992",
+  "result": "pass"
+ },
+ "LF-YARD": {
+  "hash": "9f35c6d2685c1504",
+  "result": "pass"
+ }
+}
