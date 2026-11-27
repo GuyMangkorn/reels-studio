@@ -1,0 +1,803 @@
+{
+ "deliverable": "EDU-EP47-SHORT",
+ "script": "EDU-EP47-SCRIPT-R2 (FACTCHECK-R2 pass; no trim)",
+ "revision": "EDU-EP47-VOICE-R1 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\", atempo 1.00 (user RV pick, 26 Nov 2026)",
+ "casting": {
+  "NARR": "Kore",
+  "DOCTOR": "Puck (Upbeat), L04",
+  "COUNT": "Algieba (Smooth), L06 L10 L15"
+ },
+ "picks": {
+  "L04": "L04_DOCTOR_t1",
+  "L06": "L06_COUNT_t1",
+  "L10": "L10_COUNT_t1",
+  "L15": "L15_COUNT_t1"
+ },
+ "apiCalls": 7,
+ "apiCallsNote": "1 R1 narrator read (discarded), 5 character takes (reused, text identical in R2; L15 t2 unused), 1 R2 narrator read",
+ "track": {
+  "file": "public/narration/EDU-EP47-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU-EP47/voice/",
+  "build": "scripts/edu-series/ep47/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "gaps": {
+   "between lines": 0.26,
+   "before L15": 0.56,
+   "end hold": 2.0
+  },
+  "innerPausesShortened": {
+   "L03": [
+    [
+     0.91,
+     0.35,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     0.79,
+     0.31,
+     0.22
+    ]
+   ],
+   "L06": [
+    [
+     0.51,
+     0.71,
+     0.36
+    ],
+    [
+     1.67,
+     0.75,
+     0.36
+    ],
+    [
+     2.43,
+     0.54,
+     0.36
+    ]
+   ],
+   "L07": [
+    [
+     1.62,
+     0.41,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     2.29,
+     0.37,
+     0.22
+    ]
+   ],
+   "L11": [
+    [
+     1.13,
+     0.38,
+     0.22
+    ]
+   ],
+   "L13": [
+    [
+     1.31,
+     0.34,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     2.45,
+     0.31,
+     0.22
+    ]
+   ],
+   "L15": [
+    [
+     1.2,
+     0.7,
+     0.36
+    ]
+   ]
+  },
+  "speechEndSec": 52.69,
+  "totalSec": 54.69,
+  "narratorSpeechSec": 36.69,
+  "characterSpeechSec": 11.17,
+  "samplePeak": 0.841,
+  "loudness": {
+   "integratedLUFS": -16.2,
+   "LRA": 2.6,
+   "truePeakDBFS": -1.5
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 54.69,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 3.01,
+   "length": 2.98,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     0.66,
+     0.8
+    ],
+    [
+     1.05,
+     1.15
+    ],
+    [
+     1.9,
+     2.17
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "start": 3.33,
+   "end": 6.57,
+   "length": 3.24,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     3.47,
+     3.61
+    ],
+    [
+     3.76,
+     3.9
+    ],
+    [
+     5.87,
+     5.95
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 6.89,
+   "end": 10.38,
+   "length": 3.49,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     7.22,
+     7.3
+    ],
+    [
+     7.77,
+     7.99
+    ],
+    [
+     8.06,
+     8.15
+    ],
+    [
+     9.23,
+     9.44
+    ],
+    [
+     9.96,
+     10.04
+    ]
+   ]
+  },
+  "L04": {
+   "who": "DOCTOR",
+   "start": 10.7,
+   "end": 12.92,
+   "length": 2.22,
+   "activeRmsDb": -15.2,
+   "pausesTrackSec": [
+    [
+     11.86,
+     11.97
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 13.24,
+   "end": 15.76,
+   "length": 2.52,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     14.0,
+     14.22
+    ],
+    [
+     14.91,
+     14.99
+    ]
+   ]
+  },
+  "L06": {
+   "who": "COUNT",
+   "start": 16.08,
+   "end": 19.15,
+   "length": 3.07,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     16.56,
+     16.92
+    ],
+    [
+     17.37,
+     17.73
+    ],
+    [
+     17.74,
+     18.1
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "start": 19.47,
+   "end": 24.11,
+   "length": 4.64,
+   "activeRmsDb": -12.4,
+   "pausesTrackSec": [
+    [
+     20.26,
+     20.44
+    ],
+    [
+     21.06,
+     21.28
+    ],
+    [
+     21.79,
+     21.97
+    ],
+    [
+     22.15,
+     22.24
+    ],
+    [
+     22.93,
+     23.23
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 24.43,
+   "end": 27.12,
+   "length": 2.69,
+   "activeRmsDb": -14.9,
+   "pausesTrackSec": [
+    [
+     26.74,
+     26.84
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 27.44,
+   "end": 31.05,
+   "length": 3.61,
+   "activeRmsDb": -14.5,
+   "pausesTrackSec": [
+    [
+     29.29,
+     29.37
+    ],
+    [
+     29.7,
+     29.92
+    ]
+   ]
+  },
+  "L10": {
+   "who": "COUNT",
+   "start": 31.37,
+   "end": 33.5,
+   "length": 2.13,
+   "activeRmsDb": -14.1,
+   "pausesTrackSec": [
+    [
+     32.44,
+     32.58
+    ],
+    [
+     33.0,
+     33.14
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 33.82,
+   "end": 37.68,
+   "length": 3.86,
+   "activeRmsDb": -14.5,
+   "pausesTrackSec": [
+    [
+     34.24,
+     34.32
+    ],
+    [
+     34.52,
+     34.64
+    ],
+    [
+     34.92,
+     35.14
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 38.0,
+   "end": 39.58,
+   "length": 1.58,
+   "activeRmsDb": -16.2,
+   "pausesTrackSec": [
+    [
+     38.49,
+     38.6
+    ],
+    [
+     38.87,
+     38.95
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 39.9,
+   "end": 44.28,
+   "length": 4.38,
+   "activeRmsDb": -14.4,
+   "pausesTrackSec": [
+    [
+     41.18,
+     41.4
+    ],
+    [
+     41.63,
+     41.73
+    ],
+    [
+     42.48,
+     42.73
+    ],
+    [
+     43.38,
+     43.48
+    ],
+    [
+     43.54,
+     43.68
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "start": 44.6,
+   "end": 48.3,
+   "length": 3.7,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     44.87,
+     45.0
+    ],
+    [
+     45.3,
+     45.57
+    ],
+    [
+     45.9,
+     46.01
+    ],
+    [
+     46.66,
+     46.76
+    ],
+    [
+     47.02,
+     47.24
+    ],
+    [
+     47.5,
+     47.62
+    ],
+    [
+     47.8,
+     47.95
+    ]
+   ]
+  },
+  "L15": {
+   "who": "COUNT",
+   "start": 48.92,
+   "end": 52.66,
+   "length": 3.75,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     49.48,
+     49.64
+    ],
+    [
+     50.09,
+     50.45
+    ],
+    [
+     51.27,
+     51.39
+    ],
+    [
+     52.12,
+     52.23
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "คนยุโรป",
+    "onsetSec": 0.0,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "มัมมี่",
+    "onsetSec": 1.22,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "เป็นยา",
+    "onsetSec": 1.68,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "บดเป็นผง",
+    "onsetSec": 3.36,
+    "match": 0.88
+   },
+   {
+    "line": "L02",
+    "word": "ชงไวน์",
+    "onsetSec": 3.66,
+    "match": 0.5
+   },
+   {
+    "line": "L02",
+    "word": "หลายร้อยปี",
+    "onsetSec": 5.18,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L03",
+    "word": "ท่านเคานต์",
+    "onsetSec": 6.95,
+    "match": 0.7
+   },
+   {
+    "line": "L03",
+    "word": "ตกม้า",
+    "onsetSec": 7.72,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ช้ำ",
+    "onsetSec": 9.37,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ผงมัมมี่",
+    "onsetSec": 10.64,
+    "match": 0.88
+   },
+   {
+    "line": "L04",
+    "word": "ของแพง",
+    "onsetSec": 11.91,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ยาหม่อง",
+    "onsetSec": 13.48,
+    "match": 0.71
+   },
+   {
+    "line": "L05",
+    "word": "โลงศพ",
+    "onsetSec": 14.64,
+    "match": 0.8
+   },
+   {
+    "line": "L06",
+    "word": "อืม",
+    "onsetSec": 16.08,
+    "match": 0.33
+   },
+   {
+    "line": "L06",
+    "word": "รสชาติ",
+    "onsetSec": 16.71,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "โบราณ",
+    "onsetSec": 17.78,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L07",
+    "word": "ตกบันได",
+    "onsetSec": 20.32,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "วันต่อมา",
+    "onsetSec": 20.8,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ผ้าคลุม",
+    "onsetSec": 22.28,
+    "match": 0.57
+   },
+   {
+    "line": "L07",
+    "word": "สั่งเพิ่ม",
+    "onsetSec": 23.04,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ขายดี",
+    "onsetSec": 25.06,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "หาไม่ทัน",
+    "onsetSec": 26.32,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "พ่อค้า",
+    "onsetSec": 27.39,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ศพใหม่",
+    "onsetSec": 28.47,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ตากแห้ง",
+    "onsetSec": 29.07,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ขายว่า",
+    "onsetSec": 29.77,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ของแท้",
+    "onsetSec": 31.26,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "อียิปต์",
+    "onsetSec": 32.44,
+    "match": 0.86
+   }
+  ],
+  "B04": [
+   {
+    "line": "L11",
+    "word": "พีค",
+    "onsetSec": 34.22,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "มูมิยา",
+    "onsetSec": 35.25,
+    "match": 0.83
+   },
+   {
+    "line": "L11",
+    "word": "ตำราหมอ",
+    "onsetSec": 36.76,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ยางมะตอย",
+    "onsetSec": 38.11,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ธรรมชาติ",
+    "onsetSec": 38.88,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ก็ดำ",
+    "onsetSec": 40.2,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "แปลต่อกัน",
+    "onsetSec": 41.26,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ชื่อยา",
+    "onsetSec": 42.5,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ติดที่",
+    "onsetSec": 43.32,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "สรุป",
+    "onsetSec": 44.6,
+    "match": 0.75
+   },
+   {
+    "line": "L14",
+    "word": "กินศพ",
+    "onsetSec": 44.94,
+    "match": 0.6
+   },
+   {
+    "line": "L14",
+    "word": "แปลเพี้ยน",
+    "onsetSec": 47.45,
+    "match": 0.89
+   }
+  ],
+  "B05": [
+   {
+    "line": "L15",
+    "word": "ยางมะตอย",
+    "onsetSec": 48.9,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ฟังดู",
+    "onsetSec": 49.7,
+    "match": 0.8
+   },
+   {
+    "line": "L15",
+    "word": "น่ากิน",
+    "onsetSec": 50.87,
+    "match": 0.83
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "คนยุโรปเคยกินมัมมี่, เป็นยานะ",
+   "whisper": "คนยุโรปเคยกินมัมมี่เป็นยานะ",
+   "ratio": 1.0
+  },
+  "L02": {
+   "expected": "บดเป็นผง ชงไวน์ดื่ม กันมาหลายร้อยปี",
+   "whisper": "ดเป็นผงชงวายดื่มกันมาหลายร้อยปีอย",
+   "ratio": 0.88
+  },
+  "L03": {
+   "expected": "อย่างท่านเคานต์คนนี้ ตกม้าก่อนงานเต้นรำ ช้ำไปทั้งตัว",
+   "whisper": "างท่านเขาคนนี้ตกม้าก่อนงานเต้นรำช้ำไปทั้งตัวผ",
+   "ratio": 0.91
+  },
+  "L04": {
+   "expected": "ผงมัมมี่ ชงไวน์แดง, ของแพงนะขอรับ",
+   "whisper": "งมัมมี่ชงวายแดงของแพงนะขอรับ",
+   "ratio": 0.9
+  },
+  "L05": {
+   "expected": "เหมือนซื้อยาหม่อง, แต่ร้านนี้มีโลงศพหลังร้าน",
+   "whisper": "หมือนซื้อย้ามองแต่ร้านนี้มีลงศพหลังร้านอื",
+   "ratio": 0.92
+  },
+  "L06": {
+   "expected": "อืม, รสชาติ, โบราณดีนะ",
+   "whisper": "มรสชาติโบราณดีนะ",
+   "ratio": 0.94
+  },
+  "L07": {
+   "expected": "แต่วันรุ่งขึ้น ตกบันได, วันต่อมา สะดุดผ้าคลุมตัวเอง, สั่งเพิ่มอีก",
+   "whisper": "แต่วันรุ่งขึ้นตกบันไดวันต่อมาสะดุดเพราะกลุ่มตัวเองสั่งเพิ่มอีก",
+   "ratio": 0.93
+  },
+  "L08": {
+   "expected": "ผงมัมมี่ขายดี จนของแท้หาไม่ทัน",
+   "whisper": "ผงมัมมี่ขายดีจนของแท้หาไม่ทัน",
+   "ratio": 1.0
+  },
+  "L09": {
+   "expected": "พ่อค้าบางคนเลยเอาศพใหม่ ๆ มาตากแห้ง ขายว่าเป็นมัมมี่",
+   "whisper": "พ่อค้าบางคนเลยเอาศพใหม่ๆมาตากแห้งขายว่าเป็นมัมมี่",
+   "ratio": 1.0
+  },
+  "L10": {
+   "expected": "ของแท้จากอียิปต์นะ",
+   "whisper": "ของแท้จากอีจิปต์เนี่ย",
+   "ratio": 0.82
+  },
+  "L11": {
+   "expected": "แต่ที่พีคคือ ยามูมิยาของแท้ ในตำราหมออาหรับ,",
+   "whisper": "แต่ที่พีคคือยามูมียาของแท้ในตำราหมออารับค",
+   "ratio": 0.95
+  },
+  "L12": {
+   "expected": "คือยางมะตอยจากธรรมชาติ",
+   "whisper": "อยางมะตอยจากธรรมชาติม",
+   "ratio": 0.93
+  },
+  "L13": {
+   "expected": "มัมมี่ก็ดำคล้ายกัน แปลต่อกันไปมา ชื่อยาเลยไปติดที่มัมมี่",
+   "whisper": "ัมมี่ก็ดำคล้ายกันแปลต่อกันไปมาชื่อยาเลยไปติดที่มัมมี่",
+   "ratio": 0.99
+  },
+  "L14": {
+   "expected": "สรุปคือ กินศพกันมาหลายร้อยปี, เริ่มจากแปลเพี้ยน",
+   "whisper": "รุปคือกินสบกันมาหลายร้อยปีเริ่มจากแปลเพียน",
+   "ratio": 0.93
+  },
+  "L15": {
+   "expected": "ยางมะตอย, ฟังดูน่ากินขึ้นเยอะเลยนะ",
+   "whisper": "ยางมะตอยฟังดุหน้ากินขึ้นเยอะเลยนะ",
+   "ratio": 0.92
+  }
+ },
+ "whisperLineRepass": [
+  "L07",
+  "L08",
+  "L09"
+ ],
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}
