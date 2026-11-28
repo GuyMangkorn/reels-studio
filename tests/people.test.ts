@@ -20,18 +20,20 @@ const OLD_CUTS = ['short', 'tied', 'bob', 'hood', 'long'];
 const brush = new Proxy({}, {get: () => () => undefined}) as Brush;
 const FACE: FaceState = {brow: 'flat', eyes: 'dot', look: [0, 0], mouth: 'smile'};
 
-test('the library lists 10-17 templates covering men, women, children and older people, each with metadata', () => {
-  assert.ok(PERSON_IDS.length >= 10 && PERSON_IDS.length <= 17, `${PERSON_IDS.length} people`);
+test('the library lists 10-19 templates covering men, women, children, teens and older people, each with metadata', () => {
+  assert.ok(PERSON_IDS.length >= 10 && PERSON_IDS.length <= 19, `${PERSON_IDS.length} people`);
   assert.deepEqual(Object.keys(PEOPLE_INFO).sort(), [...PERSON_IDS].sort());
   const of = (group: string, gender?: string) => PERSON_IDS.filter((id) => PEOPLE_INFO[id].group === group && (!gender || PEOPLE_INFO[id].gender === gender));
   assert.ok(of('working-age', 'male').length >= 3, 'working-age men');
   assert.ok(of('working-age', 'female').length >= 2, 'working-age women');
   assert.equal(of('child', 'male').length, 1);
   assert.equal(of('child', 'female').length, 1);
+  assert.equal(of('teen', 'male').length, 1);
+  assert.equal(of('teen', 'female').length, 1);
   assert.equal(of('older', 'male').length, 1);
   assert.equal(of('older', 'female').length, 1);
   for (const id of PERSON_IDS) {
-    assert.match(id, /^[a-z]+-[a-z]+$/, 'stable English id');
+    assert.match(id, /^[a-z]+-[a-z0-9]+$/, 'stable English id');
     const info = PEOPLE_INFO[id];
     assert.ok(info.description.length > 30 && !info.description.includes('\n'), `${id} one-line description`);
     assert.ok(info.description.includes(PEOPLE[id].height.toFixed(2)), `${id} description states its height`);
@@ -53,12 +55,15 @@ test('seeds are unique and outside the WFOG / ZC range; no recurring cast entry 
   }
 });
 
-test('children are 1.2-1.35 m with a smaller head and shorter arms; adults keep the 4-head rig', () => {
+test('children are 1.2-1.35 m, teens 1.5-1.6 m, each with scaled head and arms; adults keep the 4-head rig', () => {
   for (const id of PERSON_IDS) {
     const def = PEOPLE[id], child = PEOPLE_INFO[id].group === 'child';
     if (child) {
       assert.ok(def.height >= 1.2 && def.height <= 1.35, `${id} height ${def.height}`);
       assert.ok(def.headScale! >= 0.85 && def.headScale! < 1 && def.armScale! >= 0.65 && def.armScale! < 0.85, `${id} scales`);
+    } else if (PEOPLE_INFO[id].group === 'teen') {
+      assert.ok(def.height >= 1.5 && def.height <= 1.6, `${id} height ${def.height}`);
+      assert.ok(def.headScale! >= 0.85 && def.headScale! <= 1 && def.armScale! >= 0.85 && def.armScale! < 1, `${id} scales`);
     } else {
       assert.equal(def.headScale, undefined);
       assert.equal(def.armScale, undefined);

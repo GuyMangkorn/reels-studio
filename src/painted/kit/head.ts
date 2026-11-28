@@ -23,7 +23,17 @@ export type Mouth = 'flat' | 'smile' | 'o' | 'wavy' | 'frown' | 'gasp' | 'talk' 
  * `tears` 0..1 paints tear streams under the eyes (0 or absent = none); `sweat` adds a sweat drop beside the forehead.
  * `bags` 0..1 paints dark under-eye bags (the `tired` expression, 2 Nov 2026).
  */
-export type FaceState = {brow: Brow; eyes: Eyes; look: Pt; mouth: Mouth; open?: number; squint?: number; browTo?: Brow; browMix?: number; tears?: number; sweat?: boolean; bags?: number; /** Near cheek bulge 0..1 (eating, chewing): profile and turned heads only, a soft push of the cheek and a short crease. */ chew?: number; /** Jaw drop scale 0..1 of profile and turned heads (default 1). 0 keeps the chin line still through a turn: the turned `talk` mouth then opens inside the face as in the front view. */ jaw?: number};
+/** A thing held between the clenched teeth (EDU-EP48 pen cap): read by the `clench` mouth only; absent = the mouth unchanged. The teeth band is
+ *  drawn, then the thing (`draw`, `tip` = its inner end on the bite line, painter px), then the same teeth close over that end, up to the head-local
+ *  column `edge` toward the exit side. It follows the head through turn, pitch, nod, cock and squash because the rig's own mapping places it. */
+export type Bite = {
+  draw: (m: {p: Painter; tip: Pt; mouth: Pt}) => void;
+  /** Jaw nudge, px, down: the teeth and the held thing move together. */
+  dy?: number;
+  /** Front view: the side the thing leaves the mouth (+1 = screen right). A profile head always uses its facing side. */
+  side?: 1 | -1;
+};
+export type FaceState = {bite?: Bite; brow: Brow; eyes: Eyes; look: Pt; mouth: Mouth; open?: number; squint?: number; browTo?: Brow; browMix?: number; tears?: number; sweat?: boolean; bags?: number; /** Near cheek bulge 0..1 (eating, chewing): profile and turned heads only, a soft push of the cheek and a short crease. */ chew?: number; /** Jaw drop scale 0..1 of profile and turned heads (default 1). 0 keeps the chin line still through a turn: the turned `talk` mouth then opens inside the face as in the front view. */ jaw?: number};
 /** The cuts of the WFOG/ZC cast (`short|tied|bob|hood|long`) and the people-library cuts (`hair.ts`, `NewCut`). */
 export type Cut = 'short' | 'tied' | 'bob' | 'hood' | 'long' | NewCut;
 /**
@@ -756,11 +766,26 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
   }
   if (m === 'clench') {
     // Activity mouth (13 Nov 2026): gritted teeth, a wide flat band of teeth with the corners pulled down, the bite line across and three tooth gaps.
-    const pts: Pt[] = [[-0.25, my + 0.03], [-0.19, my - 0.045], [0, my - 0.055], [0.19, my - 0.045], [0.25, my + 0.03], [0.17, my + 0.065], [0, my + 0.07], [-0.17, my + 0.065]];
+    const b = face.bite, y = my + (b?.dy ?? 0) / K;
+    const pts: Pt[] = [[-0.25, y + 0.03], [-0.19, y - 0.045], [0, y - 0.055], [0.19, y - 0.045], [0.25, y + 0.03], [0.17, y + 0.065], [0, y + 0.07], [-0.17, y + 0.065]];
     fill(WHITE, pts, 4);
     ink(pts, 1.1, 0.4, true);
-    ink([[-0.22, my + 0.012], [0, my + 0.008], [0.22, my + 0.012]], 0.8, 0.3);
-    for (const x of [-0.1, 0, 0.1]) ink([[x, my - 0.04], [x, my + 0.055]], 0.6, 0);
+    ink([[-0.22, y + 0.012], [0, y + 0.008], [0.22, y + 0.012]], 0.8, 0.3);
+    for (const x of [-0.1, 0, 0.1]) ink([[x, y - 0.04], [x, y + 0.055]], 0.6, 0);
+    if (b) {
+      const s = b.side ?? 1, X = 0.13, S = (q: Pt[]): Pt[] => q.map(([u, v]): Pt => [s * u, y + v]);
+      // The teeth part a little round the thing from `X` to the corner, so it passes between the upper and the lower row.
+      fill(MOUTH, S([[X - 0.02, -0.03], [0.205, -0.035], [0.252, 0.03], [0.19, 0.058], [X - 0.02, 0.048]]), 4);
+      b.draw({p, tip: P([s * (X - 0.09), y + 0.012]), mouth: P([0, y + 0.008])});
+      // The rig's teeth close over the inner end: upper and lower row, each reaching a little past the bite point.
+      const rows = S([[-0.02, -0.052], [X + 0.035, -0.048], [X + 0.03, -0.022], [X - 0.005, 0.01], [X + 0.025, 0.04], [X + 0.025, 0.066], [-0.02, 0.068]]);
+      hardFill(p, seed * 100 + 96, WHITE, Q(rows));
+      ink(rows.slice(1, 6), 0.8, 0.1);
+      ink(S([[-0.02, 0.01], [X - 0.005, 0.01]]), 0.8, 0.3);
+      for (const u of [0, 0.1]) ink(S([[u, -0.04], [u, 0.055]]), 0.6, 0);
+      ink(S([[-0.02, -0.055], [X + 0.04, -0.05]]), 1.1, 0.2);
+      ink(S([[-0.02, 0.07], [X + 0.03, 0.067]]), 1.1, 0.2);
+    }
   }
   if (m === 'grin') {
     // Wide open laugh: a deep D with a strip of teeth along the top.
@@ -1088,10 +1113,20 @@ export const paintHeadSide = (p: Painter, seed: number, cx: number, cy: number, 
     else if (m === 'gape') fill(MOUTH, J(ell(0.83, 0.61, 0.095, 0.03 + 0.05 * Math.max(0, Math.min(1, face.open ?? 1)), 12)), 4); // the jaw adds the height
     else if (m === 'clench') {
       // Gritted teeth in profile: a plain strip of teeth with the bite line, no drawn lips (7 Nov 2026 rule); the jaw stays shut.
-      const pts: Pt[] = [[0.72, 0.6], [0.95, 0.59], [0.94, 0.655], [0.73, 0.665]];
+      const b = face.bite, dv = (b?.dy ?? 0) / K, S = (q: Pt[]): Pt[] => q.map(([u, v]): Pt => [u, v + dv]);
+      const pts = S([[0.72, 0.6], [0.95, 0.59], [0.94, 0.655], [0.73, 0.665]]);
       fill(WHITE, pts, 4);
       ink(pts, 1.1, 0.3, true);
-      ink([[0.73, 0.628], [0.945, 0.622]], 0.8, 0, false);
+      ink(S([[0.73, 0.628], [0.945, 0.622]]), 0.8, 0, false);
+      if (b) {
+        const X = 0.9;
+        b.draw({p, tip: Q(S([[X - 0.09, 0.628]]))[0], mouth: Q(S([[0.95, 0.625]]))[0]});
+        // The rig's teeth close over the inner end (upper and lower row).
+        const rows = S([[0.73, 0.598], [X + 0.035, 0.593], [X + 0.025, 0.612], [X - 0.01, 0.627], [X + 0.02, 0.642], [X + 0.025, 0.657], [0.74, 0.665]]);
+        hardFill(p, seed * 100 + 96, WHITE, Q(rows));
+        ink(rows, 1.0, 0.1, true);
+        ink(S([[0.73, 0.628], [X - 0.01, 0.627]]), 0.8, 0, false);
+      }
     }
     else if (m === 'shout') fill(MOUTH, J(ell(0.76, 0.64, 0.07 + 0.03 * (face.open ?? 1), 0.08, 14)), 4); // the jaw adds the height
     else if (m === 'frown') ink(det ? [[0.83, 0.625], [0.77, 0.635], [0.73, 0.67]] : [[0.7, 0.66], [0.8, 0.6], [0.92, 0.64]], 1.4, 0.6, false);

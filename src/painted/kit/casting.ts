@@ -56,7 +56,7 @@ export const parseCasting = (line: string): CastMember => {
 /** The casting line of a member: `parseCasting(formatCasting(m))` gives `m` back. */
 export const formatCasting = (m: CastMember): string => [`${m.person}${m.outfit ? ` + ${m.outfit}` : ''}`, m.pose, m.expression].filter(Boolean).join(', ');
 
-const GROUP_LABEL: Record<PersonGroup, string> = {'working-age': 'Working-age adult', child: 'Child', older: 'Older adult'};
+const GROUP_LABEL: Record<PersonGroup, string> = {'working-age': 'Working-age adult', child: 'Child', teen: 'Teen', older: 'Older adult'};
 /** Role label on a card: age group, gender and approximate age (`PEOPLE_INFO`). */
 export const roleLabel = (id: PersonId): string => {
   const i = PEOPLE_INFO[id];
@@ -85,6 +85,8 @@ export const CARD_POSES: Record<PersonId, readonly [AnyPoseId, AnyPoseId, AnyPos
   'woman-blonde': ['P10', 'P07', 'P27'],
   'man-ginger': ['P09', 'P20', 'P22'],
   'woman-tied': ['P06', 'P08', 'P23'],
+  'boy-m2': ['P07', 'P08', 'P21'],
+  'girl-m2': ['P29', 'P12', 'P23'],
 };
 
 /** Expressions on each card's strip, in order. */

@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C172**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C178**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -132,5 +132,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C169 | ทำไมผู้ใหญ่บอกว่าแครอททำให้ตาดี: ข่าวที่อังกฤษปล่อยเองเพื่อซ่อนเรดาร์ (CAT02) | pitched | - | R29 | [C169.md](C169.md) |
 | C170 | ทำไมนักบินอวกาศห้ามเอาขนมปังขึ้นยาน: แซนด์วิชชิ้นเดียวที่ไปถึงสภา (CAT02) | pitched | - | R29 | [C170.md](C170.md) |
 | C171 | ทำไมห้องน้ำบนเครื่องบินต้องมีที่เขี่ยบุหรี่ ทั้งที่ห้ามสูบ (CAT03) | pitched | - | R29 | [C171.md](C171.md) |
+| C172 | ทำไมฝาปากกามีรู (CAT01) | picked | EDU-EP48-SHORT | R30 | [C172.md](C172.md) |
+| C173 | ทำไมนักบินต้องเบ่ง ทุกครั้งที่เลี้ยว (CAT01) | pitched | - | R30 | [C173.md](C173.md) |
+| C174 | ทำไมสาว ๆ หยอดยาพิษใส่ตา ก่อนไปเจอหนุ่ม (CAT02) | pitched | - | R30 | [C174.md](C174.md) |
+| C175 | ทำไมดำน้ำลึกแล้วห้ามรีบโผล่: วิศวกรที่คุมสร้างสะพานผ่านกล้องส่องทางไกล (CAT02) | pitched | - | R30 | [C175.md](C175.md) |
+| C176 | ทำไมไม่มีใครยิ้มเลย ในรูปถ่ายโบราณ (wild card) (CAT02) | pitched | - | R30 | [C176.md](C176.md) |
+| C177 | ทำไมต้องพูดเยอรมันกับหมาตำรวจ (dog) (CAT01) | picked | - | R30 | [C177.md](C177.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
