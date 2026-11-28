@@ -4,7 +4,7 @@ import {REF_HEIGHT, type OutfitInfo} from './wardrobe';
 
 // Period outfits filed from EDU-EP11-SHORT (KIT-P01 intake, 9 Nov 2026): copies of `showmanDef` and `crowdDef` in src/painted/edu11/hall.ts,
 // which keeps its own code. They live beside `wardrobe.ts` instead of inside it because the episode imports `wardrobe.ts` (`dress`): any
-// edit there changes the scene-cache source hash of every pinned EP11 scene (docs/render-rules.md#render-by-scene). Merge them into
+// edit there changes the scene-cache source hash of every pinned EP11 scene (.agents/skills/render/SKILL.md#render-by-scene). Merge them into
 // `WARDROBE` / `OUTFIT_IDS` when `wardrobe.ts` is next edited for another reason. Until then wear them with `dressPeriod` (same rules as `dress`).
 // Hat kinds `top` and `bonnet` and the `overcoat`/bow-tie gear are in `gear.ts` / `cast.ts`. Sheet: KIT-WARDROBE (after the `wardrobe.ts` outfits).
 

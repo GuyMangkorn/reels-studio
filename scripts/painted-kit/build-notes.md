@@ -47,7 +47,7 @@
 - Affects: all
 - Status: proposed
 
-### DP05 — docs/character-proportion-principles.md and docs/delivery-workflow.md: recurring cast rule
+### DP05 — .claude/skills/anatomy-check/references/proportions.md and docs/delivery-workflow.md: recurring cast rule
 - Seen: 31 Oct 2026, Boss; user decision relayed 30 Oct 2026 (recurring character keeps head and body in every video, only outfit/accessories/props change).
 - Proposed: add "A recurring character is a kit `CastDef` (src/painted/kit/README.md#recurring-cast). Per video change `outfit` and props only; changing `head`, `height` or body proportions is a look change that needs user approval."
 - Affects: Film, Mark, Boss
@@ -107,9 +107,9 @@ Finding: the 3D hand's own proportions and the POV arm pass. The fault is one jo
 
 Prints one row per cast × hand path (mitten, close shot, POV) with the five ratios above and `PASS`/`FAIL` per HS rule below; `--json` for the test. Needs two exports that are literals today: the painted wrist width (`WRIST_W = 0.044` in cast.ts) and the 3D forearm radii (hand3d.tsx). Then `tests/hand-size.test.ts` asserts the bands for every `PEOPLE` entry and every `MID_ACTIONS` / `POV_ACTIONS` hand. The test lands in the same change as the size fix, since the close-shot path fails HS01 and HS02 today.
 
-### DP06 — docs/character-proportion-principles.md: new section `CP-H` hand size (status: proposed)
+### DP06 — .claude/skills/anatomy-check/references/proportions.md: new section `CP-H` hand size (status: proposed)
 
-- Document and anchor: `docs/character-proportion-principles.md`, new section after `CP-P` (anchor `cp-h-hand-size`). One home for the numbers; no separate anatomy document, because CP is already the proportion home and AN01/AN02 link into it.
+- Document and anchor: `.claude/skills/anatomy-check/references/proportions.md`, new section after `CP-P` (anchor `cp-h-hand-size`). One home for the numbers; no separate anatomy document, because CP is already the proportion home and AN01/AN02 link into it.
 - Evidence: the tables above; the user's report of 24 Nov 2026.
 - Proposed text:
 

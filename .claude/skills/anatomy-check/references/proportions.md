@@ -1,7 +1,7 @@
 <a id="character-proportion-principles"></a>
 # Character proportion principles for Boss / Film
 
-Updated and sources inspected on 29 October 2026. Rule level: **Reference**. Read when building or changing a character body or head, proportion work, face-expression work or front-view arm poses. Body code in `assets/blender/char_base/` cites these IDs in `# CP-xx` comments; a brief may override a **Default** with a recorded reason. For physical dimensions of scene objects see [scale-and-perspective-principles](scale-and-perspective-principles.md).
+Updated and sources inspected on 29 October 2026. Rule level: **Reference**. Read when building or changing a character body or head, proportion work, face-expression work or front-view arm poses. Body code in `assets/blender/char_base/` cites these IDs in `# CP-xx` comments; a brief may override a **Default** with a recorded reason. For physical dimensions of scene objects see [scale-and-perspective-principles](../../../../docs/scale-and-perspective-principles.md).
 
 Conventions: metres, Z-up, front = -Y, body-left = +X, armature origin on the floor between the feet. Fractions below are of standing height (floor to head top) unless stated.
 
@@ -61,7 +61,7 @@ Values given at a 1.72 m equivalent height; scale with height.
 <a id="cp-y-stylize"></a>
 ## CP-Y. Stylization level 1 (Default)
 
-**Project default (30 Oct 2026):** a new deliverable uses the WORLD FOG painted cast (adult 4 heads tall, mitten hands, decal heads; [project defaults](delivery-workflow.md#project-defaults)) unless the brief picks another body. CP-Y applies when a brief picks the Blender `char_base` body.
+**Project default (30 Oct 2026):** a new deliverable uses the WORLD FOG painted cast (adult 4 heads tall, mitten hands, decal heads; [project defaults](../../../../docs/delivery-workflow.md#project-defaults)) unless the brief picks another body. CP-Y applies when a brief picks the Blender `char_base` body.
 
 Level 1 keeps a human-readable body while pushing it toward a cartoon read.
 
@@ -79,7 +79,7 @@ Level 1 keeps a human-readable body while pushing it toward a cartoon read.
 | CP-F02 | Add slight asymmetry (brow height, mouth corner) so expressions do not look mechanical. |
 | CP-F03 | Brows carry anger and sadness. Give them a strong structure and heavy lids where the style needs expressiveness (the Aardman approach). |
 | CP-F04 | Use a fixed set of 16 mouth shapes per character (replacement mouths), not a muscle system. Aardman characters use roughly 16 replacement mouths. |
-| CP-F05 | **Requirement (user, 23 Nov 2026).** Scope: only the moustache (หนวด, the long hair on the upper lip), not a beard, goatee, sideburns or stubble. A moustache sits under the nose on the upper lip, above the mouth, in every view and expression, also with the mouth open or talking. It tilts and pitches with the head and never drops to the chin. A drawn-over moustache goes through the same head cock and pitch shift as the kit face. Check on a rendered close frame by measuring nose base, moustache bar, mouth and chin y ([anatomy-check](../.claude/skills/anatomy-check/SKILL.md)). Evidence: EDU-EP38-SHORT, `faceFrame` in `src/painted/edu38/props.ts`. |
+| CP-F05 | **Requirement (user, 23 Nov 2026).** Scope: only the moustache (หนวด, the long hair on the upper lip), not a beard, goatee, sideburns or stubble. A moustache sits under the nose on the upper lip, above the mouth, in every view and expression, also with the mouth open or talking. It tilts and pitches with the head and never drops to the chin. A drawn-over moustache goes through the same head cock and pitch shift as the kit face. Check on a rendered close frame by measuring nose base, moustache bar, mouth and chin y ([anatomy-check](../SKILL.md)). Evidence: EDU-EP38-SHORT, `faceFrame` in `src/painted/edu38/props.ts`. |
 
 <a id="cp-p-arm-depth"></a>
 ## CP-P. Front-view arm depth (Default)
@@ -102,7 +102,7 @@ Decided by the user on 30 October 2026 (WORLD FOG r5). In a front view, a bent a
 
 **Extension P31–P45 (Default, user decision 1 Nov 2026).** Fifteen body poses (sit, kneel, crouch, lie, run, fall, cower, accuse, hug self, peek, hands behind back, surrender) plus profile arms for P02–P30, in `src/painted/kit/poses-more.ts` (`ALL_POSE_IDS`, `POSE_INFO`, `poseFor(id, def, g, unit, view)`). Not every pose has every view (`poseViews`, `hasView`): P14, P37 and P43 are front only; P32 and P36 are profile only. In every view `lean` is toward screen right. Picture: `KIT-POSES` sheets in asset store `projects/shared/KIT/pose-sheets/`.
 
-- **CP-P12 — Beat first, then the pose sheet** ([story first, kit second](../AGENTS.md#story-first)). Any agent that devises a body pose or gesture for a character (Film's brief and scene sheets, Boss's rig work, Editor's edits) first decides what the beat needs, then checks P01–P45 in `src/painted/kit/poses.ts` / `poses-more.ts` and the catalog sheets (`KIT-POSES`). If a pose matches, cite its ID (e.g. `P14`). If none matches, build the pose the beat needs and record it as a proposed addition to Boss, not as a one-off. For a move rather than a held pose, a matching preset from `MOTIONS` (`src/painted/kit/motions.ts`, reel `KIT-MOTIONS`) is layered with `layerMotion` rather than hand-building the same walk. Applies to front-view arm poses on the painted rig; other rigs port the set first (runtime `missing` until verified).
+- **CP-P12 — Beat first, then the pose sheet** ([story first, kit second](../../../../AGENTS.md#story-first)). Any agent that devises a body pose or gesture for a character (Film's brief and scene sheets, Boss's rig work, Editor's edits) first decides what the beat needs, then checks P01–P45 in `src/painted/kit/poses.ts` / `poses-more.ts` and the catalog sheets (`KIT-POSES`). If a pose matches, cite its ID (e.g. `P14`). If none matches, build the pose the beat needs and record it as a proposed addition to Boss, not as a one-off. For a move rather than a held pose, a matching preset from `MOTIONS` (`src/painted/kit/motions.ts`, reel `KIT-MOTIONS`) is layered with `layerMotion` rather than hand-building the same walk. Applies to front-view arm poses on the painted rig; other rigs port the set first (runtime `missing` until verified).
 - **CP-P08.** The elbow stays outside the neck and head silhouette. A hand may touch the face or chin; the forearm never crosses the neck.
 - **CP-P09.** A hand foreshortened toward the camera is at most about 1.3x normal size and never larger than the face. Shorten the arm instead of growing the hand.
 - **CP-P10.** CP-P02 wins over the sheet for poses that hold something at the chest (P10, P17, P25, P26, P28): the elbows go back behind the torso (decided by the user, 31 Oct 2026). The sheet is read for hand placement only. Poses that really spread the elbows (P06, P09, P22) follow CP-P01.
@@ -113,10 +113,10 @@ Runtime (30 Oct 2026, commit `f6e4bd2`):
 - WORLD FOG rig: `existing-integrated`. `Arm.via` and `Arm.behind: 'upper' | 'all'` in `src/painted/worldfog/cast.ts`.
 - Approved sample: composition `WFOG-ARMBACK-SAMPLE` (`src/painted/spike/ArmBackSheet.tsx`).
 - Other rigs (`src/painted/spike/CastSheet.tsx`, Blender `char_base`): `missing`. Port the option into the owning rig before relying on it.
-- Known costs: [DF-20261030-painted-arm-depth](dev-findings/DF-20261030-painted-arm-depth.md).
+- Known costs: [DF-20261030-painted-arm-depth](../../../../docs/dev-findings/DF-20261030-painted-arm-depth.md).
 
 <a id="cp-casting-line"></a>
-**Casting line (Default, user decision 1 Nov 2026; order revised 3 Nov 2026, [story first](../AGENTS.md#story-first)).** After designing a character from the story, Film checks the template cast (`PEOPLE` in `src/painted/kit/people.ts`, catalog `KIT-CAST-CARDS`) and names each character that matches as `person [+ outfit] [, pose] [, expression]`, e.g. `man-parted + police, P15, scared`. `parseCasting` in `src/painted/kit/casting.ts` validates the line. A character no template matches is written `new: <short look>`, built in the episode and filed as a comp card at [kit intake](../src/painted/kit/README.md#kit-intake).
+**Casting line (Default, user decision 1 Nov 2026; order revised 3 Nov 2026, [story first](../../../../AGENTS.md#story-first)).** After designing a character from the story, Film checks the template cast (`PEOPLE` in `src/painted/kit/people.ts`, catalog `KIT-CAST-CARDS`) and names each character that matches as `person [+ outfit] [, pose] [, expression]`, e.g. `man-parted + police, P15, scared`. `parseCasting` in `src/painted/kit/casting.ts` validates the line. A character no template matches is written `new: <short look>`, built in the episode and filed as a comp card at [kit intake](../../../../src/painted/kit/README.md#kit-intake).
 
 <a id="cp-casting-line-animals"></a>
 **Animal casting line (Default, user decision 2 Nov 2026).** A dog or cat is picked from `ANIMALS` in `src/painted/kit/animals.ts` (sheets `KIT-ANIMALS`, `KIT-ANIMALS-LINEUP`) and named as `animal [, state] [, motion]`, e.g. `dog-golden, sit, happy-wag` or `cat-black, stand, sniff`: `state` is `stand`, `sit` or `lie`, `motion` an id of `ANIMAL_MOTION_IDS` (`src/painted/kit/animal-motions.ts`, reel `KIT-ANIMAL-MOTIONS`). `parseCasting` does not validate animal lines yet; check the ids against those modules.

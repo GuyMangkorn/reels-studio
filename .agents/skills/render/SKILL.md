@@ -5,7 +5,7 @@ description: "Video and still renders: render.mjs scene by scene, the stage orde
 
 # Render
 
-**Requirement** for every role that renders video or stills (Boss, Editor, Film, coordinator). A role without the `Skill` tool reads this file by path. Moved from `docs/render-rules.md` on 15 Nov 2026; the rules are unchanged.
+**Requirement** for every role that renders video or stills (Boss, Editor, Film, coordinator). A role without the `Skill` tool reads this file by path. Moved from `.agents/skills/render/SKILL.md` on 15 Nov 2026; the rules are unchanged.
 
 
 <a id="render-by-scene"></a>

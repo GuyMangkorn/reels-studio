@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * ZCONDO2-SHORT-TH-COVERS: five cover candidates (docs/cover-principles.md, CV09 angles A question, B creature, C face,
+ * ZCONDO2-SHORT-TH-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV09 angles A question, B creature, C face,
  * D mystery, E number). All plates are the episode's own pinned shots (CV07); none shows the ending choice (CV04).
  * Design notes: scripts/zombie-condo2/build-notes.md "Covers (Film, 4 Nov 2026)".
  */

@@ -1,6 +1,6 @@
 # Shorts hook types: a catalogue to pick from
 
-Research note, 16 Nov 2026, for the user request "อยากมีการทำคลิปที่มี hook หลายแบบ … hook -> question + delay -> rehook -> question + delay -> answer … rule … ลอง research ให้หน่อยว่า มันมี hook แบบไหนบ้าง". Proposal material for the [edu script rules](../../channels/edu/script.md) ER01–ER10; it changes no rule. Craft background already in [scriptwriting-principles](../scriptwriting-principles.md#hook-และ-mini-story) is linked, not repeated. Channel numbers come from the [clickbait titles note](2026-11-16-clickbait-titles-covers.md).
+Research note, 16 Nov 2026, for the user request "อยากมีการทำคลิปที่มี hook หลายแบบ … hook -> question + delay -> rehook -> question + delay -> answer … rule … ลอง research ให้หน่อยว่า มันมี hook แบบไหนบ้าง". Proposal material for the [edu script rules](../../channels/edu/script.md) ER01–ER10; it changes no rule. Craft background already in [scriptwriting-principles](../../.agents/skills/editorial/references/scriptwriting-principles.md#hook-และ-mini-story) is linked, not repeated. Channel numbers come from the [clickbait titles note](2026-11-16-clickbait-titles-covers.md).
 
 ## Summary
 

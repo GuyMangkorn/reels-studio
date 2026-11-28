@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EG-EP01-SHORT-COVERS: five cover candidates (docs/cover-principles.md). The story has no face, so C uses the viewer's
+ * EG-EP01-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md). The story has no face, so C uses the viewer's
  * own waving hand. None shows the twist (CV04: "the one who disappeared is you"). Thai copy by the coordinator.
  */
 export const EG_COVERS: Cover[] = [

@@ -6,7 +6,7 @@ import {LOOK_BALLOON, type CabinState} from '../edu20/drive';
 import {paintCabinFrame} from '../edu20/shot';
 import type {PaintedShot} from '../shot';
 
-// EDU-EP20-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-16; cover-design skill pick 1, docs/cover-principles.md CV07).
+// EDU-EP20-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-16; cover-design skill pick 1, .agents/skills/cover-design/references/principles.md CV07).
 // Reason for new plates: no film frame holds the balloon larger than ~180 px or the passenger's face close beside an upright
 // balloon (the close shots B01-SH03/B05-SH01 keep the balloon out of frame on purpose), so these cover plates reuse the locked
 // LF20-CABIN-B assembly (`paintCabinFrame`, same set, cast, balloon, palette and seed) with a cover camera only. Every state is

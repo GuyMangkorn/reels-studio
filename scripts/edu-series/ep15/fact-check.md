@@ -1,6 +1,6 @@
 # EDU-EP15-SHORT — fact-check (W1.3, Boat, 2026-11-10)
 
-- Script checked: `script.md` **EDU-EP15-SCRIPT-R1** (all lines new). `script.md` not edited. Severity per [finding severity](../../../docs/editorial-workflow.md#finding-severity); clarity pass per [clarity pass](../../../docs/editorial-workflow.md#clarity-pass).
+- Script checked: `script.md` **EDU-EP15-SCRIPT-R1** (all lines new). `script.md` not edited. Severity per [finding severity](../../../.agents/skills/editorial/SKILL.md#finding-severity); clarity pass per [clarity pass](../../../.agents/skills/editorial/SKILL.md#clarity-pass).
 - **Verdict R1: `ready-for-storyboard` (factual readiness only, not user approval). No must-fix in the spoken script.** One must-fix on the **working title / cover wording only** (T1 below). Optional notes O1–O6; Preaw may decline any without a reply.
 - Qualitative confidence: spoken mechanism (L03, L08, L10–L15) high; "about one person" (L01–L02) medium (a model with a 3x source spread, never observed); L05 medium (lab data, partial recovery); L11 count wording medium-high (direction true, magnitude understated).
 - Sources: SRC001–SRC014 carry over from [research.md](research.md). **Newly re-opened this pass:** SRC008 (Hansen and Autumn 2005, PMC544316, full text fetched summary) to settle L05. Not re-opened: SRC002/003/007 (their figures are used as in the research packet; SRC003 is abstract-level only). No Thai source consulted. No new claim needed a new source.

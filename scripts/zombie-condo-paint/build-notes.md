@@ -729,7 +729,7 @@ Tests and checks (final): `npx tsc --noEmit` exit 0; `npm test` 108 / 108 (`out/
 2. `.claude/skills/painted-2d/SKILL.md`, gotchas: (a) a sheet skew cast is wrong on a section plate; (b) a perspective floor quad with Y past the camera has negative depth; (c) wet adjacent fills feather where two shadows meet (the B06 defect); (d) `screenOnly` / `ScreenLayers` adds Grain: measure SD on bare frames.
 3. `scripts/zombie-condo-paint/`: a script that derives the L3 measurement boxes from the section projection and the figure geometry (done ad hoc in pass 8 with tsx; repeated for each plate, so it should be scripted).
 4. `storyboards/zombie-condo-paint/short/index.md` (Mark's uncommitted edits, not changed here): S-P11/S-P13 status rows; the B09-SH01/SH03 depth 0.60; the B02-SH01 tilt dropped; the B09-SH02B cans count; the RK-26 fallback; the caption shade cue windows for B06, B07, B10.
-5. `docs/character-proportion-principles.md` CP-A (from pass 7): a note that the 6-head stylization sits on the CP-A03 canon and is recorded as stylization.
+5. `.claude/skills/anatomy-check/references/proportions.md` CP-A (from pass 7): a note that the 6-head stylization sits on the CP-A03 canon and is recorded as stylization.
 
 ### Questions for the user (relay through the coordinator; not asked here)
 - Q-P8-1 Look: does the tee shoulder (no pads) read as intended? Does the neck read as intended? Does the infected's bob hair (profile and B01 silhouette) read as hair? Is the head a little higher (0.12 head, not 0.22)?
@@ -1253,7 +1253,7 @@ Every new plate is `ZCPAINT`-registered in `src/painted/shots/zcpaint.tsx` with 
 ### Proposed document changes (TL/DP; not applied)
 
 1. `storyboards/zombie-condo-paint/short/sc01-b06-b08.md` (Mark): name the screen side of each back-view hand, and the reach target height.
-2. `docs/character-proportion-principles.md` CP-P02 / CP-P01: add a cross-body reach row (target at head height forces the elbow to the neck; move the target or use a low elbow).
+2. `.claude/skills/anatomy-check/references/proportions.md` CP-P02 / CP-P01: add a cross-body reach row (target at head height forces the elbow to the neck; move the target or use a low elbow).
 3. `docs/boss-asset-workflow.md` QA step 5: the pose-switch frames (F−1/F/F+1) for hang↔reach switches.
 
 ### Questions for the user (relay through the coordinator; not asked here)
@@ -1320,7 +1320,7 @@ Every new plate is `ZCPAINT`-registered in `src/painted/shots/zcpaint.tsx` with 
 
 1. `storyboards/zombie-condo-paint/short/sc01-b04-b05.md` (Mark): the B05-SH01 bucket row says "bucket-carrying arms hang straight (CP-P05)" while the lift is at chest height; name the CP row (Q-G2-2).
 2. `storyboards/zombie-condo-paint/short/sc01-b06-b08.md` (Mark): name the B06-SH01 hover arm as his right (far) arm, and the CP-P06 switch frames at pf 100 and pf 177.
-3. `docs/character-proportion-principles.md` (CP-P): a profile reach to a front target (fridge handle) has no front-view depth rule; say so.
+3. `.claude/skills/anatomy-check/references/proportions.md` (CP-P): a profile reach to a front target (fridge handle) has no front-view depth rule; say so.
 
 ### Questions for the user (relay through the coordinator)
 

@@ -167,7 +167,7 @@ Camera targets: `T-TINY` (x_T, 1.40, z_T) (face height); `T-DROP` (+2.0, 1.1, âˆ
 
 ## Scene decisions
 
-Casting lines per [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: TINY, the ant and every set were designed from the script before the kit was opened (above), then matched.
+Casting lines per [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: TINY, the ant and every set were designed from the script before the kit was opened (above), then matched.
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

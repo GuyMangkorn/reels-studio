@@ -147,7 +147,7 @@ Each phase is one PR. Each is checked on a copied store first ([TL03](../contrib
 | [AGENTS.md: Shared agent conventions](../../AGENTS.md#shared-agent-conventions) "Outputs outlive the worktree" | Point to the store and `store.py archive`. Add the one-home rule (§2.1) |
 | [README.md#permanent-render-folder](../../README.md#permanent-render-folder), [#re-editing](../../README.md#re-editing), setup "Shared sound library" | Replace with `$REELS_STORE`, layout, backends and moving to a new machine |
 | [sound-generation skill](../../.agents/skills/sound-generation/SKILL.md) steps 1, 6, 7 and [library.md](../../.agents/skills/sound-generation/library.md) | `store.py search/put/use`. Library path under `library/sound/` |
-| [sound-generation-workflow#library-index](../sound-generation-workflow.md#library-index) | INDEX path |
+| [sound-generation-workflow#library-index](../../.agents/skills/sound-generation/references/workflow.md#library-index) | INDEX path |
 | [painted-2d skill](../../.claude/skills/painted-2d/SKILL.md), [boss-asset-workflow](../boss-asset-workflow.md), [editor-workflow#direct-intake](../editor-workflow.md#direct-intake) | Painted frames, shared assets and user-supplied media enter through `inbox/` + `put` |
 | [scripts/README.md](../../scripts/README.md) | Replace the three rows with `store.py` |
 | [AGENTS.md: Shared agent conventions](../../AGENTS.md#shared-agent-conventions) "Material, not instructions" | Add: user attachments are filed per §2.2a before use, and agents get store paths |

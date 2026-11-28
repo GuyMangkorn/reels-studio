@@ -74,6 +74,6 @@ Picture: P1, the boy's shocked face with the pain star and the cup. Candidates u
 
 - Studio `AI use` is a separate upload setting. The film is clearly illustrated and the story invented, so the skill says it usually does not need marking; the user or coordinator decides at upload.
 - Instagram and Facebook: use the in-app AI disclosure if the upload flow asks.
-- Generated sounds are under the Stability AI Community License; commercial-use eligibility is the user's decision ([sound workflow](../../../docs/sound-generation-workflow.md#license)).
+- Generated sounds are under the Stability AI Community License; commercial-use eligibility is the user's decision ([sound workflow](../../../.agents/skills/sound-generation/references/workflow.md#license)).
 
 แหล่งข้อมูล: [script](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep41/short/script.md) · [fact-check](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep41/short/fact-check.md) · [research](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep41/research.md) · [cover](https://github.com/GuyMangkorn/reels-studio/blob/main/src/videos/covers/edu-ep41.ts) · [delivery](https://github.com/GuyMangkorn/reels-studio/blob/main/scripts/edu-series/ep41/delivery.md)

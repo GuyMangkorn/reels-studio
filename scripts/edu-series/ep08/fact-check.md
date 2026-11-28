@@ -68,7 +68,7 @@ Classes: fiction or dramatization = `not-factual`; vocabulary pass = `supported`
 | Survival hedge in narration | pass: L12 stays in the spoken line. |
 | No instant-recovery image | pass: needle begins to climb and fade out; do not show AST relaxed and breathing normally. |
 
-## Sound implications (docs/sound-generation-workflow.md#role-responsibilities)
+## Sound implications (.agents/skills/sound-generation/references/workflow.md#role-responsibilities)
 
 | Item | Check |
 | --- | --- |

@@ -2,7 +2,7 @@
 
 ## R4 recheck (Boat, 2026-11-09)
 
-- Script checked: `script.md` **EDU-EP14-SCRIPT-R4**, scope = what R4 changed (script "Boat check scope"): L01, L02, L02b/L02c wording, L03 (CLN2), L07, L12, L13, ruler text, new order L10 L11 before L08, L09 removed. Unchanged claims were not redone (R2 section below stands). `script.md` not edited. Severity per [finding severity](../../../docs/editorial-workflow.md#finding-severity).
+- Script checked: `script.md` **EDU-EP14-SCRIPT-R4**, scope = what R4 changed (script "Boat check scope"): L01, L02, L02b/L02c wording, L03 (CLN2), L07, L12, L13, ruler text, new order L10 L11 before L08, L09 removed. Unchanged claims were not redone (R2 section below stands). `script.md` not edited. Severity per [finding severity](../../../.agents/skills/editorial/SKILL.md#finding-severity).
 - **Verdict R4: `ready-for-storyboard`** (factual readiness only, not user approval). **No must-fix is open.** Five optional notes (O1–O5), none holds readiness; Preaw may decline any without a reply.
 - Qualitative confidence: L01/L02c numbers high (own arithmetic, re-run); CLN2 comparison medium-high (energy match is my arithmetic plus airsoft energy figures from the R2 check; no new source opened); L13 figure medium (disputed range, hedged); L07 medium-high (Gunn and Kinzer table still unopened).
 - Sources newly opened for R4: **none** (no new claim needed one; CLN2 rests on the R2 arithmetic, re-run below). R2 sources (Smithsonian, USGS, NASA, UW release, SRC009 abstract) carry over.

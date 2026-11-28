@@ -32,7 +32,7 @@ All accessed 2 Nov 2026.
 | SRC012 | "Phi Pop", Wikipedia: https://en.wikipedia.org/wiki/Phi_Pop | inspected (tertiary) | Thai folk belief in a spirit hiding inside a person; real accusations harm elderly, sick, isolated people; scholars call it a "social process". Dated case details (incl. a "2026 Mukdahan" case) not verified; do not cite. |
 | SRC013 | "Thai name", Wikipedia: https://en.wikipedia.org/wiki/Thai_name | inspected (tertiary) | "most Thais are also given a nickname at birth that is used in daily life"; nickname "takes precedence ... including school or the workplace". |
 | SRC014 | Tracy Haas Depa, "The do's and don'ts of elevator safety", *Safety+Health* (National Safety Council), 29 Jan 2018, quoting the Elevator Escalator Safety Foundation: https://safetyandhealthmagazine.com/articles/16645-the-dos-and-donts-of-elevator-safety | inspected | Stuck lift: use alarm button, do not force doors, inside is the safest place. US source, not Thai official guidance. |
-| SRC015 | Writing Excuses, "Twists: How to Make the Unexpected Feel Inevitable" (cited in [scriptwriting-principles](../../docs/scriptwriting-principles.md#twist-ที่ย้อนเข้าใจได้)) | not re-opened this pass (project doc citation) | Plant clues with two coherent readings; no decisive rule invented at the end. |
+| SRC015 | Writing Excuses, "Twists: How to Make the Unexpected Feel Inevitable" (cited in [scriptwriting-principles](../../.agents/skills/editorial/references/scriptwriting-principles.md#twist-ที่ย้อนเข้าใจได้)) | not re-opened this pass (project doc citation) | Plant clues with two coherent readings; no decisive rule invented at the end. |
 | SRC016 | Cat-over-coffin belief: USC Folklore Archives https://folklore.usc.edu/cat-over-the-coffin/ ; TheSmartLocal https://thesmartlocal.com/read/funeral-customs/ | lead-only | Search ties the belief to Vietnamese and Chinese communities, **not** confirmed for Thai funerals. |
 | SRC017 | Thai wake length (3–7 nights of chanting): https://folklore.usc.edu/?p=4459 and travel pages | lead-only | Not verified; only needed if the wake option is chosen. |
 
@@ -130,7 +130,7 @@ All are fictional settings; no real building or company is named.
 | --- | --- | --- | --- |
 | E1 | **Challenge then reveal:** "หยุดคลิปแล้วพิมพ์เลข" (FP06), short pause, reveal with a quote of the decisive line | Comments before the reveal; rewatch to verify | Strongest fit to the brief. |
 | E2 | **Reveal + rewatch pointer:** reveal, then "ย้อนไปฟังวินาทีที่ ... อีกที" | Rewatch | Fair if the pointed line exists as stated. |
-| E3 | **Loop seam:** last line hands back to the hook (e.g. after the reveal, the copy is gone... "แต่ประตูยังไม่เปิด และในห้องยังมี 5 คน") so the first line plays again | Loop/rewatch | Must not undo the solved reveal; see [loop-friendly writing](../../docs/scriptwriting-principles.md#loop-friendly-writing). |
+| E3 | **Loop seam:** last line hands back to the hook (e.g. after the reveal, the copy is gone... "แต่ประตูยังไม่เปิด และในห้องยังมี 5 คน") so the first line plays again | Loop/rewatch | Must not undo the solved reveal; see [loop-friendly writing](../../.agents/skills/editorial/references/scriptwriting-principles.md#loop-friendly-writing). |
 | E4 | **Series tag:** "ตอนหน้า: 1 ใน 6" | Follow/series | Promise only; no EP02 in scope. |
 | E5 | **Post-reveal sting:** after the fair reveal, a small hint a second copy may exist | Comments | Allowed only *after* EP01's single solution is fully revealed; must not make EP01 unsolved (PA07). |
 

@@ -1,7 +1,7 @@
 # EDU-EP07-SHORT — B03 replacement options (Preaw, 2026-11-08)
 
 - Scope: ideas only for `EDU-EP07-S01-B03` after the user's possible cut of L06–L07 (2017 merger, ~12.6 s). `script.md` (EDU-EP07-SCRIPT-R1.1) is **not edited**. Pick goes to the user via the coordinator; the chosen option becomes R1.2 and goes to Boat for recheck.
-- Inputs: [script.md](script.md) R1.1, [research.md](research.md) C01–C11, [fact-check.md](fact-check.md) W1.3, [voice-measure.md](voice-measure.md) (Kore atempo 0.95 read), coordinator review 2026-11-08, ER01–ER07 ([docs/scriptwriting-principles.md#edu-short-retention](../../../docs/scriptwriting-principles.md#edu-short-retention)).
+- Inputs: [script.md](script.md) R1.1, [research.md](research.md) C01–C11, [fact-check.md](fact-check.md) W1.3, [voice-measure.md](voice-measure.md) (Kore atempo 0.95 read), coordinator review 2026-11-08, ER01–ER07 ([.agents/skills/editorial/references/scriptwriting-principles.md#edu-short-retention](../../../.agents/skills/editorial/references/scriptwriting-principles.md#edu-short-retention)).
 - **Timing: estimated.** New lines are timed at ~0.28 s per syllable plus pause marks (L05 in the 0.95 read: 21 syllables = 5.82 s). Video times assume L05 stays at 13.2–19.4 s. Not read aloud or audio-tested.
 - Voice cost of any option except the baseline: new Kore lines must match the locked 0.95 read (same style-A prompt, same atempo), 1–3 Gemini TTS requests, then a ≤10 s sample for the user (NARR sample rule).
 - Untouched in every option: L01–L03, D01–D02, L08–L14, D03, the twist, the loop pair L14 → L01, clue ledger CL01–CL03.

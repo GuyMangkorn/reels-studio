@@ -238,7 +238,7 @@ Claim IDs used: C-01, C-02, C-03, C-05, C-06, C-07, C-08, C-09, C-10, C-11, C-12
 - **Must not be seen:** any fighting, shooting, muzzle flash, weapon aimed at anyone, a body, blood; villagers being harmed; legible "real" leaflet or order text (only `ภาพจำลอง` reconstructions); Onoda portrayed heroically (no triumphant framing in S06).
 - **Hidden until:** Taniguchi stays out of picture between S02-B02 and S06-B02. The villagers' deaths stay out of picture and text until S05.
 - **Continuity:** camp layout identical across S02, S03, S04, S06-B01; light shifts carry time (bright green S02 → grey S03 → dimmer S04 → dusk S05–S06-B01 → morning clearing S06-B02 → S01 tone in S07 for the loop).
-- **Casting:** Film picks kit IDs and writes casting lines ([CP-P12](../../../docs/character-proportion-principles.md#cp-p-pose-sheet)): Onoda (young adult man → older, thin; soldier), three companions (soldiers), Taniguchi (older officer in S02-B02; older civilian in S06-B02), Suzuki (young civilian man, backpack).
+- **Casting:** Film picks kit IDs and writes casting lines ([CP-P12](../../../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet)): Onoda (young adult man → older, thin; soldier), three companions (soldiers), Taniguchi (older officer in S02-B02; older civilian in S06-B02), Suzuki (young civilian man, backpack).
 - **Caption safety:** on-screen text and the lead stay inside the caption-safe box and off the caption band ([production requirements](../../../docs/production-requirements.md)).
 
 ## Timing note (estimated)

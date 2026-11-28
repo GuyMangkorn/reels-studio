@@ -20,7 +20,7 @@ Japan, a narrow residential street at night. The narrator is a young Thai woman 
 
 **Truth within the story:** The masked woman is real inside the fiction. The narrator survives by answering `ก็… ธรรมดา` (so-so). The woman does not vanish: in this story she moves on to whoever hears the story next. The coworker passed her on to the narrator by telling it; the narrator passes her on to the viewer. Nobody is killed or mutilated on screen.
 
-**Ending:** Unresolved. The narrator apologises to the viewer; the woman's voice, now close to the viewer, says `ถึงตาเธอแล้ว…` (your turn). Paired with the opening question for the loop ([loop-friendly writing](../../../docs/scriptwriting-principles.md#loop-friendly-writing)).
+**Ending:** Unresolved. The narrator apologises to the viewer; the woman's voice, now close to the viewer, says `ถึงตาเธอแล้ว…` (your turn). Paired with the opening question for the loop ([loop-friendly writing](../../../.agents/skills/editorial/references/scriptwriting-principles.md#loop-friendly-writing)).
 
 **Twist logic (fair):** planted by (CL01) the coworker's relieved smile after telling the story, (CL02) the narrator's opening order to the viewer `อย่าเพิ่งตอบ… ฟังให้จบก่อน`, which only makes full sense once we learn she is passing the woman on and giving the viewer the rule first. Payoff in S03-B01/B02. No new information is introduced at the twist that the viewer has not already heard.
 
@@ -172,7 +172,7 @@ There are no factual claims. Legend elements are presented as a story the cowork
 
 ## Sound handoff and library check
 
-- Shared library index not readable from this checkout on 2026-10-30 (`sound-library/INDEX.md` absent; the documented path is on the user's Mac). No candidates selected; Editor checks the library before requesting anything new ([library](../../../docs/sound-generation-workflow.md)). The `audio-studio` MCP server was not connected in this session; not needed for script work.
+- Shared library index not readable from this checkout on 2026-10-30 (`sound-library/INDEX.md` absent; the documented path is on the user's Mac). No candidates selected; Editor checks the library before requesting anything new ([library](../../../.agents/skills/sound-generation/references/workflow.md)). The `audio-studio` MCP server was not connected in this session; not needed for script work.
 - Needed sound types (intent only, not a generation request): dead-street room tone with a streetlight electrical hum/flicker buzz (continuous, also the loop seam bed); sparse low dark drone bed; two footstep sets (sneakers, heel clicks); one dissonant stinger (S02-B03 mask drop only); optional slow low riser (end of S02-B01); optional low pulse under `ก็… ธรรมดา`; running steps, door slam, lock click.
 - Rules: voices lead the mix; whispers stay dry and intelligible; **one** stinger only; silence after her Thai question (R2) and after `ธรรมดา` is part of the scare. Every clue (late footsteps stopping, woman ahead, mask drop, coworker's smile) must also read visually with sound muted.
 

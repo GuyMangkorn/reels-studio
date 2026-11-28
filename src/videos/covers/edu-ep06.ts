@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP06-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV01-CV10) for the cat-stare Short
+ * EDU-EP06-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV01-CV10) for the cat-stare Short
  * (title "กะพริบตาช้า ๆ ใส่แมว", never repeated on a cover, CV02). Plates are the episode's registry plates `EDU6-<shot id>`
  * (CV07); `local` is the shot-local frame. Thai copy uses only what the film says or shows (CV04): L01 "จ้องตาแมวด้วยความรัก",
  * the "เป็นการท้าทาย" reading, L07 "ลองกะพริบตาช้า ๆ", the cat's narrowed-eye reply, the study line "มากกว่าตอนคนหันหน้าหนี".

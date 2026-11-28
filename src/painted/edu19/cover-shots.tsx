@@ -8,7 +8,7 @@ import {paintFieldShot, type FieldShotDef} from './stage';
 import {trailPrints, type Print} from './trail';
 
 // EDU-EP19-SHORT cover-only paintings (Boss, 2026-11-16; Film's one-shot sheets EDU19-CV1, EDU19-CV2 in src/videos/covers/edu-ep19.ts, V2 header;
-// cover-design skill section 2 "Source", docs/cover-principles.md CV07). Stills, registry IDs `EDU19-CV1`, `EDU19-CV2`, listed only by the cover
+// cover-design skill section 2 "Source", .agents/skills/cover-design/references/principles.md CV07). Stills, registry IDs `EDU19-CV1`, `EDU19-CV2`, listed only by the cover
 // inventory src/painted/shots/edu19-covers.tsx: the episode (src/painted/shots/edu19.tsx, EDU19_SHOTS) never imports this file, so no
 // EDU-EP19-SHORT shot or scene key reads it. Everything is the film's own set, cast and light (SET-FIELD19 via `paintFieldShot`, GIRL, DOG +
 // HARNESS, sun keys B01/B02); only the camera, the scale and the light balance are pushed. No mats, no glow ladder (one faint print), no text.

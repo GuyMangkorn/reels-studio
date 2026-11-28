@@ -1,5 +1,5 @@
 // Pose library: the user's pose sheet P01-P30 as hand targets for the painted kit rig, its profile versions, and the new body
-// poses P31+ (sit, kneel, lie, run, fall, cower...; `poses-more.ts`). Rules: docs/character-proportion-principles.md#cp-p-pose-sheet
+// poses P31+ (sit, kneel, lie, run, fall, cower...; `poses-more.ts`). Rules: .claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet
 // (CP-P08..CP-P11). The sheet's shoulder_deg and
 // elbow_bend_deg are not rig inputs (CP-P11). Boss converted each arm once: two-bone forward kinematics with the rig's
 // bone (BONE, 0.26 m) from the shoulder anchor, then checked against the picture (pose-sheet picture in the asset store).

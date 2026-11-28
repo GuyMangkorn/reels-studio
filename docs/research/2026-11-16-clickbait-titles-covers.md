@@ -1,6 +1,6 @@
 # Clickbait titles and covers that keep the promise
 
-Research note, 16 Nov 2026, for the user request "ปรับแต่ง skill ทำปกและทำ title ให้ clickbait หน่อย … ลองหาตัวอย่างใน internet". Feeds [cover-principles](../cover-principles.md) CV02, CV04, CV07, CV11 and the [cover-design skill](../../.agents/skills/cover-design/SKILL.md). Builds on the [7 Nov cover note](2026-11-07-cover-thumbnail-principles.md).
+Research note, 16 Nov 2026, for the user request "ปรับแต่ง skill ทำปกและทำ title ให้ clickbait หน่อย … ลองหาตัวอย่างใน internet". Feeds [cover-principles](../../.agents/skills/cover-design/references/principles.md) CV02, CV04, CV07, CV11 and the [cover-design skill](../../.agents/skills/cover-design/SKILL.md). Builds on the [7 Nov cover note](2026-11-07-cover-thumbnail-principles.md).
 
 ## Summary
 

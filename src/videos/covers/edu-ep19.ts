@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP19-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP19-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * tracking-dog Short "ห้าก้าวก็รู้ว่าคุณไปทางไหน" (C72; script EDU-EP19-SCRIPT-R4, Boat fact-check R1 + R3 recheck
  * scripts/edu-series/ep19/short/fact-check.md, timed scene sheets EDU-EP19-SHEETS-R3, Final passed 2026-11-16). Five pictures
  * without text, one picture idea each, every plate the episode's registry plate `EDU19-<shot id>` (CV07, the Final's plates,
@@ -127,7 +127,7 @@ export const EDU19_COVERS: Cover[] = [
 
 /**
  * EDU-EP19-SHORT-V2-PIC-COVERS: cover redo, pick 1 (cover-design skill rewritten 2026-11-16, legitbait push; user
- * 2026-11-16 "try on ep19"; docs/cover-principles.md CV04, CV07, CV09, CV11). Same script, verdicts and plates as V1
+ * 2026-11-16 "try on ep19"; .agents/skills/cover-design/references/principles.md CV04, CV07, CV09, CV11). Same script, verdicts and plates as V1
  * (EDU-EP19-SCRIPT-R4, fact-check R1 + R3 recheck, EDU-EP19-SHEETS-R3); V1 arrays above stay untouched. V2 is free of the
  * V1 wording "หมาตามรอย ดมแค่ห้ารอย…" for pick 2, but keeps Boat's scope: plain "หมา" needs "ตามรอย" or "ฝึกมา" (Q8).
  *

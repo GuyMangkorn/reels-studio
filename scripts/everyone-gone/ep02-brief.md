@@ -24,7 +24,7 @@ Painted only, no photographs. Poster: header `ตามหา`, name field blank
 | Crowd extras | 14 `PEOPLE` + `WARDROBE` (`vendor`, `rider`, `office`, school outfits) + `layerMotion` `walk-in-from-left/right`, `walk-out-*`, profile walk; flat cards at one depth each | `existing-integrated` |
 | Props: white sheet, sheet stack, garland (wrist and shrine), incense pot with smoke | not in the kit (props are torch, phone, umbrella, chair) | `missing` |
 
-**Casting lines ([CP casting line](../../docs/character-proportion-principles.md#cp-casting-line)):**
+**Casting lines ([CP casting line](../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line)):**
 - `คุณ`: `woman-bob + hoodie, P01, neutral` back view, **outfit override** `shirt/sleeve #d0503f` (coral red), hood `#a8432f`, white drawstrings and sneakers kept; hood-down at `S01-B01-SH02` start, hood-up after the pull and for the rest of the video. Recorded deviation (CP-P12 reason: payoff object must read at 270 px against blue-hour grey-blue plates; the kit grey-blue fails). Person pick is Film's default (student age 21, slim, ungendered from behind once the hood is up); reversible at the look check (Q1).
 - Poster figure: same cast entry and the same override, back view, painted flat on the sheet with ink lines (not a card in world space).
 - Mother: `woman-curly + shirt #8fa58a (sage, replaces mustard), plum skirt kept, P10 (holds at chest, elbows back per CP-P10), calm` front/three-quarter is **not available**; use the profile card `left` or `right` view, face toward the river (never the lens). Sage chosen so she is neither near the coral hoodie nor black (PAIR206).

@@ -87,7 +87,7 @@ Camera targets: `T-ONION` (−0.35, 0.984, 0.00) (R1.5, follows the onion; R1.2 
 
 ## Scene decisions
 
-Casting lines use [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers named per [ENV-P02](../../../src/painted/kit/README.md#env-rules).
+Casting lines use [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers named per [ENV-P02](../../../src/painted/kit/README.md#env-rules).
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

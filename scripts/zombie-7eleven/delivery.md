@@ -9,7 +9,7 @@
 - Comment prompt: none (user, 2026-11-02).
 - Realism rule (user, 2026-11-02): show no real-store door-device mechanism; door sounds are shown by door movement, heads turning and an on-screen sound word.
 - Brand note: "เซเว่น" is not spoken in narration since R3; it stays in the title and picture. Swap or blur signage if the platform is strict.
-- Music / SFX / captions / chrome: not chosen yet (defaults apply at Film/Editor; sound duties per [sound workflow](../../docs/sound-generation-workflow.md#role-responsibilities)).
+- Music / SFX / captions / chrome: not chosen yet (defaults apply at Film/Editor; sound duties per [sound workflow](../../.agents/skills/sound-generation/references/workflow.md#role-responsibilities)).
 
 | Deliverable | Stage / Next owner | Script / research / review | Brief / scene handoff | Evidence / open items |
 | --- | --- | --- | --- | --- |

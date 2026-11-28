@@ -44,7 +44,7 @@ Dropped from the Short to stay in budget: "อาวุธลับ" and "คว
   - No volcano eruption wording (`F009`); no tonnage, speed, fountain height, depth or distance figure (`F007`, `F010`, `F012`–`F014`).
   - "ราว 1,700" (`F003`); cattle "หลายพันตัว" (`F004`); "หลายคนหลับไปแล้ว" is many, not all (`F018`), and `B03` shows that some were awake.
   - Kivu (`F022`) unchanged from the Short: named only on screen; no risk size, no extraction claim.
-- **Ending (`B_loop`):** reveal and knowledge land in `B10`–`B13`. `B14` turns to Kivu and closes on "แล้วถ้าวันหนึ่ง มันหายใจออกล่ะ?". The seam returns to `B00` "ถ้าคืนนี้…", which reads as the continuation of that question ([loop-friendly writing](../../../docs/scriptwriting-principles.md#loop-friendly-writing)). The last line and hook are a pair: lake breathing out ↔ something rising from the lake tonight. Hold ≈2–3 s on the still Kivu surface, last ≈0.5 s free of speech.
+- **Ending (`B_loop`):** reveal and knowledge land in `B10`–`B13`. `B14` turns to Kivu and closes on "แล้วถ้าวันหนึ่ง มันหายใจออกล่ะ?". The seam returns to `B00` "ถ้าคืนนี้…", which reads as the continuation of that question ([loop-friendly writing](../../../.agents/skills/editorial/references/scriptwriting-principles.md#loop-friendly-writing)). The last line and hook are a pair: lake breathing out ↔ something rising from the lake tonight. Hold ≈2–3 s on the still Kivu surface, last ≈0.5 s free of speech.
 
 ## Beat list
 

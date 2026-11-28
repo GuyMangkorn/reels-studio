@@ -81,7 +81,7 @@ Total 1795 f. Runtime mapping (composition, scene array index) is Editor's at bl
 
 ## Sound plan (index; descriptions live in the shot blocks)
 
-Cue IDs for Ton's cue sheet ([fit beats reuse](../../../../../docs/sound-generation-workflow.md#fit-beats-reuse)). `cand` = a library candidate Ton must fit-check; everything else `NEEDS-GEN`.
+Cue IDs for Ton's cue sheet ([fit beats reuse](../../../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)). `cand` = a library candidate Ton must fit-check; everything else `NEEDS-GEN`.
 
 - **Music** (one family, brief: sound direction): **MUS-01** heist groove, slick 1970s crime-funk, 98 bpm (B01-SH01 0 → dead at 157; returns sly at 332; out at 602; full again from the B03-SH04 brass hit 835 to 1151, band-limited CCTV version over [959, 1026)); **MUS-02** experiment bed, woodblock tick at 98 bpm + pizzicato ([602, 740)); **MUS-03** mock-heroic brass stab (835); **MUS-04** 1990s local-news sting (1157); **MUS-05** the groove slowed to about 80 bpm, muted horn lead, wistful ([1520, 1698) then pulled back), with the falling "wah-wah" (1560); **END-01** bass two-note tag + one dry finger snap (1740, snap 1768).
 - **Ambience / beds**: **AMB-K** 1990s bank lobby ([0, 233)); **AMB-T** Thai street midday ([233, 332), [900, 959)); **AMB-H** kitchen January night ([332, 900), [1026, 1151)); **BED-HISS** analogue tape/video hiss ([959, 1026), [1151, 1305)); **AMB-V** CRT whine + room hum ([1151, 1305)); **AMB-P** fluorescent buzz + HVAC ([1359, 1520) after the tube flicker at 1351, out [1413, 1419)); **AMB-R** near-silent small room, desk-lamp transformer hum ([1520, 1795)); **SFX-CLOCK** sound-only clock tick ([1305, 1329), speeding up, dead stop at 1329; cand `tension_clock-pulse_01`).

@@ -36,7 +36,7 @@ import {WDG_COVER_STYLE, WDG_COVERS} from './wendigo';
 import {ZC2_COVER_STYLE, ZC2_COVERS} from './zombie-condo2';
 
 /**
- * Cover candidates per deliverable (docs/cover-principles.md), kept out of the episode modules so that editing a cover
+ * Cover candidates per deliverable (.agents/skills/cover-design/references/principles.md), kept out of the episode modules so that editing a cover
  * never changes an episode's scene keys or pins. `scripts/render.mjs <ID>` renders `<ID>-COVERS` stills beside the MP4.
  */
 const covers: EpisodeVideos = {

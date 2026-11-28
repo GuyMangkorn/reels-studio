@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP05-SHORT-COVERS: rough comps of the cover options (docs/cover-principles.md, CV01-CV10) for the ant-size Short
+ * EDU-EP05-SHORT-COVERS: rough comps of the cover options (.agents/skills/cover-design/references/principles.md, CV01-CV10) for the ant-size Short
  * (script EDU-EP05-SCRIPT-R1.3a/R1.4, title "ถ้าคุณตัวเล็กเท่ามด", never repeated word for word, CV02). Design and Boss
  * new-art handoffs: scripts/edu-series/ep05/covers.md. Five angles A-E (CV09) plus F, the user's CLICKBAIT version
  * (2026-11-07). Plates are the episode's registry plates `EDU5-<shot id>` (CV07); `local` is the shot-local frame. Thai copy

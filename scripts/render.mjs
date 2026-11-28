@@ -13,7 +13,7 @@
 // into the scene cache first, so a later full render reuses them.
 // Pinned finals (scripts/pin.mjs): a render stops when a pinned scene would change; --keep-pinned reuses the approved
 // segment, --repaint=<shot,...|all> renders it again and unpins it for a new review.
-// Delivery gate (docs/render-rules.md#render-stage): a delivery render (no --range, --draft, --stills or --covers)
+// Delivery gate (.agents/skills/render/SKILL.md#render-stage): a delivery render (no --range, --draft, --stills or --covers)
 // stops before painting while any scene of the ending is unpinned, unless --rows=<review-rows.json> shows every
 // shot's draft passed (storyboard-page/verdicts.py --drafts-passed): that render is the file the Final tab shows, and
 // its path is written to the rows as finalCut. After the user passes it, pin.mjs pin-rows pins every scene.
@@ -24,7 +24,7 @@
 // Each exported MP4 is loudness-normalized in place (scripts/loudness.mjs) and its before/after levels are logged.
 // After the MP4s are exported, out/<CompositionId>/ is copied into the asset store ($REELS_STORE, default
 // ~/ReelsStore/projects/<channel>/<PROJECT>/renders/<CompositionId>/<commit>/) by scripts/store.py archive, outside every worktree.
-// Cover candidates (docs/cover-principles.md): a delivery render of <id> also renders `<id>-COVERS`, when registered
+// Cover candidates (.agents/skills/cover-design/references/principles.md): a delivery render of <id> also renders `<id>-COVERS`, when registered
 // (src/videos/covers/), as stills into out/<id>/covers/ (scene frame 15 of each 1 s scene, named <id>_cover-A.png ...),
 // so they are archived beside the MP4. --covers renders only those stills, for a deliverable rendered earlier.
 // Set BROWSER_EXECUTABLE to use an installed Chromium instead of Remotion's download.
@@ -95,7 +95,7 @@ try {
         const list = open.slice(0, 12).map((i) => i + 1).join(', ') + (open.length > 12 ? ', ...' : '');
         const summary = `${id} ${ending}: ${open.length} of ${sceneCount} scenes are not pinned (scenes ${list})`;
         if (!unreviewed) {
-          throw new Error(`delivery render stopped: ${summary}. Stages (docs/render-rules.md#render-stage): the half-size draft cut `
+          throw new Error(`delivery render stopped: ${summary}. Stages (.agents/skills/render/SKILL.md#render-stage): the half-size draft cut `
             + '(storyboard-page/clips.mjs --full --draft) passed shot by shot, then this render with --rows=<review-rows.json> for the Final tab, then pins (pin.mjs pin-rows). '
             + 'For a review render use --range or --draft. Only if the user chose to skip the review: --unreviewed="<reason>".');
         }

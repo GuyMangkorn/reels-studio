@@ -8,7 +8,7 @@
 
 ## Conclusion
 
-**Status: `needs-revision` (minor).** The structure is fair and the twist is sound. There is one hard continuity error and four small fixes. Each fix is exact wording or a one-line picture note that does not change the beat, clue, twist or timing, so under the [inline-fix default](../../../docs/editorial-workflow.md#inline-fact-fixes) the coordinator may apply them mechanically with a change-log line naming the finding ID. Once they are applied, the status becomes `ready-for-storyboard` (correction applied, recheck pending at the next scheduled recheck).
+**Status: `needs-revision` (minor).** The structure is fair and the twist is sound. There is one hard continuity error and four small fixes. Each fix is exact wording or a one-line picture note that does not change the beat, clue, twist or timing, so under the [inline-fix default](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes) the coordinator may apply them mechanically with a change-log line naming the finding ID. Once they are applied, the status becomes `ready-for-storyboard` (correction applied, recheck pending at the next scheduled recheck).
 
 Findings in order of impact:
 
@@ -110,7 +110,7 @@ Proposed wording is the audience-facing Thai. Each syllable count is given so th
 
 ## Inspected coverage and uncertainties
 
-- Read in full: `scripts/zombie-7eleven/short/script.md` (all 61 lines: header, story core, clue ledger, beat table `B00`–`B09`, `B08b`, open items) and the fact-check section of `docs/editorial-workflow.md`.
+- Read in full: `scripts/zombie-7eleven/short/script.md` (all 61 lines: header, story core, clue ledger, beat table `B00`–`B09`, `B08b`, open items) and the fact-check section of `.agents/skills/editorial/SKILL.md`.
 - Not inspected: no picture, storyboard, TTS or audio exists yet, so the shoulder visibility, the head-turn timing on the chime frame and all duration figures are judged from the written plan only. Timing remains estimated. No sources exist or were needed.
 - Confidence: high for continuity, clue-chain and arithmetic findings (derived from the text); medium for Thai syllable counts (hand counts, four beats rechecked in full); the CL03 visibility judgment is qualitative and must be confirmed on a rendered frame sequence.
 

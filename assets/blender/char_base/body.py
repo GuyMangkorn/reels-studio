@@ -1,7 +1,7 @@
 """char_base body: parameters -> joints (left side; right mirrors x), bone table, skin-modifier graph, distance weights, IK, pole calibration.
 
 Reference: the adult male at sex 0, stylize 0, stoop 0, mass REF_MASS, height 1.72 reproduces the zc-you rig (CP-L fractions are its joints / 1.72).
-Metres, Z-up, front = -Y, body-left = +X, origin = floor between the feet. Proportion constants cite docs/character-proportion-principles.md.
+Metres, Z-up, front = -Y, body-left = +X, origin = floor between the feet. Proportion constants cite .claude/skills/anatomy-check/references/proportions.md.
 """
 import math
 

@@ -38,8 +38,10 @@ DESIGN = 'design-pass:'
 # #boss-model-by-pass). Matched on the Agent call's short description only, so a long brief cannot trip it.
 APPLY = {
     'film': ('film-apply', re.compile(r'\b(review[- ]?rows|rows|re-?tim\w*|viewer[- ]check|frame check|batch check|qa sheets?)\b', re.I)),
-    'boss': ('boss-apply', re.compile(r'\b(kit intake|w8\.4|easy batch|sets?|props?|renderer)\b', re.I)),
+    'boss': ('boss-apply', re.compile(r'\b(kit intake|w8\.4|easy batch|sets?|props?|renderer|fix[- ]?list|fix(?:[- ]?(?:pass|round))?)\b', re.I)),
 }
+# Boss-only work (arms, hands, faces, movement, new characters/animals) stays on `boss` even in a fix pass.
+BOSS_HARD = re.compile(r'\b(arms?|hands?|thumbs?|faces?|expressions?|walks?|leaps?|cycles?|movements?|animals?|characters?|comp[- ]?cards?)\b', re.I)
 CLAUDE_MODELS = ('sonnet', 'opus', 'haiku', 'fable')  # what the Agent tool's `model` accepts
 EFFORTS = ('low', 'medium', 'high', 'xhigh', 'max', 'ultra')
 
@@ -217,7 +219,10 @@ def cmd_hook(args):
     inp = d.get('tool_input') or {}
     role = inp.get('subagent_type')
     child, pattern = APPLY.get(role, (None, None))
-    hit = pattern.search(inp.get('description') or '') if pattern else None
+    desc = inp.get('description') or ''
+    hit = pattern.search(desc) if pattern else None
+    if hit and role == 'boss' and hit.group(0).lower().startswith('fix') and not hit.group(0).lower().replace('-', ' ').startswith('fix list') and hit.group(0).lower() != 'fixlist' and BOSS_HARD.search(desc):
+        hit = None
     if hit and DESIGN not in (inp.get('prompt') or ''):
         deny(f'This {role} call reads as an apply pass ("{hit.group(0)}" in its description): send it to `{child}` '
              f'(subagent_type: {child}; docs/coordinator.md#{role}-model-by-pass). If the same pass also designs, '

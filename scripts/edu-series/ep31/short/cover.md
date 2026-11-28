@@ -1,6 +1,6 @@
 # EDU-EP31-SHORT cover notes
 
-- Revision **`EDU-EP31-COVER-R1`**, Film, 2026-11-21: pick 1 (five pictures without text), [cover-design skill](../../../../.agents/skills/cover-design/SKILL.md) sections 1, 2, 6 and 7; rules [cover-principles](../../../../docs/cover-principles.md) CV01–CV11. Pick 2 (texts and titles) is revision **`EDU-EP31-COVER-R2`** below.
+- Revision **`EDU-EP31-COVER-R1`**, Film, 2026-11-21: pick 1 (five pictures without text), [cover-design skill](../../../../.agents/skills/cover-design/SKILL.md) sections 1, 2, 6 and 7; rules [cover-principles](../../../../.agents/skills/cover-design/references/principles.md) CV01–CV11. Pick 2 (texts and titles) is revision **`EDU-EP31-COVER-R2`** below.
 - Inputs: [script](script.md) `EDU-EP31-SCRIPT-R2`; [fact-check](fact-check.md) `EDU-EP31-FACT-R1` (and its rechecks); [review rows](review-rows.json) (shot IDs and frames, read only); Final cut `out/EDU-EP31-SHORT/final-ok-v1.mp4` (21 Nov 2026, scouting only). No change to any shot, caption, audio or row.
 - Cover data: [src/videos/covers/edu-ep31.ts](../../../../src/videos/covers/edu-ep31.ts) (`EDU31_PICS`), registered as `EDU-EP31-SHORT-PIC-COVERS` in [covers/index.ts](../../../../src/videos/covers/index.ts). Runtime status: `existing-integrated` (render below).
 

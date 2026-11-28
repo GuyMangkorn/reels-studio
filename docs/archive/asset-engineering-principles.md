@@ -1,14 +1,14 @@
 <a id="2d--threejs-integration-before-storyboarding"></a>
 # Boss: reusable 2D/3D asset engineering principles
 
-Sources inspected on 26 October 2026. This is technical reference for Boss and Film's technical analysis, not evidence that the current runtime has been repaired. Read [Boss's workflow](boss-asset-workflow.md) for production requirements and [Film's workflow](film-visual-brief-workflow.md) for the handoff contract. Recommendations below explain tradeoffs; verify APIs and integration in the target checkout.
+Sources inspected on 26 October 2026. This is technical reference for Boss and Film's technical analysis, not evidence that the current runtime has been repaired. Read [Boss's workflow](../boss-asset-workflow.md) for production requirements and [Film's workflow](../film-visual-brief-workflow.md) for the handoff contract. Recommendations below explain tradeoffs; verify APIs and integration in the target checkout.
 
-> **Legacy (2 Nov 2026):** the project now paints in 2D with p5.brush plus Remotion SVG ([visual engine](delivery-workflow.md#visual-engine)). Three.js and Blender EEVEE draw only [cards in 3D](delivery-workflow.md#cards-renderer), which has its own documents, and the `src/rig` SVG rig is inactive, so the 3D and hybrid sections here apply only if the user reactivates a 3D engine. For painted work only the general rules still hold: a frame-pure clock, seeded noise, the render-loading lifecycle and the QA checks; the [painted-2d skill](../.claude/skills/painted-2d/SKILL.md) owns the painted method.
+> **Legacy (2 Nov 2026):** the project now paints in 2D with p5.brush plus Remotion SVG ([visual engine](../delivery-workflow.md#visual-engine)). Three.js and Blender EEVEE draw only [cards in 3D](../delivery-workflow.md#cards-renderer), which has its own documents, and the `src/rig` SVG rig is inactive, so the 3D and hybrid sections here apply only if the user reactivates a 3D engine. For painted work only the general rules still hold: a frame-pure clock, seeded noise, the render-loading lifecycle and the QA checks; the [painted-2d skill](../../.claude/skills/painted-2d/SKILL.md) owns the painted method.
 
 <a id="1-ข้อกำหนดผู้ใช้กับหลักทั่วไป"></a>
 ## 1. User requirements and general principles
 
-Choose 2D, 3D or hybrid according to Film's brief, including characters and interaction props. The former background-only 3D and one-image/plane-per-prop restrictions were revoked. Demo lighting, the emissive/glow cap, character size and QA remain project requirements in [current production rules](boss-asset-workflow.md#latest-production-rules). This reference does not establish which techniques are integrated.
+Choose 2D, 3D or hybrid according to Film's brief, including characters and interaction props. The former background-only 3D and one-image/plane-per-prop restrictions were revoked. Demo lighting, the emissive/glow cap, character size and QA remain project requirements in [current production rules](../boss-asset-workflow.md#latest-production-rules). This reference does not establish which techniques are integrated.
 
 <a id="การผสาน-2d--threejs-ก่อนเขียนบอร์ด"></a>
 ## 2D / Three.js integration before shot planning
@@ -77,7 +77,7 @@ Source: [Three.js — Color Management](https://threejs.org/manual/pages/color-m
 <a id="7-contact-และเงา"></a>
 ## 7. Contact and shadows
 
-Use [scale and perspective principles](scale-and-perspective-principles.md) for reference sizes, visible bounds, units, projection and foot/seat/grip relationships as depth changes. Separate library physical dimensions from camera-projected size.
+Use [scale and perspective principles](../scale-and-perspective-principles.md) for reference sizes, visible bounds, units, projection and foot/seat/grip relationships as depth changes. Separate library physical dimensions from camera-projected size.
 
 The Three.js manual describes extra render costs for shadow maps and presents fake shadows that move with their objects as an alternative. Choose according to medium, appearance and render cost; a flat image does not cast the same shadow as a volumetric mesh.
 

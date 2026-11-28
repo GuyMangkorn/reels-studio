@@ -1,7 +1,7 @@
 <a id="หลักเขียน-reels-ลึกลับ-แทรกความรู้-และหักมุม"></a>
 # Scriptwriting principles for mystery, knowledge and twist Reels
 
-Researched and synthesized on 26 October 2026 for Preaw and Boat. The required workflow and handoff files are in [editorial-workflow.md](editorial-workflow.md). The principles below are selective creative guidance, not a guarantee of views or a requirement that every story use the same structure.
+Researched and synthesized on 26 October 2026 for Preaw and Boat. The required workflow and handoff files are in [editorial-workflow.md](../SKILL.md). The principles below are selective creative guidance, not a guarantee of views or a requirement that every story use the same structure.
 
 <a id="หลักจากแหล่งต้นทาง"></a>
 ## Principles from primary sources
@@ -45,7 +45,7 @@ Source: [The Fact-Checking Process — KSJ Handbook](https://ksjhandbook.org/fac
 <a id="ข้อเสนอสำหรับแนวช่องนี้"></a>
 ## Guidance for this channel
 
-Resolve [delivery selection](delivery-workflow.md) before writing. Give each selected version its own narrative progression: a focused standalone Short and a developed Long, using the targets in [production requirements](production-requirements.md#outputs-and-story-timing). The experimental Short structure below does not set Long chapter lengths or automatically create a Short per chapter.
+Resolve [delivery selection](../../../../docs/delivery-workflow.md) before writing. Give each selected version its own narrative progression: a focused standalone Short and a developed Long, using the targets in [production requirements](../../../../docs/production-requirements.md#outputs-and-story-timing). The experimental Short structure below does not set Long chapter lengths or automatically create a Short per chapter.
 
 - Start with a central question and a learning takeaway that fit the available time. Adjust through spoken reads/animatics rather than a fixed sentence count.
 - Connect beats causally: a clue prompts a test, whose result changes the hypothesis. Avoid unrelated strange events in sequence.
@@ -58,7 +58,7 @@ Resolve [delivery selection](delivery-workflow.md) before writing. Give each sel
 <a id="edu-short-retention"></a>
 ### Edu Short retention (Default; user, 8 Nov 2026)
 
-<a id="er09"></a><a id="er10"></a>Moved (11 Nov 2026): ER01–ER10 are rules of the edu channel and live in [channels/edu/script.md](../channels/edu/script.md#edu-short-retention). They bind a deliverable whose [channel](../channels/README.md) is `edu`; another channel keeps its own script rules in its folder.
+<a id="er09"></a><a id="er10"></a>Moved (11 Nov 2026): ER01–ER10 are rules of the edu channel and live in [channels/edu/script.md](../../../../channels/edu/script.md#edu-short-retention). They bind a deliverable whose [channel](../../../../channels/README.md) is `edu`; another channel keeps its own script rules in its folder.
 
 <a id="loop-friendly-writing"></a>
 ## Loop-friendly writing
@@ -68,7 +68,7 @@ For a deliverable whose style profile asks for a seamless loop (`C_seamless` end
 <a id="โครงทดลองประมาณ-45-วินาที"></a>
 ## Experimental structure for roughly 45 seconds
 
-This timing split is an experiment, not a Reels/Shorts requirement or a formula for every story. It is not a length target: a Short's length comes from the delivery record's target ([duration defaults](production-requirements.md#outputs-and-story-timing)):
+This timing split is an experiment, not a Reels/Shorts requirement or a formula for every story. It is not a length target: a Short's length comes from the delivery record's target ([duration defaults](../../../../docs/production-requirements.md#outputs-and-story-timing)):
 
 | Approximate time | Purpose |
 | --- | --- |

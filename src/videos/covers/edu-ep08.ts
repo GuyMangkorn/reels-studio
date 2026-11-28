@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP08-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP08-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * "helmet off in space" Short (title "ถอดหมวกกลางอวกาศ", script EDU-EP08-SCRIPT-R1.3, fact-check W1.3, EDU-EP08-SHEETS-R2.4).
  * Five pictures without text, one picture idea each, every plate the episode's registry plate `EDU8-<shot id>` (CV07);
  * `local` is the shot-local frame (>= 15, COVER_STILL). The plate's own timer ring and its card "ประมาณ 10–15 วินาที"

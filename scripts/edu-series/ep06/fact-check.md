@@ -92,7 +92,7 @@ On-screen text: none. The title is per Film and is checked at W2: nothing like "
 | 3 | Claim table L09 row | p = 0.007, 0.002 | half-blinks p = 0.007, narrowing p = 0.002 | internal correction |
 | 4 | L13 delivery | (no wording change) | read "สัญญาณที่ดี ที่ทาสแมวหลายคนแปลว่า… รัก" as one phrase; the musical resolve must not outrun the attribution | note for W4 Editor |
 
-None of these touches the beat, clue, twist or story timing; items 2 and 3 can be applied inline per the [inline-fixes default](../../../docs/editorial-workflow.md#inline-fact-fixes). Item 1 needs Preaw/Film.
+None of these touches the beat, clue, twist or story timing; items 2 and 3 can be applied inline per the [inline-fixes default](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes). Item 1 needs Preaw/Film.
 
 ## Corrections to my research packet (W1.1)
 

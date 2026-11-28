@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP18-SHORT-PIC-COVERS: cover pick 1 (cover-design skill as rewritten 2026-11-16, legitbait; docs/cover-principles.md
+ * EDU-EP18-SHORT-PIC-COVERS: cover pick 1 (cover-design skill as rewritten 2026-11-16, legitbait; .agents/skills/cover-design/references/principles.md
  * CV01-CV11) for the hippo Short "ฮิปโปฆ่าคนปีละ 500?" (C69; script EDU-EP18-SCRIPT-R2.1, Boat fact-check R1 + R2 recheck
  * scripts/edu-series/ep18/short/fact-check.md, timed sheets EDU-EP18-SHEETS-R1.0, brief truth limits 1-7; published video-only
  * 2026-11-16, 24 shots pinned). Five pictures without text, one picture idea each; `local` is the shot-local frame (>= 15,

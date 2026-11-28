@@ -8,7 +8,7 @@ import {makePainter, type Pt} from '../src/painted/kit/painter';
 import {POSE_IDS, POSES, poseArms, shoulderAnchors, type PoseId} from '../src/painted/kit/poses';
 import {CAST} from '../src/painted/worldfog/cast';
 
-// Pose sheet P01-P30 (docs/character-proportion-principles.md#cp-p-pose-sheet). Geometry is in metres from the ground point
+// Pose sheet P01-P30 (.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet). Geometry is in metres from the ground point
 // (u toward screen right, v up), built the way drawFigure builds the head, neck and arm anchors (standing, no crouch).
 const H = 0.425;
 const FIGURES = Object.values(CAST) as CastDef[];

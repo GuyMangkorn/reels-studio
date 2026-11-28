@@ -83,7 +83,7 @@ The planned rig follows ton-sea's model, implemented in TypeScript under `src/pa
 - **Lip-sync:** open the mouth from the narration amplitude, as `mouthAt()` does in `src/rig/drivers.ts`.
   Reuse that data rather than adding a second envelope.
 - **Front-view arm depth:** bent elbows go back behind the torso, not out to the side; pick the pose type per
-  action ([CP-P](../../../docs/character-proportion-principles.md#cp-p-arm-depth)).
+  action ([CP-P](../anatomy-check/references/proportions.md#cp-p-arm-depth)).
 - Approve a model sheet of every control before any acting shot.
 - **Template cast:** reusable people (men, women, children, elders) live in `src/painted/kit/people.ts` (`PEOPLE`, `PEOPLE_INFO`). Check the `KIT-PEOPLE-LINEUP` / `KIT-PERSON-<id>` sheets and copy a template before designing a new character; talking/turning example `KIT-PEOPLE-TALK` ([kit README](../../../src/painted/kit/README.md)).
 
@@ -98,7 +98,7 @@ The planned rig follows ton-sea's model, implemented in TypeScript under `src/pa
 | Shots and cuts | Editor, through the timeline once integration exists |
 | Voice / lip-sync | Gemini TTS by default ([project defaults](../../../docs/delivery-workflow.md#project-defaults)); amplitude as above |
 | Subtitles | Remotion captions ([remotion-toolkit](../../../docs/remotion-toolkit.md)), not ton-sea's `subs.js` |
-| SFX and music | [sound-generation-workflow](../../../docs/sound-generation-workflow.md) and the shared library |
+| SFX and music | [sound-generation-workflow](../../../.agents/skills/sound-generation/references/workflow.md) and the shared library |
 
 ## Review loop (every shot, every fix)
 
@@ -112,7 +112,7 @@ ffmpeg -loglevel error -y -i out/painted/f75.png -vf crop=540:600:200:1000 out/p
 npx remotion render $E $ID out/painted/$ID.mp4 --gl=angle --scale=0.5 --props='{"paintScale":0.5}' > out/logs/painted-render.log 2>&1   # timing and motion, half size
 ```
 
-The `npx remotion render` line is only for a scratch composition in its own entry (a spike, an asset sheet), at half size like a draft. A shot of a registered deliverable renders through `scripts/render.mjs` and `scripts/storyboard-page/clips.mjs` in [stage order](../../../docs/render-rules.md#render-stage): stills for the frame check, then the half-size draft cut.
+The `npx remotion render` line is only for a scratch composition in its own entry (a spike, an asset sheet), at half size like a draft. A shot of a registered deliverable renders through `scripts/render.mjs` and `scripts/storyboard-page/clips.mjs` in [stage order](../../../.agents/skills/render/SKILL.md#render-stage): stills for the frame check, then the half-size draft cut.
 
 Questions for each sheet:
 - Does each beat read as a distinct action?

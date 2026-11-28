@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP09-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP09-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * ring-finger Short (working title "นิ้วนางที่ยกไม่ขึ้น", script EDU-EP09-SCRIPT-R1.4, fact-check in
  * scripts/edu-series/ep09/fact-check.md, EDU-EP09-SHEETS-R2.2). Five pictures without text, one picture idea each, every
  * plate the episode's registry plate `EDU9-<shot id>` (CV07); `local` is the shot-local frame (>= 15, COVER_STILL).
