@@ -41,7 +41,37 @@ Review: fast lane
 
 - **R2 passed (user, 2026-11-28, chat: "ผ่านหมดไปต่อ"):** user approval of `EDU-EP49-SCRIPT-R1`, `EDU-EP49-BOARD-R1` / `ROWS-R2`, look frames `r1` (`LF01`–`LF05`), and voice `EDU-EP49-VOICE-R1`. The choices under "Taken for the user" stand. Open storyboard shots recorded `ok` as `default (round 2026-11-28)`.
 
+## Sounds (W5.2s)
+
+- 2026-11-28 Ton: cue sheet [short/sound-cues.json](short/sound-cues.json) `EDU-EP49-CUES-R1` on `EDU-EP49-BOARD-R2`: 32 cues, 30 filed sounds, all generated (0 library; `ui_notification-ding_01` tested and rejected), 35 level rows. Locked in `src/videos/edu-ep49/assets.lock.json`. Picked by measurement, **not listened to**. Candidates for the hook pluck, car horn and ending sting are in the sheet's `openCandidates`. Licence: Stability AI Community License (commercial eligibility is the user's decision).
+
 ## Timed sheets (W5.1)
 
 - 2026-11-28 `film-apply` (W5.1): [storyboard.md](short/storyboard.md) `EDU-EP49-BOARD-R2`, rows `EDU-EP49-ROWS-R3`, `ready-for-dev`, timed to `EDU-EP49-VOICE-R1`: 17 shots, `1673` frames (`55.77 s` at 30 fps). Viewer check fixes (`FS01` 2 C + 5 M) folded into shot specs. Boss batches: `easy` (9 shots) and `hard` (8 shots).
-- **Stage:** W5.2 / W5.2s. **Next owner:** Boss (`boss-apply` easy, `boss` hard) and Ton (cue sheet) in parallel.
+- **Stage:** W5.2 batch check done (2026-11-28, `film-apply`), fix round R1 open ([fixlist](fixlist.md): 11 picture items, 3 sound decisions for Editor). **Next owner:** Boss (`boss` F-02, F-04 to F-07; `boss-apply` the rest), then Editor W5.3.
+
+## Draft cut (W5.3)
+
+- 2026-11-28 Editor: `EDU-EP49-SHORT` assembled and half-size draft rendered on `EDU-EP49-BOARD-R2` / `VOICE-R1` / `CUES-R1`; runtime checked by tests and frame sheets, audio measured but **not listened**, not user-approved. [edit-plan](short/edit-plan.md), [build notes](build-notes.md), [fixlist R2](fixlist.md).
+
+- 2026-11-28 Editor, re-cut R2: draft re-rendered on `CUES-R2` and the Boss fix of `B05-SH03`/`SH04`; the other 15 clip keys unchanged. Measured (-13.7 LUFS, 0 level FAIL), **not listened**, not user-approved. Draft in the store: `projects/edu/EDU/draft-EDU-EP49-SHORT-W53-R2/`; page built, publish pending.
+
+## Review page (W5.3)
+
+- 2026-11-28 coordinator: artifact https://claude.ai/artifact/Mhs5x2oaFFqW8GFaT1PyC7 (slug `a7ab63e2-add8-4c2b-b3dd-3551e5c9ce54`), rows `EDU-EP49-ROWS-R3`, scene sheets `EDU-EP49-BOARD-R2`, Draft tab = half-size draft cut. Replaces the `serve.py` fallback above. Verdicts live in its db under `reviews/<shot ID>@<stage>` (with `rev`), mirrored to `short/reviews.json`. Storyboard tab verdicts were not copied over; R2 passed in chat. Look frames `LF01`–`LF05` on the page were re-rendered from current code (originals missing), so they may differ from the R2 set. Open items: `fixlist.md` round R2 (`D-01`–`D-10`).
+- 2026-11-28 Ton (fix round R2, D-01..D-03): cue sheet [short/sound-cues.json](short/sound-cues.json) is now `EDU-EP49-CUES-R2`: footsteps re-laid on the picture (`foley_trail-walk-relaxed_03`, `foley_trail-march-heavy_03`), sting second note later (`stinger_pizz-deadpan-drop_02`), horn and sting gains supersede S-01/S-02. Derived from the R1 takes, no new generation. Measured in a scratch mix (0 level FAIL), **not listened**; Editor places.
+
+- 2026-11-28 R2 draft republished: artifact version `1795863897-ef43` (index.html, pv/_draft_cut.mp4). R3 verdicts in `short/reviews.json`: board 17/17, draft 15/17; `B05-SH03` and `B05-SH04` ask again.
+- 2026-11-28 R3 passed: draft 17/17 (`short/reviews.json`; B05-SH03/SH04 re-judged ok, user in chat: "ผ่านทั้งสองช็อต"). Fast lane: W6 delivery render and W6c cover candidates started.
+
+## Delivery render (W6)
+
+- 2026-11-28 Editor: `EDU-EP49-SHORT` delivery render (`render.mjs --rows`, 17/17 scenes painted, ending `A_fade`) on `EDU-EP49-BOARD-R2` / `VOICE-R1` / `CUES-R2`: 1080x1920, 30 fps, 1673 f, 55.77 s, -14.0 LUFS, sha256 `ce58384f26a5c6124c85cef0d71f1751d9b71ff6bbca245de9b84e9441fed0d6`, store `/Users/mangkornkatawong/ReelsStore/projects/edu/EDU/renders/EDU-EP49-SHORT/c115cd357d28-dirty-202611281810/EDU-EP49-SHORT.mp4`. `finalCut` written in `short/review-rows.json`; page built, not published. Checked by frame sheets and measurement, **not listened**, not user-approved. Pin (W7) and publish folder (W8.2) wait for the user's Final `ok`.
+
+## Cover and title (W6c)
+
+- 2026-11-28 Cover: [notes](short/cover/notes.md), data `src/videos/covers/edu-ep49.ts` (`EDU-EP49-SHORT-PIC-COVERS`, `EDU-EP49-SHORT-COVERS`). Fast lane: picture `P1-ribbon-face` taken (9/10, tied with P2 and P4). Recommended cover `C3-same-tree` "ต้นเดิม / อีกแล้ว!" (25/26) and title T1 "ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม?" (9/10, formula: why-question). Waiting for the user's pick at R4; nothing published, no publish copy yet; not user-approved.
+- 2026-11-28 Review page version `1795864502-aac1` (Final tab, R4). The page plays a crf 22 copy of the delivery render (21.4 MB file is over the 20 MiB attach limit); the original delivery MP4 was sent to the user in chat.
+- 2026-11-28 **R4 passed** (user, structured question): Final "ผ่าน" (file sha256 ce58384f…), cover "C3 ต้นเดิมอีกแล้ว!", title "T1" (ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม?). Scenes pinned (W7).
+- 2026-11-28 W8.2 published: `publish/edu/EDU/EDU-EP49-SHORT/` in the store (MP4, cover C3, copy `EDU-EP49-PUBLISH-R1`). Not scheduled, not posted.
+- 2026-11-28 W8.3: YouTube `SXxMdZR5eTs` uploaded private, scheduled 2026-12-02 19:00 +07 with cover C3 (thumbnail set); synthetic-media disclosure not ticked (user). IG/FB/TikTok not posted.

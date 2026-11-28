@@ -78,5 +78,32 @@ EDU-EP48-SHORT (Ton). Generated with audio-studio-mcp / Stable Audio 3 medium, m
 License: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
 EDU-EP48-SHORT W5.3 level fix (Ton), same generator and license: comedy_kettle-breath-whistle-far_02, comedy_plastic-pop-cheeky_03.
 
+EDU-EP49-SHORT (Ton, 28 Nov 2026): library copies locked in src/videos/edu-ep49/assets.lock.json (built by scripts/edu-series/ep49/short/sound-build.py).
+Generator: audio-studio-mcp (MIT) / Stable Audio 3 medium, generated locally.
+Licence: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
+Status: picked by measurement; NOT listened to by a person.
+  sfx/comedy/comedy_pluck-left-right_01
+  sfx/comedy/comedy_woodblock-count-rise_01
+  sfx/comedy/comedy_woodblock-count-rise_02
+  sfx/comedy/comedy_woodblock-count-rise_03
+  sfx/comedy/comedy_woodblock-deadpan-stop_01
+  sfx/foley/foley_boot-skid-dirt_01
+  sfx/foley/foley_hiker-pant-short_01
+  sfx/foley/foley_pencil-loop-scribble_01
+  sfx/foley/foley_trail-march-heavy_03
+  sfx/foley/foley_trail-walk-brisk_01
+  sfx/foley/foley_trail-walk-relaxed_03
+  sfx/foley/foley_xmark-stamp-soft_01
+  sfx/nature/nature_bush-part-rustle_01
+  sfx/reveal/reveal_map-chime-whimsy_01
+  sfx/reveal/reveal_marimba-curve-resolve_01
+  sfx/stinger/stinger_pizz-deadpan-drop_02
+  sfx/stinger/stinger_pizz-low-eerie_01
+  sfx/tension/tension_bowed-swell-shock_01
+  sfx/tension/tension_ghost-wind-shimmer_01
+  sfx/ui/ui_highlight-ding-clean_01
+  sfx/vehicle/vehicle_car-horn-double-tap_01
+  sfx/vehicle/vehicle_parked-cooling-ticks_01
+  sfx/whoosh/whoosh_mist-snap-away_01
 EDU-EP50-SHORT W5.2s (Ton), generator audio-studio-mcp / Stable Audio 3 medium, trimmed, layered or pitch-shifted by scripts/edu-series/ep50/short/sound-build.py: bed_glass-pad-sustain_01, comedy_alto-sax-hold-note_01, comedy_alto-sax-romance-lick_01, comedy_bassoon-low-smug_01, comedy_buzz-riser-nasal-low_01, comedy_buzz-riser-nasal_01, comedy_marimba-band-sneaky-bar_01, comedy_marimba-deadpan-phrase_01, comedy_marimba-tiptoe_01, comedy_snort-nasal-snigger_01, comedy_trombone-wah-four-fall_01, comedy_tuba-bwomp-bend_01, creature_hiss-soft-breathy_01, creature_throat-swell-leather_01, foley_balloon-puff-deep_01, foley_balloon-puff-pair-tiny_01, foley_balloon-puff-small_01, foley_bark-creak-small-press_01, foley_bark-scratch-steps-four_01, foley_eye-click-leaf-flex_01, foley_eye-click-pair-heavy_01, foley_eye-swivel-click-wet_01, foley_green-branch-creak-dip_01, impact_bass-pizz-bark-scrape_01, impact_bass-pizz-step_01, nature_leaf-settle-faint_01, nature_rainforest-insects-only_01, nature_rainforest-morning-branch_01, reveal_brass-swell-warm_01, reveal_crystal-bell-ding_01, reveal_glass-shimmer-fall_01, reveal_glass-shimmer-rise-short_01, stinger_marimba-pluck-deadpan_01, stinger_standoff-brass-woodblock_01, ui_glass-tick-seven-step_01. Also reused: comedy_droop-plink_01, ui_glass-tick-soft_01.
 License: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).

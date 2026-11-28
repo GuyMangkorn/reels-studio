@@ -1,23 +1,22 @@
-import {activityFace} from '../kit/activity-mouths';
-import {type Arm, type CastDef} from '../kit/cast';
+import {type Arm} from '../kit/cast';
 import {ell, hardFill, inkLine, rectPts, washAt} from '../kit/draw';
 import {paintFigureAt} from '../kit/figure-at';
 import {paintFogBank} from '../kit/fog';
-import {bodyAt, bodyFor, MID_HAND_SIZE, MID_POLE, midHands3D, openEyesT, placeMidHand, type Body, type MidCell, type MidPlaced} from '../kit/mid-hands';
+import {bodyFor, MID_HAND_SIZE, MID_POLE, midHands3D, openEyesT, placeMidHand, type Body, type MidCell, type MidPlaced} from '../kit/mid-hands';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
-import {PEOPLE} from '../kit/people';
-import {CAR, paintCarExterior} from '../kit/sedan';
+import {paintCarExterior} from '../kit/sedan';
 import {SEDAN_DRIVER_HIP} from '../kit/sedan-cabin';
 import {seatedGround} from '../kit/car-seat';
 import type {V3} from '../kit/space';
-import {camDist, camPoint, camPoly, camUnit, orbitYCam, type YCam} from '../kit/ycam';
+import {camPoint, camPoly, camUnit, orbitYCam, type YCam} from '../kit/ycam';
 
 // EDU-EP49-SHORT W3.1 look frames (Boss, 28 Nov 2026; EDU-EP49-BRIEF-R1 & EDU-EP49-BOARD-R1):
 // 5 planned look frames (LF01–LF05) + 2 feasibility checks (FS01: Hands3D + mist/bush leaves, FS02: B04-SH03 mist-veil occlusion FC-OPT-01).
 // Every frame is a pure function of `t` with seeded washes (`still`) and no Math.random().
 
-export const KONG: CastDef = PEOPLE['man-spiky'];
-export const FRIEND: CastDef = PEOPLE['man-parted'];
+import {FRIEND, KONG} from './cast49';
+
+export {FRIEND, KONG};
 
 const C = {
   // SET-FOREST-MIST (EDU-EP49-BRIEF-R1)
@@ -282,7 +281,6 @@ const paintLF02 = (p: Painter) => {
     t: openEyesT(KONG.seed),
     fig: {
       lean: 0.04,
-      step: 0.24,
     },
     shadow: {color: '#18201b', op: 70},
   });

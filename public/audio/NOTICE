@@ -85,3 +85,15 @@ EDU-EP45-SHORT (Editor, 25 Nov 2026): market bed, Da's hum and muzak, the closin
 Generator: audio-studio-mcp (MIT) / Stable Audio 3 medium, generated locally on 2026-11-24 (Ton); prompt, seed and settings in each library sidecar.
 Licence: Stability AI Community License (commercial-use eligibility is the user's decision, see the library NOTICE.md).
 Listened by a person: no (picked by measurement).
+
+EDU-EP49-SHORT (Ton, 28 Nov 2026): library copies locked in src/videos/edu-ep49/assets.lock.json (built by scripts/edu-series/ep49/short/sound-build.py).
+Generator: audio-studio-mcp (MIT) / Stable Audio 3 medium, generated locally.
+Licence: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
+Status: picked by measurement; NOT listened to by a person.
+  audio/bed/bed_marimba-curious-pulse_01
+  audio/bed/bed_marimba-explainer-clean_01
+  audio/bed/bed_pizz-strut-jaunty_01
+  audio/nature/nature_pine-mist-wind_01
+  audio/outdoor/outdoor_lot-afternoon-birds_01
+  audio/room/room_paper-air-soft_02
+  audio/tension/tension_bowed-drone-rise-d_01
