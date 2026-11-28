@@ -516,6 +516,15 @@ Painted plate and sheet IDs (`S02-SH01`, `KSO-LF01`, `ZCPAINT-R26-A`, …) are l
 - W6d publish copy (Cover, 2026-11-28, not posted): [publish-copy.md](../scripts/edu-series/ep48/publish-copy.md) `EDU-EP48-PUBLISH-R1` (title T1, cover C1, descriptions and hashtags; first-aid line held for Boat).
 - W8.4 kit intake (Boss second pin, 2026-11-28; teen bodies `boy-m2`, `girl-m2` open, needs boss): [kit README](../src/painted/kit/README.md#kit-intake) (EDU-EP48 entry), [wardrobe-edu48.ts](../src/painted/kit/wardrobe-edu48.ts), [props-edu48.ts](../src/painted/kit/props-edu48.ts), [edu48-kit.test.ts](../tests/edu48-kit.test.ts), six `PL-EDU-48-*` plates in [plates.ts](../src/painted/kit/plates.ts)
 
+## EDU EP49 — why lost hikers walk in circles (C179)
+
+- [delivery.md](../scripts/edu-series/ep49/delivery.md), [task.md](../scripts/edu-series/ep49/task.md); concept [C179](../scripts/edu-series/concepts/C179.md).
+- [research.md](../scripts/edu-series/ep49/research.md): Boat W1.1 packet (Souman et al. 2009, leg-length myth).
+- W1.1b–W1.4 hook, script and fact-check: [hook-options.md](../scripts/edu-series/ep49/short/hook-options.md), [script.md](../scripts/edu-series/ep49/short/script.md), [script-notes.md](../scripts/edu-series/ep49/short/script-notes.md), [fact-check.md](../scripts/edu-series/ep49/short/fact-check.md).
+- W2 brief and storyboard: [film-brief.md](../scripts/edu-series/ep49/short/film-brief.md), [storyboard.md](../scripts/edu-series/ep49/short/storyboard.md), [review-rows.json](../scripts/edu-series/ep49/short/review-rows.json), [reviews.json](../scripts/edu-series/ep49/short/reviews.json).
+- W3.1 look frames (Boss, 2026-11-28): code [looks.ts](../src/painted/edu49/looks.ts), [look.tsx](../src/painted/edu49/look.tsx), [look-index.ts](../src/painted/edu49/look-index.ts), [render-looks.sh](../scripts/edu-series/ep49/short/render-looks.sh); [viewer check](../scripts/edu-series/ep49/short/viewer-check-looks-r1.md).
+- W4 voice: [rv-samples.md](../scripts/edu-series/ep49/short/rv-samples.md), [voice.md](../scripts/edu-series/ep49/short/voice.md), [voice-measure.json](../scripts/edu-series/ep49/short/voice-measure.json), [voice-lock-build.py](../scripts/edu-series/ep49/short/voice-lock-build.py); track `public/narration/EDU-EP49-SHORT-narration-v1.wav`.
+
 ## EDU EP50 — why chameleons change colour
 
 - Concept [C182](../scripts/edu-series/concepts/C182.md); records: [delivery.md](../scripts/edu-series/ep50/delivery.md), [task.md](../scripts/edu-series/ep50/task.md), [research.md](../scripts/edu-series/ep50/research.md).

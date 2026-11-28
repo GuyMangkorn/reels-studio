@@ -139,7 +139,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C176 | ทำไมไม่มีใครยิ้มเลย ในรูปถ่ายโบราณ (wild card) (CAT02) | pitched | - | R30 | [C176.md](C176.md) |
 | C177 | ทำไมต้องพูดเยอรมันกับหมาตำรวจ (dog) (CAT01) | picked | - | R30 | [C177.md](C177.md) |
 | C178 | ทำไมล้อรถในคลิปถึงหมุนถอยหลัง (CAT01) | pitched | - | R31 | [C178.md](C178.md) |
-| C179 | ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม (CAT04) | pitched | - | R31 | [C179.md](C179.md) |
+| C179 | ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม (CAT04) | picked | EDU-EP49-SHORT | R31 | [C179.md](C179.md) |
 | C180 | ทำไมกระดุมเสื้อผู้หญิงกับผู้ชายถึงติดคนละฝั่ง (CAT02) | dropped | - | R31 | [C180.md](C180.md) |
 | C181 | ทำไมเห็นคนอื่นโดนเตะเป้า แล้วเราเสียวแปลบตาม (CAT04) | pitched | - | R31 | [C181.md](C181.md) |
 | C182 | ทำไมกิ้งก่าคาเมเลียนถึงเปลี่ยนสี (CAT01) | picked | EDU-EP50-SHORT | R31 | [C182.md](C182.md) |

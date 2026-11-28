@@ -1,0 +1,192 @@
+{
+ "B01-SH01@board": {
+  "clip": "",
+  "hash": "60d1a11f66ea",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B01-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.247Z"
+ },
+ "B01-SH02@board": {
+  "clip": "",
+  "hash": "ce1183c12f70",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B01-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.276Z"
+ },
+ "B01-SH03@board": {
+  "clip": "",
+  "hash": "c19045bdb019",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B01-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.277Z"
+ },
+ "B02-SH01@board": {
+  "clip": "",
+  "hash": "2862d1882804",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B02-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.277Z"
+ },
+ "B02-SH02@board": {
+  "clip": "",
+  "hash": "cb573105c465",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B02-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.277Z"
+ },
+ "B02-SH03@board": {
+  "clip": "",
+  "hash": "a1306d7f249d",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B02-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.277Z"
+ },
+ "B02-SH04@board": {
+  "clip": "",
+  "hash": "0eef035373f1",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B02-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.278Z"
+ },
+ "B03-SH01@board": {
+  "clip": "",
+  "hash": "4e9b792c3ea4",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B03-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.278Z"
+ },
+ "B03-SH02@board": {
+  "clip": "",
+  "hash": "9df805e7c381",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B03-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.278Z"
+ },
+ "B03-SH03@board": {
+  "clip": "",
+  "hash": "fd2c801efa26",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B03-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.279Z"
+ },
+ "B04-SH01@board": {
+  "clip": "",
+  "hash": "332dfc1725a1",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B04-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.279Z"
+ },
+ "B04-SH02@board": {
+  "clip": "",
+  "hash": "d17d5439e3eb",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B04-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.279Z"
+ },
+ "B04-SH03@board": {
+  "clip": "",
+  "hash": "ec228a47573e",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B04-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.279Z"
+ },
+ "B05-SH01@board": {
+  "clip": "",
+  "hash": "1fa885a1bf05",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B05-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.280Z"
+ },
+ "B05-SH02@board": {
+  "clip": "",
+  "hash": "59cb1761672a",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B05-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.280Z"
+ },
+ "B05-SH03@board": {
+  "clip": "",
+  "hash": "8d43e51d12ab",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B05-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.280Z"
+ },
+ "B05-SH04@board": {
+  "clip": "",
+  "hash": "d40d95a2aac8",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "B05-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:16.280Z"
+ },
+ "Q1": {
+  "clip": "",
+  "hash": "db0952bd4178",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "Q1",
+  "stage": "",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:24.218Z"
+ },
+ "Q2": {
+  "clip": "",
+  "hash": "80dee2f81a90",
+  "note": "",
+  "rev": "EDU-EP49-ROWS-R2",
+  "shot": "Q2",
+  "stage": "",
+  "status": "ok",
+  "updatedAt": "2026-11-28T06:16:25.097Z"
+ }
+}
