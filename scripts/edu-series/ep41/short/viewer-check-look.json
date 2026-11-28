@@ -1,0 +1,659 @@
+{
+ "LF-BUS": {
+  "hash": "be900c67dd743efe",
+  "result": "pass",
+  "still": "out/edu41/looks/v6/LF-BUS.png",
+  "round": 3,
+  "blindRead": "A tired boy holding a crushed cup puts his hand to his forehead at the bus door and looks at the surprised bald driver.",
+  "grade": "pass (7 M noted)",
+  "findings": [
+   {
+    "id": "BUS-R3-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "With the eyes now open, the forehead forearm covers the outer part of the screen-right eye; both pupils still read toward the driver.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "BUS-R2-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "F-21 turn reads close to front.",
+    "fix": "needs-film",
+    "fixNote": "A stronger turn is a new pose angle."
+   },
+   {
+    "id": "BUS-R2-M3",
+    "severity": "M",
+    "class": "A",
+    "fault": "Forehead hand sits on the hairline, elbow at chin height, forearm along the face edge; still reads as hand on forehead, eyes nose mouth clear.",
+    "fix": "decided",
+    "fixNote": "Keep."
+   },
+   {
+    "id": "BUS-R2-M4",
+    "severity": "M",
+    "class": "P",
+    "fault": "Driver head is about 1.4 times PAO head and wider than his own torso; reads bobblehead but the read holds.",
+    "fix": "needs-film",
+    "fixNote": "A size or camera change is a design call."
+   },
+   {
+    "id": "BUS-R2-M5",
+    "severity": "M",
+    "class": "A",
+    "fault": "Driver right fist sits on the shirt edge with no visible forearm.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "BUS-R2-M6",
+    "severity": "M",
+    "class": "P",
+    "fault": "Sun patches are hard-edged translucent sheets over the steps and shoes; steps read as yellow lines; feet are under the caption.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "BUS-R2-M7",
+    "severity": "M",
+    "class": "H",
+    "fault": "A blank white disc (sign back) floats by the door and the no-drink sticker is wider than its door leaf.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   }
+  ],
+  "closed": [
+   "BUS-R2-M1"
+  ],
+  "previous": {
+   "hash": "f549678b38a78115",
+   "result": "pass",
+   "still": "out/edu41/looks/v5/LF-BUS.png",
+   "round": 2,
+   "blindRead": "A tired boy holds his forehead and a crushed cup at the bus door; a bald driver at the wheel looks round, surprised.",
+   "grade": "pass (7 M noted)",
+   "findings": [
+    {
+     "id": "BUS-R2-M1",
+     "severity": "M",
+     "class": "A",
+     "fault": "PAO eyes are fully shut; F-21 says half-lidded, on the driver (AN11 not met).",
+     "fix": "decided",
+     "fixNote": "F-21 eyes: half-lidded with pupils toward screen right."
+    },
+    {
+     "id": "BUS-R2-M2",
+     "severity": "M",
+     "class": "A",
+     "fault": "F-21 turn reads close to front.",
+     "fix": "needs-film",
+     "fixNote": "A stronger turn is a new pose angle."
+    },
+    {
+     "id": "BUS-R2-M3",
+     "severity": "M",
+     "class": "A",
+     "fault": "Forehead hand sits on the hairline, elbow at chin height, forearm along the face edge; still reads as hand on forehead, eyes nose mouth clear.",
+     "fix": "decided",
+     "fixNote": "Keep."
+    },
+    {
+     "id": "BUS-R2-M4",
+     "severity": "M",
+     "class": "P",
+     "fault": "Driver head is about 1.4 times PAO head and wider than his own torso; reads bobblehead but the read holds.",
+     "fix": "needs-film",
+     "fixNote": "A size or camera change is a design call."
+    },
+    {
+     "id": "BUS-R2-M5",
+     "severity": "M",
+     "class": "A",
+     "fault": "Driver right fist sits on the shirt edge with no visible forearm.",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    },
+    {
+     "id": "BUS-R2-M6",
+     "severity": "M",
+     "class": "P",
+     "fault": "Sun patches are hard-edged translucent sheets over the steps and shoes; steps read as yellow lines; feet are under the caption.",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    },
+    {
+     "id": "BUS-R2-M7",
+     "severity": "M",
+     "class": "H",
+     "fault": "A blank white disc (sign back) floats by the door and the no-drink sticker is wider than its door leaf.",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    }
+   ],
+   "previous": {
+    "hash": "9b13085781723544",
+    "result": "fail",
+    "still": "out/edu41/looks/v4/LF-BUS.png",
+    "blindRead": "Inside a bus an old man holds a loose hoop while a boy stands behind a pole with his arm over his face. The crushed cup, the joke, is not visible.",
+    "grade": "fail",
+    "findings": [
+     {
+      "id": "BUS-C1",
+      "severity": "C",
+      "class": "R",
+      "fault": "A grey door pole runs across Pao's face and arm; his eyes are hidden.",
+      "fix": "decided",
+      "fixNote": "Brief seam: the door frame occludes only Pao's far shoulder. Move the pole clear of face, forehead hand and cup.",
+      "refs": "film-brief Technical handoff, Seams"
+     },
+     {
+      "id": "BUS-C2",
+      "severity": "C",
+      "class": "A",
+      "fault": "The forehead clutch does not read: a ball hand with no thumb and a pasted forearm cross the face, with the white upper arm across the chin and neck; it reads as covering or picking the face.",
+      "fix": "needs-film",
+      "fixNote": "Action line (LEFT palm flat on forehead at 1.45 m, thumb separate) is decided, but a profile arm that leaves the face readable needs a new pose.",
+      "refs": "AN03, AN07; UT17; storyboard B06-SH03"
+     },
+     {
+      "id": "BUS-C3",
+      "severity": "C",
+      "class": "H",
+      "fault": "The crushed cup is a small white pentagon at the hip that reads as a tissue or tag: no cup shape, straw, red residue or visible grip.",
+      "fix": "needs-film",
+      "fixNote": "The `crushed` state and the grip need a design that names the cup (the line refers to it).",
+      "refs": "UT02; new: slush-cup crushed"
+     },
+     {
+      "id": "BUS-C4",
+      "severity": "C",
+      "class": "P",
+      "fault": "The steering wheel floats with no column or dashboard; the driver's whole legs show under it and no seat reads, so he looks to be crouching and holding a hoop.",
+      "fix": "decided",
+      "fixNote": "Brief seam: dash and wheel occlude the driver below the chest; seat and column present (DF-20261116 seated card).",
+      "refs": "film-brief Seams; SP41-5"
+     },
+     {
+      "id": "BUS-C5",
+      "severity": "C",
+      "class": "A",
+      "fault": "Driver hands are not on the rim: one fist sits on a spoke inside the wheel and the other arm runs off the left edge.",
+      "fix": "decided",
+      "fixNote": "Both mittens on the wheel rim, backs showing, at 0.85 m.",
+      "refs": "storyboard B06-SH03 Hands"
+     },
+     {
+      "id": "BUS-C6",
+      "severity": "C",
+      "class": "P",
+      "fault": "The bottom quarter is a cream band with a blue stripe, the bus exterior colours: reads as an outside body panel or a graphic bar under an interior view.",
+      "fix": "needs-film",
+      "fixNote": "The dash is named in the brief but its look from inside is not designed.",
+      "refs": "UT03; camera DASH"
+     },
+     {
+      "id": "BUS-C7",
+      "severity": "C",
+      "class": "P",
+      "fault": "A cream ball floats in the aisle at about (580,1170), attached to nothing (likely a gear knob with no lever).",
+      "fix": "decided",
+      "fixNote": "Remove it, or join it to a lever from the floor; removal needs no design.",
+      "refs": ""
+     },
+     {
+      "id": "BUS-C8",
+      "severity": "C",
+      "class": "R",
+      "fault": "No door well, steps or open door reads: Pao stands on a flat dark slab, the door is a thin strip at the right edge with the sticker half squeezed there, and the stop with YAI on the bench is not discernible.",
+      "fix": "needs-film",
+      "fixNote": "Door, steps and the view to the stop need reframing against the LF-BUS row (sticker on door glass, sunlit stop with YAI).",
+      "refs": "film-brief Look frames LF-BUS, SET-BUS"
+     },
+     {
+      "id": "BUS-M1",
+      "severity": "M",
+      "class": "A",
+      "fault": "The driver's head faces the lens with only the eyes shifted to Pao; he does not turn to him or look down at the cup.",
+      "fix": "decided",
+      "fixNote": "Head turned toward Pao up to the shoulder line, eyes on the crushed cup (AN11).",
+      "refs": "action line DRIVER turns to Pao"
+     },
+     {
+      "id": "BUS-M2",
+      "severity": "M",
+      "class": "R",
+      "fault": "Flat fills and identical blue seat blocks; no wear or painted texture.",
+      "fix": "needs-film",
+      "fixNote": "Set painting.",
+      "refs": "UT11, UT12"
+     }
+    ]
+   }
+  }
+ },
+ "LF-HEAD": {
+  "hash": "205242848da53bbc",
+  "result": "pass",
+  "still": "out/edu41/looks/v5/LF-HEAD.png",
+  "round": 2,
+  "blindRead": "A side cutaway of a head: calm brain, frost on the roof of the mouth.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "HEAD-R2-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "The mouth floats inside the cheek and the scalloped frost can read as upper teeth; the three crystals and the caption save it.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "HEAD-R2-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "Neck closes with a line above the collar and the collar flaps sit detached.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   }
+  ],
+  "previous": {
+   "hash": "6f4bf47af793c655",
+   "result": "pass",
+   "still": "out/edu41/looks/v4/LF-HEAD.png",
+   "blindRead": "A cut-away side view of a head with a pink brain and a cold roof of the mouth. It reads as a cartoon diagram.",
+   "grade": "pass (4 M noted)",
+   "findings": [
+    {
+     "id": "HEAD-M1",
+     "severity": "M",
+     "class": "H",
+     "fault": "The mouth is a hard hexagon floating in the cheek, not joined to any lips; the frost is a flat blue bar that can read as upper teeth; the three flakes hang in the cavity below it.",
+     "fix": "needs-film",
+     "fixNote": "Mouth and frost drawing needs a design.",
+     "refs": "row B02-SH03"
+    },
+    {
+     "id": "HEAD-M2",
+     "severity": "M",
+     "class": "H",
+     "fault": "Thin vertical lines on the brain can read as cracks, against \"brain is fine\".",
+     "fix": "needs-film",
+     "fixNote": "Fold drawing needs a design.",
+     "refs": ""
+    },
+    {
+     "id": "HEAD-M3",
+     "severity": "M",
+     "class": "A",
+     "fault": "Ear is a bare brown oval and the neck ends in a flat cut.",
+     "fix": "needs-film",
+     "fixNote": "Drawing choice.",
+     "refs": ""
+    },
+    {
+     "id": "HEAD-M4",
+     "severity": "M",
+     "class": "R",
+     "fault": "Flat paper and vector fills, no painted texture; the lower 45% of the frame is empty below the caption.",
+     "fix": "needs-film",
+     "fixNote": "The layout follows the INSERT-HEAD plan (head above y 1060); changing it is a design change.",
+     "refs": "UT11, UT03"
+    }
+   ]
+  }
+ },
+ "LF-HEAD-L08": {
+  "hash": "7ddc316279adc40d",
+  "result": "pass",
+  "still": "out/edu41/looks/v5/LF-HEAD-L08.png",
+  "round": 2,
+  "blindRead": "A dial in the brain swings to the forehead lamp while a burst hurts the forehead.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "L08-R2-M1",
+    "severity": "M",
+    "class": "H",
+    "fault": "The dial covers most of the brain; the dimmed branch is very faint.",
+    "fix": "decided",
+    "fixNote": "Row note only; F-13 and F-15 met (lit lamp reads as forehead on the 360 px view)."
+   }
+  ],
+  "previous": {
+   "hash": "4ee2866b3b658802",
+   "result": "fail",
+   "still": "out/edu41/looks/v4/LF-HEAD-L08.png",
+   "blindRead": "Something goes from the cold mouth along yellow wires to a dial and to a pain star at the forehead. Which lamp the needle chose cannot be told.",
+   "grade": "fail",
+   "findings": [
+    {
+     "id": "L08-C1",
+     "severity": "C",
+     "class": "H",
+     "fault": "The two dial lamps are tiny dots whose icons read as neither mouth nor forehead (a smile or closed eye; a red dot with an arc). At 360 px the point of the shot, the needle choosing the forehead, does not read.",
+     "fix": "needs-film",
+     "fixNote": "The brief gives the dial Ø 170 px but no lamp size or icon art; needs a new icon design (SP41-3).",
+     "refs": "row B02-SH05; VD41-04"
+    },
+    {
+     "id": "L08-M1",
+     "severity": "M",
+     "class": "P",
+     "fault": "The star and glow are centred near (860,480) at 1080, off the head outline, so the star floats in front of the face and is not on the end of the forehead branch.",
+     "fix": "decided",
+     "fixNote": "Brief forehead zone (800,520): centre glow and star there.",
+     "refs": "film-brief INSERT-HEAD"
+    },
+    {
+     "id": "L08-M2",
+     "severity": "M",
+     "class": "R",
+     "fault": "Palate branch, knot and forehead branch make one yellow path from mouth to forehead. The row says no line is drawn to the forehead, while the brief keeps the V of branches.",
+     "fix": "needs-film",
+     "fixNote": "Film to say whether the forehead branch stays lit, dims or goes in B02-SH05 (claim picture; CL/fact-check visual note).",
+     "refs": "row B02-SH05; storyboard B02-SH04/05"
+    },
+    {
+     "id": "L08-M3",
+     "severity": "M",
+     "class": "H",
+     "fault": "LF-HEAD faults HEAD-M1 to M4 carry over.",
+     "fix": "needs-film",
+     "fixNote": "See LF-HEAD.",
+     "refs": ""
+    }
+   ]
+  }
+ },
+ "LF-STOP": {
+  "hash": "042aa2c3144cda67",
+  "result": "pass",
+  "still": "out/edu41/looks/v6/LF-STOP.png",
+  "round": 3,
+  "blindRead": "A sweaty boy with eyes shut and cheeks sucked in drinks a tall red slushie through a straw by a shop wall.",
+  "grade": "pass (6 M noted)",
+  "findings": [
+   {
+    "id": "STOP-R3-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "The cheek pinch is one contour but reads as a waisted jaw with a flat-edged shade patch inside it.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "STOP-R3-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "Left mitten is one silhouette; its ink is heavier than the face and arm, and the thumb is a small knob near the wrist.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "STOP-R2-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "Screen-right cheek light is a hard-edged cream polygon; can read as a patch on the temple.",
+    "fix": "decided",
+    "fixNote": "F-11 rim along the cheek contour, feathered."
+   },
+   {
+    "id": "STOP-R2-M2",
+    "severity": "M",
+    "class": "H",
+    "fault": "The snowflake icon is a plain yellow dot; the cup reads opaque more than clear.",
+    "fix": "decided",
+    "fixNote": "F-10 icon."
+   },
+   {
+    "id": "STOP-R2-M3",
+    "severity": "M",
+    "class": "R",
+    "fault": "A flat pink octagon (background bloom) floats on the right wall; the bus stop and heat read weakly.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "STOP-R2-M4",
+    "severity": "M",
+    "class": "A",
+    "fault": "The white sleeve capsule lies over the shoulder and chest like a separate tube (kit construction).",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   }
+  ],
+  "closed": [
+   "STOP-R2-C1",
+   "STOP-R2-C2"
+  ],
+  "previous": {
+   "hash": "93cd32d820b412d2",
+   "result": "fail",
+   "still": "out/edu41/looks/v5/LF-STOP.png",
+   "round": 2,
+   "blindRead": "A boy with eyes shut sucks a red drink through a straw from a tall cup; odd grey pieces beside his cheeks and an egg-like left hand.",
+   "grade": "fail",
+   "findings": [
+    {
+     "id": "STOP-R2-C1",
+     "severity": "C",
+     "class": "A",
+     "fault": "Cheek pinch reads as two grey cut-outs beside the face, each with its own outline and a stray line spur below; the face looks bitten or wearing tabs, not sucking hard. F-05 acceptance not met (also on LF-STOP-F0).",
+     "fix": "decided",
+     "fixNote": "F-05 values stand (pinch about 4 % of head width, shadow crescent, highlight, pucker). Bend the face contour itself so one continuous outline runs ear to chin; no repainted background sliver, second outline, spur or darker wedge under the crescent; backdrop shows through unchanged. If the kit head cannot bend its contour this way: needs film."
+    },
+    {
+     "id": "STOP-R2-C2",
+     "severity": "C",
+     "class": "A",
+     "fault": "Left hand is two separately outlined ovals (palm and a detached thumb); reads as two eggs or a broken hand. F-08 not met.",
+     "fix": "decided",
+     "fixNote": "One continuous mitten silhouette, thumb lobe merged into the palm with no outline across the join, about wrist-to-hand scale, relaxed beside the hip, thumb toward the midline (AN13, AN14)."
+    },
+    {
+     "id": "STOP-R2-M1",
+     "severity": "M",
+     "class": "A",
+     "fault": "Screen-right cheek light is a hard-edged cream polygon; can read as a patch on the temple.",
+     "fix": "decided",
+     "fixNote": "F-11 rim along the cheek contour, feathered."
+    },
+    {
+     "id": "STOP-R2-M2",
+     "severity": "M",
+     "class": "H",
+     "fault": "The snowflake icon is a plain yellow dot; the cup reads opaque more than clear.",
+     "fix": "decided",
+     "fixNote": "F-10 icon."
+    },
+    {
+     "id": "STOP-R2-M3",
+     "severity": "M",
+     "class": "R",
+     "fault": "A flat pink octagon (background bloom) floats on the right wall; the bus stop and heat read weakly.",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    },
+    {
+     "id": "STOP-R2-M4",
+     "severity": "M",
+     "class": "A",
+     "fault": "The white sleeve capsule lies over the shoulder and chest like a separate tube (kit construction).",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    }
+   ],
+   "previous": {
+    "hash": "6e4d828816cc26cb",
+    "result": "fail",
+    "still": "out/edu41/looks/v4/LF-STOP.png",
+    "blindRead": "A boy at a bench sucks a red drink through a straw with his eyes shut, with white sparkle shapes and brown stripes on his face and a thumbs-up in front of the cup. Heat and the bus stop do not read.",
+    "grade": "fail",
+    "findings": [
+     {
+      "id": "STOP-C1",
+      "severity": "C",
+      "class": "A",
+      "fault": "Sweat decals are white diamonds in a mirrored row across the eyes, plus two beside the mouth. They read as stickers, glitter or tears, not sweat.",
+      "fix": "decided",
+      "fixNote": "Brief placement: beads on the brow and upper lip only, none across the eyes; irregular drop shape as the drop decal already seen on Pao in LF-BUS, not a mirrored diamond row.",
+      "refs": "film-brief Cast sweat-decals; storyboard B01-SH01"
+     },
+     {
+      "id": "STOP-C2",
+      "severity": "C",
+      "class": "A",
+      "fault": "Cheeks-sucked is two hard-edged brown wedges on the cheeks. They read as face paint, dirt or bruises.",
+      "fix": "needs-film",
+      "fixNote": "The brief asks for hollow cheeks and puckered lips but gives no shape or value; the decal needs a new design.",
+      "refs": "new: cheeks-sucked"
+     },
+     {
+      "id": "STOP-C3",
+      "severity": "C",
+      "class": "A",
+      "fault": "His right forearm is a separate salmon-orange capsule with a heavier outline, laid over the shirt. It does not match the face or hand colour and does not join the white upper arm: reads as a tube or prosthetic.",
+      "fix": "decided",
+      "fixNote": "Forearm takes the face/hand skin value and outline weight and meets the sleeve in one round elbow with no gap or overlap cap (AN03, AN15).",
+      "refs": "UT17, UT06"
+     },
+     {
+      "id": "STOP-C4",
+      "severity": "C",
+      "class": "A",
+      "fault": "The right hand reads as a thumbs-up held in front of the cup: the thumb stands upright over the cup face and the fingers do not go round it.",
+      "fix": "decided",
+      "fixNote": "Storyboard hand line: five-finger wrap on the cup body, back shows, thumb on the upper edge mostly behind the cup, fingers round the body (AN07).",
+      "refs": "UT06, UT14"
+     },
+     {
+      "id": "STOP-C5",
+      "severity": "C",
+      "class": "A",
+      "fault": "His left hand is a plain round ball, larger than the wrist, with no thumb.",
+      "fix": "decided",
+      "fixNote": "Mitten with a separate thumb at hand scale, relaxed beside the hip (UT14, AN14).",
+      "refs": "UT14"
+     },
+     {
+      "id": "STOP-M1",
+      "severity": "M",
+      "class": "H",
+      "fault": "The cup does not read as giant (about 144 px wide against a 474 px head at 1080) nor as a clear cup; the price sticker is hidden and the snowflake icon is mostly behind the hand.",
+      "fix": "needs-film",
+      "fixNote": "Size against the hook is a design choice. Check frame 0 (cup fills the lower two-thirds) separately: this still is the settled frame only.",
+      "refs": "UT02; row B01-SH01"
+     },
+     {
+      "id": "STOP-M2",
+      "severity": "M",
+      "class": "R",
+      "fault": "Flat fills: no hot sun, short shadows, soft background or street detail; the shelter reads as a mint panel with a bench and a grey slab. Bus stop does not read.",
+      "fix": "needs-film",
+      "fixNote": "Set painting beyond the brief colour values.",
+      "refs": "UT01, UT11, UT12; VD41-02"
+     },
+     {
+      "id": "STOP-M3",
+      "severity": "M",
+      "class": "A",
+      "fault": "Both trouser legs show a small bulge or notch at knee height.",
+      "fix": "decided",
+      "fixNote": "Straight leg outline, no notch (AN15).",
+      "refs": "AN15"
+     }
+    ]
+   }
+  }
+ },
+ "LF-STOP-F0": {
+  "hash": "b92734bcbedbccb3",
+  "result": "pass",
+  "still": "out/edu41/looks/v6/LF-STOP-F0.png",
+  "round": 3,
+  "blindRead": "Close on a sweaty boy sucking hard on a straw behind a giant red slushie marked 20.-.",
+  "grade": "pass (4 M noted)",
+  "findings": [
+   {
+    "id": "F0-R3-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "The cheek pinch is large in the close view: waisted jaw with a flat-edged shade patch.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "F0-R3-M2",
+    "severity": "M",
+    "class": "H",
+    "fault": "The straw ends at the dome edge and can read as passing behind the cup.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   },
+   {
+    "id": "F0-R2-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "Screen-right cheek light is a hard-edged cream polygon; can read as a patch on the temple.",
+    "fix": "decided",
+    "fixNote": "F-11 rim along the cheek contour, feathered."
+   },
+   {
+    "id": "F0-R2-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "Cup hand has heavy offset outlines on the fingers and a broken palm outline.",
+    "fix": "decided",
+    "fixNote": "Row note only."
+   }
+  ],
+  "closed": [
+   "F0-R2-C1",
+   "F0-R2-C2"
+  ],
+  "previous": {
+   "hash": "97d4e91a390b7c7f",
+   "result": "fail",
+   "still": "out/edu41/looks/v5/LF-STOP-F0.png",
+   "round": 2,
+   "blindRead": "A close-up of a boy sucking a straw from a giant red cup; he has a second mouth above the straw and cut-outs beside the cheeks.",
+   "grade": "fail",
+   "findings": [
+    {
+     "id": "F0-R2-C1",
+     "severity": "C",
+     "class": "A",
+     "fault": "Two mouths: a full closed mouth line with a lip shadow above the puckered lips on the straw.",
+     "fix": "decided",
+     "fixNote": "With cheeks-sucked paint no rig mouth line or lower-lip shadow; the pucker ring is the only mouth."
+    },
+    {
+     "id": "F0-R2-C2",
+     "severity": "C",
+     "class": "A",
+     "fault": "Cheek pinch reads as two grey cut-outs beside the face, each with its own outline and a stray line spur below; the face looks bitten or wearing tabs, not sucking hard. F-05 acceptance not met (also on LF-STOP-F0).",
+     "fix": "decided",
+     "fixNote": "F-05 values stand (pinch about 4 % of head width, shadow crescent, highlight, pucker). Bend the face contour itself so one continuous outline runs ear to chin; no repainted background sliver, second outline, spur or darker wedge under the crescent; backdrop shows through unchanged. If the kit head cannot bend its contour this way: needs film."
+    },
+    {
+     "id": "F0-R2-M1",
+     "severity": "M",
+     "class": "A",
+     "fault": "Screen-right cheek light is a hard-edged cream polygon; can read as a patch on the temple.",
+     "fix": "decided",
+     "fixNote": "F-11 rim along the cheek contour, feathered."
+    },
+    {
+     "id": "F0-R2-M2",
+     "severity": "M",
+     "class": "A",
+     "fault": "Cup hand has heavy offset outlines on the fingers and a broken palm outline.",
+     "fix": "decided",
+     "fixNote": "Row note only."
+    }
+   ]
+  }
+ }
+}
