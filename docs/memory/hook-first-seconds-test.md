@@ -5,7 +5,7 @@ type: project
 updated: 2026-11-22
 ---
 
-The user approved testing these opening rules on the next edu Shorts, together with the dialogue-share trial (ended 24 Nov 2026, [[dialogue-share-test]]):
+The user approved testing these opening rules on the next edu Shorts, together with the dialogue-share trial (reinstated 28 Nov 2026, [[dialogue-share-test]]):
 
 1. Within 1.5 s the caption shows the story's odd word (as "ฉี่" in EP26; for EP31 it would have been "น้ำมะนาว", for EP32 "ไมค์ในหูแมว").
 2. Within 1.5 s the picture cuts or the camera moves.

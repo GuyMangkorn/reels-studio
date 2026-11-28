@@ -1,14 +1,14 @@
 ---
 name: dialogue-share-test
-description: "Edu Shorts: the dialogue-share rule (ER16) is removed; no required share of character dialogue; user, 24 Nov 2026"
+description: "Edu Shorts: ER16 dialogue-share trial reinstated (character dialogue 30–40% of spoken Thai, first character line before 4 s); user, 28 Nov 2026"
 type: project
-updated: 2026-11-24
+updated: 2026-11-28
 ---
 
-The user asked to remove the rule that characters must carry a set share of the dialogue ("ตัดกฎตัวละครต้องมีบทพูด 60% ออกที", 24 Nov 2026). [ER16](../../channels/edu/script.md#er16) is retired: no target share of character dialogue and no "first character line before 4 s" limit.
+The user reinstated the dialogue-share rule as a trial ("ลองเอากฎกลับมาหน่อยเป็นช่วงทดลอง บทพูด ตลค 30-40% เหมือนเดิม", 28 Nov 2026): on new edu Shorts, character dialogue carries **30–40% of the spoken Thai** and the **first character line lands before 4 s** ([ER16](../../channels/edu/script.md#er16)).
 
-was (22 Nov 2026): a trial on the next three edu Shorts, character dialogue 30–40% of the spoken Thai and the first character line before 4 s, measured 7 days after each post against EP26, EP31 and EP32.
+was: trialled 22 Nov 2026 (character dialogue 30–40% of spoken Thai, first character line before 4 s), removed 24 Nov 2026 ("ตัดกฎตัวละครต้องมีบทพูด 60% ออกที"), reinstated 28 Nov 2026 after comparing EP44 (54.4% by speech time / 36.4% by Thai chars) against EP45–EP50 (15.3–25.4% by speech time / 12.2–17.9% by Thai chars).
 
-**Why:** not stated. My interpretation: the user said 60%, the rule said 30–40%; ER16 was the only dialogue-share rule, so it is the one removed.
+**Why:** asked right after reviewing the dialogue-share drop from EP44 to EP45–EP50; no further reason stated.
 
-**How to apply:** edu channel, Preaw and anyone briefing or reviewing a script. Do not set, measure or enforce a dialogue share, and do not propose the rule again unless the user asks. Characters speak as much as the story needs (ER11–ER12 still apply). Scripts already written under the trial (EP38, EP40, EP42) and the concept files C143–C153 keep their text; their "ER16" lines are history, not requirements. The opening trial [[hook-first-seconds-test]] (ER15) is separate and still runs.
+**How to apply:** edu channel, Preaw and anyone briefing or reviewing a new edu Short script written after 28 Nov 2026. Target 30–40% character dialogue by spoken Thai (syllables/text) and place the first character line before 4 s; note that acted character voices speak slower than Kore, so ~35–40% of text will read higher as a share of audio speech time (EP44: 36.4% chars / 37% syllables → 54.4% speech time). Review after three posted episodes, then make ER16 a Default, change it or remove it. The opening trial [[hook-first-seconds-test]] (ER15) runs alongside it.
