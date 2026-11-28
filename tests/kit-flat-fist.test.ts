@@ -40,8 +40,10 @@ const gunnerLegacy = () => {
 
 // Hashes of the stroke lists from the build before T36 (ea37ad9), re-recorded 23 Nov 2026 after the kit face changes of 21 Nov 2026
 // (f3b42e0 doubled-brow fix, c3ad37f brow hairs and sideDetail); the middle character has no changed face part and kept its hash.
-const BASE_DRAW = ['87a37bda37e4', 'ef68705b3b89', '98e6caceb36a'];
-const BASE_GUNNER = '5eb45f2651c0';
+// Re-recorded 28 Nov 2026 after the knee changes de0381d (round knee) and d6fc1b1 (smaller disc on straight legs), frames checked;
+// the back view kept its hash.
+const BASE_DRAW = ['b879d7288f7f', 'ef68705b3b89', '99104f4c8675'];
+const BASE_GUNNER = 'beb55bcdcd5f';
 
 test('a) flatFist absent: stroke lists of three existing characters and the LF01a gunner call are the pre-change lists', () => {
   const h = drawHash(false), g = gunnerLegacy();
