@@ -80,6 +80,10 @@ export type Arm = {to: Pt; out?: number; via?: Pt; behind?: 'upper' | 'all'; toC
   /** `to` and `via` are picture projections of world points (a five-finger 3D hand or a world anchor sits on `to`): a three-quarter body does
    *  not pull them toward its centre (the turn remap for front-pose targets). Absent = remapped as before. EDU-EP26 draft fix B, 19 Nov 2026. */
   exact?: boolean;
+  /** Three-quarter front: paint this arm over the torso even when it is the far arm (a hand raised in front of the chest, e.g. pointing at
+   *  the own mouth), at the near arm's shade, with the `to`/`via` geometry unchanged (unlike `toCam`). Absent = the far arm goes under the
+   *  torso as before. EDU-EP41 W5.6, 28 Nov 2026. */
+  over?: boolean;
   /** With `fist` and not `InteriorLight.shaped` (T36, EDU-EP30): the unshaped hand is the `fistParts` fist in flat skin with its finger and thumb creases, centred on `to` (the held point), instead of the plain oval. The fist reaches at most 0.05 m past `to`. Absent = the oval as before. */
   flatFist?: boolean;
   /** T36 r2: called with a function that repaints this flat fist (same fill, ink, seeds) on another painter, so a caller can draw the fist over a prop painted after the figure. */
@@ -616,9 +620,13 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
     // The part and line counters are put back where the old knee left them, so every later mark keeps its seed.
     {
       const part0 = part, kr = near ? 0.064 : hide || legsOver ? 0.056 : 0.05;
-      fillL(legColor(far), SLq(ell(knee[0], knee[1], kr, kr, 16)), false);
+      // A straight leg (under about 9 degrees of bend) has no corner: the full disc, wider than the 0.095 tube, bulged past both outlines and
+      // broke them, read as a notch on standing trousers (EDU-EP41 fix r1 F-09, AN15). There a disc just inside the tube's outlines (0.044)
+      // still covers the two tube ends' seam line without touching the sides.
+      const straight = bendA <= 0.15 && !hide && !near;
+      fillL(legColor(far), SLq(ell(knee[0], knee[1], straight ? 0.044 : kr, straight ? 0.044 : kr, 16)), false);
       if (!(c > 0.2 || mode)) part = part0;
-      if (bendA > 0.03 && !sil) {
+      if (bendA > 0.15 && !sil) {
         const ox = ta[0] / la - tb[0] / lb, oy = ta[1] / la - tb[1] / lb, th = Math.atan2(oy, ox), half = bendA / 2 + 0.12;
         const arc = Array.from({length: 9}, (_, i): Pt => { const a = th - half + (2 * half * i) / 8; return [knee[0] + kr * Math.cos(a), knee[1] + kr * Math.sin(a)]; });
         inkLine(p, seed * 1000 + line + 1, SLq(arc), {closed: false, weight: L ? palOf(L).lineOuter : 1.0, curve: 0.5, color: lineOf(toneOf(legColor(far), L), L)});
@@ -884,9 +892,9 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
     if (farUnder && !legsOver) paintLegs();
   } else {
     if (pose.rArm?.behind) rHand = drawArm(R, pose.rHold, 0, true, pose.rArm.behind === 'upper' ? 'upper' : undefined);
-    else if (quarterFar === 'r' && !qFwd(pose.rArm)) rHand = drawArm(R, pose.rHold, 0, true);
+    else if (quarterFar === 'r' && !qFwd(pose.rArm) && !pose.rArm?.over) rHand = drawArm(R, pose.rHold, 0, true);
     if (pose.lArm?.behind) lHand = drawArm(Lm, pose.lHold, 1, true, pose.lArm.behind === 'upper' ? 'upper' : undefined);
-    else if (quarterFar === 'l' && !qFwd(pose.lArm)) lHand = drawArm(Lm, pose.lHold, 1, true);
+    else if (quarterFar === 'l' && !qFwd(pose.lArm) && !pose.lArm?.over) lHand = drawArm(Lm, pose.lHold, 1, true);
   }
 
   // ----------------------------------------------------------------- torso layers
@@ -1173,7 +1181,7 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
   };
   if (!profile) {
     // A `behind: 'all'` arm is already painted under the torso; 'upper' adds its forearm and hand here, over the torso.
-    const front = (a?: Arm, side?: 'r' | 'l') => (a?.behind === 'all' || (!a?.behind && quarterFar === side && !qFwd(a)) ? null : a?.behind === 'upper' ? ('lower' as const) : undefined);
+    const front = (a?: Arm, side?: 'r' | 'l') => (a?.behind === 'all' || (!a?.behind && quarterFar === side && !qFwd(a) && !a?.over) ? null : a?.behind === 'upper' ? ('lower' as const) : undefined);
     if (front(pose.rArm, 'r') !== null) rHand = drawArm(R, pose.rHold, 0, false, front(pose.rArm, 'r') ?? undefined);
     if (front(pose.lArm, 'l') !== null) lHand = drawArm(Lm, pose.lHold, 1, false, front(pose.lArm, 'l') ?? undefined);
     torchOf(pose.rHold, rHand);

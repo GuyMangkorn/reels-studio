@@ -33,7 +33,7 @@ export type Bite = {
   /** Front view: the side the thing leaves the mouth (+1 = screen right). A profile head always uses its facing side. */
   side?: 1 | -1;
 };
-export type FaceState = {bite?: Bite; brow: Brow; eyes: Eyes; look: Pt; mouth: Mouth; open?: number; squint?: number; browTo?: Brow; browMix?: number; tears?: number; sweat?: boolean; bags?: number; /** Near cheek bulge 0..1 (eating, chewing): profile and turned heads only, a soft push of the cheek and a short crease. */ chew?: number; /** Jaw drop scale 0..1 of profile and turned heads (default 1). 0 keeps the chin line still through a turn: the turned `talk` mouth then opens inside the face as in the front view. */ jaw?: number};
+export type FaceState = {bite?: Bite; brow: Brow; eyes: Eyes; look: Pt; mouth: Mouth; open?: number; squint?: number; browTo?: Brow; browMix?: number; tears?: number; sweat?: boolean; bags?: number; /** Near cheek bulge 0..1 (eating, chewing): profile and turned heads only, a soft push of the cheek and a short crease. */ chew?: number; /** Cheeks sucked in 0..1 (sucking a straw): front view only; the face outline itself pinches in below each cheekbone (one contour ear to chin), a feathered shadow crescent inside it and a small cheekbone highlight; no mouth is painted (the scene paints the pucker). */ suck?: number; /** Jaw drop scale 0..1 of profile and turned heads (default 1). 0 keeps the chin line still through a turn: the turned `talk` mouth then opens inside the face as in the front view. */ jaw?: number};
 /** The cuts of the WFOG/ZC cast (`short|tied|bob|hood|long`) and the people-library cuts (`hair.ts`, `NewCut`). */
 export type Cut = 'short' | 'tied' | 'bob' | 'hood' | 'long' | NewCut;
 /**
@@ -116,6 +116,12 @@ export const headOutline = (n = 40): Pt[] =>
     const a = (i / n) * 6.283, s = Math.sin(a);
     return [Math.cos(a) * (1 - 0.07 * Math.max(0, s)), s < 0 ? 1.05 * s : 1.22 * s];
   });
+
+/** `FaceState.suck` band and depth (front head units, EDU-EP41 SP41-2, 27 Nov 2026): the outline moves in by up to 0.09 (about 4 % of the
+ *  head width) between v 0.3 (below the ear) and 0.98 (above the chin), with a smooth sin^2 bump so the contour has no corner or spur. */
+const SUCK_V0 = 0.3, SUCK_V1 = 0.98;
+const suckBump = (v: number): number => (v <= SUCK_V0 || v >= SUCK_V1 ? 0 : Math.sin((Math.PI * (v - SUCK_V0)) / (SUCK_V1 - SUCK_V0)) ** 2);
+const suckOutline = (pts: Pt[], k: number): Pt[] => pts.map(([u, v]): Pt => [u - Math.sign(u) * 0.09 * k * suckBump(v), v]);
 
 /**
  * Head turned about the vertical axis by `theta` radians (+ = the face turns toward screen right; 0 = the front decal). Used by
@@ -654,7 +660,8 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
     if (cut === 'short' || cut === 'tied') for (const side of [-1, 1]) fill(skin, ell(side * 1.0, 0.12, 0.14, 0.21, 16), 3);
     else if (nc) for (const side of nc.ears) fill(skin, ell(side * 1.0, 0.12, 0.14, 0.21, 16), 3);
     part = 12;
-    const head = headOutline();
+    const sk = Math.max(0, Math.min(1, face.suck ?? 0));
+    const head = sk > 0 ? suckOutline(headOutline(120), sk) : headOutline();
     fill(skin, head, back || nc?.back ? 8 : 4);
     if (L) faceModel(p, seed, skin, Q(head), L, [[cx - 0.52 * K, cy + 0.34 * K, 0.2 * K, 0.11 * K], [cx + 0.52 * K, cy + 0.34 * K, 0.2 * K, 0.11 * K]]);
     // VD18: the fringe casts a soft band of shadow on the forehead (the hair shape, shifted down, under the hair fill).
@@ -671,6 +678,13 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
       fill(toneOf(style.accent ?? '#b8483c', L), poly, 4);
       ink(poly, 0.9, 0.2, true, lineOf(hairC, L));
     });
+    if (sk > 0) for (const side of [-1, 1]) {
+      // Shadow crescent one value step darker hugging the pinched contour (no outline of its own) and a cheekbone highlight above the dent.
+      const rim = head.filter(([u, v]) => Math.sign(u) === side && v > SUCK_V0 && v < SUCK_V1).sort((m, n) => m[1] - n[1]);
+      const inner = rim.map(([u, v]): Pt => [u - side * (0.02 + 0.15 * sk * suckBump(v)), v]).reverse();
+      glaze(p, 7_680_000 + seed + side, mixColor(skin, '#3a2010', 0.16), 90, Q([...rim, ...inner]), {texture: 0.3, border: 0.35, bleed: 0.05});
+      glaze(p, 7_690_000 + seed + side, mixColor(skin, '#ffffff', 0.16), 70, Q(ell(side * 0.6, 0.27, 0.15, 0.055, 12, -side * 0.25)), {texture: 0.2, border: 0.3, bleed: 0.05});
+    }
     ink(head, 1.1, 0.3, true, lineOf(skin, L));
     hairs.forEach((hair) => ink(hair, 1.0, 0.3, true, lineOf(hairFill, L)));
     if (nc?.part) ink(nc.part, 0.9, 0.3, false, lineOf(hairC, L));
@@ -736,8 +750,10 @@ export const paintHeadFront = (p: Painter, seed: number, cx: number, cy: number,
     line = sl;
   }
   const my = 0.6;
-  const m = face.mouth;
-  const lookShut = lk ? lookMouth(lk, m, face.open ?? 0, my, fill, ink, skin, lineOf(skin, L), det) : false;
+  // `suck` on a front head: no mouth of the rig (the scene's pucker is the only mouth).
+  const noMouth = !turn && (face.suck ?? 0) > 0;
+  const m = noMouth ? ('' as Mouth) : face.mouth;
+  const lookShut = noMouth ? true : lk ? lookMouth(lk, m, face.open ?? 0, my, fill, ink, skin, lineOf(skin, L), det) : false;
   if (!lookShut && (m === 'flat' || (m === 'talk' && (face.open ?? 0) < 0.08))) ink([[-0.2, my], [0.2, my]], 1.3, 0);
   if (!lookShut && m === 'frown') ink([[-0.18, my + 0.05], [0, my - 0.03], [0.18, my + 0.05]], 1.4, 0.8);
   if (m === 'wavy') ink(Array.from({length: 9}, (_, i): Pt => [-0.24 + i * 0.06, my + (i % 2 ? 0.035 : -0.01)]), 1.2, 0.6);
