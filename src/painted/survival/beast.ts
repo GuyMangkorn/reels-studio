@@ -58,6 +58,12 @@ const SUN: L3 = nrm([-0.4, 0.85, 0.35]);
 export const TEX_MAX_N = 14;
 /** Cells a side for a quad of screen-pixel edge lengths `eu`, `ev` (B-R15B-03): `n` when `px` is unset, else enough cells for `px`-sized squares, clamped to [n, TEX_MAX_N]. */
 export const texCells = (n: number, px: number | undefined, eu: number, ev: number): number => (px ? Math.min(TEX_MAX_N, Math.max(n, Math.round(Math.max(eu, ev) / px))) : n);
+/** Picture box of a point set. A loop, not `Math.min(...xs)`: a creature draws over 80 000 points and spreading them as arguments overflows the stack. */
+export const pointBounds = (pts: Iterable<readonly number[]>) => {
+  let left = Infinity, right = -Infinity, top = Infinity, bottom = -Infinity;
+  for (const [x, y] of pts) { left = Math.min(left, x); right = Math.max(right, x); top = Math.min(top, y); bottom = Math.max(bottom, y); }
+  return {left, right, top, bottom};
+};
 /** Ring frames (X across, Y up-ish) for the stations of a tube. The frame is carried from station to station (T37): X and Y keep their side of the previous station's, so a tube whose tangent turns past vertical never twists or slits. Station 0 keeps Y up, so a tube that never bends past the flip is built as before. */
 export const ringFrames = (pts: L3[]): {X: L3; Y: L3}[] => {
   const n = pts.length, out: {X: L3; Y: L3}[] = [];
@@ -218,8 +224,7 @@ export const paintBeast = (p: Painter | null, c: YCam, B: Build, o: BeastPlace):
     });
     B.bones.forEach((b, i) => { const z = b.parent ? camPoint(c, W(B.joints[b.joint!])) : camPoint(c, W(rootPos)); if (z) hardFill(p, seed + 710000 + i, b.parent ? '#e0301e' : '#2a6ae0', Array.from({length: 10}, (_, k) => [z[0] + 6 * Math.cos((k / 10) * 6.283), z[1] + 6 * Math.sin((k / 10) * 6.283)] as Pt)); });
   }
-  const xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
-  return {drawn, toWorld: (q) => W(q), pt: (n) => (B.anchors[n] ? camPoint(c, W(B.anchors[n])) : null), world: (n) => W(B.anchors[n] ?? [0, 0, 0]), left: xs.reduce((m, v) => Math.min(m, v), Infinity), right: xs.reduce((m, v) => Math.max(m, v), -Infinity), top: ys.reduce((m, v) => Math.min(m, v), Infinity), bottom: ys.reduce((m, v) => Math.max(m, v), -Infinity)};   // reduce, not spread: a fine loft (EDU-EP50 chameleon, sub 6) passed V8's argument limit
+  return {drawn, toWorld: (q) => W(q), pt: (n) => (B.anchors[n] ? camPoint(c, W(B.anchors[n])) : null), world: (n) => W(B.anchors[n] ?? [0, 0, 0]), ...pointBounds(all)};
 };
 
 

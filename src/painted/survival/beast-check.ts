@@ -1,5 +1,5 @@
 import type {YCam} from '../kit/ycam';
-import {checkJoints, JOINT_TOL, paintBeast, type Build, type BeastPlace, type DrawnPoly, type JointRow} from './beast';
+import {checkJoints, JOINT_TOL, paintBeast, pointBounds, type Build, type BeastPlace, type DrawnPoly, type JointRow} from './beast';
 
 // Joint-integrity numbers for the creature kit (Boss, 14 Nov 2026), shared by tests/beast-joints.test.ts and the comp-card report script.
 // 3D: `checkJoints` (attach, embed per bone). Picture: every drawn polygon of the creature is rasterised in 2 px cells; the creature is one connected silhouette
@@ -51,8 +51,8 @@ const components = (g: Grid): number => {
 };
 export type PictureRow = {bones: number; hidden: number; components: number; /** bones whose raster does not touch the parent's (dilated by the gap tolerance) */ detached: string[]};
 const bbox = (polys: DrawnPoly[]) => {
-  const xs = polys.flatMap((d) => d.poly.map((q) => q[0])), ys = polys.flatMap((d) => d.poly.map((q) => q[1]));
-  return {c0: Math.floor(Math.min(...xs) / CELL) - 1, r0: Math.floor(Math.min(...ys) / CELL) - 1, c1: Math.floor(Math.max(...xs) / CELL) + 1, r1: Math.floor(Math.max(...ys) / CELL) + 1};
+  const b = pointBounds(polys.flatMap((d) => d.poly));
+  return {c0: Math.floor(b.left / CELL) - 1, r0: Math.floor(b.top / CELL) - 1, c1: Math.floor(b.right / CELL) + 1, r1: Math.floor(b.bottom / CELL) + 1};
 };
 /** Picture-space connectivity of one drawn view (`drawn` from `paintBeast`): one silhouette, and every bone touches its parent, with `gapPx` (whole silhouette) and `bonePx` (bone to parent) of tolerance, rounded to whole cells. */
 export const pictureCheck = (B: Build, drawn: DrawnPoly[], gapPx: number = JOINT_TOL.gapPx, bonePx: number = JOINT_TOL.bonePx): PictureRow => {
