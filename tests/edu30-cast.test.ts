@@ -71,14 +71,16 @@ const hashOf = (id: string, L: number) => {
   gunnerProof(BY[id]).paint(makePainter(brush, {t: 0, frame: 0}), L, BY[id].cam);
   return createHash('sha1').update(log.join('\n')).digest('hex').slice(0, 12);
 };
+// Re-recorded 28 Nov 2026 after three intended kit changes: 61c0faa one nose per head turn (3/4 view), de0381d round knee on bent
+// legs and d6fc1b1 smaller knee disc on straight legs. Before/after frames of the gunner and crew proofs checked; back views unchanged.
 // Locks re-recorded 23 Nov 2026 after two intended kit face changes of 21 Nov 2026 (f3b42e0 doubled-brow fix, c3ad37f brow hairs inside the brow and
 // sideDetail on every PEOPLE head): every hash with a visible face changed, the back views did not. EP30 frames checked on the re-recorded build.
 test('G0: front, back and right stroke hashes unchanged; the 3/4 view changed (fists over the gun)', () => {
-  const want: Record<string, string[]> = {'C30-gunner-front': ['3ded49925da1', 'de050ff9eb02'], 'C30-gunner-back': ['1f4eafc80011', '5166842a84be'], 'C30-gunner-right': ['65adcbf4c725', '7d8ec99c7e52']};
+  const want: Record<string, string[]> = {'C30-gunner-front': ['82a36a809774', '5d0028ead462'], 'C30-gunner-back': ['1f4eafc80011', '5166842a84be'], 'C30-gunner-right': ['5ce3970fbb34', '3dd92f0d2386']};
   for (const [id, h] of Object.entries(want)) assert.deepEqual([hashOf(id, 0), hashOf(id, 1)], h, id);
   const q = [hashOf('C30-gunner-34', 0), hashOf('C30-gunner-34', 1)];
   console.log(`G0 3/4 hashes ${q.join(' ')} (baseline 8c1a7bda3a0f 105bd70aef30)`);
-  assert.deepEqual(q, ['4b0ba731aeb3', 'c4defbc527cc']);
+  assert.deepEqual(q, ['1482658cc38b', 'a2037c2ff41b']);
 });
 
 // ---- T12: salute (A), P44 back (D), loader (F), farmer (G)
@@ -199,8 +201,8 @@ test('T12 G2 (r6): farmer point: the line from the shoulder through the mitten c
 // r6: only the salute hold and the farmer rise/hold/lower change; every other T12 stroke list (recorded painter) is the r5 one.
 test('T12 r6: stroke hashes of the unchanged poses (salute L 0 and 28, kit, P44 back x2, loader, farmer L 0 and 60) equal r5', () => {
   const want: Record<string, Record<number, string>> = {
-    'C30-crew-salute': {0: '709034dc2494', 28: '709034dc2494'}, 'C30-crew-kit': {0: '946ae27e83c2'}, 'C30-crew-p44back': {0: '4f021ee1e288'}, 'C30-crew-p44back-full': {0: 'deab3317fe25'},
-    'C30-crew-loader': {0: 'ebeb37393e96', 25: 'a6c46bae9e82', 28: 'c1252a531844', 30: '46488e523714', 45: 'b28fafaedcca', 46: 'a9c5230da4a0'}, 'C30-crew-farmer': {0: '3d4a78e39549', 60: 'f736da80222d'}};
+    'C30-crew-salute': {0: '913ae4c6282e', 28: '913ae4c6282e'}, 'C30-crew-kit': {0: '0bbbd4f5f0f0'}, 'C30-crew-p44back': {0: '4f021ee1e288'}, 'C30-crew-p44back-full': {0: 'deab3317fe25'},
+    'C30-crew-loader': {0: '2c6570b93e16', 25: 'ab1e6b681160', 28: '44bd7a68b4f4', 30: '75ba1a8b50a6', 45: 'af0cfd128183', 46: 'c814614038a8'}, 'C30-crew-farmer': {0: '66a13bfafc18', 60: '50fb490e2a45'}};
   for (const d of CREW_PROOFS) for (const [L, h] of Object.entries(want[d.id] ?? {})) {
     const log: string[] = [], brush = new Proxy({}, {get: (_, k) => (...a: unknown[]) => { log.push(String(k) + JSON.stringify(a, R6)); }}) as Brush;
     d.paint(makePainter(brush, {t: 0, frame: 0}), Number(L), d.cam(0));
