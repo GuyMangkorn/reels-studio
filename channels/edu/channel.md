@@ -24,6 +24,7 @@
 - **Look:** the [project defaults](../../docs/delivery-workflow.md#project-defaults) (painted 3D camera, the four-head cast) with the [retention camera](../../docs/cinematography-principles.md#retention-camera). No `look.md` yet.
 - **Captions:** [edit.md](edit.md#caption-style) (EC01–EC05: stroke first, an overlay only when needed and then a caption-sized box as faint as reads (0.6, 0.5 …), 71.4 px text, a short pop-in; user, 23 Nov 2026) on top of the shared [caption look](../../docs/production-requirements.md#caption-look).
 - **Edit and cover:** the shared [editor principles](../../docs/editor-principles.md) plus [edit.md](edit.md), and the shared [cover principles](../../.agents/skills/cover-design/references/principles.md). No `cover.md` yet.
+- **YouTube publish (W8.3):** after R4 passes and W8.2 publishes, always ask the user for the YouTube publish day (`schedule_calendar`) and append the YouTube hashtag line after the ⭐ title at upload ([scheduled upload](../../docs/delivery-workflow.md#scheduled-upload); user, 28 Nov 2026).
 
 ## Voice
 

@@ -49,7 +49,7 @@ If a path is missing, say so. Do not draft from memory of an older episode.
 1. **Locate the episode on latest `main`.** Search every folder under `scripts/` for that `epNN`. One match: continue. No match, or the same `epNN` in more than one series folder: stop and report the paths. Do not guess the series.
 2. **Read the inputs above.** Quote the locked title, locked cover text, script revision, fact-check revision, duration, and the disclaimer label the script or fact-check actually prints.
 3. **Resolve lock vs candidate.** If the user already picked a title or cover text, that is ⭐. If Cover recommended one and the user has not picked, recommend it and say it is still a candidate (Film, on episodes finished before the Cover role). If `delivery.md` says the cover is missing but the cover file has a pick, trust the cover file and note the stale delivery line. Title candidates and cover lines live in the cover file's header comment.
-4. **Draft three titles** (see [Titles](#titles)). Prefer the locked or Cover-recommended title as ⭐ (Film, on episodes finished before the Cover role). Every option must pass legitbait: a viewer who watches to the end agrees the promise was kept. Hook in the first few words. About 40 characters or fewer (hard max 100). No hashtags and no emoji in the title.
+4. **Draft three titles** (see [Titles](#titles)). Prefer the locked or Cover-recommended title as ⭐ (Film, on episodes finished before the Cover role). Every option must pass legitbait: a viewer who watches to the end agrees the promise was kept. Hook in the first few words. About 40 characters or fewer for the base title (hard max 100 including hashtags appended at YouTube upload). No emoji in the title.
 5. **Draft cover subtitle options** — the on-cover sub-line(s), **not** SRT. If the cover file already has locked lines, ⭐ those exact words. Do not add a third line. Do not put the cover headline words into the title (CV02).
 6. **Write platform copy** from the script, in the [output template](#output-template). YouTube Shorts description is narration-based: hook on line 1, then the spoken story, then the disclaimer line, then hashtags. IG/FB is short. TikTok is a one-liner plus hashtags. Use the episode's actual disclaimer label.
 7. **Write `อย่าแก้จุดนี้`** — every hedge the fact-check requires (full list on the Notion/package page; the top two or three in a chat report).
@@ -63,8 +63,8 @@ Align with cover-design [CV11](../cover-design/SKILL.md#4-title-cv11). Do not in
 
 - Three rows, table with ⭐ on the recommended or already-locked title.
 - Hook (`คุณ`, the danger, the number, the contradiction) in the **first three words** when the language allows it. Name a situation the viewer can picture, not the textbook term.
-- Target **about 40 characters or fewer** so the Shorts overlay is less likely to cut the title. Official hard limit is 100 characters (YouTube Help, same in the Thai Help Center). Count in the destination app before upload. The exact overlay cutoff is **not published by YouTube**; 40 is this channel's convention.
-- No hashtags in the title (`#shorts` lives only in the YouTube description).
+- Target **about 40 characters or fewer** for the base title so the Shorts overlay is less likely to cut the hook. Official hard limit is 100 characters (YouTube Help, same in the Thai Help Center). Count in the destination app before upload. The exact overlay cutoff is **not published by YouTube**; 40 is this channel's convention.
+- **YouTube title hashtags (Requirement; user, 28 Nov 2026):** keep the base ⭐ title in `### ชื่อคลิป` clean (no hashtags), and when posting/uploading to YouTube append the YouTube hashtag line after it separated by one space (`<⭐ title> #NGStoryTH #<topic> ... #shorts`), staying within the 100-character YouTube title cap (drop a generic topical tag if needed, keeping `#NGStoryTH` and `#shorts`; see [scheduled upload](../../../docs/delivery-workflow.md#scheduled-upload)).
 - No emoji in publishing titles or captions (stricter than cover-design's "at most one emoji at the end").
 - `…` only before a payoff clause that names something; never a bare teaser.
 - Extremes only when Boat supports them.
@@ -84,14 +84,14 @@ The disclaimer line uses the words the script or fact-check prints. [ER11](../..
 
 ### YouTube Shorts
 
-- **Title:** the ⭐ title, max 100 characters, target ~40.
+- **Title:** the ⭐ title (~40 characters base) followed by a space and the YouTube hashtag line at upload (`<⭐ title> #NGStoryTH #<topic> ... #shorts`, max 100 characters total; Requirement; user, 28 Nov 2026).
 - **Description structure:**
   1. Line 1: the searchable hook in Thai (the phrase people would type, matching the title promise).
   2. Narration-based body, shortened only when a fact-check hedge requires it. Keep the story order. Do not start with `EP22`, credits, or hashtags.
   3. One disclaimer line, using the label named above.
   4. Hashtags last, one line: `#NGStoryTH #shorts` plus at most one or two topical tags (`#ประวัติศาสตร์`, `#วิทยาศาสตร์`, `#ความรู้รอบตัว` when they truly fit).
 - **Hashtag count:** 3–5 relevant tags. Official rule: more than 60 hashtags and **every** hashtag on that video is ignored; over-tagging can also hurt search. Official rule for the tags by the title: *up to three hashtags that are considered most engaging will appear by your video title* — not necessarily the first three. Still keep the set small and relevant. Do not use misleading or unrelated tags.
-- `#shorts` is **not required** to classify a Short. Since 15 Oct 2024, a square or vertical video up to three minutes is a Short because of format and duration. Keep `#shorts` in the description as house convention (hashtag page and habit). Do not put it in the title. Any extra ranking benefit is **unverified**.
+- `#shorts` is **not required** to classify a Short. Since 15 Oct 2024, a square or vertical video up to three minutes is a Short because of format and duration. Keep `#shorts` in the YouTube hashtag set (appended to the YouTube upload title per user preference on 28 Nov 2026 and kept in the description) as house convention. Any extra ranking benefit is **unverified**.
 - Official description cap: 5,000 **characters** in YouTube Studio / Help (Thai Help: สูงสุด 5,000 ตัว). YouTube Data API: 5,000 **bytes**. Thai UTF-8 is usually 3 bytes per letter, so an API upload can hit the cap much sooner. House descriptions are normally well under both; if anyone posts via API, count bytes. API also forbids `<` and `>` in title and description.
 - Studio **tags** (the keyword field, not hashtags) "play a minimal role" except for common misspellings. Do not spend effort stuffing them.
 - **AI disclosure** in Studio (`AI use` under Attributes) is separate from the caption disclaimer. Use the Studio toggle when the film is realistic or meaningfully AI-altered and could mislead viewers about what happened. Production help (scripts, titles, captions) does not require disclosure. Non-realistic / clearly illustrated work usually does not. A painted reconstruction of a real person or event that looks real needs a coordinator/Boat call. Disclosure is not a free pass around Community Guidelines. Never replace `ภาพจำลอง` / `แต่งเติมจากเรื่องจริง` with an AI label.
@@ -192,10 +192,10 @@ Adjustments from the 21 Nov 2026 research, and why:
 
 | Change | Why |
 | --- | --- |
-| Aim for titles of about 40 characters (hard max still 100). Do not put `#shorts` or other tags in the title. | Official title cap is 100. Overlay truncation is unpublished; cover-design CV11 already uses ~40 so the Shorts overlay is less likely to cut the hook. EP22's locked ⭐ title is 42 characters — close enough; do not unlock or rewrite a picked title just to shave two characters. |
+| Aim for base titles of about 40 characters; append the YouTube hashtag line after the title at upload (hard max 100 total; user, 28 Nov 2026). | Official title cap is 100. Keeping the base hook ~40 chars protects the Shorts overlay; appending `#NGStoryTH ... #shorts` matches prior `@ngstoryth` uploads and fits under 100 chars. |
 | YouTube description line 1 is the hook / search phrase, then narration, disclaimer, hashtags last. | Official discovery pages emphasize what viewers search and click. A first line buried under episode numbers or tags wastes the visible fold. Exact "more" truncation length is **unverified**. |
 | YouTube hashtags: 3–5 only. Do not claim that "the first three" automatically appear above the title. | Official wording is "up to three hashtags that are considered most engaging," and >60 tags causes **all** hashtags to be ignored. |
-| Keep `#shorts` in the YouTube description only, and say it is not what makes the video a Short. | Official: after 15 Oct 2024, square or vertical ≤3 minutes is a Short. |
+| Keep `#shorts` in the YouTube hashtag set (description and appended to the YouTube upload title), while noting it is not what makes the video a Short. | Official: after 15 Oct 2024, square or vertical ≤3 minutes is a Short; user keeps `#shorts` in the title hashtags for consistency with prior clips (28 Nov 2026). |
 | Instagram / Facebook: never more than 5 hashtags; default remains 3. | Instagram Help is now a hard 5-tag cap. Meta recommends ≤5 on Facebook and penalizes hashtag-stuffed captions. |
 | TikTok: default 3 relevant hashtags, not 4 generic ones. | Official Academy: 2–3 relevant tags, "less is more." EP22's delivered TikTok line used 4; new copy should drop the weaker generic tag. |
 | Treat Studio/in-app AI disclosure as a separate upload step, not a caption substitute. | Official YouTube and Meta rules. House disclaimers stay. |
@@ -205,7 +205,7 @@ Adjustments from the 21 Nov 2026 research, and why:
 
 - [ ] Script, fact-check, cover file, and delivery record were all read; lock vs candidate is stated.
 - [ ] Series uniqueness checked on latest `main`.
-- [ ] ⭐ title is locked or recommended, legitbait-true, ~40 characters, no hashtags, no emoji.
+- [ ] Base ⭐ title is locked or recommended, legitbait-true, ~40 characters, no emoji; with YouTube hashtags appended at upload it stays ≤ 100 characters.
 - [ ] Cover subtitle is the on-cover line(s), not SRT; locked words unchanged; title does not repeat the cover headline.
 - [ ] Every number, name, and cause in the captions appears in the script and survives the fact-check (ถ้า / อาจ / ราว ๆ / แทบ / น่าจะ / เกือบ as required).
 - [ ] The disclaimer on every platform is the label the script or fact-check names (ER11: `เรื่องสมมุติ` / `แต่งเติมจากเรื่องจริง`; reconstructions in this series also use `ภาพจำลอง`).
