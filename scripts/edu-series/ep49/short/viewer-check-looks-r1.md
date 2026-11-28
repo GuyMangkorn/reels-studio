@@ -1,0 +1,31 @@
+# EDU-EP49-SHORT — Viewer check: W3.1 Look frames & feasibility (`r1`)
+
+- **Inputs inspected:** `out/ep49/looks/r1/sheet.png` (270 px contact sheet of `LF01`–`LF05`, `FS01`, `FS02`), plus full-frame `out/ep49/looks/r1/FS01.png` and `out/ep49/looks/r1/LF05.png` for hand/face/anatomy inspection.
+- **References:** `docs/sequence-workflow.md#viewer-check`, `docs/user-taste.md`, `channels/edu/edit.md` (`EC01`–`EC05`), `channels/edu/script.md#er15`, `.claude/skills/anatomy-check/SKILL.md`, `.claude/skills/hand-drawing/SKILL.md`, `scripts/edu-series/ep49/short/film-brief.md` (`EDU-EP49-BRIEF-R1`), `scripts/edu-series/ep49/short/review-rows.json` (`EDU-EP49-ROWS-R1`).
+
+## Summary verdict
+
+- **Look frames (`LF01`–`LF05`):** **`pass` (5 M noted, 0 C)** — all 5 look frames pass for R2 review-page attachment (`EDU-EP49-ROWS-R2`).
+- **Feasibility frames (`FS01`, `FS02`):**
+  - `FS01` (`B02-SH02` `Hands3D` + `ENV-FOG`): **`fail` (2 C, 0 M)** — needs Boss fix before `B02-SH02` / `B05-SH02` plate build.
+  - `FS02` (`B04-SH03` `FC-OPT-01` mist occlusion): **`pass` (1 M noted, 0 C)**.
+
+## Viewer-check table
+
+| Frame | Shot / Role | Blind read (without narration) | Verdict | Findings (Class · Severity · ID) |
+| --- | --- | --- | --- | --- |
+| `LF01` | `B01-SH01` (`SET-FOREST-MIST` / `ER15` Hook) | Crooked dark tree in a misty pine forest with a bright red ribbon tied on the trunk, a ring of muddy footprints around the base, and a faint grey hiker silhouette behind in the mist. `NG Story` top-left only; caption `"ทำไมคนหลงป่า"`. | `pass` | **R · M · UT12:** Tree bark and ground moss are fairly smooth; subtle painted bark/ground texture would enrich the hero hook. (`ER15` red ribbon, footprint loop, `NG Story`-only chrome, and `EC01` stroke caption all read clearly at 270 px.) |
+| `LF02` | `B02-SH01` (`SET-FOREST-MIST` / Kong) | Young man (`man-spiky`, rust jacket, blue jeans, white sneakers) standing facing front in the misty pine forest with a smug slight smirk, arms at sides. `NG Story` + `เรื่องสมมุติ` top-left; caption `"อย่างก้อง เดินเข้าป่า / แบบไม่ดูแผนที่"`. | `pass` | **R · M · UT12:** Forest ground/pine silhouettes are slightly flat. **R · M (Brief):** Static front-facing `P01` pose rather than `walk-in-from-left` strut (acceptable for static look frame; motion belongs to the shot build). (`EC01` stroke caption and `เรื่องสมมุติ` read cleanly at 270 px.) |
+| `LF03` | `B04-SH01` (`INSERT-RESEARCH`) | Dark-slate explanatory diagram with dark triangle tree silhouettes at top, a straight blue dashed vertical line to a green target dot, and four amber paths curving outward into left/right loops from a bottom white dot. Caption `"นักวิจัยจับคนเดินกลางป่ามืดครึ้ม"`. | `pass` | None (0 C, 0 M). Crisp contrast and readable at 270 px. |
+| `LF04` | `B05-SH01` (`INSERT-MAP`) | Overhead dark-green forest inside a black smartphone bezel, glowing orange-red dashed GPS trail curling into a figure-8 loop ending at a blue dot, with a `P` parking icon at bottom-right. Caption `"เส้นทางม้วนเป็นเลขแปด"`. | `pass` | None (0 C, 0 M). Clean map gag and readable at 270 px. |
+| `LF05` | `B05-SH03` (`SET-PARKING-LOT`) | Warm sunlit outdoor parking lot: `man-spiky` (Kong) on the far left with hands on cheeks in shock; `sedan-red` on the right with `man-parted` (Friend) visible in the driver's window talking deadpan. Caption `"อ้าวก้อง วนอยู่ตรงนี้ / สี่สิบนาทีแล้วนะ"` in a dark hugging box. | `pass` | **R · M · UT12:** Background bushes are flat geometric decagons/circles without painted foliage texture; sky/asphalt are flat bands. **R · M (Brief):** Caption text uses draft wording (`"อ้าวก้อง วนอยู่ตรงนี้..."`) instead of `EDU-EP49-ROWS-R1` VO (`"ก้อง… วนรอบลานจอดรถมาสี่สิบนาทีแล้วนะ"`). (`EC02`/`EC03` hugging caption box over the red car reads cleanly at 270 px.) |
+| `FS01` | `B02-SH02` feasibility (`Hands3D` + `ENV-FOG`) | Full-body front-facing `man-spiky` in misty forest raising his right arm (screen left) with a 3D pointing hand directed back inward toward his own chest/neck; semi-transparent mist polygons wash over his torso/legs while the 3D hand sits un-fogged on top. | **`fail`** | **A · C · UT06 / UT14 / AN15 / `hand-drawing`:** (1) `Hands3D` right pointing hand has the index finger at the bottom and curled fingers on top (inverted/mirrored chirality) and points inward toward Kong's chest instead of outward/screen-right; (2) dark seam lines cut across both elbow joints (`AN15`); (3) left hanging hand overlaps hip/thigh awkwardly (`AN14`). **P/R · C · UT13 / `VD49-02`:** Framed as full-body `front` instead of `1.3 m` thigh-up `quarter: 'right'`, and `ENV-FOG` polygons wash over Kong's body while leaving the 3D hand un-fogged on top. |
+| `FS02` | `B04-SH03` feasibility (`FC-OPT-01` mist occlusion) | Dark-slate diagram with thick layered grey-blue mist at top obscuring a faint pale sun disc and hiding all distant landmarks; below, a straight blue dashed line (`"เส้นตรง (มีแดด)"`) beside a closed amber circle (`"เดินวน (ไร้จุดสังเกต)"`). Caption `"ไม่มีแดด ไม่มีจุดสังเกตไกล ๆ"`. | `pass` | **R · M (270 px readability):** The two small sub-labels (`"เส้นตรง (มีแดด)"`, `"เดินวน (ไร้จุดสังเกต)"`) are tiny at 270 px phone size and should be scaled up for the shot build. (`FC-OPT-01` mist occlusion of sun + distant landmarks reads clearly.) |
+
+## Anatomy & thumb check record
+
+- `anatomy check: LF02 Kong (man-spiky): reads as standing facing front with arms at sides and smug expression; AN01–AN15 ok; sheet out/ep49/looks/r1/sheet.png`
+- `anatomy check: LF05 Kong (man-spiky): reads as standing at left edge with both hands raised to cheeks in shock; AN01–AN15 ok; sheet out/ep49/looks/r1/LF05.png`
+- `anatomy check: LF05 Friend (man-parted): reads as head and shoulders visible in sedan-red driver window talking; AN01–AN11 ok (arms below sill); sheet out/ep49/looks/r1/LF05.png`
+- `anatomy check: FS01 Kong (man-spiky): reads as standing front-facing raising right arm with inverted 3D hand pointing back at chest; AN05/AN13/AN14/AN15 open (inverted hand chirality, elbow seam lines, awkward left hip hand); sheet out/ep49/looks/r1/FS01.png`
+- `thumb check: FS01 Kong RIGHT hand: FAIL — curled fingers sit above index finger and index points inward toward chest instead of screen-right ahead; out/ep49/looks/r1/FS01.png`

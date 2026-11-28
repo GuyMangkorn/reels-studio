@@ -1,0 +1,840 @@
+{
+ "deliverable": "EDU-EP49-SHORT",
+ "script": "EDU-EP49-SCRIPT-R1",
+ "revision": "EDU-EP49-VOICE-R1 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\", x1.00 (user RV pick, 28 Nov 2026)",
+ "casting": {
+  "NARR": "Kore",
+  "KONG": "Puck (Upbeat), L05/L09",
+  "FRIEND": "Charon (Informative), L16"
+ },
+ "picks": {
+  "L05": "L05_KONG_t1",
+  "L09": "L09_KONG_t1",
+  "L16": "L16_FRIEND_t1"
+ },
+ "apiCalls": 4,
+ "apiCallsNote": "1 narrator read, 3 character takes (L05 KONG, L09 KONG, L16 FRIEND)",
+ "lineGainDbAtX100": {},
+ "track": {
+  "file": "public/narration/EDU-EP49-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU-EP49/voice/",
+  "build": "scripts/edu-series/ep49/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gapsAtX100": {
+   "between lines": 0.3,
+   "before L15": 0.45,
+   "end hold": 2.0
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L03": [
+    [
+     0.96,
+     0.58,
+     0.28
+    ]
+   ],
+   "L06": [
+    [
+     2.32,
+     0.47,
+     0.28
+    ]
+   ],
+   "L08": [
+    [
+     0.86,
+     0.5,
+     0.28
+    ]
+   ],
+   "L09": [
+    [
+     0.18,
+     0.48,
+     0.36
+    ]
+   ],
+   "L11": [
+    [
+     2.22,
+     0.43,
+     0.28
+    ]
+   ],
+   "L13": [
+    [
+     0.75,
+     0.42,
+     0.28
+    ]
+   ],
+   "L14": [
+    [
+     1.04,
+     0.5,
+     0.28
+    ]
+   ],
+   "L16": [
+    [
+     0.38,
+     0.52,
+     0.36
+    ]
+   ],
+   "L17": [
+    [
+     0.81,
+     0.45,
+     0.28
+    ]
+   ]
+  },
+  "speechEndSec": 53.76,
+  "totalSec": 55.76,
+  "narratorSpeechSec": 40.3,
+  "characterSpeechSec": 7.48,
+  "samplePeak": 0.842,
+  "loudness": {
+   "integratedLUFS": -16.2,
+   "LRA": 2.8,
+   "truePeakDBFS": -1.5
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 55.76,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 2.67,
+   "length": 2.64,
+   "activeRmsDb": -13.0,
+   "pausesTrackSec": [
+    [
+     0.36,
+     0.5
+    ],
+    [
+     0.91,
+     1.0
+    ],
+    [
+     1.25,
+     1.39
+    ],
+    [
+     2.3,
+     2.38
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "start": 3.03,
+   "end": 4.01,
+   "length": 0.98,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": []
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 4.37,
+   "end": 7.79,
+   "length": 3.42,
+   "activeRmsDb": -13.1,
+   "pausesTrackSec": [
+    [
+     5.3,
+     5.58
+    ],
+    [
+     6.29,
+     6.42
+    ],
+    [
+     6.84,
+     7.02
+    ],
+    [
+     7.14,
+     7.31
+    ]
+   ]
+  },
+  "L04": {
+   "who": "NARR",
+   "start": 8.15,
+   "end": 10.69,
+   "length": 2.54,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     8.29,
+     8.39
+    ],
+    [
+     8.7,
+     9.05
+    ],
+    [
+     9.42,
+     9.53
+    ],
+    [
+     10.06,
+     10.14
+    ],
+    [
+     10.27,
+     10.42
+    ]
+   ]
+  },
+  "L05": {
+   "who": "KONG",
+   "start": 11.05,
+   "end": 13.55,
+   "length": 2.5,
+   "activeRmsDb": -14.1,
+   "pausesTrackSec": [
+    [
+     11.57,
+     11.97
+    ],
+    [
+     12.67,
+     12.75
+    ]
+   ]
+  },
+  "L06": {
+   "who": "NARR",
+   "start": 13.91,
+   "end": 17.78,
+   "length": 3.87,
+   "activeRmsDb": -12.3,
+   "pausesTrackSec": [
+    [
+     15.12,
+     15.37
+    ],
+    [
+     16.2,
+     16.48
+    ],
+    [
+     16.75,
+     16.96
+    ],
+    [
+     17.26,
+     17.34
+    ],
+    [
+     17.42,
+     17.51
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "start": 18.14,
+   "end": 20.28,
+   "length": 2.14,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     18.93,
+     19.03
+    ],
+    [
+     19.49,
+     19.59
+    ],
+    [
+     19.68,
+     19.81
+    ],
+    [
+     19.91,
+     20.0
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 20.64,
+   "end": 23.21,
+   "length": 2.57,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     21.47,
+     21.75
+    ],
+    [
+     22.16,
+     22.24
+    ],
+    [
+     22.42,
+     22.5
+    ],
+    [
+     22.9,
+     23.01
+    ]
+   ]
+  },
+  "L09": {
+   "who": "KONG",
+   "start": 23.57,
+   "end": 25.22,
+   "length": 1.65,
+   "activeRmsDb": -14.2,
+   "pausesTrackSec": [
+    [
+     23.72,
+     24.08
+    ],
+    [
+     24.17,
+     24.37
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "start": 25.58,
+   "end": 27.88,
+   "length": 2.3,
+   "activeRmsDb": -15.2,
+   "pausesTrackSec": [
+    [
+     26.44,
+     26.77
+    ],
+    [
+     27.22,
+     27.31
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 28.24,
+   "end": 32.04,
+   "length": 3.8,
+   "activeRmsDb": -12.8,
+   "pausesTrackSec": [
+    [
+     28.82,
+     28.9
+    ],
+    [
+     29.72,
+     29.83
+    ],
+    [
+     29.99,
+     30.09
+    ],
+    [
+     30.43,
+     30.71
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 32.4,
+   "end": 36.25,
+   "length": 3.85,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     33.62,
+     34.02
+    ],
+    [
+     35.31,
+     35.43
+    ],
+    [
+     35.9,
+     36.0
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 36.61,
+   "end": 40.83,
+   "length": 4.22,
+   "activeRmsDb": -14.2,
+   "pausesTrackSec": [
+    [
+     37.33,
+     37.61
+    ],
+    [
+     39.11,
+     39.36
+    ],
+    [
+     40.03,
+     40.18
+    ],
+    [
+     40.28,
+     40.41
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "start": 41.19,
+   "end": 44.19,
+   "length": 3.0,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     41.25,
+     41.34
+    ],
+    [
+     42.2,
+     42.48
+    ],
+    [
+     42.85,
+     42.93
+    ],
+    [
+     43.2,
+     43.29
+    ],
+    [
+     43.85,
+     43.97
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 44.7,
+   "end": 47.57,
+   "length": 2.87,
+   "activeRmsDb": -15.3,
+   "pausesTrackSec": [
+    [
+     44.74,
+     44.85
+    ],
+    [
+     45.29,
+     45.61
+    ],
+    [
+     46.2,
+     46.38
+    ]
+   ]
+  },
+  "L16": {
+   "who": "FRIEND",
+   "start": 47.93,
+   "end": 51.27,
+   "length": 3.33,
+   "activeRmsDb": -14.3,
+   "pausesTrackSec": [
+    [
+     48.28,
+     48.64
+    ]
+   ]
+  },
+  "L17": {
+   "who": "NARR",
+   "start": 51.63,
+   "end": 53.73,
+   "length": 2.1,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": [
+    [
+     52.11,
+     52.25
+    ],
+    [
+     52.41,
+     52.69
+    ],
+    [
+     53.12,
+     53.2
+    ],
+    [
+     53.43,
+     53.52
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "คนหลงป่า",
+    "onsetSec": 0.26,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "เดินวน",
+    "onsetSec": 1.44,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "วงกลม",
+    "onsetSec": 2.1,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ไม่ใช่",
+    "onsetSec": 3.12,
+    "match": 0.5
+   },
+   {
+    "line": "L02",
+    "word": "ผีบังตา",
+    "onsetSec": 3.26,
+    "match": 0.86
+   },
+   {
+    "line": "L03",
+    "word": "ไม่มีแดด",
+    "onsetSec": 4.42,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "สมอง",
+    "onsetSec": 5.3,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "วกกลับที่เดิม",
+    "onsetSec": 6.64,
+    "match": 0.85
+   }
+  ],
+  "B02": [
+   {
+    "line": "L04",
+    "word": "อย่างก้อง",
+    "onsetSec": 8.06,
+    "match": 0.78
+   },
+   {
+    "line": "L04",
+    "word": "ไม่ดูแผนที่",
+    "onsetSec": 9.8,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "เชื่อดิ",
+    "onsetSec": 10.94,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "เซนส์",
+    "onsetSec": 11.34,
+    "match": 0.6
+   },
+   {
+    "line": "L05",
+    "word": "GPS",
+    "onsetSec": 12.68,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "หินก้อนเดิม",
+    "onsetSec": 14.04,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "พุ่มไม้เดิม",
+    "onsetSec": 15.21,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ต้นไม้ผูกโบว์",
+    "onsetSec": 16.58,
+    "match": 0.85
+   },
+   {
+    "line": "L07",
+    "word": "โบว์",
+    "onsetSec": 18.35,
+    "match": 0.25
+   },
+   {
+    "line": "L07",
+    "word": "สิบนาทีก่อน",
+    "onsetSec": 19.24,
+    "match": 0.73
+   }
+  ],
+  "B03": [
+   {
+    "line": "L08",
+    "word": "ต้นแฝด",
+    "onsetSec": 21.04,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "จ้ำอ้าว",
+    "onsetSec": 22.04,
+    "match": 0.86
+   },
+   {
+    "line": "L09",
+    "word": "เห้ย",
+    "onsetSec": 23.48,
+    "match": 0.75
+   },
+   {
+    "line": "L09",
+    "word": "ต้นเดิม",
+    "onsetSec": 24.27,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "เริ่มหลอน",
+    "onsetSec": 25.68,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ผีบังตา",
+    "onsetSec": 26.82,
+    "match": 0.86
+   }
+  ],
+  "B04": [
+   {
+    "line": "L11",
+    "word": "นักวิจัย",
+    "onsetSec": 28.26,
+    "match": 0.75
+   },
+   {
+    "line": "L11",
+    "word": "วันฟ้าครึ้ม",
+    "onsetSec": 29.42,
+    "match": 0.91
+   },
+   {
+    "line": "L11",
+    "word": "ไม่มีใครเดินตรงได้",
+    "onsetSec": 30.5,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ขาไม่เท่ากัน",
+    "onsetSec": 32.76,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ซ้ายทีขวาที",
+    "onsetSec": 34.82,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ไม่เห็นแดด",
+    "onsetSec": 36.64,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "สะสมความเอียง",
+    "onsetSec": 38.0,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "วกกลับที่เดิม",
+    "onsetSec": 39.68,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L14",
+    "word": "เปิดแผนที่",
+    "onsetSec": 41.24,
+    "match": 0.9
+   },
+   {
+    "line": "L14",
+    "word": "ม้วนเป็นเลขแปด",
+    "onsetSec": 42.84,
+    "match": 0.71
+   },
+   {
+    "line": "L15",
+    "word": "เสียงแตรรถ",
+    "onsetSec": 45.37,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "หลังพุ่มไม้",
+    "onsetSec": 46.63,
+    "match": 0.55
+   },
+   {
+    "line": "L16",
+    "word": "ก้อง",
+    "onsetSec": 50.48,
+    "match": 0.25
+   },
+   {
+    "line": "L16",
+    "word": "ลานจอดรถ",
+    "onsetSec": 50.42,
+    "match": 0.25
+   },
+   {
+    "line": "L16",
+    "word": "40นาที",
+    "onsetSec": 50.22,
+    "match": 0.67
+   },
+   {
+    "line": "L17",
+    "word": "เซนส์ตรงเป๊ะ",
+    "onsetSec": 51.6,
+    "match": 0.67
+   },
+   {
+    "line": "L17",
+    "word": "กลับมาที่รถ",
+    "onsetSec": 52.76,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมคนหลงป่า ถึงเดินวนเป็นวงกลม,",
+   "whisper": "ทำไมคนหลงป่าถึงเดินวนเป็นวงกลมไม่",
+   "ratio": 0.95
+  },
+  "L02": {
+   "expected": "ไม่ใช่ผีบังตา",
+   "whisper": "ใช่ผีบางตาแ",
+   "ratio": 0.75
+  },
+  "L03": {
+   "expected": "แต่ไม่มีแดด สมองเลยพาคุณวกกลับที่เดิม",
+   "whisper": "ต่ไม่มีแดดสมองเลยพาคุณโว๊คกลับที่เดิมอ",
+   "ratio": 0.92
+  },
+  "L04": {
+   "expected": "อย่างก้อง เดินเข้าป่าแบบไม่ดูแผนที่",
+   "whisper": "่างก้องเดินเข้าป่าแบบไม่ดูแผนที่",
+   "ratio": 0.97
+  },
+  "L05": {
+   "expected": "เชื่อดิ, เซนส์เราตรงกว่าจีพีเอส",
+   "whisper": "เชื่อดิเซ็นต์เราตรงกว่าGPS",
+   "ratio": 0.76
+  },
+  "L06": {
+   "expected": "ผ่านหินก้อนเดิม, พุ่มไม้เดิม, แล้วก็ต้นไม้ผูกโบว์",
+   "whisper": "่านหินก้อนเดิมพุ่มไม้เดิมแล้วก็ต้นไม้ผูกโบโบ",
+   "ratio": 0.94
+  },
+  "L07": {
+   "expected": "โบว์ที่ตัวเองเพิ่งผูกเมื่อสิบนาทีก่อน",
+   "whisper": "ที่ตัวเองเพิ่งผูกเมื่อ10นาทีก่อน",
+   "ratio": 0.87
+  },
+  "L08": {
+   "expected": "ก้องนึกว่าต้นแฝด เลยเดินจ้ำอ้าวหนีต่อ",
+   "whisper": "ล้องเหนื่อยว่าต้นแฝดเลยเดินจำอ้าวหนีต่อ",
+   "ratio": 0.85
+  },
+  "L09": {
+   "expected": "เห้ย, ต้นเดิมอีกแล้วเหรอ",
+   "whisper": "เฮ้ยเฮ้ยเฮ้ยต้นเดิมอีกแล้วเหรอก",
+   "ratio": 0.79
+  },
+  "L10": {
+   "expected": "ก้องเริ่มหลอน, โดนผีบังตาแน่ ๆ",
+   "whisper": "ล้องเริ่มหลอนต้นผีบางตานั่นแน่นั",
+   "ratio": 0.76
+  },
+  "L11": {
+   "expected": "นักวิจัยให้คนเดินป่าวันฟ้าครึ้ม, ไม่มีใครเดินตรงได้",
+   "whisper": "กวิจัยให้คนเดินป่าวันฟ้าคลึ้มไม่มีใครเดินตรงได้",
+   "ratio": 0.96
+  },
+  "L12": {
+   "expected": "ไม่ใช่เพราะขาไม่เท่ากัน คนเดิมยังวนซ้ายทีขวาที",
+   "whisper": "ไม่ใช่เพราะขาไม่เท่ากันคนเดิมยังวนซ้ายทีขวาทีพอ",
+   "ratio": 0.98
+  },
+  "L13": {
+   "expected": "พอไม่เห็นแดด สมองจะสะสมความเอียง จนพาวกกลับที่เดิม",
+   "whisper": "ไม่เห็นแดดสมองจะสะสมความเอียงจนพาวกกลับที่เดิม",
+   "ratio": 0.98
+  },
+  "L14": {
+   "expected": "พอเปิดแผนที่ดู, เส้นทางก้องม้วนเป็นเลขแปด",
+   "whisper": "พอเปิดแผ่นที่ดูเส้นทางกล้องม้วนเป็นเล็ก8",
+   "ratio": 0.89
+  },
+  "L15": {
+   "expected": "สุดท้ายเสียงแตรรถก็ดังหลังพุ่มไม้",
+   "whisper": "สุดท้ายเสียงแตรรถก็ดังหลังภูมิหมาย",
+   "ratio": 0.84
+  },
+  "L16": {
+   "expected": "ก้อง, วนรอบลานจอดรถมาสี่สิบนาทีแล้วนะ",
+   "whisper": "สิบนาทีแล้วนะเซ",
+   "ratio": 0.52
+  },
+  "L17": {
+   "expected": "เซนส์ตรงเป๊ะ, ตรงกลับมาที่รถเลย",
+   "whisper": "็นตรงเป๊ะตรงกลับมาที่รถเลย",
+   "ratio": 0.91
+  }
+ },
+ "whisperLineRepass": [
+  "L14",
+  "L15"
+ ],
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}
