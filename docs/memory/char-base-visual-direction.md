@@ -15,4 +15,4 @@ On 2026-10-29 the user reviewed char_base body lineups and set the visual direct
 
 **Why:** The user found the early lineup bodies (sex 1, heavy+stylized, heads_tall 3.5) "very strange". Only the elder body read as well-proportioned.
 
-**How to apply:** Judge char_base body and outfit work against this. Show the user before/after renders of the visual changes. Proposed changes to docs/character-proportion-principles.md go to the user for review first.
+**How to apply:** Judge char_base body and outfit work against this. Show the user before/after renders of the visual changes. Proposed changes to .claude/skills/anatomy-check/references/proportions.md go to the user for review first.

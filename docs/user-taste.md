@@ -31,7 +31,7 @@ Why this file exists: in WDG-EP01-SHORT one look frame went through seven painte
 ## Bodies and faces
 
 <a id="ut-body"></a>
-- **UT06 — Arms are anatomically right in depth.** Arms that point toward or away from the camera keep believable foreshortening; elbows sit at the waist, upper arms angle out from the torso, hands grip what they hold. Use the [pose sheet](character-proportion-principles.md#cp-p-pose-sheet) and [depth arms](character-proportion-principles.md#cp-p-arm-depth). Evidence: HANAKO B03-SH01 sample ("wrong anatomy, perspective of the depth arm", 31 Oct 2026); KSO Draft rounds 3–5 (elbows, arms at the sides, glass grip, fist, 1 Nov 2026).
+- **UT06 — Arms are anatomically right in depth.** Arms that point toward or away from the camera keep believable foreshortening; elbows sit at the waist, upper arms angle out from the torso, hands grip what they hold. Use the [pose sheet](../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet) and [depth arms](../.claude/skills/anatomy-check/references/proportions.md#cp-p-arm-depth). Evidence: HANAKO B03-SH01 sample ("wrong anatomy, perspective of the depth arm", 31 Oct 2026); KSO Draft rounds 3–5 (elbows, arms at the sides, glass grip, fist, 1 Nov 2026).
 - **UT07 — Faces return to rest cleanly.** An expression change ends on the kit's plain face with no leftover lines. Evidence: KSO S03-B01-SH01 (grin closing, line under the nose, Draft rounds 4–5).
 - **UT08 — Female bodies carry clear cues** (waist, hips, bust). Evidence: char_base lineup (29 Oct 2026).
 

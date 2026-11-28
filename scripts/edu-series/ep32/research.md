@@ -105,7 +105,7 @@ Confidence is qualitative. "Fact line / hedge / not usable" is the usage verdict
 - **Taxi / death on screen or in narration**: only as a reported claim attributed to a former official, never as the programme's fact. Pitch says it is not used: keep it out as an event.
 - **Surgery on screen**: stays off screen (closed door). A caption that says the cat was "harmed" or "unharmed" is not supported independently; use "CIA บอกว่า…".
 - **Marchetti and Wallace** are named sources and may be named in the description; Bob Bailey likewise. Sources only, no invented speech.
-- **Sound (docs/sound-generation-workflow.md#role-responsibilities)**: a siren, brakes or a taxi horn would assert the death. A cat purr and typewriter are fine. Radio static is a stylised cue, not a real recording; no real CIA audio exists in the sources.
+- **Sound (.agents/skills/sound-generation/references/workflow.md#role-responsibilities)**: a siren, brakes or a taxi horn would assert the death. A cat purr and typewriter are fine. Radio static is a stylised cue, not a real recording; no real CIA audio exists in the sources.
 - Visual: the memo is real and public; if its page is shown, only the real text may be used. A redraw with invented text must be marked as a prop. The "TOP SECRET" stamp is not on the scan; Film's stamp is a prop. The NSA scan (a US government document donated to a university archive) can be cited in the description: `nsarchive2.gwu.edu/NSAEBB/NSAEBB54/st27.pdf`.
 - Currency: "ล้านดอลลาร์" are 1960s dollars; "เทียบวันนี้" claims need a stated basis.
 

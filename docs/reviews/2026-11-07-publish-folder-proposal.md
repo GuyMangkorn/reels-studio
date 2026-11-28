@@ -65,10 +65,10 @@ For each delivered ID, the user picks the posted MP4 and cover from a short list
 | --- | --- |
 | `AGENTS.md` | "One home per file" bullet: add "the files the user posts live only in `publish/` (PF01–PF03)". Coordinator duties: add "publish after every delivery render or cover change". |
 | `README.md#asset-store` | Add `publish/` and its exception to immutability. Point to `store.py publish`. |
-| `docs/cover-principles.md` (intro) | Replace "copied beside the MP4 … `store.py put`" with `store.py publish <ID> --cover`. A later cover fix republishes. |
+| `.agents/skills/cover-design/references/principles.md` (intro) | Replace "copied beside the MP4 … `store.py put`" with `store.py publish <ID> --cover`. A later cover fix republishes. |
 | `docs/delivery-workflow.md` (task file) | Update the W8.2 and W8.3 wording and the "Posted" bullet (`--posted`). |
 | `docs/sequence-workflow.md` W8 row | Output: `publish/<channel>/<PROJECT>/<ID>/`. |
-| `docs/render-rules.md` (Delivery stage) | Add: after delivery, publish (PF03). |
+| `.agents/skills/render/SKILL.md` (Delivery stage) | Add: after delivery, publish (PF03). |
 | `scripts/store.py`, `scripts/README.md`, `docs/context-map.md`, tests | Add the `publish` subcommand, a test, and map entries. |
 
 ## Out of scope / later

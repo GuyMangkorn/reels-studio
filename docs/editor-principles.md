@@ -96,7 +96,7 @@
 <a id="ep08a-shape-audio-emphasis-by-story-beat"></a>
 ## EP08a — Shape audio emphasis by story beat
 
-**Ownership:** Editor decides and executes audio emphasis with the sounds Ton supplies in the [cue sheet](sound-generation-workflow.md#sound-cue-sheet). Preaw's script and Film's handoff state *where* a beat matters (hook, clue, reveal, payoff, quiet hold) through the `mix intent` field; Editor chooses *how* it sounds through levels, fades, ducking and silence. A missing level change that needs new runtime behavior goes to Boss.
+**Ownership:** Editor decides and executes audio emphasis with the sounds Ton supplies in the [cue sheet](../.agents/skills/sound-generation/references/workflow.md#sound-cue-sheet). Preaw's script and Film's handoff state *where* a beat matters (hook, clue, reveal, payoff, quiet hold) through the `mix intent` field; Editor chooses *how* it sounds through levels, fades, ducking and silence. A missing level change that needs new runtime behavior goes to Boss.
 
 **Default:** Emphasis comes from **contrast and change**, not absolute loudness. A beat feels important because the sound around it changed: it got quieter, emptier or denser just before, or the bed dropped out. Raising everything raises nothing.
 
@@ -144,7 +144,7 @@ Treatment palette (Editor picks per beat; each must serve a mix intent):
 
 **Status:** Default (user, 9 Nov 2026) for deliverables whose Ton pass starts on or after 9 Nov 2026; open deliverables keep their rule set ([DP04](contributing.md#tools-and-document-improvements)). The numbers are starting values: research in [mix layer levels](research/2026-11-09-mix-layer-levels.md), checked against EDU-EP06, EP07 and EP08. A brief or cue sheet may override a row with a recorded reason. The ear check in [EP08a](#ep08a-shape-audio-emphasis-by-story-beat) still decides.
 
-**Ownership:** Ton writes the targets per beat in the cue sheet's [`levels`](sound-generation-workflow.md#sound-cue-sheet) and measures the draft mix with `python3 -I scripts/mix-levels.py <cue sheet>`. Editor mixes to them and exports the stems. A failing row goes to Editor through the round's [fix list](delivery-workflow.md#ai12). One role mixes and the other measures, so the mixer never grades their own mix ([AI03](delivery-workflow.md#agent-invocation)).
+**Ownership:** Ton writes the targets per beat in the cue sheet's [`levels`](../.agents/skills/sound-generation/references/workflow.md#sound-cue-sheet) and measures the draft mix with `python3 -I scripts/mix-levels.py <cue sheet>`. Editor mixes to them and exports the stems. A failing row goes to Editor through the round's [fix list](delivery-workflow.md#ai12). One role mixes and the other measures, so the mixer never grades their own mix ([AI03](delivery-workflow.md#agent-invocation)).
 
 **dV** is the voice's loudness minus the layer's, in LU, while the voice speaks: 18 means the layer sits 18 LU under the voice. A negative dV means the layer is louder than the voice.
 

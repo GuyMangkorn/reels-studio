@@ -4,7 +4,7 @@ Research note, 7 Nov 2026. Question from the user: "อยากมาเปล�
 
 Each claim is labelled **(primary)** (platform help pages, official blogs, peer-reviewed papers) or **(secondary)** (industry studies, consultants, blogs, press coverage). Where a page could not be fetched and the claim rests on a search snippet, that is said. Points marked **(practice)** are design reasoning from this repo, not sourced.
 
-This note proposes rule changes. It does not change [cover-principles](../cover-principles.md) (CV01–CV10); the user reviews the change first ([DP01](../contributing.md#tools-and-document-improvements)).
+This note proposes rule changes. It does not change [cover-principles](../../.agents/skills/cover-design/references/principles.md) (CV01–CV10); the user reviews the change first ([DP01](../contributing.md#tools-and-document-improvements)).
 
 ## Summary
 

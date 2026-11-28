@@ -1,7 +1,7 @@
 import type {Cover, CoverLook, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP02-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV01-CV10) for the onion Short (EDU-SCRIPT-R1.1,
+ * EDU-EP02-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV01-CV10) for the onion Short (EDU-SCRIPT-R1.1,
  * the hook "หัวหอมไม่ได้ทำให้คุณร้องไห้ จนกว่าคุณจะทำร้ายมันก่อน"). Plates are the episode's registry plates `EDU2-<shot id>`
  * (CV07); `local` is the shot-local frame. Thai copy uses only what the narration says (CV04): the tears are real in the
  * story, the trick "ใส่แว่นว่ายน้ำ" is shown as an informal try (the script's own hedge), the alarm is the narration's

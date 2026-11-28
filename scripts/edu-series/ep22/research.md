@@ -117,5 +117,5 @@ Possible chain, for orientation only: belief (eunuch tastes, silver warns) → t
 2. C10 and C12 need a second source to leave hedged; Boat can do that on request.
 3. Question for the user: is it acceptable for the hook to be about the Qing court (Puyi), since the Ming written rule names a woman, not a eunuch (C02)? If the user wants a Ming or earlier eunuch tasting scene, nothing attested was found.
 4. Question for the user: a "Korea 1898 coffee plot" Short could be a different episode; the eunuch tasting is attested only once there.
-5. Sound (docs/sound-generation-workflow.md): lid-lifting "打碗盖" and silver clinks are fictionalised reconstructions; label as reconstructed in the sound cue sheet; no real recording is implied.
+5. Sound (.agents/skills/sound-generation/references/workflow.md): lid-lifting "打碗盖" and silver clinks are fictionalised reconstructions; label as reconstructed in the sound cue sheet; no real recording is implied.
 6. Coverage gaps: no Qing Veritable Records or 膳底档 originals, no Ming Shilu, no scholarly article on Qing eunuch tasting; Chinese-language scholarship was reached only through search summaries.

@@ -34,7 +34,7 @@ Rows file: [review-rows.json](review-rows.json) **EDU-EP13-ROWS-R1.5** (untimed;
 
 ## Sound direction
 
-Following the script's [sound intent](script.md#sound-intent-english-notes-narration-unchanged) (its B01–B05 rows are the base); each cue below was designed from the shot first, and a library ID is named only where the description fits ([fit beats reuse](../../../docs/sound-generation-workflow.md#fit-beats-reuse)); Ton makes every NEEDS-GEN item, Editor sets levels and places exactly the cue sheet at W5.3. Sound never carries a clue: CL01 (chart) and CL02 (folded legs) are visual.
+Following the script's [sound intent](script.md#sound-intent-english-notes-narration-unchanged) (its B01–B05 rows are the base); each cue below was designed from the shot first, and a library ID is named only where the description fits ([fit beats reuse](../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)); Ton makes every NEEDS-GEN item, Editor sets levels and places exactly the cue sheet at W5.3. Sound never carries a clue: CL01 (chart) and CL02 (folded legs) are visual.
 
 - **Music family and arc.** A light comic pizzicato-and-marimba pulse, friendly and dry, the series' explainer colour but brighter. **R3: the pulse cuts out on the cut into TR01 and a fictional monster-movie trailer bed (TR1–TR6) takes its place, then a tape-stop kills it on "ไม่หรอก"** (script R3 sound intent). Energy (of 5): B01 2 → 3 (macro leap, grow) → **5 (trailer: braam, drum pulse, riser, launch boom)** → ~0 (near-silence at the peak, ≤ 0.5 s) → tape-stop → 1 (droop; the pulse restarts small in the plain soi) → 0.5 (half-beat dropout for "เฮ้ย") → B02 2 (lighter pulse) → B03 1.5 (thins under the recall; R4: no slow-motion pad) → snap → B04 2.5 (pulse back under the question, a small lift on the lit legs, building into the crouch) → **0 at the apex freeze** → 2 on the landing → B05 2 (warm, a bit smug) → the closing tag → room tone only.
   - **NEEDS-GEN M1** comic explainer pulse: playful pizzicato strings with soft marimba and a light woodblock tick, dry and bouncy, curious and cheeky, no drums or bass drop, 104 bpm, 60 s with clean phrase ends every 4 bars so Editor can drop it out and back. (Library `bed_mystery-investigation_01` and `bed_curious-explainer-light_01` were checked: the first is "investigation", a mystery colour; the second has guitar and no pizzicato; neither fits the comic deflations; fallback only.)
@@ -140,7 +140,7 @@ A bright soi in the afternoon, the imagined place. Pavement from x −3 to 3, ro
 
 ## Scene decisions
 
-Casting lines per [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: the man, the dog, the flea, the room, the studio and the street were designed from the script before the kit was opened (above), then matched.
+Casting lines per [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: the man, the dog, the flea, the room, the studio and the street were designed from the script before the kit was opened (above), then matched.
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

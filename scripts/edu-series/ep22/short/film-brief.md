@@ -49,7 +49,7 @@ Target checkout: `claude/ep22-khun-tee-chim-yaphit-3ae8d2` at `bced90e` (inspect
 
 ## Sound direction
 
-Built on the script's [beat and sound handoff](script.md#beat-and-sound-handoff) (B01–B05 rows are the base). Every cue is designed from its shot first; a library ID is named only where its description fits ([fit beats reuse](../../../../docs/sound-generation-workflow.md#fit-beats-reuse)); otherwise NEEDS-GEN for Ton. Shot-local frames come in the W4 sheets.
+Built on the script's [beat and sound handoff](script.md#beat-and-sound-handoff) (B01–B05 rows are the base). Every cue is designed from its shot first; a library ID is named only where its description fits ([fit beats reuse](../../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)); otherwise NEEDS-GEN for Ton. Shot-local frames come in the W4 sheets.
 
 - **Music family and arc.** One light court-chamber family in one key. **M1** NEEDS-GEN: playful, curious explainer bed: pizzicato strings and a plucked zither colour carrying a short four-note motif, soft wood block on the off-beats, low plucked bass, about 104 bpm, clean 4-bar phrase ends / medium-low energy, warm, a little mischievous / no gong hits, no erhu melody, no "oriental" cliché pentatonic run (the story is about a real court, not a drama). Arc: medium-low under L01 → cut to near-silence on "ไม่แตะ" (L02) → returns bouncy on "ราว ๆ ยี่สิบจาน" (L04) → brisk ceremonial variant (M1b: wood block on every beat, light zither tremolo) for B03, settling warm and confident under L08 → drops to **M2** NEEDS-GEN, a single low held bowed-bass note with a faint cool shimmer, for L09–L12 → sparse M1 fragment (two plucks) under L13 → soft riser into a resolved warm chord on "ไม่ได้ทำไว้กิน" (L15) → thins under L16, near-silence at its ellipsis → **END1**.
 - **Ending (UT15, Film's choice): END1, "the dish in front of him".** NEEDS-GEN: the M1 motif's first two notes played slowly on the plucked zither, the second left ringing, with one warm low pizzicato root under it / one phrase / zither, pizzicato / small warm room / about 2.5 s / content, settled, a quiet smile, no fanfare and no wry tag. Starts on "จานตรงหน้าเขา" (L16) and rings through the ~3 s hold over the hall room tone. (`stinger_pizz-tag-ending_01` is brighter and resolves on a full chord: too "ta-da" for this ending.)
@@ -100,7 +100,7 @@ Repetition check: B01, B03 and B05 all visit the long table, each with a new act
 
   | Asset | Height / key sizes | Notes |
   | --- | --- | --- |
-  | CHILD | 1.05 m standing; seated sitting height 0.62 m; head about 0.88 of an adult kit head (`headScale` 0.88, est) | A five-year-old is about 4.5 heads at realism ([CP-A02](../../../../docs/character-proportion-principles.md)), about 2.4 heads on the 4-head kit scale; seated on cushions at seat y 0.62, head top ≈ 1.24, eye ≈ 1.12 |
+  | CHILD | 1.05 m standing; seated sitting height 0.62 m; head about 0.88 of an adult kit head (`headScale` 0.88, est) | A five-year-old is about 4.5 heads at realism ([CP-A02](../../../../.claude/skills/anatomy-check/references/proportions.md)), about 2.4 heads on the 4-head kit scale; seated on cushions at seat y 0.62, head top ≈ 1.24, eye ≈ 1.12 |
   | TASTER T | 1.68 m | older adult |
   | CALLER Y | 1.58 m | teen |
   | E1–E3, K1–K4 | 1.64–1.74 m | seed-varied |
@@ -131,7 +131,7 @@ Built new in `src/painted/edu22/demo.ts`. A placeless paper top: ground plane y 
 
 ## Scene decisions
 
-Casting lines per [CP casting-line](../../../../docs/character-proportion-principles.md#cp-casting-line); kit layers per [ENV-P02](../../../../src/painted/kit/README.md#env-rules). Story first: the child, the eunuchs, the hall and the demo were designed from the script (above) before the kit was opened, then matched. The kit has no Qing person, wardrobe, hairstyle, hat, palace set, plate or tableware (grep of `src/painted` at `bced90e`: no `qing`, `eunuch`, `palace`, `robe` hits; `WARDROBE` has `kimono`/`yukata` long robes and `monk`; `hair.ts` has no braid or queue; `props.ts` has only `drawChair`, line and stopwatch).
+Casting lines per [CP casting-line](../../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers per [ENV-P02](../../../../src/painted/kit/README.md#env-rules). Story first: the child, the eunuchs, the hall and the demo were designed from the script (above) before the kit was opened, then matched. The kit has no Qing person, wardrobe, hairstyle, hat, palace set, plate or tableware (grep of `src/painted` at `bced90e`: no `qing`, `eunuch`, `palace`, `robe` hits; `WARDROBE` has `kimono`/`yukata` long robes and `monk`; `hair.ts` has no braid or queue; `props.ts` has only `drawChair`, line and stopwatch).
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

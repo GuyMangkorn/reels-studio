@@ -11,7 +11,7 @@ import {B01_DRIVER, paintDriverAt, type DriverState} from './driver';
 import {paintExterior, paintRain} from './exterior';
 import {paintRoadSet, paintStormSky, TONE_LIVE} from './road';
 
-// EDU-EP21-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-17; cover-design skill pick 1, docs/cover-principles.md CV07).
+// EDU-EP21-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-17; cover-design skill pick 1, .agents/skills/cover-design/references/principles.md CV07).
 // Reason for new plates: the film's strike frames (B01-SH01 G12-16, B05-SH13 L143/L161) hold the car at ~600 px wide with a thin bolt and
 // no readable face; at 120 px the strike reads as a grey line. These plates reuse the locked SET-ROAD21 / CAR21 / DRIVER / bolt assembly
 // (paintExterior, paintCabin, paintDriverAt, Bolt, paintStrikeRim; same palette and seeds) with a cover camera only. Every event is in the

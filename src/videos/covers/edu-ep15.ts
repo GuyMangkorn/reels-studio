@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP15-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP15-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * tokay Short (title "ถ้าตุ๊กแกจับเต็มแรง ห้อยคนได้ทั้งตัว", script EDU-EP15-SCRIPT-R2, fact-check scripts/edu-series/ep15/
  * fact-check.md W1.3, storyboard scripts/edu-series/ep15/storyboard.md ROWS-R2.3). Five pictures without text, one picture idea
  * each, every plate the episode's registry plate `EDU15-<shot id>` (CV07); `local` is the shot-local frame (>= 15,

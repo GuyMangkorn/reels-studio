@@ -59,7 +59,7 @@
 | FC03 | S03-B02 line 1 (VO + caption) | `นักเขียนพื้นเมืองใช้` | `นักเขียนพื้นเมืองบางคนใช้` | required |
 | FC04 | S03-B02 line 2 (VO + caption) | `เสียงเล็กๆ ที่คอยถามว่า…` | `เสียงเล็กๆ ในใจ ที่คอยถามว่า…` | recommended |
 
-FC01–FC03 qualify as [inline fact fixes](../../../docs/editorial-workflow.md#inline-fact-fixes): the coordinator can apply them with a change-log line, and the status then becomes `correction applied, recheck pending`. FC04 is a creative choice for Preaw or the user. Combined timing impact is about +1.0 s (FC01–FC03) or about +1.3 s (with FC04) on an `estimated` ≈60 s, so the script's existing trim order applies. Do not trim any hedge.
+FC01–FC03 qualify as [inline fact fixes](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes): the coordinator can apply them with a change-log line, and the status then becomes `correction applied, recheck pending`. FC04 is a creative choice for Preaw or the user. Combined timing impact is about +1.0 s (FC01–FC03) or about +1.3 s (with FC04) on an `estimated` ≈60 s, so the script's existing trim order applies. Do not trim any hedge.
 
 ## Uncertainties carried forward
 

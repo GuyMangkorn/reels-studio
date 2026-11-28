@@ -1,6 +1,6 @@
 # Edu channel: script rules
 
-**Status:** Default for every deliverable of the [edu channel](channel.md). Preaw reads this before pitching or writing, and Boat before research or a fact-check. Rewritten 18 Nov 2026 on the user's review of EP20, EP22 and EP26: "บทคือหนังสือที่ผมไม่อยากอ่าน… ไม่มีมุก สาระเยอะ… อยากได้เล่าเรื่องสนุก น่าติดตาม สาระแทรกได้ เรื่องเดียวก็พอ". The earlier ER01–ER11 measured structure (hook time, question spacing, answer length, hedges) and never asked for a laugh, so a script could pass every rule and stay dull ([what went wrong](#what-went-wrong)). IDs ER01–ER14 are stable; ER06 is retired. Shared craft stays in [scriptwriting principles](../../docs/scriptwriting-principles.md).
+**Status:** Default for every deliverable of the [edu channel](channel.md). Preaw reads this before pitching or writing, and Boat before research or a fact-check. Rewritten 18 Nov 2026 on the user's review of EP20, EP22 and EP26: "บทคือหนังสือที่ผมไม่อยากอ่าน… ไม่มีมุก สาระเยอะ… อยากได้เล่าเรื่องสนุก น่าติดตาม สาระแทรกได้ เรื่องเดียวก็พอ". The earlier ER01–ER11 measured structure (hook time, question spacing, answer length, hedges) and never asked for a laugh, so a script could pass every rule and stay dull ([what went wrong](#what-went-wrong)). IDs ER01–ER14 are stable; ER06 is retired. Shared craft stays in [scriptwriting principles](../../.agents/skills/editorial/references/scriptwriting-principles.md).
 
 <a id="fun-bar"></a>
 ## The bar: a story a friend tells

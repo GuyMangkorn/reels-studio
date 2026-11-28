@@ -1,6 +1,6 @@
 # EP45 cover and title: `EDU-EP45-SHORT`
 
-Revision **`EDU-EP45-COVER-R2`** (Cover, 2026-11-25, task step W6c.2 pick 2 added to R1's pick 1; R1 content unchanged below except CV-OPEN). Channel `edu` (mark `NG Story`), fast lane. Rules [CV01-CV11](../../../docs/cover-principles.md), procedure [cover-design skill](../../../.agents/skills/cover-design/SKILL.md). Inputs: [script.md](short/script.md) `EDU-EP45-SCRIPT-R1.2`, [fact-check.md](short/fact-check.md) `EDU-EP45-FACTCHECK-R1` (PASS after F1), [scene-sheet.md](short/scene-sheet.md) `EDU-EP45-SCENES-R4`, draft cut approved 30/30. No previous `cover.md` for the series (channel has none); no `src/videos/covers/edu-ep45.ts` yet (see CV-OPEN-1).
+Revision **`EDU-EP45-COVER-R2`** (Cover, 2026-11-25, task step W6c.2 pick 2 added to R1's pick 1; R1 content unchanged below except CV-OPEN). Channel `edu` (mark `NG Story`), fast lane. Rules [CV01-CV11](../../../.agents/skills/cover-design/references/principles.md), procedure [cover-design skill](../../../.agents/skills/cover-design/SKILL.md). Inputs: [script.md](short/script.md) `EDU-EP45-SCRIPT-R1.2`, [fact-check.md](short/fact-check.md) `EDU-EP45-FACTCHECK-R1` (PASS after F1), [scene-sheet.md](short/scene-sheet.md) `EDU-EP45-SCENES-R4`, draft cut approved 30/30. No previous `cover.md` for the series (channel has none); no `src/videos/covers/edu-ep45.ts` yet (see CV-OPEN-1).
 
 ## Hook sheet (HS)
 

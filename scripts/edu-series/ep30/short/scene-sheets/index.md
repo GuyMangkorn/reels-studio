@@ -102,7 +102,7 @@ SD01–SD12 (SCENE-R1, still in force where their shots remain): SD01 B01-SH01 a
 
 ## Sound plan (summary; per-shot cues in the shot blocks)
 
-Music, beds, SFX language, silences and the ending follow the brief's [sound direction](../film-brief.md#sound-direction) with its [R3 delta](../film-brief.md#r3-changes) (UT15 ending: Film's choice, B07-SH02). Cue IDs: `MUS-nn` music, `BED-01` projector whirr, `AMB-P/D/A` ambience, `SFX-<shot>-<n>`. Everything is `NEEDS-GEN` for Ton; no library file was found that fits a cue's description in this pass (the SCENE-R1 record-scratch candidate is retired with B03-SH04). The cue sheet is Ton's after this revision ([cue sheet](../../../../../docs/sound-generation-workflow.md#sound-cue-sheet)).
+Music, beds, SFX language, silences and the ending follow the brief's [sound direction](../film-brief.md#sound-direction) with its [R3 delta](../film-brief.md#r3-changes) (UT15 ending: Film's choice, B07-SH02). Cue IDs: `MUS-nn` music, `BED-01` projector whirr, `AMB-P/D/A` ambience, `SFX-<shot>-<n>`. Everything is `NEEDS-GEN` for Ton; no library file was found that fits a cue's description in this pass (the SCENE-R1 record-scratch candidate is retired with B03-SH04). The cue sheet is Ton's after this revision ([cue sheet](../../../../../.agents/skills/sound-generation/references/workflow.md#sound-cue-sheet)).
 
 | Cue | Global range | Notes |
 | --- | --- | --- |

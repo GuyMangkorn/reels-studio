@@ -3,7 +3,7 @@
 - **Deliverable:** `EDU-EP03-SHORT`. Script: `scripts/edu-series/ep03/script.md`, **EDU-SCRIPT-R1** (Preaw, W1.2, 2026-11-05). Research reviewed: `research.md` W1.1 (SRC001–SRC007, F001–F012). Fact-check date 2026-11-05.
 - **Scope:** L01–L11, O1, O2, L03a, ALT-A; F001–F003, F005–F008, F011, F012; B01–B07; CL01–CL03. Whole script read, including hook, subtitles, diagram labels, the `ภาพจำลอง` tag and the staging in "Film brief".
 - **Method and access:** no new source was fetched in this pass. Verdicts rest on the sources inspected in W1.1: SRC001 (abstract only), SRC002 (page summary), SRC003 (ACVO page, full). SRC004 to SRC007 stay **lead-only** and are never the sole basis for a pass. Confidence limits: SRC001 n=3, SRC002 n=8 (blue vs yellow only), SRC004 n=16 (not opened). No inspected study tests ball colour on grass (G1).
-- **Conclusion for R1: `revision-required` (minor).** There is no premise-, reveal- or learning-critical error. Two wording changes (L06, L03) and one consistency fix (tag in B06) are needed. All three are small enough for [inline fixes](../../../docs/editorial-workflow.md#inline-fact-fixes) once Preaw confirms the wording. With them applied I expect `ready-for-storyboard`. That is a prediction; Boat rechecks the changed lines.
+- **Conclusion for R1: `revision-required` (minor).** There is no premise-, reveal- or learning-critical error. Two wording changes (L06, L03) and one consistency fix (tag in B06) are needed. All three are small enough for [inline fixes](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes) once Preaw confirms the wording. With them applied I expect `ready-for-storyboard`. That is a prediction; Boat rechecks the changed lines.
 
 ## Verdicts per line
 

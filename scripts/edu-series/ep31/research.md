@@ -100,7 +100,7 @@ Confidence is qualitative. "Safe wording" is Thai, boldest the evidence supports
 - "ตำรวจเอาเทป/ภาพให้ดู": the sources say photos, not a tape. Say "ภาพ".
 - "มีโจรสองคน" vs. "คนเดียว": must be two (F001).
 - "ปล้นด้วยปืน": true for Swissvale (F003); if the scene mentions a gun, toy-gun drawing only. A line like "ไม่มีใครบาดเจ็บ" is **not supported**.
-- Sound: a TV-news sting or "11 pm news" bumper is a reconstruction; label it fictional. A siren or gunshot cue asserts an event the sources do not describe at this level; avoid or label fictional (docs/sound-generation-workflow.md#role-responsibilities).
+- Sound: a TV-news sting or "11 pm news" bumper is a reconstruction; label it fictional. A siren or gunshot cue asserts an event the sources do not describe at this level; avoid or label fictional (.agents/skills/sound-generation/references/workflow.md#role-responsibilities).
 - Visuals: Wheeler's face stays a generic painted face; no likeness claim. A "1995 news bumper" card and CCTV timestamp are reconstructions: label as such (avoid a real station logo or real date/time on the CCTV card unless it is the documented 6 Jan 1995, 2:47 pm).
 
 ## Unresolved gaps

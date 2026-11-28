@@ -12,7 +12,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** building, changing or choosing a painted character body, head or recurring cast member.
 
-- Docs: [character proportions](character-proportion-principles.md#character-proportion-principles) ([age canon](character-proportion-principles.md#cp-a-age-canon), [landmarks](character-proportion-principles.md#cp-l-landmarks), [stylize](character-proportion-principles.md#cp-y-stylize)); [kit README, recurring cast](../src/painted/kit/README.md); [project defaults](delivery-workflow.md#project-defaults) (4-head cast)
+- Docs: [character proportions](../.claude/skills/anatomy-check/references/proportions.md#character-proportion-principles) ([age canon](../.claude/skills/anatomy-check/references/proportions.md#cp-a-age-canon), [landmarks](../.claude/skills/anatomy-check/references/proportions.md#cp-l-landmarks), [stylize](../.claude/skills/anatomy-check/references/proportions.md#cp-y-stylize)); [kit README, recurring cast](../src/painted/kit/README.md); [project defaults](delivery-workflow.md#project-defaults) (4-head cast)
 - Code: [kit/cast.ts](../src/painted/kit/cast.ts) (`CastDef`, `drawFigure`), [kit/head.ts](../src/painted/kit/head.ts), [kit/hands.ts](../src/painted/kit/hands.ts) (incl. the five-finger hand macro `paintHandMacro`, [README](../src/painted/kit/README.md#hand-macro)), [kit/hands-macro-specs.ts](../src/painted/kit/hands-macro-specs.ts) and [hands-macro-sheet.tsx](../src/painted/kit/hands-macro-sheet.tsx) (`KIT-HAND-MACRO` check stills via [hand-macro.mjs](../scripts/painted-kit/hand-macro.mjs); test [hand-macro](../tests/hand-macro.test.ts)); episode casts [worldfog/cast.ts](../src/painted/worldfog/cast.ts), [zcpaint/cast.ts](../src/painted/zcpaint/cast.ts), [zcpaint/body6.ts](../src/painted/zcpaint/body6.ts), [kuchisake/cast.ts](../src/painted/kuchisake/cast.ts)
 - Sheets: [spike/CastSheet.tsx](../src/painted/spike/CastSheet.tsx), [spike/ProportionSheet.tsx](../src/painted/spike/ProportionSheet.tsx), [spike/SideSheet.tsx](../src/painted/spike/SideSheet.tsx), [spike/HeadSideSheet.tsx](../src/painted/spike/HeadSideSheet.tsx) (entry [spike/index.ts](../src/painted/spike/index.ts))
 - Tests: [zcpaint-body6](../tests/zcpaint-body6.test.ts), [zcpaint-bust](../tests/zcpaint-bust.test.ts), [zcpaint-costume](../tests/zcpaint-costume.test.ts)
@@ -25,9 +25,9 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 ## Poses
 
-**Read when:** devising or reviewing any character pose or gesture (design from the beat, then cite a matching pose ID, [CP-P12](character-proportion-principles.md#cp-p-pose-sheet)).
+**Read when:** devising or reviewing any character pose or gesture (design from the beat, then cite a matching pose ID, [CP-P12](../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet)).
 
-- Docs: [pose sheet P01–P45](character-proportion-principles.md#cp-p-pose-sheet), [front-view arm depth](character-proportion-principles.md#cp-p-arm-depth), [anatomy-check skill](../.claude/skills/anatomy-check/SKILL.md) (action line, blind read, fault list AN01–AN12 for any figure doing an action; [UT17](user-taste.md#ut-body-action))
+- Docs: [pose sheet P01–P45](../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet), [front-view arm depth](../.claude/skills/anatomy-check/references/proportions.md#cp-p-arm-depth), [anatomy-check skill](../.claude/skills/anatomy-check/SKILL.md) (action line, blind read, fault list AN01–AN12 for any figure doing an action; [UT17](user-taste.md#ut-body-action))
 - Code: [kit/poses.ts](../src/painted/kit/poses.ts) (`POSES`, `poseArms`), [kit/pose-sheet.json](../src/painted/kit/pose-sheet.json); episode pose tracks [zcpaint/pose.ts](../src/painted/zcpaint/pose.ts); legacy SVG rig [rig/poses.ts](../src/rig/poses.ts)
 - Compositions: `KIT-POSES`, `KIT-POSES-CLOSE`, `WFOG-ARMBACK-SAMPLE` ([spike/ArmBackSheet.tsx](../src/painted/spike/ArmBackSheet.tsx)), `KIT-ARM-DEPTH` ([kit/arm-depth-sheet.tsx](../src/painted/kit/arm-depth-sheet.tsx): arms at or away from the lens and bent elbows and knees, front, 3/4, profile and back, three people), `KIT-RUN-ARMS` ([kit/run-arms-sheet.tsx](../src/painted/kit/run-arms-sheet.tsx): the P38 run arm pump and the turned side, front and both 3/4 views) and its clip `KIT-RUN-ARMS-CLIP` ([shots/kit-run-arms.tsx](../src/painted/shots/kit-run-arms.tsx), [videos/kit-run-arms](../src/videos/kit-run-arms/index.ts))
 - Tests: [pose-library](../tests/pose-library.test.ts), [pov-forearm](../tests/pov-forearm.test.ts), [arm-depth](../tests/arm-depth.test.ts), [kit-flat-fist](../tests/kit-flat-fist.test.ts), [run-arms](../tests/run-arms.test.ts)
@@ -37,7 +37,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** changing a face, brow, eye or mouth state, a blink or lip sync.
 
-- Docs: [face principles](character-proportion-principles.md#cp-f-face); [lip-frame fallback finding](dev-findings/DF-20261030-lip-frame-silent-fallback.md)
+- Docs: [face principles](../.claude/skills/anatomy-check/references/proportions.md#cp-f-face); [lip-frame fallback finding](dev-findings/DF-20261030-lip-frame-silent-fallback.md)
 - Code: [kit/head.ts](../src/painted/kit/head.ts) (`FaceState`, `Brow`/`Eyes`/`Mouth`, `blinking`), [kuchisake/face.ts](../src/painted/kuchisake/face.ts)
 - Sheets: [spike/FaceSheet.tsx](../src/painted/spike/FaceSheet.tsx)
 - Kit library: [expressions.ts](../src/painted/kit/expressions.ts), [face-looks-sheet.tsx](../src/painted/kit/face-looks-sheet.tsx) (`KIT-FACE-LOOKS`, `KIT-FACE-CAST`, `KIT-PROFILE-DETAIL`, `KIT-PROFILE-DETAIL-MID`; `HeadStyle.look` in [kit/head.ts](../src/painted/kit/head.ts)); profile and 3/4 jaw (`jawOpenOf`, `FaceState.chew`, no drawn lips in profile), sheet [mouth-strips-sheet.tsx](../src/painted/kit/mouth-strips-sheet.tsx) (`KIT-MOUTH-STRIPS`, `KIT-CHEW-STRIPS`); activity mouths (pant, clench, talk cycle, surprise per pose / motion) [activity-mouths.ts](../src/painted/kit/activity-mouths.ts), sheet [activity-mouths-sheet.tsx](../src/painted/kit/activity-mouths-sheet.tsx) (`KIT-ACTIVITY-MOUTHS`), clip [kit-activity-mouths.tsx](../src/painted/shots/kit-activity-mouths.tsx) + [kit-activity-mouths](../src/videos/kit-activity-mouths/) (`KIT-ACTIVITY-CLIP`), [test](../tests/activity-mouths.test.ts)
@@ -76,7 +76,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 **Read when:** touching how a figure is built from parts (painted brush rig or the retired SVG cut-out rig).
 
 - Painted brush rig (current): [kit/cast.ts](../src/painted/kit/cast.ts) `drawFigure`, [kit/hands.ts](../src/painted/kit/hands.ts), [painted-2d skill](../.claude/skills/painted-2d/SKILL.md); [arm depth finding](dev-findings/DF-20261030-painted-arm-depth.md)
-- SVG cut-out rig (retired for new work): [src/rig/](../src/rig/index.ts), [character-toolkit](character-toolkit.md); legacy SVG scene assets [src/assets/](../src/assets/visuals/VisualStage.tsx)
+- SVG cut-out rig (retired for new work): [src/rig/](../src/rig/index.ts), [character-toolkit](archive/character-toolkit.md); legacy SVG scene assets [src/assets/](../src/assets/visuals/VisualStage.tsx)
 - Blender `char_base` (legacy): [assets/blender/](../assets/blender/char_base/build.py)
 
 ## Creature kit (lofted creatures)
@@ -136,7 +136,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** rendering anything, taking QA stills, pinning approved shots or re-editing.
 
-- Rules: [render skill](../.agents/skills/render/SKILL.md) (render by scene, stage order, review renders, stills on one Chrome; old anchors at [render-rules](render-rules.md)); [painted shot-by-shot review](sequence-workflow.md#painted-shot-by-shot); [README render and verify](../README.md#render-and-verify), [permanent render folder](../README.md#permanent-render-folder)
+- Rules: [render skill](../.agents/skills/render/SKILL.md) (render by scene, stage order, review renders, stills on one Chrome); [painted shot-by-shot review](sequence-workflow.md#painted-shot-by-shot); [README render and verify](../README.md#render-and-verify), [permanent render folder](../README.md#permanent-render-folder)
 - Scripts: [render.mjs](../scripts/render.mjs), [render-options.mjs](../scripts/render-options.mjs), [render-inputs.ts](../scripts/render-inputs.ts), [segments.mjs](../scripts/segments.mjs), [new-shot.mjs](../scripts/new-shot.mjs), [pin.mjs](../scripts/pin.mjs), [stills.mjs](../scripts/stills.mjs), [qa-sheet.sh](../scripts/qa-sheet.sh), [reference-frames.py](../scripts/reference-frames.py)
 - Findings: [render speed](dev-findings/DF-20261031-render-speed.md), [segment cache key](dev-findings/DF-20261101-segment-cache-key.md), [HyperFrames comparison](dev-findings/DF-20261120-hyperframes-render-speed.md); design [project render cache](reviews/2026-11-01-project-render-cache.md)
 - Tests: [segments](../tests/segments.test.ts), [render-options](../tests/render-options.test.ts), [render-inputs](../tests/render-inputs.test.ts), [new-shot](../tests/new-shot.test.ts)
@@ -156,9 +156,9 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** music, ambience, SFX, loudness or the shared sound library.
 
-- Docs: [sound-generation-workflow](sound-generation-workflow.md) ([role duties](sound-generation-workflow.md#role-responsibilities), [library index](sound-generation-workflow.md#library-index)); [audio emphasis EP08a](editor-principles.md#ep08a-shape-audio-emphasis-by-story-beat), [layer levels EP08b](editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice) ([research](research/2026-11-09-mix-layer-levels.md))
+- Docs: [sound-generation-workflow](../.agents/skills/sound-generation/references/workflow.md) ([role duties](../.agents/skills/sound-generation/references/workflow.md#role-responsibilities), [library index](../.agents/skills/sound-generation/references/workflow.md#library-index)); [audio emphasis EP08a](editor-principles.md#ep08a-shape-audio-emphasis-by-story-beat), [layer levels EP08b](editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice) ([research](research/2026-11-09-mix-layer-levels.md))
 - Skill: [sound-generation](../.agents/skills/sound-generation/SKILL.md) ([library.md](../.agents/skills/sound-generation/library.md))
-- Docs: [fit beats reuse](sound-generation-workflow.md#fit-beats-reuse), [sound cue sheet](sound-generation-workflow.md#sound-cue-sheet); role: Ton ([.claude/agents/ton.md](../.claude/agents/ton.md))
+- Docs: [fit beats reuse](../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse), [sound cue sheet](../.agents/skills/sound-generation/references/workflow.md#sound-cue-sheet); role: Ton ([.claude/agents/ton.md](../.claude/agents/ton.md))
 - Scripts: [sound-library.py](../scripts/sound-library.py), [sound-cues.py](../scripts/sound-cues.py), [mix-levels.py](../scripts/mix-levels.py), [loudness.mjs](../scripts/loudness.mjs)
 - Tests: [loudness](../tests/loudness.test.ts), [sound-cues](../tests/sound-cues.test.ts), [mix-levels](../tests/mix-levels.test.ts)
 
@@ -205,7 +205,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** ideation concepts, Boat research, Preaw script, fact-check.
 
-- Docs: [editorial skill](../.agents/skills/editorial/SKILL.md) (old anchors at [editorial-workflow](editorial-workflow.md)), [scriptwriting-principles](scriptwriting-principles.md)
+- Docs: [editorial skill](../.agents/skills/editorial/SKILL.md) (old anchors at [editorial-workflow](../.agents/skills/editorial/SKILL.md)), [scriptwriting-principles](../.agents/skills/editorial/references/scriptwriting-principles.md)
 - Research: [Shorts hook types](research/2026-11-16-shorts-hook-types.md) (HK01–HK11 catalogue, rehook chain, rule format, proposed ER changes; 2026-11-16)
 - Per episode: `scripts/<episode>/research.md`, `topic-brief.md`, script files under `short/` or `long/`
 - EP23 (C89, door-swap experiment): [delivery record](../scripts/edu-series/ep23/delivery.md), [task file](../scripts/edu-series/ep23/task.md), [research](../scripts/edu-series/ep23/research.md), [hook options](../scripts/edu-series/ep23/short/hook-options.md), [script](../scripts/edu-series/ep23/short/script.md), [editorial notes and timing](../scripts/edu-series/ep23/short/script-notes.md) and [exact-revision fact-check](../scripts/edu-series/ep23/short/fact-check.md).
@@ -245,13 +245,13 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** Film's medium/look decision, a new shared asset, a renderer capability, or recording a blocker.
 
-- Docs: [film-visual-brief-workflow](film-visual-brief-workflow.md), [boss-asset-workflow](boss-asset-workflow.md) ([QA before push](boss-asset-workflow.md#visual-and-runtime-qa-before-push), [preview labels](boss-asset-workflow.md#preview-labels)), [asset-engineering-principles](asset-engineering-principles.md), [planned-visual-components](planned-visual-components.md), [dev-findings index](dev-findings.md) and [entries](dev-findings/DF-20261031-render-speed.md), [animation studio research](research/animation-studio-pipeline.md); [user-taste](user-taste.md) (read with the [viewer check](sequence-workflow.md#viewer-check) and [look thumbnails](sequence-workflow.md#look-thumbnails))
+- Docs: [film-visual-brief-workflow](film-visual-brief-workflow.md), [boss-asset-workflow](boss-asset-workflow.md) ([QA before push](boss-asset-workflow.md#visual-and-runtime-qa-before-push), [preview labels](boss-asset-workflow.md#preview-labels)), [asset-engineering-principles](archive/asset-engineering-principles.md), [planned-visual-components](planned-visual-components.md), [dev-findings index](dev-findings.md) and [entries](dev-findings/DF-20261031-render-speed.md), [animation studio research](research/animation-studio-pipeline.md); [user-taste](user-taste.md) (read with the [viewer check](sequence-workflow.md#viewer-check) and [look thumbnails](sequence-workflow.md#look-thumbnails))
 
 ## Covers and thumbnails
 
 **Read when:** making or reviewing a cover image (Short/Reel cover, long-video thumbnail) or a video title, or writing the publish package (titles, cover sub-lines, descriptions, captions, hashtags) for NG Story.
 
-- Docs: [cover-principles](cover-principles.md) (CV01–CV11, [platforms](cover-principles.md#cv-p-platforms)). Research: [clickbait titles and covers](research/2026-11-16-clickbait-titles-covers.md), [cover and thumbnail principles](research/2026-11-07-cover-thumbnail-principles.md) (evidence, proposed CV changes).
+- Docs: [cover-principles](../.agents/skills/cover-design/references/principles.md) (CV01–CV11, [platforms](../.agents/skills/cover-design/references/principles.md#cv-p-platforms)). Research: [clickbait titles and covers](research/2026-11-16-clickbait-titles-covers.md), [cover and thumbnail principles](research/2026-11-07-cover-thumbnail-principles.md) (evidence, proposed CV changes).
 - Role: Cover ([.claude/agents/cover.md](../.claude/agents/cover.md), [.codex/agents/cover.toml](../.codex/agents/cover.toml); Sonnet 5.5, [cover pass](coordinator.md#cover-pass)); task step W6c in the [task file](delivery-workflow.md#task-file), gated by [ep.py](../scripts/ep.py) `tick`.
 - Skill: [cover-design](../.agents/skills/cover-design/SKILL.md) (two picks: pictures then texts and titles, clickbait levers, layout, render, score; Claude copy [.claude/skills/cover-design](../.claude/skills/cover-design/SKILL.md)).
 - Skill: [publishing-copy](../.agents/skills/publishing-copy/SKILL.md) (NG Story publish package: three titles, cover sub-lines, YouTube Shorts description, IG/FB and TikTok captions, hashtags; research [research-notes.md](../.agents/skills/publishing-copy/research-notes.md); Claude link [.claude/skills/publishing-copy](../.claude/skills/publishing-copy/SKILL.md)).

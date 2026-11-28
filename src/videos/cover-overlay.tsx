@@ -3,7 +3,7 @@ import type {Timeline} from '../scenes/types';
 import type {VideoDefinition} from './types';
 
 /**
- * Cover candidates (docs/cover-principles.md). A deliverable `<ID>` has `<ID>-COVERS` (registered in src/videos/covers/):
+ * Cover candidates (.agents/skills/cover-design/references/principles.md). A deliverable `<ID>` has `<ID>-COVERS` (registered in src/videos/covers/):
  * one 1 s scene per candidate holding an episode plate at a chosen shot-local frame, and the `covers` overlay, which draws
  * the cover text from `overlayProps` (data, so editing a cover changes only that composition's scene keys, never an
  * episode's pinned scenes). The cover is the still at scene frame COVER_STILL; `scripts/render.mjs` renders them with

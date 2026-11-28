@@ -1,6 +1,6 @@
 #!/usr/bin/env node
 // Review clips for the storyboard page (docs/sequence-workflow.md#painted-shot-by-shot, stages in
-// docs/render-rules.md#render-stage). Renders go through the scene cache with the same keys as scripts/render.mjs.
+// .agents/skills/render/SKILL.md#render-stage). Renders go through the scene cache with the same keys as scripts/render.mjs.
 //
 //   node scripts/storyboard-page/clips.mjs <CompositionId> <review-rows.json> --full --draft   W5 draft cut
 //   node scripts/storyboard-page/clips.mjs <CompositionId> <review-rows.json> --full [--keep-pinned]   full-size cut (no longer a
@@ -42,7 +42,7 @@ const noDraft = full && !draft ? rows.shots.filter((s) => !s.clips?.draft).map((
 const skipDraft = typeof flags['skip-draft'] === 'string' && flags['skip-draft'] ? flags['skip-draft'] : null;
 if (noDraft.length && !skipDraft) {
   throw new Error(`final cut stopped: ${noDraft.length} of ${rows.shots.length} shots have no draft clip (${noDraft.slice(0, 12).join(', ')}${noDraft.length > 12 ? ', ...' : ''}). `
-    + 'Render the draft cut first (--full --draft) and let the user pass them (docs/render-rules.md#render-stage). '
+    + 'Render the draft cut first (--full --draft) and let the user pass them (.agents/skills/render/SKILL.md#render-stage). '
     + 'Only if the user chose to skip the draft stage: --skip-draft="<reason>".');
 }
 if (noDraft.length) console.log(`WARNING final cut without drafts for ${noDraft.length} shots; reason: ${skipDraft}`);

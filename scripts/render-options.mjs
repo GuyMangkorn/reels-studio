@@ -44,7 +44,7 @@ export const parseRenderArgs = argv => {
     noCache: argv.includes('--no-cache'),
     // Video frame range [from, to] (inclusive), e.g. --range=300-599; written to out/<id>/range/, not archived.
     range: parseRange(value('range')),
-    // Delivery render with unpinned scenes, only after the user chose to skip the review (docs/render-rules.md#render-stage).
+    // Delivery render with unpinned scenes, only after the user chose to skip the review (.agents/skills/render/SKILL.md#render-stage).
     unreviewed,
     // Storyboard review rows: a delivery render may start once every draft passed, and writes the file to the Final tab.
     rows,

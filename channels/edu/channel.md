@@ -11,7 +11,7 @@
 | Channel mark | `NG Story` (user, 23 Nov 2026; was `@TamMaiLa`), top-left on every deliverable (`CHANNEL_MARKS.edu` in `src/videos/types.ts` and the code default `defaultChrome` in `src/scenes/media.ts`; an episode that pins `@TamMaiLa` in its own files keeps it; placement in [production requirements](../../docs/production-requirements.md#thai-subtitles-narration-and-channel-label); user, 3 Nov 2026) |
 | Direction | Education (user, 11 Nov 2026: the channel's direction is education from here on) |
 | Genre / purpose | Funny Thai story Shorts: one story a friend tells, with a victim, a bit about every 8 s and one to three wow facts as punchlines ([fun bar](script.md#fun-bar), [ER11](script.md#er11), [ER12](script.md#er12); user, 18 Nov 2026). Fun comes before fact count |
-| Factual claims | The fact lines only (general knowledge or a named real case): Boat researches, fact-checks and runs the [clarity pass](../../docs/editorial-workflow.md#clarity-pass) on them. Story lines are checked only for the [ER11](script.md#er11) limits, not for evidence, and Boat protects the bits ([ER13](script.md#er13)) |
+| Factual claims | The fact lines only (general knowledge or a named real case): Boat researches, fact-checks and runs the [clarity pass](../../.agents/skills/editorial/SKILL.md#clarity-pass) on them. Story lines are checked only for the [ER11](script.md#er11) limits, not for evidence, and Boat protects the bits ([ER13](script.md#er13)) |
 | Episode records | `scripts/edu-series/` (series `delivery.md`, `task.md`, [`concepts/`](../../scripts/edu-series/concepts/index.md) with one file per concept; one folder per episode); deliverable IDs `EDU-EPnn-SHORT`; store folders `projects/edu/EDU/` and `publish/edu/EDU/` ([asset store](../../README.md#asset-store)) |
 | Earlier work | Mystery and horror episodes made under the same mark before 11 Nov 2026 (WORLD FOG, KSO and others) keep their own records and are not re-labelled |
 
@@ -23,7 +23,7 @@
 - **Numbers:** [performance.md](performance.md); the coordinator adds a row per posted video ([performance record](../../docs/delivery-workflow.md#performance-record)).
 - **Look:** the [project defaults](../../docs/delivery-workflow.md#project-defaults) (painted 3D camera, the four-head cast) with the [retention camera](../../docs/cinematography-principles.md#retention-camera). No `look.md` yet.
 - **Captions:** [edit.md](edit.md#caption-style) (EC01–EC05: stroke first, an overlay only when needed and then a caption-sized box as faint as reads (0.6, 0.5 …), 71.4 px text, a short pop-in; user, 23 Nov 2026) on top of the shared [caption look](../../docs/production-requirements.md#caption-look).
-- **Edit and cover:** the shared [editor principles](../../docs/editor-principles.md) plus [edit.md](edit.md), and the shared [cover principles](../../docs/cover-principles.md). No `cover.md` yet.
+- **Edit and cover:** the shared [editor principles](../../docs/editor-principles.md) plus [edit.md](edit.md), and the shared [cover principles](../../.agents/skills/cover-design/references/principles.md). No `cover.md` yet.
 
 ## Voice
 

@@ -41,7 +41,7 @@ No passage on local beliefs or spirits (search for "spirit"/"belief": 0 hits). A
 
 ## Claim review
 
-Verdict vocabulary per [editorial workflow](../../../docs/editorial-workflow.md#fact-check--โบ็ต). "primary" = checked against the opened USGS text; "snippet" = graded on search summaries. **R2** = wording changed in R2; **=R1** = unchanged wording, reconfirmed.
+Verdict vocabulary per [editorial workflow](../../../.agents/skills/editorial/SKILL.md#fact-check--โบ็ต). "primary" = checked against the opened USGS text; "snippet" = graded on search summaries. **R2** = wording changed in R2; **=R1** = unchanged wording, reconfirmed.
 
 | Claim / location | Exact wording checked | Class | Verdict | Evidence + locator | Reason / correction / story impact |
 | --- | --- | --- | --- | --- | --- |

@@ -132,7 +132,7 @@ A generic neck ring of a modern suit (CREW's style, no logos), seen close in 3/4
 
 ## Scene decisions
 
-Casting lines per [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: the astronaut, the crewmate, the station, the airlock, the chamber and the light were designed from the script before the kit was opened (above), then matched.
+Casting lines per [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: the astronaut, the crewmate, the station, the airlock, the chamber and the light were designed from the script before the kit was opened (above), then matched.
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

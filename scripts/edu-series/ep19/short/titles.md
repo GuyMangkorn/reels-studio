@@ -1,6 +1,6 @@
 # EDU-EP19-SHORT titles
 
-Title candidates for cover pick 2 (V2 redo), Film, 2026-11-16. Rules: [cover-design skill section 4](../../../../.agents/skills/cover-design/SKILL.md#title), [CV11](../../../../docs/cover-principles.md). Inputs: script EDU-EP19-SCRIPT-R4, Boat fact-check R1 + R3 recheck ([fact-check.md](fact-check.md); Q8: plain "หมา" needs "ตามรอย" or "ฝึกมา"). Covers: `EDU-EP19-SHORT-V2-COVERS` in [src/videos/covers/edu-ep19.ts](../../../../src/videos/covers/edu-ep19.ts). The user picks one title with the cover; the pick is published with `store.py publish --title` and its formula logged in the delivery record.
+Title candidates for cover pick 2 (V2 redo), Film, 2026-11-16. Rules: [cover-design skill section 4](../../../../.agents/skills/cover-design/SKILL.md#title), [CV11](../../../../.agents/skills/cover-design/references/principles.md). Inputs: script EDU-EP19-SCRIPT-R4, Boat fact-check R1 + R3 recheck ([fact-check.md](fact-check.md); Q8: plain "หมา" needs "ตามรอย" or "ฝึกมา"). Covers: `EDU-EP19-SHORT-V2-COVERS` in [src/videos/covers/edu-ep19.ts](../../../../src/videos/covers/edu-ep19.ts). The user picks one title with the cover; the pick is published with `store.py publish --title` and its formula logged in the delivery record.
 
 ## Candidates
 

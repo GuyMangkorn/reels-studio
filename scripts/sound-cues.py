@@ -1,4 +1,4 @@
-"""Check that a deliverable's timeline plays the sounds its sound cue sheet names (docs/sound-generation-workflow.md#sound-cue-sheet).
+"""Check that a deliverable's timeline plays the sounds its sound cue sheet names (.agents/skills/sound-generation/references/workflow.md#sound-cue-sheet).
 
 Usage: python3 -I scripts/sound-cues.py scripts/<episode>/sound-cues.json
 Reads the cue sheet Ton writes from Film's Sound lines and every quoted sound path (narration excluded) in the sheet's

@@ -97,7 +97,7 @@ SRC006 (nippon.com g02322) gains a fuller search summary: Tsunemitsu collected r
   - the B06 twist-hit placement;
   - the trims, if used (trims 1 and 2 are already given above in corrected form);
   - the delivery-record sync.
-- If the coordinator applies FC01, FC02, FC04, FC05, FC06, FC07 or FC09 inline under the [inline fact fixes default](../../../docs/editorial-workflow.md#inline-fact-fixes), the status reads `correction applied, recheck pending`. FC03 changes the twist line and the sound-cue position, so it goes to Preaw.
+- If the coordinator applies FC01, FC02, FC04, FC05, FC06, FC07 or FC09 inline under the [inline fact fixes default](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes), the status reads `correction applied, recheck pending`. FC03 changes the twist line and the sound-cue position, so it goes to Preaw.
 
 ## R2 recheck (`HANAKO-SHORT-SCRIPT-R2`)
 

@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP11-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP11-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * falling-lift Short (title "ลิฟต์ขาด กระโดดตอนท้ายรอดมั้ย", script EDU-EP11-SCRIPT-R3, fact-check W1.3 + W2 recheck,
  * EDU-EP11-SHEETS-R1.4). Five pictures without text, one picture idea each, every plate the episode's registry plate
  * `EDU11-<shot id>` (CV07); `local` is the shot-local frame (>= 15, COVER_STILL). The HUD (floor counter, speed gauge, tag

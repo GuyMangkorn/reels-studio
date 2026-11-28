@@ -99,7 +99,7 @@ Captions are the narration verbatim; Editor breaks and times them inside these r
 
 - Story first: nothing in a shot shows aliens; monsters exist only inside the bubble rim; the far light, the IM1 star and the receiver are never dimmed, struck or eaten; the only light that goes out in an insert is hers, once, in SH15S. W-STOP shows no cause. No Liu Cixin, novel or real names anywhere. No gore, blood, fire, smoke, debris, manufactured weapon or person hit.
 - Every roof shot: WOMAN root SH01_AT, headphones on, lamp lit and button lit until SH21 +6, trace `blip` until f672 and `flat` from f675.
-- Sound: the brief's [Sound direction](film-brief.md#sound-direction) is the design; per-shot lines give shot-local frames and cue IDs ([cue list](#sound-cue-list-for-ton)). Library IDs are candidates only ([fit beats reuse](../../../docs/sound-generation-workflow.md#fit-beats-reuse)); none is listened. Narration always in clear air; drone ducks 4–6 dB under lines (Editor).
+- Sound: the brief's [Sound direction](film-brief.md#sound-direction) is the design; per-shot lines give shot-local frames and cue IDs ([cue list](#sound-cue-list-for-ton)). Library IDs are candidates only ([fit beats reuse](../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)); none is listened. Narration always in clear air; drone ducks 4–6 dB under lines (Editor).
 
 ## Per-shot staging
 

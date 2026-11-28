@@ -77,7 +77,7 @@ Shot length is short on purpose (average 2.5 s, 28 cuts in 68.8 s): the story is
 
 <a id="sound-plan"></a>
 ## Sound plan (cue sheet for Ton and Editor)
-Music, ambience and SFX follow the brief's [Sound direction](film-brief.md#sound-direction); frames here are scene frames at 30 fps (shot-local frames are in each shot block of [sc01.md](sc01.md)). Every cue is designed from its beat; only END24 is a library file because its description already fits (user choice 2026-11-17, [UT15](../../../../channels/edu/channel.md#ut-edu-end-tag)). Ton makes NEEDS-GEN cues ([fit beats reuse](../../../../docs/sound-generation-workflow.md#fit-beats-reuse)); Ton may check `public/sfx` for a coin clink and a clean cash register before generating.
+Music, ambience and SFX follow the brief's [Sound direction](film-brief.md#sound-direction); frames here are scene frames at 30 fps (shot-local frames are in each shot block of [sc01.md](sc01.md)). Every cue is designed from its beat; only END24 is a library file because its description already fits (user choice 2026-11-17, [UT15](../../../../channels/edu/channel.md#ut-edu-end-tag)). Ton makes NEEDS-GEN cues ([fit beats reuse](../../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)); Ton may check `public/sfx` for a coin clink and a clean cash register before generating.
 
 | Bed / cue | Scene frames | Sound (source, action, material, space, length, feel) | Library / status |
 | --- | --- | --- | --- |

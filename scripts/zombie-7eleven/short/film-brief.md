@@ -95,7 +95,7 @@ Decision `VD02`: all humans come from the template cast ([kit README](../../../s
 | Last customer | `man-spiky` (24, rust jacket, jeans, sneakers) | Younger, rust jacket separates him from the clerk in the dark and in grayscale CCTV (hair and bulk) |
 | Zombies | new look `Z7-ZOMBIE` built on `PEOPLE` templates (`man-crop`, `man-buzz`, `woman-curly`, `woman-ponytail`, `man-elder`, `boy-school` heads and bodies, skin pale, outfits torn/night-out, no blood) | Reuses the rig and proportions; only colour, posture and face are new |
 
-Casting lines per beat (pose IDs from the sheet P01–P45; motions from `MOTIONS`; expressions from `EXPRESSIONS`). **Arms:** bent arms go back into depth ([CP-P](../../../docs/character-proportion-principles.md#cp-p-arm-depth)), no splayed elbows.
+Casting lines per beat (pose IDs from the sheet P01–P45; motions from `MOTIONS`; expressions from `EXPRESSIONS`). **Arms:** bent arms go back into depth ([CP-P](../../../.claude/skills/anatomy-check/references/proportions.md#cp-p-arm-depth)), no splayed elbows.
 
 | Shot(s) | Casting line | Notes |
 | --- | --- | --- |

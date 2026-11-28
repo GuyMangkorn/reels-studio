@@ -1,7 +1,7 @@
 // Internal helper for segments.mjs. One JSON request on stdin: {root, id, props}; on stdout {hash, scenes, own, warnings}.
 // Follow actual local imports, selecting only the painted inventories used by the effective project timeline.
 // Any uncertainty throws; the caller must bypass cache reuse, never fall back to a possibly stale key.
-// Shot-own code (docs/render-rules.md#render-by-scene): a file named after a painted shot of the timeline (its `id` or a
+// Shot-own code (.agents/skills/render/SKILL.md#render-by-scene): a file named after a painted shot of the timeline (its `id` or a
 // `serves` entry, e.g. `S01-B05-SH02.tsx`) and imported directly by the selected inventory module belongs to the scenes
 // showing that shot. It and whatever only it imports are hashed into `scenes[i]` for those scenes, not into `hash`, so
 // editing one shot repaints only its scenes. Imported from any other shared file, it stays shared. `scenes[i]` is ''

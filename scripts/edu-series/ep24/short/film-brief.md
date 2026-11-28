@@ -70,7 +70,7 @@ B04 (L13–L15): the board is visible only as part of the paused sepia room at B
 
 ## Sound direction
 
-Built on the script's [beat list and sound intent](script.md#beat-list-and-sound-intent). Each cue is designed from its beat; a library ID is named only where its description already fits, and Ton confirms by ear ([fit beats reuse](../../../../docs/sound-generation-workflow.md#fit-beats-reuse)). All cues are fictional dramatisation (FC24-12). Cue timing is **VO-relative and estimated**; shot-local frames are written in the timed scene sheets after the voice lock.
+Built on the script's [beat list and sound intent](script.md#beat-list-and-sound-intent). Each cue is designed from its beat; a library ID is named only where its description already fits, and Ton confirms by ear ([fit beats reuse](../../../../.agents/skills/sound-generation/references/workflow.md#fit-beats-reuse)). All cues are fictional dramatisation (FC24-12). Cue timing is **VO-relative and estimated**; shot-local frames are written in the timed scene sheets after the voice lock.
 
 - **Music family and arc.**
   - **M1 game-show bed** NEEDS-GEN: a light, bouncy game-show bed, pizzicato strings and bright marimba carrying a three-note rising "bid" motif, plucked upright bass, brushed snare and a soft tambourine on the off-beat, 124 bpm, major, about 14 s / playful, cheeky, "free money?". From frame 0 at about −14 dB under VO; **cuts dead on "แต่" (L05)** with a 2-frame tail, no reverb wash.

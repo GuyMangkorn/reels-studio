@@ -104,7 +104,7 @@ Props in most shots: balls, sling bag, bench, two trees, path, marigold bed, lam
 
 ## Scene decisions
 
-Casting lines follow [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line) and the [animal casting line](../../../docs/character-proportion-principles.md#cp-casting-line-animals); kit layers named per [ENV-P02](../../../src/painted/kit/README.md#env-rules).
+Casting lines follow [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line) and the [animal casting line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line-animals); kit layers named per [ENV-P02](../../../src/painted/kit/README.md#env-rules).
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

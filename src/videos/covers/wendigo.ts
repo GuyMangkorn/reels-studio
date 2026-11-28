@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * WDG-EP01-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV09 angles A question, B creature, C face,
+ * WDG-EP01-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV09 angles A question, B creature, C face,
  * D mystery, E true case). User picked B (3 Nov 2026). Thai copy by the coordinator.
  */
 export const WDG_COVERS: Cover[] = [

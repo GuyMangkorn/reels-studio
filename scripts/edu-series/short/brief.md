@@ -50,7 +50,7 @@ Rows file: [review-rows.json](review-rows.json) (SS-R1, 23 shots, untimed-by-voi
 
 ## Scene decisions
 
-Casting lines use [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers are named per ENV-P02. Estimates labelled `est`. Where no kit entry fits, the line is `new:`.
+Casting lines use [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers are named per ENV-P02. Estimates labelled `est`. Where no kit entry fits, the line is `new:`.
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |

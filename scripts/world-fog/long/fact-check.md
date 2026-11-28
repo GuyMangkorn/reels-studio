@@ -98,7 +98,7 @@ Factual claims requiring sources: none.
 
 ## Handoff
 
-`revision-required` → Preaw R2 for `LR-M01`, `LR-M02` and the should-fix items (Thai proposals above are suggestions; Preaw owns wording). Single-wording items that the coordinator may apply inline per [inline fact fixes](../../../docs/editorial-workflow.md#inline-fact-fixes) once Preaw agrees: `LR-S05` (English direction only), `LR-S08`, `LR-O04`, `LR-O05`. Optional items `LR-O01`–`LR-O03`, `LR-O06` can travel as Film → Mark constraints. Boat then rechecks the changed beats plus DR03/DR04 rows; Film starts only on the matching R2 + review pair.
+`revision-required` → Preaw R2 for `LR-M01`, `LR-M02` and the should-fix items (Thai proposals above are suggestions; Preaw owns wording). Single-wording items that the coordinator may apply inline per [inline fact fixes](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes) once Preaw agrees: `LR-S05` (English direction only), `LR-S08`, `LR-O04`, `LR-O05`. Optional items `LR-O01`–`LR-O03`, `LR-O06` can travel as Film → Mark constraints. Boat then rechecks the changed beats plus DR03/DR04 rows; Film starts only on the matching R2 + review pair.
 
 ---
 

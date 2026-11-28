@@ -1,7 +1,7 @@
 import type {Cover, CoverLook, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP01-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV01-CV10) for the hypnic-jerk Short (C2 dream-fall,
+ * EDU-EP01-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV01-CV10) for the hypnic-jerk Short (C2 dream-fall,
  * sheets EDU-SHEETS-R1.1). Plates are the episode's registry plates `EDU1-<shot id>` (CV07); `local` is the shot-local frame.
  * Thai copy uses only what the narration says (CV04, captions.ts): the fall is imagined (L05), the name is said (L07), the
  * cause is "not known for sure" (L08). CV09 swap: the script has no number or date, so E is the plain "fact" angle (the

@@ -1,11 +1,11 @@
 # Sound Generation and Shared Sound Library
 
-**Status:** Requirement. This document holds each role's sound duties, the sound direction checklist, the library index, the sound cue sheet and the generated-audio license. Owner: **Ton** (sound engineer). Mixing, cue timing and seam rules stay in [editing principles](editor-principles.md#ep08--make-thai-captions-and-voice-lead-the-mix); timeline fields stay in [Remotion toolkit](remotion-toolkit.md#9-sound-cues-sfx--core-audio).
+**Status:** Requirement. This document holds each role's sound duties, the sound direction checklist, the library index, the sound cue sheet and the generated-audio license. Owner: **Ton** (sound engineer). Mixing, cue timing and seam rules stay in [editing principles](../../../../docs/editor-principles.md#ep08--make-thai-captions-and-voice-lead-the-mix); timeline fields stay in [Remotion toolkit](../../../../docs/remotion-toolkit.md#9-sound-cues-sfx--core-audio).
 
 <a id="runtime-facts"></a>
 <a id="shared-sound-library"></a>
 <a id="workflow"></a>
-**Generating, processing or filing a sound** with the local `audio-studio` MCP follows the [`sound-generation` skill](../.agents/skills/sound-generation/SKILL.md): runtime facts, the eight-step workflow, and the [library layout and naming](../.agents/skills/sound-generation/library.md). Claude Code and Codex both load it as a skill; any agent can read the file directly.
+**Generating, processing or filing a sound** with the local `audio-studio` MCP follows the [`sound-generation` skill](../SKILL.md): runtime facts, the eight-step workflow, and the [library layout and naming](../library.md). Claude Code and Codex both load it as a skill; any agent can read the file directly.
 
 <a id="role-responsibilities"></a>
 ## Sound across roles
@@ -19,8 +19,8 @@
 | Film | Put a **sound direction** in the brief (checklist below), designed from the story ([fit beats reuse](#fit-beats-reuse)). | Brief `Sound direction` section |
 | Film | Write a `Sound` line in each shot block: ambience/music state, and each SFX cue with its shot-local frame and a **description** of the sound (source, action, material, space, length, what the viewer should feel), then a library ID only when that file fits the description, otherwise `NEEDS-GEN`; ducking or continuity notes. Cues support the written event frames; they do not replace them. | Scene sheet |
 | Boss | Own shared sound capability: registry/renderer fields, asset-attached sounds (contact, footsteps) and tests. Route generation requests to Ton; do not generate sound unless asked. | Shared modules |
-| Ton | After the timed scene sheets (W5.1), in parallel with Boss: make every cue's sound from its description ([fit beats reuse](#fit-beats-reuse)), choose candidates by measurement, file them into the library, lock them for the episode and write the [cue sheet](#sound-cue-sheet) with its level targets ([EP08b](editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice)) (W5.2s). A cue Ton cannot make goes back to Film with the reason. After each draft cut, measure the stems with `python3 -I scripts/mix-levels.py <cue sheet>` and send failing rows to Editor through the round's [fix list](delivery-workflow.md#ai12). | Cue sheet + library + level report |
-| Editor | Place the cue sheet's sounds, mix with narration by beat ([EP08a](editor-principles.md#ep08a-shape-audio-emphasis-by-story-beat) hold/lift/drop/hit/release), run sound QA ([EP08](editor-principles.md#ep08--make-thai-captions-and-voice-lead-the-mix)) and pass `python3 -I scripts/sound-cues.py <cue sheet>` before every draft and final render. Mix to the cue sheet's level targets and export the draft stems into its `levels.stems` ([EP08b](editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice)). A cue that fails in the mix goes back to Ton through the round's [fix list](delivery-workflow.md#ai12); a different sound needs a swap in the cue sheet. | Timeline |
+| Ton | After the timed scene sheets (W5.1), in parallel with Boss: make every cue's sound from its description ([fit beats reuse](#fit-beats-reuse)), choose candidates by measurement, file them into the library, lock them for the episode and write the [cue sheet](#sound-cue-sheet) with its level targets ([EP08b](../../../../docs/editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice)) (W5.2s). A cue Ton cannot make goes back to Film with the reason. After each draft cut, measure the stems with `python3 -I scripts/mix-levels.py <cue sheet>` and send failing rows to Editor through the round's [fix list](../../../../docs/delivery-workflow.md#ai12). | Cue sheet + library + level report |
+| Editor | Place the cue sheet's sounds, mix with narration by beat ([EP08a](../../../../docs/editor-principles.md#ep08a-shape-audio-emphasis-by-story-beat) hold/lift/drop/hit/release), run sound QA ([EP08](../../../../docs/editor-principles.md#ep08--make-thai-captions-and-voice-lead-the-mix)) and pass `python3 -I scripts/sound-cues.py <cue sheet>` before every draft and final render. Mix to the cue sheet's level targets and export the draft stems into its `levels.stems` ([EP08b](../../../../docs/editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice)). A cue that fails in the mix goes back to Ton through the round's [fix list](../../../../docs/delivery-workflow.md#ai12); a different sound needs a swap in the cue sheet. | Timeline |
 
 ### Sound direction checklist
 
@@ -34,7 +34,7 @@
 <a id="fit-beats-reuse"></a>
 ### Fit beats reuse
 
-**Requirement (user, 9 Nov 2026):** each sound is designed for its shot first and taken from the library second, the sound version of [story first, kit second](../AGENTS.md#story-first). A library sound is used only when it fits the cue's description as well as a new generation would; a near match is generated new. A library ID written by Film is a candidate Ton tests against the description, not a default. Reuse saves time, never the brief. Evidence: Editor placed older library sounds in place of the sounds Film's briefs described (user, 9 Nov 2026).
+**Requirement (user, 9 Nov 2026):** each sound is designed for its shot first and taken from the library second, the sound version of [story first, kit second](../../../../AGENTS.md#story-first). A library sound is used only when it fits the cue's description as well as a new generation would; a near match is generated new. A library ID written by Film is a candidate Ton tests against the description, not a default. Reuse saves time, never the brief. Evidence: Editor placed older library sounds in place of the sounds Film's briefs described (user, 9 Nov 2026).
 
 <a id="sound-cue-sheet"></a>
 ### Sound cue sheet
@@ -66,7 +66,7 @@
 
 - `sources` lists what the check reads (default: the `video` folder); add a mix script that bakes a stem, and exempt the stem itself.
 - A cue is done when its `id` names a filed library sound (no `NEEDS-GEN` left), its `origin` is `generated` or `library`, and a `library` pick carries a `fit` note.
-- **Levels:** Ton writes one `checks` row per beat and layer from the [EP08b](editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice) table, in dV (voice minus layer, LU), with the beat's window in seconds on the composition clock; Editor fills `stems` with the draft stems. `background` is the sum of all non-voice stems. `python3 -I scripts/mix-levels.py <cue sheet>` measures them.
+- **Levels:** Ton writes one `checks` row per beat and layer from the [EP08b](../../../../docs/editor-principles.md#ep08b-keep-each-layer-at-its-distance-from-the-voice) table, in dV (voice minus layer, LU), with the beat's window in seconds on the composition clock; Editor fills `stems` with the draft stems. `background` is the sum of all non-voice stems. `python3 -I scripts/mix-levels.py <cue sheet>` measures them.
 - **Swaps:** Editor or Ton may change a cue's sound only through `swaps`, with a reason and the approval of Film (a fresh Film pass) or the user.
 
 ### Common cue set
@@ -76,7 +76,7 @@ The core set below comes from generic editing and sound-design guides (whoosh, r
 <a id="library-index"></a>
 ### Library index
 
-`$REELS_STORE/library/sound/INDEX.md` (default `~/ReelsStore/library/sound/INDEX.md`, see the [asset store](../README.md#asset-store)) lists every file with ID, path, length, loop flag, use and tags. The first batch (2026-10-28, 39 files, **none listened to by a human yet**) covers transitions, UI, impacts, risers and stingers, zombie/horror creatures and foley, ambience beds and music for tension, chase, mystery/explainer and endings. Regenerate the index whenever a sound is added. Loop-flagged beds were crossfaded automatically; listen for a seam before relying on one.
+`$REELS_STORE/library/sound/INDEX.md` (default `~/ReelsStore/library/sound/INDEX.md`, see the [asset store](../../../../README.md#asset-store)) lists every file with ID, path, length, loop flag, use and tags. The first batch (2026-10-28, 39 files, **none listened to by a human yet**) covers transitions, UI, impacts, risers and stingers, zombie/horror creatures and foley, ambience beds and music for tension, chase, mystery/explainer and endings. Regenerate the index whenever a sound is added. Loop-flagged beds were crossfaded automatically; listen for a seam before relying on one.
 
 ## License
 

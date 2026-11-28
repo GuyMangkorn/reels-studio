@@ -213,7 +213,7 @@ Recheck status: changed and moved lines L07–L18 rechecked; unchanged lines W-P
 
 ## Fact-check W1.3 recheck (Boat, 2026-11-14) — EDU-EP16-SCRIPT-R3
 
-Script `scripts/edu-series/ep16/script.md` R3 (read in full); evidence = research.md W1.1, Boat's R2 and R1 passes (history), film-brief.md R1 (IM2, IM3, risks R1-R2, Preserve line), channels/edu/script.md ER07, ER09, ER10, docs/editorial-workflow.md finding severity. No new web search: R3 changes no spoken, subtitle or on-screen wording and adds no fact source; its changes are picture, sound and one fiction beat. Access gap carried: no primary source opened for CL02 (plain fact, confidence high). Spoken lines were re-read in R3 wording and position (unchanged from R2).
+Script `scripts/edu-series/ep16/script.md` R3 (read in full); evidence = research.md W1.1, Boat's R2 and R1 passes (history), film-brief.md R1 (IM2, IM3, risks R1-R2, Preserve line), channels/edu/script.md ER07, ER09, ER10, .agents/skills/editorial/SKILL.md finding severity. No new web search: R3 changes no spoken, subtitle or on-screen wording and adds no fact source; its changes are picture, sound and one fiction beat. Access gap carried: no primary source opened for CL02 (plain fact, confidence high). Spoken lines were re-read in R3 wording and position (unchanged from R2).
 
 **Conclusion: `ready-for-storyboard` (no `must-fix` open). Verdict: pass with fixes, all optional (P4-P8). No inline fix applied (every fix is a picture or guard-wording choice for Preaw/Film).**
 

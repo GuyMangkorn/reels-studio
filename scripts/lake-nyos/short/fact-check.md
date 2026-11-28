@@ -3,7 +3,7 @@
 - **Deliverable:** `NYOS-EP01-SHORT`. Delivery record: [../delivery.md](../delivery.md).
 - **Reviewed:** script `NYOS-SCRIPT-R1` (`short/script.md`, Preaw, 2026-10-30): VO `B01`–`B13`, on-screen labels, visual intent, sound intent, `ALT-A`, `ALT-B`. Research `NYOS-RESEARCH-R1` (`research.md`).
 - **Reviewer / date:** Boat, 2026-10-30. Exact-revision review: wording below is quoted from `NYOS-SCRIPT-R1`.
-- **Verdict (this revision only):** **`revision-required`**: two single-value fixes (`FC01`, `FC02`) plus one alternative-hook fix (`FC03`, only if `ALT-A` is chosen). All are [inline-eligible](../../../docs/editorial-workflow.md#inline-fact-fixes) (no beat, clue, twist or timing change). After they are applied, the status is `correction applied, recheck pending`; at recheck the script is expected to reach `ready-for-storyboard` **at snippet-level evidence** (see access limit). No premise, reveal or learning-takeaway claim is contradicted.
+- **Verdict (this revision only):** **`revision-required`**: two single-value fixes (`FC01`, `FC02`) plus one alternative-hook fix (`FC03`, only if `ALT-A` is chosen). All are [inline-eligible](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes) (no beat, clue, twist or timing change). After they are applied, the status is `correction applied, recheck pending`; at recheck the script is expected to reach `ready-for-storyboard` **at snippet-level evidence** (see access limit). No premise, reveal or learning-takeaway claim is contradicted.
 - **Not recorded here:** user approval (none), timing (`estimated`, untested), hook choice (pending user).
 
 ## Access limit (2026-10-30)
@@ -32,7 +32,7 @@ To open them the session needs `www.science.org` (or `www.commerce.alaska.gov` P
 
 ## Claim review
 
-Verdict vocabulary per [editorial workflow](../../../docs/editorial-workflow.md#fact-check--โบ็ต). "snippet" = graded on search summaries, not inspected text.
+Verdict vocabulary per [editorial workflow](../../../.agents/skills/editorial/SKILL.md#fact-check--โบ็ต). "snippet" = graded on search summaries, not inspected text.
 
 | Claim / location | Exact wording checked | Class | Verdict | Evidence + locator | Reason / correction / story impact |
 | --- | --- | --- | --- | --- | --- |

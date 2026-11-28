@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP16-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP16-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * Dark Forest Short "ป่าเงียบ" (C67; script EDU-EP16-SCRIPT-R3, Boat W1.3 recheck on R3; storyboard scripts/edu-series/ep16/
  * storyboard.md, 1800 f shot map). Five pictures without text, one picture idea each, every plate the episode's registry
  * plate `EDU16-<shot id>` (CV07); `local` is the shot-local frame (>= 15, COVER_STILL). The "ภาพจำลอง" label and captions

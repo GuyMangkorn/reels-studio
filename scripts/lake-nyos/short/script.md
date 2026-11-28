@@ -34,7 +34,7 @@
   - Smell reports (`F016`), flames going out (`F017`), skin lesions (`F019`), Monoun (`F020`), named villages beyond Nyos (`F006`), insect silence and named survivors: **not used**.
   - `F024` used generically (`B06`): no named Nyos legend, spirit or chief; no claim that the lore records real eruptions (low confidence). No country named anywhere.
   - Lake Kivu (`F022`): named on screen only; spoken as "อีกทะเลสาบที่ใหญ่กว่ามาก", "มีคนอยู่รอบ ๆ นับล้าน", "ก็มีก๊าซอัดอยู่ที่ก้น", then a hypothetical question. No risk size or extraction claim.
-- **Ending (`B_loop`):** the reveal and knowledge land in `B09`–`B12`. `B13` turns to Kivu and closes on "แล้วถ้าวันหนึ่ง มันหายใจออกล่ะ?". The loop seam returns to `B00` "ถ้าคืนนี้… อะไรสักอย่างขึ้นมาจากทะเลสาบหลังหมู่บ้านคุณ…", which reads as the continuation of that question: the still lake at the end becomes the still lake behind your village ([loop-friendly writing](../../../docs/scriptwriting-principles.md#loop-friendly-writing)). Hold the closing line ≈2 s on the still Kivu surface; keep the final ≈0.5 s free of speech.
+- **Ending (`B_loop`):** the reveal and knowledge land in `B09`–`B12`. `B13` turns to Kivu and closes on "แล้วถ้าวันหนึ่ง มันหายใจออกล่ะ?". The loop seam returns to `B00` "ถ้าคืนนี้… อะไรสักอย่างขึ้นมาจากทะเลสาบหลังหมู่บ้านคุณ…", which reads as the continuation of that question: the still lake at the end becomes the still lake behind your village ([loop-friendly writing](../../../.agents/skills/editorial/references/scriptwriting-principles.md#loop-friendly-writing)). Hold the closing line ≈2 s on the still Kivu surface; keep the final ≈0.5 s free of speech.
 
 ## Beat list
 

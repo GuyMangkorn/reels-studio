@@ -1,7 +1,7 @@
 import type {Cover, CoverLook, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP04-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV01-CV10) for the checkout-queue Short (C4,
+ * EDU-EP04-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV01-CV10) for the checkout-queue Short (C4,
  * EDU-EP04-SCRIPT-R1.3, sheets EDU-EP04-SHEETS-R1.4; title "ทำไมแถวข้าง ๆ เร็วกว่าเสมอ", never repeated on a cover, CV02).
  * Plates are the episode's registry plates `EDU4-<shot id>` (CV07); `local` is the shot-local frame. Thai copy uses only what
  * the script says or shows (CV04): MAN's own line L03, the silent coin gag, the "ซวยตลอด" stamp (L16) before it cracks, the

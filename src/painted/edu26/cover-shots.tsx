@@ -15,7 +15,7 @@ import {PALACE_PAPER, SHOT_DEFS, STREET_PAPER, WORKSHOP_PAPER} from './shot';
 import {shoulderRibbons, sourceRibbons, treadKick} from './acts26';
 import {yc} from './stage26';
 
-// EDU-EP26-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-19; cover-design skill pick 1, docs/cover-principles.md CV07). User direction for
+// EDU-EP26-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-19; cover-design skill pick 1, .agents/skills/cover-design/references/principles.md CV07). User direction for
 // this pick: thumbnail energy (tight zoom on a face or the key object, exaggerated reaction, bold contrast and saturation, one focal subject).
 // The film's frames hold the reactions at medium size and with mild faces (B02-SH02 LF04 two-shot, B05-SH01 profile medium close, B06-SH02 two-
 // shot, B06-SH05 the passer-by small at the far side of the street). These plates reuse the locked sets, cast, rigs and ribbons of the episode with

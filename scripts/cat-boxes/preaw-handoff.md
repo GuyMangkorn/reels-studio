@@ -21,7 +21,7 @@
 
 ## ไฟล์และการตรวจรอบถัดไป
 
-ใช้หัวบทตาม docs/editorial-workflow.md: episode/chapter IDs, script revision, research `R1`, story mode, duration, timing status และ approval status. ส่ง full Thai VO แยกจากซับย่อ พร้อม beat IDs, causal beat list, claim mapping, clues/payoffs ถ้ามี และ change log. ถ้อยคำใหม่ที่ไม่มี ledger ใช้ `needs-research` ไม่เติม citation ที่ยังไม่ได้อ่าน
+ใช้หัวบทตาม .agents/skills/editorial/SKILL.md: episode/chapter IDs, script revision, research `R1`, story mode, duration, timing status และ approval status. ส่ง full Thai VO แยกจากซับย่อ พร้อม beat IDs, causal beat list, claim mapping, clues/payoffs ถ้ามี และ change log. ถ้อยคำใหม่ที่ไม่มี ledger ใช้ `needs-research` ไม่เติม citation ที่ยังไม่ได้อ่าน
 
 ฉากหลักคือห้องนั่งเล่น reuse `room` + แล็บที่ยังต้องสร้าง. ข้อจำกัดภาพใน research packet เป็น feasibility notes ให้มาร์ค ไม่ใช่ช็อตที่ล็อกแล้ว; หลักฐานที่อ่านระบุว่าทดลองภาพลวงตาที่บ้าน อย่าย้ายสถานที่จริงเป็นแล็บ. แมว/props อยู่ 2D; ให้มาร์คออกแบบการบังขอบกล่องโดย Boss ตรวจ contact/occlusion
 

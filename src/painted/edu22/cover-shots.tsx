@@ -13,7 +13,7 @@ import {add3, paintPerson} from './motion22';
 import {BOWL_A01, childItems, lifterItems, sheetMove, shotCam, T_MARK} from './stage';
 import {paintSpoonHeld} from './tableware';
 
-// EDU-EP22-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-17; cover-design skill pick 1, docs/cover-principles.md CV07).
+// EDU-EP22-SHORT-PIC-COVERS cover-only plates (Film, 2026-11-17; cover-design skill pick 1, .agents/skills/cover-design/references/principles.md CV07).
 // Reason for new plates: the film's hall frames hold the taster at medium size in profile (B03-SH09) and the long table at a three-quarter
 // distance (B01-SH01, B03-SH12); at 120 px the spoon, the lids and the child's face read as small marks. These plates reuse the locked hall,
 // cast and tableware (paintHall, paintPerson, childItems, lifterItems; same palette and seeds) with a cover camera only. Every event is in the

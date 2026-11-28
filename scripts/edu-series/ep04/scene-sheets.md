@@ -153,7 +153,7 @@ Library checked 2026-11-05, `~/ReelsStore/library/sound/INDEX.md` (186 lines); e
 
 ## Shot sheets
 
-Picture intent per shot is the row's `seen` text in [review-rows.json](review-rows.json) and its look frame; blocks below add only numbers. Casting lines follow [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line). MAN's base line (brief: VD02): **`man-parted + new: rush-hour-blazer, P01, suspicious`**, red `new: shopping-basket` in his right hand (screen left) unless a block says otherwise. Store cast and cashier uniform per brief VD03/VD04.
+Picture intent per shot is the row's `seen` text in [review-rows.json](review-rows.json) and its look frame; blocks below add only numbers. Casting lines follow [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line). MAN's base line (brief: VD02): **`man-parted + new: rush-hour-blazer, P01, suspicious`**, red `new: shopping-basket` in his right hand (screen left) unless a block says otherwise. Store cast and cashier uniform per brief VD03/VD04.
 
 ### S01-B01-SH01 · 0–56 · LF01 queue (opening size)
 

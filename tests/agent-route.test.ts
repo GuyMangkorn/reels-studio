@@ -102,6 +102,13 @@ test('an apply pass sent to film or boss is pointed at the child agent unless ma
   assert.match(rows.permissionDecisionReason, /subagent_type: film-apply/);
   const intake = hook({subagent_type: 'boss', description: 'EP31 W8.4 kit intake (Boss)', prompt: 'file'});
   assert.match(intake.permissionDecisionReason, /subagent_type: boss-apply/);
+  const fixlist = hook({subagent_type: 'boss', description: 'Boss fixlist round 2 EP33', prompt: 'apply fixes'});
+  assert.equal(fixlist.permissionDecision, 'deny');
+  assert.match(fixlist.permissionDecisionReason, /subagent_type: boss-apply/);
+  const fixRound = hook({subagent_type: 'boss', description: 'Boss fix round 2 SH04', prompt: 'fix'});
+  assert.equal(fixRound.permissionDecision, 'deny');
+  assert.match(fixRound.permissionDecisionReason, /subagent_type: boss-apply/);
+  assert.equal(hook({subagent_type: 'boss', description: 'Boss fix round 2 SH04', prompt: 'design-pass: needs new look\nfix'}), null);
   assert.equal(hook({subagent_type: 'film', description: 'Film rows R3', prompt: 'design-pass: rows change the look\nwrite'}), null);
   assert.equal(hook({subagent_type: 'film', description: 'Film W3 look frames EP30', prompt: 'the rows are in review-rows.json'}), null);
   assert.equal(hook({subagent_type: 'boss', description: 'Boss fix round 2 inspector arms', prompt: 'fix'}), null);

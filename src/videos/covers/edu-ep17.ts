@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP17-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP17-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * undersea-cable Short (working title "ทำไมสายอินเทอร์เน็ตต้องอยู่ใต้ทะเล", script EDU-EP17-SCRIPT-R1.2.1, fact-check
  * scripts/edu-series/ep17/fact-check.md + Boat R1.2.1 recheck of L14-L15, storyboard scripts/edu-series/ep17/storyboard.md).
  * Five pictures without text, one picture idea each, every plate the episode's registry plate `EDU17-<shot id>` (CV07,

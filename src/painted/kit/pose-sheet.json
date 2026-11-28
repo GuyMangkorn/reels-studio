@@ -1,7 +1,7 @@
 {
  "view": "front",
  "level": "Reference",
- "convention": "Approx. values read by eye from the sheets, not measured. right/left = character's own side. shoulder_deg: upper arm direction, 0=down, 90=horizontal outward, 180=up, negative=across body. elbow_bend_deg: 0=straight. Rules: docs/character-proportion-principles.md#cp-p-pose-sheet.",
+ "convention": "Approx. values read by eye from the sheets, not measured. right/left = character's own side. shoulder_deg: upper arm direction, 0=down, 90=horizontal outward, 180=up, negative=across body. elbow_bend_deg: 0=straight. Rules: .claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet.",
  "sheet_all": "library/image/pose-sheet/2026-10-31_pose_sheet_ALL_P01-P30.webp",
  "poses": [
   {

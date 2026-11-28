@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EG-EP02-SHORT-COVERS: five cover candidates (docs/cover-principles.md, CV01-CV10). Plates are EP02 shots
+ * EG-EP02-SHORT-COVERS: five cover candidates (.agents/skills/cover-design/references/principles.md, CV01-CV10). Plates are EP02 shots
  * (`EG2-<shot id>`, eg2PlateId); `local` is the frame inside that shot. Only S01-S03 plates are used: none shows
  * the poster, the hoodie on it, the crowd or the mother (CV04: the reveal is in S04-S05). Story has no face, so C is
  * the hooded figure from behind. Text stays inside y 240-1680, bottom line baseline <= 1460 (clear of the bottom 20%),

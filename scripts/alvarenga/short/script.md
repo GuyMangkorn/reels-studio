@@ -209,7 +209,7 @@ Claim IDs used: F001, F002, F003, F004, F005, F006 (visual only), F007, F008, F0
 - **Must not be seen:** a body, burial, butchery, any visible blood or red liquid, a court/judge/gavel (venue and outcome unknown), anything implying he ate his crewmate, big waves or fast motion (user).
 - **Hidden until:** the lawsuit stays out of picture and text until S07. Ezequiel's death is shown only by the empty seat (S05).
 - **Continuity:** same boat design and colour all through; light/time-of-day shifts carry story time (dawn S02 → storm grey S03 → day S04 → dusk S05 → bright islet S06 → dusk S07–S08 → S01 tone in S09 for the loop).
-- **Casting:** Film picks kit IDs (casting line per [CP-P12](../../../docs/character-proportion-principles.md#cp-p-pose-sheet)): Alvarenga (adult man, about late 30s, F014 not spoken; thinner, long hair/beard by S06) and Ezequiel (young man, hat).
+- **Casting:** Film picks kit IDs (casting line per [CP-P12](../../../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet)): Alvarenga (adult man, about late 30s, F014 not spoken; thinner, long hair/beard by S06) and Ezequiel (young man, hat).
 - **Caption safety:** on-screen text and the lead stay inside the caption-safe box and off the caption band ([production requirements](../../../docs/production-requirements.md)).
 
 ## Timing note (estimated)

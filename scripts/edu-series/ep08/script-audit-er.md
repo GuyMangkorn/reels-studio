@@ -1,6 +1,6 @@
 # EDU-EP08-SHORT — ER01–ER07 script audit (Preaw, 2026-11-08)
 
-- Trigger: user 2026-11-08, "check whether any scene should change; change the narration if needed; still draft". Rules: [scriptwriting-principles: Edu Short retention](../../../docs/scriptwriting-principles.md#edu-short-retention) ER01–ER07 (Default).
+- Trigger: user 2026-11-08, "check whether any scene should change; change the narration if needed; still draft". Rules: [scriptwriting-principles: Edu Short retention](../../../.agents/skills/editorial/references/scriptwriting-principles.md#edu-short-retention) ER01–ER07 (Default).
 - Audited: script **R1.1** as locked at atempo 0.95 (1762 f = 58.73 s; 30 % = 17.6 s). Times = G / 30 from [scene-sheets.md](scene-sheets.md#placement) (SHEETS-R2.2 placement, built from [timeline.json](timeline.json) / measure.json; `meas`/`meas-w` anchors).
 - Result: **script R1.2** ([script.md](script.md)): L12 trimmed, L13 rewritten. All other lines, line IDs, shot IDs and beats unchanged. Not voiced, not rendered, not Boat-checked, not user-approved.
 

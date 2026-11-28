@@ -8,7 +8,7 @@
 
 **Pass with fixes.** The puzzle has one solution (Green), both true clues are spoken before the challenge, and both red herrings have innocent readings the script states. F004 is supported for the copy's wording and, with FC02, for the clock reveal. F002 is consistent.
 
-Two fixes touch clue or reveal wording, so they go back to Preaw. They are not inline mechanical fixes ([editorial-workflow](../../../docs/editorial-workflow.md#inline-fact-fixes)):
+Two fixes touch clue or reveal wording, so they go back to Preaw. They are not inline mechanical fixes ([editorial-workflow](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes)):
 - **FC01:** Pink's L20 timing.
 - **FC02:** L26 wording plus a dial with no numerals.
 
@@ -262,7 +262,7 @@ Green is forced by two independent failures with no innocent reading. `L01` says
 
 **Pass with fixes.** The puzzle still has exactly one consistent solution (Green). All three true clues are spoken before `L23`. Every red herring and clearing has a stated innocent reason, and none becomes a second solution. No spoken line makes an unsupported real-world claim.
 
-There is one required fix: **FC08**, a sound-intent note. It is an exact wording change with no beat, clue or timing change, so it qualifies for an [inline fix](../../../docs/editorial-workflow.md#inline-fact-fixes). FC09 is a recommendation tied to the user's Q1. FC10–FC13 are optional or production notes.
+There is one required fix: **FC08**, a sound-intent note. It is an exact wording change with no beat, clue or timing change, so it qualifies for an [inline fix](../../../.agents/skills/editorial/SKILL.md#inline-fact-fixes). FC09 is a recommendation tied to the user's Q1. FC10–FC13 are optional or production notes.
 
 ### Fixes
 

@@ -24,7 +24,7 @@ Yes: painted + `hardFill`, no new engine capability. The crop is flat shapes (to
 
 Conditions Boss must respect:
 1. **Fingers stay hidden.** Each hand shows only the heel of the hand and a thumb on the page front; fingers are behind the page. No finger count to get wrong (the front-view hand is the costliest part, `CP-P`).
-2. **Forearm foreshortening** ([CP-P](../../../docs/character-proportion-principles.md#cp-p-arm-depth)): sleeves run from the shoulders down the frame sides to the hands as foreshortened cardigan shapes (wide cuff, short visible length), not as long side-view arms. Cuffs of the blouse may show at the wrists (one `#b4bbb1` strip).
+2. **Forearm foreshortening** ([CP-P](../../../.claude/skills/anatomy-check/references/proportions.md#cp-p-arm-depth)): sleeves run from the shoulders down the frame sides to the hands as foreshortened cardigan shapes (wide cuff, short visible length), not as long side-view arms. Cuffs of the blouse may show at the wrists (one `#b4bbb1` strip).
 3. **`hardFill` for cardigan, collar, scarf, sleeves, hands, notebook; one `inkLine`, one cel shade on the screen-right side.** Corridor behind = `washAt` wash only, no outlines (matches `MK-R4-D3` and the [painted-2d defaults](../../../.claude/skills/painted-2d/SKILL.md)).
 4. **Silhouette separation:** the wash at the shoulder gaps is lighter than the cardigan: window light upper left up to `#6f8f8c`, right side not below `#3d5453`; the cardigan `#26303a` must read as a dark mass on both sides at 270 px.
 5. **No face and no head shapes behind the crop**: nothing rises above the scarf knot (plate y 250); the wash above the shoulders is empty corridor.

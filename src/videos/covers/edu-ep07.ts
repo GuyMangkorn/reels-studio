@@ -1,7 +1,7 @@
 import type {Cover, CoverStyle} from '../cover-overlay';
 
 /**
- * EDU-EP07-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; docs/cover-principles.md CV01-CV10) for the
+ * EDU-EP07-SHORT-PIC-COVERS: cover pick 1 (cover-design skill, two-pick flow; .agents/skills/cover-design/references/principles.md CV01-CV10) for the
  * "if the Sun vanished" Short (title "ถ้าดวงอาทิตย์หายไปตอนนี้", script R1.1, fact-check R1.1 pass, EDU-EP07-SHEETS-R1.1).
  * Five pictures without text, one picture idea each, every plate the episode's registry plate `EDU7-<shot id>` (CV07);
  * `local` is the shot-local frame (>= 15, COVER_STILL).

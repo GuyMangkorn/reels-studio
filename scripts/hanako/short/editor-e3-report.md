@@ -158,7 +158,7 @@ Clipping: no sample at or above 0 dBFS in either render (true peak âˆ’3.4 and âˆ
 
 ## 11. Proposals (rule documents not edited; the user reviews)
 
-- `docs/sound-generation-workflow.md` / `library.md`: the sidecar `--picked` note is now used for every E3 file; a rule to record the measured comparison (already the skill's step 4) would help the next episode.
+- `.agents/skills/sound-generation/references/workflow.md` / `library.md`: the sidecar `--picked` note is now used for every E3 file; a rule to record the measured comparison (already the skill's step 4) would help the next episode.
 - `docs/editor-principles.md` (EP08a runtime mapping): one sentence that a file-continuous split at a level step is the standard way to get a lift without a keyframe (already implied; currently not written).
 - `scripts/zombie-condo-paint/measure-sfx.py`: the mono downmix can overstate peaks; a `-ac 2` or per-channel peak would match the generator's numbers.
 

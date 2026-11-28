@@ -100,7 +100,7 @@ Camera targets: `T-MAN` (x_MAN, 1.55, z_MAN) (MAN face height; 4-head rig, heigh
 
 ## Scene decisions
 
-Casting lines per [CP casting-line](../../../docs/character-proportion-principles.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: every character was designed from the script before the kit was opened; all matched an existing `PEOPLE` entry, so no new person.
+Casting lines per [CP casting-line](../../../.claude/skills/anatomy-check/references/proportions.md#cp-casting-line); kit layers per [ENV-P02](../../../src/painted/kit/README.md#env-rules). Story first: every character was designed from the script before the kit was opened; all matched an existing `PEOPLE` entry, so no new person.
 
 | Scene / beat refs | Decision ID | Set / actors / props / effects medium | Framing / camera intent | Light / shadow / colour | Why / fallback |
 | --- | --- | --- | --- | --- | --- |
