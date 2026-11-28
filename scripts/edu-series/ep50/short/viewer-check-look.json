@@ -1,0 +1,53 @@
+{
+ "CK-KHIAO": {
+  "hash": "da308510d0cd0ebd",
+  "result": "pass"
+ },
+ "CK-RIVALS": {
+  "hash": "a720222b59f7f59e",
+  "result": "pass"
+ },
+ "LF-BRANCH": {
+  "hash": "3878b48d8a5e030b",
+  "result": "pass"
+ },
+ "LF-SKIN": {
+  "hash": "7ec90055074d1679",
+  "result": "pass"
+ },
+ "LS-LINEUP": {
+  "hash": "b26ec83a6bc4f906",
+  "result": "pass"
+ },
+ "_findings": [
+  "M LF-BRANCH: front legs thin, feet two blunt pads that overlap on the bark (UT06/UT17 not broken at C level)",
+  "M all branch frames: lower half is dark with flat leaves and one straight bar; picture sits high (UT03)",
+  "M all branch frames: pale trunk bands stop on a hard horizontal edge below the branch",
+  "M LF-BRANCH, CK-KHIAO: thin straight leaf blades cross behind the head and can read as spikes",
+  "M CK-KHIAO display: throat puff barely reads",
+  "M CK-KHIAO: preview captions say whole body orange over the half-turned frame, and traffic cones over one animal",
+  "M CK-KHIAO: drab pose faces left while the other three face right",
+  "M CK-RIVALS female: no peach blush seen; smooth pale body reads closer to a generic lizard",
+  "M LF-SKIN: green top reads as turf over soil; crystals pale on pale",
+  "M LF-SKIN: inset chameleon too small to read; lower area of the frame empty",
+  "M LS-LINEUP: animals small in a large frame, Khiao blends into the leaf (UT13; size chart)"
+ ],
+ "_round": {
+  "date": "2026-11-28",
+  "round": 2,
+  "rows": "EDU-EP50-ROWS-R3",
+  "stills": "out/edu50/looks/v11/",
+  "after": "fix pass 1 of 2",
+  "round1": "viewer-check-look-r1.json",
+  "result": "pass (11 M noted), no C"
+ },
+ "_thumbnails": {
+  "pick": "LF-BRANCH-T3",
+  "why": "only framing that shows yellow head, orange wash and green blue-barred rear at once (UT02); T1/T2 crop the body to stilt legs and lose the green half. T3 also beats the built LF-BRANCH on read. T3 carries the triple eye mark, to fix first.",
+  "verdicts": {
+   "LF-BRANCH-T1": "fail",
+   "LF-BRANCH-T2": "fail",
+   "LF-BRANCH-T3": "fail (best)"
+  }
+ }
+}
