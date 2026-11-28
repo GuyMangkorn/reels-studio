@@ -1,0 +1,392 @@
+{
+ "B01-SH01@board": {
+  "clip": "",
+  "hash": "3259819418b6",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B01-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B01-SH01@draft": {
+  "clip": "763c4990f61d5f8a",
+  "hash": "763c4990f61d5f8a",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B01-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B01-SH02@board": {
+  "clip": "",
+  "hash": "15fc4d6318ca",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B01-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B01-SH02@draft": {
+  "clip": "41528baab6b8c4a4",
+  "hash": "41528baab6b8c4a4",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B01-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B01-SH03@board": {
+  "clip": "",
+  "hash": "b58d5dd4ebcc",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B01-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B01-SH03@draft": {
+  "clip": "fd79c76d657a6949",
+  "hash": "fd79c76d657a6949",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B01-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B02-SH01@board": {
+  "clip": "",
+  "hash": "d09faf63a5ef",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B02-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B02-SH01@draft": {
+  "clip": "8c930fc3bd7f84fd",
+  "hash": "8c930fc3bd7f84fd",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B02-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B02-SH02@board": {
+  "clip": "",
+  "hash": "9d6e497f497c",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B02-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.514Z"
+ },
+ "B02-SH02@draft": {
+  "clip": "f1c4ef116b0366f7",
+  "hash": "f1c4ef116b0366f7",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B02-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B02-SH03@board": {
+  "clip": "",
+  "hash": "cb1d3b1506c8",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B02-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.514Z"
+ },
+ "B02-SH03@draft": {
+  "clip": "2c4ccbd5359a802d",
+  "hash": "2c4ccbd5359a802d",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B02-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B02-SH04@board": {
+  "clip": "",
+  "hash": "f2498cf38009",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B02-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.514Z"
+ },
+ "B02-SH04@draft": {
+  "clip": "538a572fe753234b",
+  "hash": "538a572fe753234b",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B02-SH04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B02-SH05@board": {
+  "clip": "",
+  "hash": "33fe04af6fdf",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B02-SH05",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B02-SH05@draft": {
+  "clip": "02b9c9931874040a",
+  "hash": "02b9c9931874040a",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B02-SH05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B03-SH01@board": {
+  "clip": "",
+  "hash": "2d17a1549130",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B03-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.515Z"
+ },
+ "B03-SH01@draft": {
+  "clip": "6479966d0ece489f",
+  "hash": "6479966d0ece489f",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B03-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B03-SH02@board": {
+  "clip": "",
+  "hash": "bbc8eb1c7698",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B03-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.515Z"
+ },
+ "B03-SH02@draft": {
+  "clip": "34dce9fd3ed8983e",
+  "hash": "34dce9fd3ed8983e",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B03-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B03-SH03@board": {
+  "clip": "",
+  "hash": "ba008d281e96",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B03-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.515Z"
+ },
+ "B03-SH03@draft": {
+  "clip": "24fc74a8f24c6824",
+  "hash": "24fc74a8f24c6824",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B03-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B04-SH01@board": {
+  "clip": "",
+  "hash": "20b0eb1d6a4a",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B04-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B04-SH01@draft": {
+  "clip": "357fda18d097ba98",
+  "hash": "357fda18d097ba98",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B04-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B04-SH02@board": {
+  "clip": "",
+  "hash": "74e3abaefcf1",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B04-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B04-SH02@draft": {
+  "clip": "f9221a89ca53784e",
+  "hash": "f9221a89ca53784e",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B04-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B04-SH03@board": {
+  "clip": "",
+  "hash": "0b0a2f497e64",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B04-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B04-SH03@draft": {
+  "clip": "9b3856dfd792290d",
+  "hash": "9b3856dfd792290d",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B04-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:02:09Z"
+ },
+ "B04-SH04@board": {
+  "clip": "",
+  "hash": "40888aa79499",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B04-SH04",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B04-SH04@draft": {
+  "clip": "7dd98c742b5655a3",
+  "hash": "7dd98c742b5655a3",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B04-SH04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B04-SH05@board": {
+  "clip": "",
+  "hash": "04de0c79d1fa",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R3",
+  "shot": "B04-SH05",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T17:07:22Z"
+ },
+ "B04-SH05@draft": {
+  "clip": "2e7f68004989914f",
+  "hash": "2e7f68004989914f",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B04-SH05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B05-SH01@board": {
+  "clip": "",
+  "hash": "871e04c8000a",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B05-SH01",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.516Z"
+ },
+ "B05-SH01@draft": {
+  "clip": "e37720d8f5da1fb3",
+  "hash": "e37720d8f5da1fb3",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B05-SH01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B05-SH02@board": {
+  "clip": "",
+  "hash": "69fd5c8d413e",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B05-SH02",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.516Z"
+ },
+ "B05-SH02@draft": {
+  "clip": "4d5fb024b7f9769c",
+  "hash": "4d5fb024b7f9769c",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B05-SH02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "B05-SH03@board": {
+  "clip": "",
+  "hash": "32be666c2b4f",
+  "note": "",
+  "rev": "EDU-EP48-ROWS-R1",
+  "shot": "B05-SH03",
+  "stage": "board",
+  "status": "ok",
+  "updatedAt": "2026-11-27T15:43:17.517Z"
+ },
+ "B05-SH03@draft": {
+  "clip": "d34b60ee520f0e14",
+  "hash": "d34b60ee520f0e14",
+  "note": "default (round 2026-11-28)",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "B05-SH03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:22:14Z"
+ },
+ "video@final": {
+  "clip": "04f5c027a8cb",
+  "hash": "04f5c027a8cb",
+  "note": "user approval in chat, R4",
+  "rev": "EDU-EP48-ROWS-R4",
+  "shot": "video",
+  "stage": "final",
+  "status": "ok",
+  "updatedAt": "2026-11-28T02:40:00Z"
+ }
+}

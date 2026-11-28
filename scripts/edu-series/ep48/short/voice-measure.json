@@ -1,0 +1,869 @@
+{
+ "deliverable": "EDU-EP48-SHORT",
+ "script": "EDU-EP48-SCRIPT-R2 (trim T1)",
+ "revision": "EDU-EP48-VOICE-R2 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\", atempo 0.95 on the whole track (user RV pick, 27 Nov 2026)",
+ "casting": {
+  "NARR": "Kore",
+  "TEACHER": "Gacrux (Mature), L07",
+  "BEAM": "Leda (Youthful), L08",
+  "DOCTOR": "Charon (Informative), L15"
+ },
+ "picks": {
+  "L07": "L07_TEACHER_t2",
+  "L08": "L08_BEAM_t1",
+  "L15": "L15_DOCTOR_t1"
+ },
+ "apiCalls": 6,
+ "apiCallsNote": "1 narrator read, 5 character takes (unused: L07 t1 Orus, recast to a female voice in R2; L08 t2 Puck)",
+ "lineGainDbAtX100": {
+  "L02": -1.8
+ },
+ "track": {
+  "file": "public/narration/EDU-EP48-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU-EP48/voice/",
+  "build": "scripts/edu-series/ep48/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 0.95,
+  "gapsAtX100": {
+   "between lines": 0.26,
+   "before L16": 0.86,
+   "end hold": 2.0
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L03": [
+    [
+     2.61,
+     0.46,
+     0.22
+    ]
+   ],
+   "L04": [
+    [
+     1.22,
+     0.43,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     0.92,
+     0.57,
+     0.22
+    ],
+    [
+     2.91,
+     0.44,
+     0.22
+    ]
+   ],
+   "L06": [
+    [
+     1.74,
+     0.48,
+     0.22
+    ]
+   ],
+   "L08": [
+    [
+     2.05,
+     0.6,
+     0.36
+    ]
+   ],
+   "L10": [
+    [
+     1.42,
+     0.4,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     1.28,
+     0.47,
+     0.22
+    ],
+    [
+     2.45,
+     0.44,
+     0.22
+    ]
+   ],
+   "L16": [
+    [
+     1.29,
+     0.59,
+     0.22
+    ]
+   ]
+  },
+  "speechEndSec": 54.57,
+  "totalSec": 56.65,
+  "narratorSpeechSec": 41.05,
+  "characterSpeechSec": 7.44,
+  "samplePeak": 0.844,
+  "loudness": {
+   "integratedLUFS": -16.1,
+   "LRA": 3.8,
+   "truePeakDBFS": -1.5
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 56.65,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 1.78,
+   "length": 1.75,
+   "activeRmsDb": -14.6,
+   "pausesTrackSec": [
+    [
+     0.48,
+     0.58
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "start": 2.12,
+   "end": 3.86,
+   "length": 1.74,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": [
+    [
+     2.95,
+     3.12
+    ],
+    [
+     3.27,
+     3.36
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 4.2,
+   "end": 8.65,
+   "length": 4.45,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     4.81,
+     4.89
+    ],
+    [
+     5.23,
+     5.48
+    ],
+    [
+     5.95,
+     6.05
+    ],
+    [
+     6.46,
+     6.57
+    ],
+    [
+     6.92,
+     7.13
+    ],
+    [
+     7.95,
+     8.05
+    ],
+    [
+     8.32,
+     8.4
+    ]
+   ]
+  },
+  "L04": {
+   "who": "NARR",
+   "start": 8.99,
+   "end": 12.77,
+   "length": 3.78,
+   "activeRmsDb": -12.9,
+   "pausesTrackSec": [
+    [
+     10.24,
+     10.46
+    ],
+    [
+     10.74,
+     10.83
+    ],
+    [
+     11.31,
+     11.45
+    ],
+    [
+     12.31,
+     12.42
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 13.11,
+   "end": 16.54,
+   "length": 3.43,
+   "activeRmsDb": -12.6,
+   "pausesTrackSec": [
+    [
+     13.62,
+     13.88
+    ],
+    [
+     14.04,
+     14.25
+    ],
+    [
+     14.74,
+     14.95
+    ],
+    [
+     15.06,
+     15.21
+    ],
+    [
+     15.76,
+     15.98
+    ],
+    [
+     16.27,
+     16.36
+    ]
+   ]
+  },
+  "L06": {
+   "who": "NARR",
+   "start": 16.87,
+   "end": 20.55,
+   "length": 3.68,
+   "activeRmsDb": -12.8,
+   "pausesTrackSec": [
+    [
+     17.33,
+     17.43
+    ],
+    [
+     18.31,
+     18.39
+    ],
+    [
+     18.66,
+     18.89
+    ],
+    [
+     19.37,
+     19.48
+    ]
+   ]
+  },
+  "L07": {
+   "who": "TEACHER",
+   "start": 20.88,
+   "end": 22.53,
+   "length": 1.65,
+   "activeRmsDb": -14.5,
+   "pausesTrackSec": [
+    [
+     21.12,
+     21.28
+    ],
+    [
+     22.1,
+     22.18
+    ]
+   ]
+  },
+  "L08": {
+   "who": "BEAM",
+   "start": 22.86,
+   "end": 26.75,
+   "length": 3.89,
+   "activeRmsDb": -12.5,
+   "pausesTrackSec": [
+    [
+     22.94,
+     23.18
+    ],
+    [
+     23.27,
+     23.68
+    ],
+    [
+     23.84,
+     24.17
+    ],
+    [
+     24.39,
+     24.5
+    ],
+    [
+     24.98,
+     25.35
+    ],
+    [
+     25.52,
+     25.61
+    ],
+    [
+     25.86,
+     25.96
+    ],
+    [
+     26.24,
+     26.36
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 27.08,
+   "end": 29.66,
+   "length": 2.58,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     27.32,
+     27.43
+    ],
+    [
+     28.45,
+     28.57
+    ],
+    [
+     28.9,
+     29.01
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "start": 30.0,
+   "end": 33.23,
+   "length": 3.23,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     31.46,
+     31.68
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 33.57,
+   "end": 35.4,
+   "length": 1.83,
+   "activeRmsDb": -15.4,
+   "pausesTrackSec": [
+    [
+     34.64,
+     34.72
+    ],
+    [
+     34.98,
+     35.09
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 35.74,
+   "end": 40.75,
+   "length": 5.01,
+   "activeRmsDb": -14.6,
+   "pausesTrackSec": [
+    [
+     36.34,
+     36.44
+    ],
+    [
+     37.06,
+     37.27
+    ],
+    [
+     38.01,
+     38.24
+    ],
+    [
+     39.66,
+     39.91
+    ],
+    [
+     40.01,
+     40.1
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 41.08,
+   "end": 42.99,
+   "length": 1.91,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     41.54,
+     41.72
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "start": 43.33,
+   "end": 45.44,
+   "length": 2.11,
+   "activeRmsDb": -16.1,
+   "pausesTrackSec": [
+    [
+     43.76,
+     43.84
+    ],
+    [
+     44.15,
+     44.33
+    ],
+    [
+     44.46,
+     44.62
+    ]
+   ]
+  },
+  "L15": {
+   "who": "DOCTOR",
+   "start": 45.78,
+   "end": 47.68,
+   "length": 1.9,
+   "activeRmsDb": -16.6,
+   "pausesTrackSec": [
+    [
+     46.14,
+     46.22
+    ],
+    [
+     46.94,
+     47.09
+    ]
+   ]
+  },
+  "L16": {
+   "who": "NARR",
+   "start": 48.65,
+   "end": 52.38,
+   "length": 3.73,
+   "activeRmsDb": -14.6,
+   "pausesTrackSec": [
+    [
+     49.97,
+     50.2
+    ],
+    [
+     50.9,
+     51.11
+    ],
+    [
+     51.18,
+     51.29
+    ],
+    [
+     51.36,
+     51.44
+    ],
+    [
+     51.51,
+     51.7
+    ]
+   ]
+  },
+  "L17": {
+   "who": "NARR",
+   "start": 52.72,
+   "end": 54.54,
+   "length": 1.82,
+   "activeRmsDb": -14.6,
+   "pausesTrackSec": [
+    [
+     53.21,
+     53.43
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ฝาปากกา",
+    "onsetSec": 0.23,
+    "match": 0.86
+   },
+   {
+    "line": "L01",
+    "word": "มีรู",
+    "onsetSec": 1.02,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "รูของหมึก",
+    "onsetSec": 2.14,
+    "match": 0.89
+   },
+   {
+    "line": "L02",
+    "word": "ด้าม",
+    "onsetSec": 3.38,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ส่วนรูที่ฝา",
+    "onsetSec": 4.18,
+    "match": 0.91
+   },
+   {
+    "line": "L03",
+    "word": "หายใจ",
+    "onsetSec": 6.12,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "เผื่อ",
+    "onsetSec": 6.89,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "สำลัก",
+    "onsetSec": 7.5,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L04",
+    "word": "บีม",
+    "onsetSec": 9.1,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "อยู่ในปาก",
+    "onsetSec": 10.94,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "บนปากกา",
+    "onsetSec": 12.02,
+    "match": 0.86
+   },
+   {
+    "line": "L05",
+    "word": "ข้อหนึ่ง",
+    "onsetSec": 13.12,
+    "match": 0.88
+   },
+   {
+    "line": "L05",
+    "word": "ข้อห้า",
+    "onsetSec": 14.18,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ข้อสิบเจ็ด",
+    "onsetSec": 15.74,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ยากจน",
+    "onsetSec": 16.88,
+    "match": 0.8
+   },
+   {
+    "line": "L06",
+    "word": "เฮือก",
+    "onsetSec": 18.16,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ฝาหลุด",
+    "onsetSec": 18.81,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "หลอดลม",
+    "onsetSec": 19.62,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L07",
+    "word": "ใคร",
+    "onsetSec": 20.88,
+    "match": 0.67
+   },
+   {
+    "line": "L07",
+    "word": "ต้มน้ำ",
+    "onsetSec": 21.08,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "แค่ก",
+    "onsetSec": 22.87,
+    "match": 0.75
+   },
+   {
+    "line": "L08",
+    "word": "ครูครับ",
+    "onsetSec": 24.34,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "กลืน",
+    "onsetSec": 25.32,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ไม่ได้กลืน",
+    "onsetSec": 26.98,
+    "match": 0.5
+   },
+   {
+    "line": "L09",
+    "word": "ผิดท่อ",
+    "onsetSec": 28.7,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L10",
+    "word": "ฝาขวาง",
+    "onsetSec": 30.04,
+    "match": 0.67
+   },
+   {
+    "line": "L10",
+    "word": "แต่ลม",
+    "onsetSec": 30.66,
+    "match": 0.4
+   },
+   {
+    "line": "L10",
+    "word": "รูได้",
+    "onsetSec": 32.5,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "หลอดคน",
+    "onsetSec": 34.36,
+    "match": 0.67
+   },
+   {
+    "line": "L12",
+    "word": "มาตรฐาน",
+    "onsetSec": 35.66,
+    "match": 0.71
+   },
+   {
+    "line": "L12",
+    "word": "ฝาปากกาเด็ก",
+    "onsetSec": 36.85,
+    "match": 0.91
+   },
+   {
+    "line": "L12",
+    "word": "สูดไม่ลง",
+    "onsetSec": 38.96,
+    "match": 0.62
+   },
+   {
+    "line": "L12",
+    "word": "ต้องรั่ว",
+    "onsetSec": 39.92,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ซื้อเวลา",
+    "onsetSec": 41.74,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "หาหมอ",
+    "onsetSec": 42.3,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ส่องกล้อง",
+    "onsetSec": 43.38,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "คีบ",
+    "onsetSec": 43.97,
+    "match": 0.33
+   }
+  ],
+  "B05": [
+   {
+    "line": "L15",
+    "word": "เก็บไว้",
+    "onsetSec": 45.73,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ที่ระลึก",
+    "onsetSec": 46.35,
+    "match": 0.88
+   },
+   {
+    "line": "L16",
+    "word": "คนเขียน",
+    "onsetSec": 48.6,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ห้ามยังไง",
+    "onsetSec": 49.75,
+    "match": 0.89
+   },
+   {
+    "line": "L16",
+    "word": "กัดฝา",
+    "onsetSec": 51.36,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "ฝาเล็ก",
+    "onsetSec": 52.6,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "มีรูไง",
+    "onsetSec": 53.7,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมฝาปากกามีรู,",
+   "whisper": "ทำไมฝาปากามีรู",
+   "ratio": 0.97
+  },
+  "L02": {
+   "expected": "รูของหมึกน่ะ อยู่ที่ด้าม",
+   "whisper": "ูของหมึกน่ะอยู่ที่ด้าม",
+   "ratio": 0.98
+  },
+  "L03": {
+   "expected": "ส่วนรูที่ฝา มีไว้ให้คุณหายใจ, เผื่อวันที่สำลักมันเข้าไป",
+   "whisper": "่วนรูที่ฝามีไว้ให้คุณหายใจเผื่อวันที่สำลักมันเข้าไป",
+   "ratio": 0.99
+  },
+  "L04": {
+   "expected": "อย่างบีม มอสอง ฝาปากกาอยู่ในปากมากกว่าบนปากกา",
+   "whisper": "ังบีมหม.2ฝาปากาอยู่ในปากมากกว่าบนปากา",
+   "ratio": 0.84
+  },
+  "L05": {
+   "expected": "ข้อหนึ่งกัด, ข้อห้ากัดแรงขึ้น, ข้อสิบเจ็ด,",
+   "whisper": "้อหนึ่งกัดข้อห้ากัดแรงขึ้นข้อสิบเจ็ด",
+   "ratio": 0.99
+  },
+  "L06": {
+   "expected": "ยากจนสูดหายใจเฮือก, ฝาหลุดลงหลอดลมเลย",
+   "whisper": "ากจนสูดหายใจเฮือกฝาหลุดลงหลอดลมเลย",
+   "ratio": 0.99
+  },
+  "L07": {
+   "expected": "ใครต้มน้ำในห้องสอบ!",
+   "whisper": "ครต้มน้ำในห้องสอบอ",
+   "ratio": 0.94
+  },
+  "L08": {
+   "expected": "<cough> แค่ก ๆ, ครูครับ, ผมกลืนฝาปากกา",
+   "whisper": "...แค่...แค่ครูครับผมกลืนฝาปากาไ",
+   "ratio": 0.77
+  },
+  "L09": {
+   "expected": "ไม่ได้กลืนหรอกบีม ลงผิดท่อต่างหาก",
+   "whisper": "่คือกลืนหรอกบีมลงผิดท่อต่างหпроблемаหักฝ",
+   "ratio": 0.72
+  },
+  "L10": {
+   "expected": "ฝาขวางหลอดลมก็จริง, แต่ลมยังลอดรูได้",
+   "whisper": "าหวางหลอดลมจริง他หล่มยังลอดรูได้เ",
+   "ratio": 0.82
+  },
+  "L11": {
+   "expected": "เหมือนหายใจผ่านหลอดคนกาแฟ",
+   "whisper": "มือนทำใหญ่ผ่านหลอกขนกาแฟ",
+   "ratio": 0.69
+  },
+  "L12": {
+   "expected": "มาตรฐานสากลบอกเลย ฝาปากกาเด็ก ถ้าไม่ใหญ่จนสูดไม่ลง, ก็ต้องรั่ว",
+   "whisper": "าตฐานสากลบอกเลยฝาปากาเด็กถ้าไม่ใหญ่จนสูตรไกลงก็ต้องรั่วร",
+   "ratio": 0.91
+  },
+  "L13": {
+   "expected": "รูนี้แค่ซื้อเวลาไปหาหมอ",
+   "whisper": "นี้แค่ซื้อเวลาไปหาหมอเหม",
+   "ratio": 0.89
+  },
+  "L14": {
+   "expected": "หมอส่องกล้อง คีบฝาออกมาได้",
+   "whisper": "าะส่องกล้องที่ฝาออกมาได้",
+   "ratio": 0.82
+  },
+  "L15": {
+   "expected": "เก็บไว้เป็นที่ระลึกไหม",
+   "whisper": "เเก็บไว้เป็นที่ละลึกไหม",
+   "ratio": 0.93
+  },
+  "L16": {
+   "expected": "คนเขียนมาตรฐานเขารู้ ห้ามยังไง เด็กก็กัดฝาอยู่ดี,",
+   "whisper": "คนเขียนมาตรฐานเขารู้ฮามยังไงเด็กก็กัดฝาอยู่ดี",
+   "ratio": 0.97
+  },
+  "L17": {
+   "expected": "ฝาเล็ก ๆ เลยต้องมีรูไง",
+   "whisper": "ฝาเล็กๆเลยต้องมีรูไง",
+   "ratio": 1.0
+  }
+ },
+ "whisperLineRepass": [
+  "L15",
+  "L16"
+ ],
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}

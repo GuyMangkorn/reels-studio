@@ -57,11 +57,13 @@ const Sheet = () => (
 
 const lookTag = (l?: FaceLook) => !l ? '' : `${l.eye} · ${l.nose} · ${l.brow} · ${l.mouth}`;
 
-const CW = 2200, CH = 1380, COLS = 7, CK = 78;
+const CW = 2200, COLS = 7, CK = 78;
 const PONY_LOOK = PEOPLE['woman-ponytail'].head.look as FaceLook;
 const MOUTHS: NonNullable<FaceLook['mouth']>[] = ['line', 'lip', 'full', 'thin'];
 const cellX = (i: number) => (CW / COLS) * ((i % COLS) + 0.5);
 const cellY = (i: number) => 200 + Math.floor(i / COLS) * 400;
+/** The mouth strip sits under the last person row, so the sheet grows with the library. */
+const MOUTH_Y = cellY(PERSON_IDS.length - 1) + 500, CH = MOUTH_Y + 280;
 
 const Cast = () => (
   <AbsoluteFill style={{background: '#f4efe4'}}>
@@ -73,7 +75,7 @@ const Cast = () => (
       });
       MOUTHS.forEach((mouth, i) => {
         const seed = 800 + i, x = (CW / (MOUTHS.length + 1)) * (i + 1);
-        paintHeadFront(p, seed, x, 1100, CK, EXPRESSIONS.neutral, {...PEOPLE['woman-ponytail'].head, look: {...PONY_LOOK, mouth}}, openT(seed));
+        paintHeadFront(p, seed, x, MOUTH_Y, CK, EXPRESSIONS.neutral, {...PEOPLE['woman-ponytail'].head, look: {...PONY_LOOK, mouth}}, openT(seed));
       });
     }} />
     {PERSON_IDS.map((id, i) => (
@@ -82,16 +84,18 @@ const Cast = () => (
         <div style={{...cap, left: cellX(i) - CW / COLS / 2, top: cellY(i) + 150, fontSize: 18}}>{lookTag(PEOPLE[id].head.look)}</div>
       </Fragment>
     ))}
-    <div style={{...cap, left: 0, width: CW, top: 900, fontSize: 30, fontWeight: 700}}>mouth (closed): line · lip · full · thin</div>
-    {MOUTHS.map((m, i) => <div key={m} style={{...cap, left: (CW / (MOUTHS.length + 1)) * (i + 1) - CW / COLS / 2, top: 1230, fontSize: 22}}>{m}</div>)}
+    <div style={{...cap, left: 0, width: CW, top: MOUTH_Y - 200, fontSize: 30, fontWeight: 700}}>mouth (closed): line · lip · full · thin</div>
+    {MOUTHS.map((m, i) => <div key={m} style={{...cap, left: (CW / (MOUTHS.length + 1)) * (i + 1) - CW / COLS / 2, top: MOUTH_Y + 130, fontSize: 22}}>{m}</div>)}
   </AbsoluteFill>
 );
 const cap: CSSProperties = {position: 'absolute', width: CW / COLS, textAlign: 'center', fontFamily: 'Noto Sans Thai, sans-serif', color: '#2b211c'};
 
 // KIT-PROFILE-DETAIL: per person, the plain right profile, then right and left with `sideDetail` (neutral; the bottom strip is
 // man-parted and woman-bob through four expressions, detailed). KIT-PROFILE-DETAIL-MID: four people, plain then detailed, right view.
-const PW = 2240, PH = 1560, PCOLS = 4, PK = 66, PCELL = PW / PCOLS;
+const PW = 2240, PCOLS = 4, PK = 66, PCELL = PW / PCOLS;
 const pX = (i: number) => PCELL * ((i % PCOLS) + 0.5), pY = (i: number) => 190 + Math.floor(i / PCOLS) * 290;
+/** The expression strip sits under the last person row, so the sheet grows with the library. */
+const PSTRIP_Y = pY(PERSON_IDS.length - 1) + 300, PH = PSTRIP_Y + 160;
 const PSTRIP: {id: PersonId; e: ExpressionId}[] = (['man-parted', 'woman-bob'] as PersonId[]).flatMap((id) => (['happy', 'angry', 'surprised', 'sad'] as ExpressionId[]).map((e) => ({id, e})));
 const Profile = () => (
   <AbsoluteFill style={{background: '#f4efe4'}}>
@@ -105,12 +109,12 @@ const Profile = () => (
       });
       PSTRIP.forEach(({id, e}, i) => {
         const seed = 960 + i;
-        paintHeadSide(p, seed, (PW / PSTRIP.length) * (i + 0.5), 1400, PK * 0.9, EXPRESSIONS[e], {...PEOPLE[id].head, sideDetail: true}, 1, openT(seed));
+        paintHeadSide(p, seed, (PW / PSTRIP.length) * (i + 0.5), PSTRIP_Y, PK * 0.9, EXPRESSIONS[e], {...PEOPLE[id].head, sideDetail: true}, 1, openT(seed));
       });
     }} />
     <div style={{...cap, left: 0, width: PW, top: 14, fontSize: 30, fontWeight: 700}}>profile head: plain right · sideDetail right · sideDetail left</div>
     {PERSON_IDS.map((id, i) => <div key={id} style={{...cap, width: PCELL, left: pX(i) - PCELL / 2, top: pY(i) + 135, fontSize: 22, fontWeight: 700}}>{id}</div>)}
-    <div style={{...cap, left: 0, width: PW, top: 1250, fontSize: 22}}>{`sideDetail: ${PSTRIP.map(({id, e}) => `${id.split('-')[1]} ${e}`).join(' · ')}`}</div>
+    <div style={{...cap, left: 0, width: PW, top: PSTRIP_Y + 125, fontSize: 22}}>{`sideDetail: ${PSTRIP.map(({id, e}) => `${id.split('-')[1]} ${e}`).join(' · ')}`}</div>
   </AbsoluteFill>
 );
 const MID: PersonId[] = ['woman-bob', 'man-parted', 'woman-long', 'boy-school'];

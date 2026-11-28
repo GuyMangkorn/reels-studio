@@ -17,9 +17,11 @@ import type {CastDef} from './cast';
 //   8-9 year old of CP-A03 (6 heads at 7.5-head realism) on the 4-head scale (x4/7.5 = 3.2 heads). Children carry `headScale` 0.9
 //   (a child's head is about 90% of an adult's) and `armScale` 0.72-0.75 (arm span about 0.30 of height, so the hands hang at the
 //   crotch as on the adults); adults run 3.6-4.2 heads.
-// - Seeds 710-870 are reserved for this library; give two figures of one plate different `seed` args if you draw one id twice.
+// - Teens (EDU-EP48 intake, KIT-P01): 1.5-1.6 m between the children and the adults, `headScale` 0.86-1.0 and `armScale` 0.9-0.92
+//   (CP-A04 young teen on the 4-head scale).
+// - Seeds 710-890 are reserved for this library; give two figures of one plate different `seed` args if you draw one id twice.
 
-export type PersonGroup = 'working-age' | 'child' | 'older';
+export type PersonGroup = 'working-age' | 'child' | 'teen' | 'older';
 export type PersonInfo = {
   group: PersonGroup;
   gender: 'female' | 'male';
@@ -101,6 +103,16 @@ export const PEOPLE = {
     height: 1.55, seed: 870, head: {sideDetail: true, skin: '#a8724a', hair: '#1b1512', cut: 'tied', look: {eye: 'almond', nose: 'broad', brow: 'tapered', browDrop: 0.06, mouth: 'full', iris: '#2e2019'}},
     outfit: {shoulder: 0.35, shirt: '#8a2e3b', sleeve: '#8a2e3b', longSleeves: true, skirt: '#2b2a33', pants: '#a8724a', shoes: '#2a2220'},
   }),
+  // 28 Nov 2026 (EDU-EP48 intake, KIT-P01): the Mattayom 2 pair, copied from the episode's BOY_M2 / GIRL_M2 (face bases `boy-school`,
+  // `girl-school`); everyday base outfit is the school uniform of those bases. The episode keeps its own defs and seeds.
+  'boy-m2': person({
+    height: 1.58, headScale: 0.86, armScale: 0.92, seed: 880, head: {sideDetail: true, skin: '#d4a073', hair: '#1a1716', cut: 'bowl', look: {lash: false, eye: 'round', nose: 'button', brow: 'tapered', browDrop: 0.05, mouth: 'line'}},
+    outfit: {shoulder: 0.4, shirt: '#f2f0ea', sleeve: '#f2f0ea', longSleeves: false, jacket: '#26334d', pants: '#26334d', shoes: '#f0eee8'},
+  }),
+  'girl-m2': person({
+    height: 1.55, headScale: 1.0, armScale: 0.9, seed: 890, head: {sideDetail: true, skin: '#efc39a', hair: '#1a1716', cut: 'ponytail', accent: '#26334d', look: {eye: 'round', nose: 'button', brow: 'arch', browDrop: 0.05, mouth: 'line'}},
+    outfit: {shoulder: 0.33, shirt: '#f4f1ea', sleeve: '#f4f1ea', longSleeves: false, jacket: '#26334d', skirt: '#26334d', skirtHem: 0.27, pants: '#efc39a', shoes: '#2a2523'},
+  }),
 } satisfies Record<string, CastDef>;
 
 export type PersonId = keyof typeof PEOPLE;
@@ -124,4 +136,6 @@ export const PEOPLE_INFO: Record<PersonId, PersonInfo> = {
   'woman-blonde': {group: 'working-age', gender: 'female', age: 30, description: 'Working-age woman, 1.68 m: long straight blonde hair, fair skin, blue eyes; denim jacket over white top, black trousers, tan boots.'},
   'man-ginger': {group: 'working-age', gender: 'male', age: 29, description: 'Young man, 1.83 m, tall: short red crop, clean-shaven, pale skin, green eyes; forest-green long-sleeve top, blue jeans, white sneakers.'},
   'woman-tied': {group: 'working-age', gender: 'female', age: 33, description: 'Working-age woman, 1.55 m: black hair tied back in a bun, warm brown skin; maroon long-sleeve blouse, charcoal skirt.'},
+  'boy-m2': {group: 'teen', gender: 'male', age: 14, description: 'Teen boy about 14 (Mattayom 2), 1.58 m, thin: black bowl cut; white short-sleeve shirt, navy vest and trousers, white shoes.'},
+  'girl-m2': {group: 'teen', gender: 'female', age: 14, description: 'Teen girl about 14 (Mattayom 2), 1.55 m: black ponytail with navy tie; white blouse, navy vest and pleated skirt.'},
 };
