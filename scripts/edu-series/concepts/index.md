@@ -142,7 +142,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C179 | ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม (CAT04) | picked | EDU-EP49-SHORT | R31 | [C179.md](C179.md) |
 | C180 | ทำไมกระดุมเสื้อผู้หญิงกับผู้ชายถึงติดคนละฝั่ง (CAT02) | dropped | - | R31 | [C180.md](C180.md) |
 | C181 | ทำไมเห็นคนอื่นโดนเตะเป้า แล้วเราเสียวแปลบตาม (CAT04) | pitched | - | R31 | [C181.md](C181.md) |
-| C182 | ทำไมกิ้งก่าคาเมเลียนถึงเปลี่ยนสี (CAT01) | pitched | - | R31 | [C182.md](C182.md) |
+| C182 | ทำไมกิ้งก่าคาเมเลียนถึงเปลี่ยนสี (CAT01) | picked | EDU-EP50-SHORT | R31 | [C182.md](C182.md) |
 | C183 | ทำไมในอวกาศถึงร้องไห้แล้วน้ำตาไม่ไหล (wild card) (CAT01) | pitched | - | R31 | [C183.md](C183.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
