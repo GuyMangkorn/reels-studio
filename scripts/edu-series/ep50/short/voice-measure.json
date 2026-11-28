@@ -1,0 +1,982 @@
+{
+ "deliverable": "EDU-EP50-SHORT",
+ "script": "EDU-EP50-SCRIPT-R2",
+ "revision": "EDU-EP50-VOICE-R1 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\", x1.00, no atempo (user RV pick, 28 Nov 2026)",
+ "casting": {
+  "NARR": "Kore",
+  "KHIAO": "Puck (Upbeat), L05 L07 L14 L17",
+  "TO": "Algenib (Gravelly), L06"
+ },
+ "picks": {
+  "L05": "L05_KHIAO_t2",
+  "L06": "L06_TO_t1",
+  "L07": "L07_KHIAO_t1",
+  "L14": "L14_KHIAO_t1",
+  "L17": "L17_KHIAO_t2"
+ },
+ "apiCalls": 9,
+ "apiCallsNote": "1 narrator read, 8 character takes (unused: L05 t1 and L17 t1, Whisper could not read their last word; L14 t2, spare)",
+ "lineGainDbAtX100": {
+  "L05": -2.0,
+  "L07": 3.0,
+  "L17": -2.0
+ },
+ "track": {
+  "file": "public/narration/EDU-EP50-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU-EP50/voice/",
+  "build": "scripts/edu-series/ep50/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gapsAtX100": {
+   "between lines": 0.26,
+   "before L17": 0.76,
+   "end hold": 2.0
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L01": [
+    [
+     2.37,
+     0.37,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     0.99,
+     1.06,
+     0.36
+    ]
+   ],
+   "L06": [
+    [
+     1.8,
+     0.84,
+     0.36
+    ],
+    [
+     3.05,
+     0.55,
+     0.36
+    ]
+   ],
+   "L07": [
+    [
+     0.61,
+     0.67,
+     0.36
+    ]
+   ],
+   "L09": [
+    [
+     1.88,
+     0.42,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     2.04,
+     0.31,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     0.59,
+     0.59,
+     0.36
+    ]
+   ],
+   "L15": [
+    [
+     1.27,
+     0.39,
+     0.22
+    ]
+   ],
+   "L17": [
+    [
+     0.98,
+     0.89,
+     0.36
+    ]
+   ]
+  },
+  "speechEndSec": 60.12,
+  "totalSec": 62.12,
+  "narratorSpeechSec": 42.21,
+  "characterSpeechSec": 11.91,
+  "samplePeak": 0.836,
+  "loudness": {
+   "integratedLUFS": -16.3,
+   "LRA": 3.9,
+   "truePeakDBFS": -1.6
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 62.12,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 4.42,
+   "length": 4.39,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     1.06,
+     1.15
+    ],
+    [
+     1.97,
+     2.1
+    ],
+    [
+     2.37,
+     2.59
+    ],
+    [
+     4.02,
+     4.11
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "start": 4.74,
+   "end": 8.05,
+   "length": 3.31,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     4.93,
+     5.06
+    ],
+    [
+     5.36,
+     5.46
+    ],
+    [
+     5.6,
+     5.8
+    ],
+    [
+     6.17,
+     6.27
+    ],
+    [
+     6.41,
+     6.5
+    ],
+    [
+     6.54,
+     6.66
+    ],
+    [
+     6.98,
+     7.16
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 8.37,
+   "end": 12.23,
+   "length": 3.86,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     8.46,
+     8.54
+    ],
+    [
+     8.84,
+     9.1
+    ],
+    [
+     9.43,
+     9.52
+    ],
+    [
+     9.73,
+     9.81
+    ],
+    [
+     10.11,
+     10.22
+    ],
+    [
+     10.47,
+     10.75
+    ],
+    [
+     11.47,
+     11.58
+    ]
+   ]
+  },
+  "L04": {
+   "who": "NARR",
+   "start": 12.55,
+   "end": 15.61,
+   "length": 3.06,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     12.73,
+     12.88
+    ],
+    [
+     13.15,
+     13.3
+    ],
+    [
+     13.65,
+     13.75
+    ],
+    [
+     14.3,
+     14.52
+    ],
+    [
+     14.6,
+     14.7
+    ],
+    [
+     14.85,
+     14.97
+    ]
+   ]
+  },
+  "L05": {
+   "who": "KHIAO",
+   "start": 15.93,
+   "end": 18.28,
+   "length": 2.35,
+   "activeRmsDb": -15.3,
+   "pausesTrackSec": [
+    [
+     16.89,
+     17.25
+    ]
+   ]
+  },
+  "L06": {
+   "who": "TO",
+   "start": 18.6,
+   "end": 22.42,
+   "length": 3.82,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     20.37,
+     20.73
+    ],
+    [
+     21.14,
+     21.5
+    ],
+    [
+     21.62,
+     21.82
+    ]
+   ]
+  },
+  "L07": {
+   "who": "KHIAO",
+   "start": 22.74,
+   "end": 24.56,
+   "length": 1.82,
+   "activeRmsDb": -17.1,
+   "pausesTrackSec": [
+    [
+     22.89,
+     23.03
+    ],
+    [
+     23.07,
+     23.16
+    ],
+    [
+     23.33,
+     23.68
+    ],
+    [
+     24.04,
+     24.16
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 24.88,
+   "end": 26.87,
+   "length": 1.99,
+   "activeRmsDb": -13.1,
+   "pausesTrackSec": [
+    [
+     25.34,
+     25.58
+    ],
+    [
+     25.67,
+     25.8
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 27.19,
+   "end": 30.98,
+   "length": 3.79,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     27.28,
+     27.36
+    ],
+    [
+     27.77,
+     27.85
+    ],
+    [
+     28.05,
+     28.15
+    ],
+    [
+     29.04,
+     29.26
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "start": 31.3,
+   "end": 33.76,
+   "length": 2.46,
+   "activeRmsDb": -15.1,
+   "pausesTrackSec": [
+    [
+     31.49,
+     31.57
+    ],
+    [
+     32.47,
+     32.64
+    ],
+    [
+     33.08,
+     33.17
+    ],
+    [
+     33.28,
+     33.42
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 34.08,
+   "end": 37.77,
+   "length": 3.69,
+   "activeRmsDb": -14.2,
+   "pausesTrackSec": [
+    [
+     35.25,
+     35.36
+    ],
+    [
+     35.78,
+     35.86
+    ],
+    [
+     36.11,
+     36.21
+    ],
+    [
+     36.51,
+     36.64
+    ],
+    [
+     37.03,
+     37.13
+    ],
+    [
+     37.35,
+     37.45
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 38.09,
+   "end": 42.1,
+   "length": 4.01,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     38.8,
+     39.0
+    ],
+    [
+     39.22,
+     39.4
+    ],
+    [
+     40.1,
+     40.32
+    ],
+    [
+     40.92,
+     41.14
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 42.42,
+   "end": 44.0,
+   "length": 1.58,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     42.79,
+     42.97
+    ]
+   ]
+  },
+  "L14": {
+   "who": "KHIAO",
+   "start": 44.32,
+   "end": 45.99,
+   "length": 1.67,
+   "activeRmsDb": -15.9,
+   "pausesTrackSec": [
+    [
+     44.88,
+     45.24
+    ],
+    [
+     45.42,
+     45.55
+    ],
+    [
+     45.77,
+     45.86
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 46.31,
+   "end": 48.79,
+   "length": 2.48,
+   "activeRmsDb": -12.7,
+   "pausesTrackSec": [
+    [
+     46.92,
+     47.0
+    ],
+    [
+     47.12,
+     47.21
+    ],
+    [
+     47.55,
+     47.77
+    ],
+    [
+     48.12,
+     48.28
+    ]
+   ]
+  },
+  "L16": {
+   "who": "NARR",
+   "start": 49.11,
+   "end": 53.25,
+   "length": 4.14,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     50.23,
+     50.45
+    ],
+    [
+     50.61,
+     50.76
+    ],
+    [
+     52.02,
+     52.22
+    ],
+    [
+     52.53,
+     52.65
+    ]
+   ]
+  },
+  "L17": {
+   "who": "KHIAO",
+   "start": 54.07,
+   "end": 56.32,
+   "length": 2.25,
+   "activeRmsDb": -15.6,
+   "pausesTrackSec": [
+    [
+     54.32,
+     54.4
+    ],
+    [
+     54.5,
+     54.59
+    ],
+    [
+     55.02,
+     55.39
+    ]
+   ]
+  },
+  "L18": {
+   "who": "NARR",
+   "start": 56.64,
+   "end": 60.09,
+   "length": 3.45,
+   "activeRmsDb": -14.7,
+   "pausesTrackSec": [
+    [
+     57.25,
+     57.34
+    ],
+    [
+     57.39,
+     57.47
+    ],
+    [
+     57.9,
+     58.15
+    ],
+    [
+     58.25,
+     58.34
+    ],
+    [
+     58.95,
+     59.06
+    ],
+    [
+     59.4,
+     59.5
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 0.0,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "คาเมเลียน",
+    "onsetSec": 0.3,
+    "match": 0.89
+   },
+   {
+    "line": "L01",
+    "word": "เปลี่ยนสี",
+    "onsetSec": 1.0,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "แสบตา",
+    "onsetSec": 1.68,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ซ่อนไม่มิด",
+    "onsetSec": 3.34,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "สีจัด",
+    "onsetSec": 4.9,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "อวด",
+    "onsetSec": 6.12,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ขู่",
+    "onsetSec": 6.54,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ไม่ได้มีไว้ซ่อน",
+    "onsetSec": 7.04,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L03",
+    "word": "เจ้าเขียว",
+    "onsetSec": 8.3,
+    "match": 0.89
+   },
+   {
+    "line": "L03",
+    "word": "ใบไม้",
+    "onsetSec": 11.06,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "หายเลย",
+    "onsetSec": 11.44,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ไอ้โต",
+    "onsetSec": 12.64,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "กิ่งเดียวกัน",
+    "onsetSec": 14.86,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "นิ่งไว้",
+    "onsetSec": 16.14,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ใบไม้",
+    "onsetSec": 17.6,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "กิ่งนี้",
+    "onsetSec": 18.52,
+    "match": 0.86
+   },
+   {
+    "line": "L06",
+    "word": "ตัวเล็ก",
+    "onsetSec": 20.48,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ใครตัวเล็ก",
+    "onsetSec": 22.68,
+    "match": 0.9
+   },
+   {
+    "line": "L07",
+    "word": "มาก่อน",
+    "onsetSec": 23.68,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "แค่นี้",
+    "onsetSec": 24.84,
+    "match": 0.83
+   },
+   {
+    "line": "L08",
+    "word": "ส้ม",
+    "onsetSec": 26.08,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L09",
+    "word": "ไอ้โต",
+    "onsetSec": 27.22,
+    "match": 0.6
+   },
+   {
+    "line": "L09",
+    "word": "ส้มใส่",
+    "onsetSec": 28.02,
+    "match": 0.83
+   },
+   {
+    "line": "L09",
+    "word": "กรวยจราจร",
+    "onsetSec": 29.36,
+    "match": 0.89
+   },
+   {
+    "line": "L10",
+    "word": "สีเขียวตอน",
+    "onsetSec": 31.3,
+    "match": 0.9
+   },
+   {
+    "line": "L10",
+    "word": "ไม่ได้มาจาก",
+    "onsetSec": 32.42,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "สีเหลือง",
+    "onsetSec": 34.32,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "แสงสีฟ้า",
+    "onsetSec": 35.22,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ผลึก",
+    "onsetSec": 36.24,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "สะท้อน",
+    "onsetSec": 37.16,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ของขึ้น",
+    "onsetSec": 38.18,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ถ่าง",
+    "onsetSec": 39.22,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ฟ้าหาย",
+    "onsetSec": 40.12,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "เหลืองส้ม",
+    "onsetSec": 41.42,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L13",
+    "word": "สาว",
+    "onsetSec": 42.7,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ผ่านมา",
+    "onsetSec": 43.4,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "หวัดดี",
+    "onsetSec": 44.27,
+    "match": 0.67
+   },
+   {
+    "line": "L14",
+    "word": "ผมเขียว",
+    "onsetSec": 45.04,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ตัวเข้ม",
+    "onsetSec": 46.88,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ไม่เอา",
+    "onsetSec": 48.1,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ที่แพ้",
+    "onsetSec": 49.72,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "น้ำตาลเทา",
+    "onsetSec": 51.21,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ธงขาว",
+    "onsetSec": 52.5,
+    "match": 0.8
+   }
+  ],
+  "B05": [
+   {
+    "line": "L17",
+    "word": "เราคือ",
+    "onsetSec": 54.02,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "กิ่งไม้",
+    "onsetSec": 54.9,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "ซ่อนเนียน",
+    "onsetSec": 56.86,
+    "match": 0.56
+   },
+   {
+    "line": "L18",
+    "word": "ตอนที่",
+    "onsetSec": 58.22,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "แล้ว",
+    "onsetSec": 59.66,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมคาเมเลียนต้องเปลี่ยนสีจนแสบตา, ทั้งที่แบบนั้นซ่อนไม่มิดเลย",
+   "whisper": "ทำไมคาเมลเลียนต้องเปลี่ยนสีจนแสบตาทั้งที่แบบนั้นซ่อนไม่มิดเลยเ",
+   "ratio": 0.98
+  },
+  "L02": {
+   "expected": "เพราะสีจัด ๆ มีไว้อวดกับขู่, ไม่ได้มีไว้ซ่อน",
+   "whisper": "ราะสีจัดๆมีไว้อวดกับขู่ไม่ได้มีไว้ซ่อน",
+   "ratio": 0.97
+  },
+  "L03": {
+   "expected": "เจ้าเขียว ชื่อเขียว ตัวก็เขียว, นั่งบนใบไม้ หายเลย",
+   "whisper": "จ้าเขียวชื่อเขียวตัวก็เขียวนั่งบนใบไม้หายเลยแต่",
+   "ratio": 0.96
+  },
+  "L04": {
+   "expected": "แต่ไอ้โต คู่แข่งตัวเบ้อเริ่ม มาเกาะกิ่งเดียวกัน",
+   "whisper": "ไอ้โตคู่แข่งตัวเบอร์เริ่มมาเกาะกิ่งเดียวกัน",
+   "ratio": 0.93
+  },
+  "L05": {
+   "expected": "นิ่งไว้, เราคือใบไม้",
+   "whisper": "นิ่งไว้เราคือใบไม้ก",
+   "ratio": 0.97
+  },
+  "L06": {
+   "expected": "กิ่งนี้ของข้า, ตัวเล็กหลบไป",
+   "whisper": "ิ่งนี้ของข้าตัวเล็กหลบไปใ",
+   "ratio": 0.96
+  },
+  "L07": {
+   "expected": "ใครตัวเล็ก, ฉันมาก่อน",
+   "whisper": "ครตัวเล็กฉันมาก่อนแ",
+   "ratio": 0.95
+  },
+  "L08": {
+   "expected": "แค่นี้, เจ้าเขียวก็ส้มทั้งตัว",
+   "whisper": "ค่นี้เจ้าเขียวก็ส้มทั้งตัวไอ",
+   "ratio": 0.95
+  },
+  "L09": {
+   "expected": "ไอ้โตเห็นเข้า ก็ส้มใส่บ้าง, เหมือนกรวยจราจรมีเรื่องกัน",
+   "whisper": "้โตเห็นเข้าก็ส้มใสบ้างเหมือนกลวยจราจรมีเรื่องกันส",
+   "ratio": 0.94
+  },
+  "L10": {
+   "expected": "สีเขียวตอนแรกเนี่ย ไม่ได้มาจากสีเขียวนะ",
+   "whisper": "ีเขียวตอนแรกเนี่ยไม่ได้มาจากสีเขียวนะมา",
+   "ratio": 0.96
+  },
+  "L11": {
+   "expected": "มาจากสีเหลือง บวกแสงสีฟ้าที่ผลึกจิ๋วใต้ผิวสะท้อน",
+   "whisper": "จากสีเหลืองบวกแสงสีฟ้าที่ผลึกฉิวใต้ผิวสะท้อนพ",
+   "ratio": 0.93
+  },
+  "L12": {
+   "expected": "พอของขึ้น ผลึกถ่างห่างกัน ฟ้าหาย, ตัวเลยเหลืองส้ม",
+   "whisper": "อของขึ้นผลึกถ่างห่างกันฟ้าหายตัวเลยเหลืองส้มแ",
+   "ratio": 0.98
+  },
+  "L13": {
+   "expected": "แล้วสาวก็ผ่านมา",
+   "whisper": "้วสาวก็ผ่านมา",
+   "ratio": 0.93
+  },
+  "L14": {
+   "expected": "หวัดดีครับ, ผมเขียวครับ",
+   "whisper": "สวัสดีครับผมเขียวครับส",
+   "ratio": 0.88
+  },
+  "L15": {
+   "expected": "สาวเจ้าตัวเข้มปื้ด, แปลว่า ไม่เอา",
+   "whisper": "าวเจ้าตัวเข้มปืดแปลว่าไม่เอาห",
+   "ratio": 0.95
+  },
+  "L16": {
+   "expected": "หนุ่มคาเมเลียนที่แพ้ มักหม่นเป็นน้ำตาลเทา, เหมือนยกธงขาว",
+   "whisper": "นุ่มคาเมลเลียนที่แพ้มักหม่นเป็นน้ำตาลเทาเหมือนยกทงขาว",
+   "ratio": 0.96
+  },
+  "L17": {
+   "expected": "เราคือ, กิ่งไม้",
+   "whisper": "ซเราคือ...กิ่งไม้",
+   "ratio": 0.96
+  },
+  "L18": {
+   "expected": "ซ่อนเนียนสุดของวัน, ก็ตอนที่ไม่มีใครอยากมองแล้ว",
+   "whisper": "เนียนสุดของวันก็ตอนที่ไม่มีใครอยากมองแล้ว",
+   "ratio": 0.95
+  }
+ },
+ "whisperLineRepass": [
+  "L14",
+  "L17"
+ ],
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}

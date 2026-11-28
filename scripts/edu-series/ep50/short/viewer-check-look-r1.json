@@ -1,0 +1,48 @@
+{
+ "CK-KHIAO": {
+  "hash": "f910853ff952e7a9",
+  "result": "fail"
+ },
+ "CK-RIVALS": {
+  "hash": "dde01b7bab90733d",
+  "result": "fail"
+ },
+ "LF-BRANCH": {
+  "hash": "e5f068ba087930c8",
+  "result": "fail"
+ },
+ "LF-SKIN": {
+  "hash": "8c3943f9c0e84587",
+  "result": "pass"
+ },
+ "LS-LINEUP": {
+  "hash": "cb267c0854c28c00",
+  "result": "fail"
+ },
+ "_round": {
+  "date": "2026-11-28",
+  "rows": "EDU-EP50-ROWS-R2",
+  "stills": "out/edu50/looks/v10/"
+ },
+ "_thumbnails": {
+  "pick": "LF-BRANCH-T3",
+  "why": "only framing that shows yellow head, orange wash and green blue-barred rear at once (UT02); T1/T2 crop the body to stilt legs and lose the green half. T3 also beats the built LF-BRANCH on read. T3 carries the triple eye mark, to fix first.",
+  "verdicts": {
+   "LF-BRANCH-T1": "fail",
+   "LF-BRANCH-T2": "fail",
+   "LF-BRANCH-T3": "fail (best)"
+  }
+ },
+ "_findings": [
+  "A-C eyes: extra black marks beside the near eye (far eye shows through): T3, female (CK-RIVALS, LS-LINEUP), CK-KHIAO flush head",
+  "A-C face: thin black line across the snout and tooth-like notches along the mouth: LF-BRANCH, T1-T3",
+  "A-C P-C legs: at close range, stick segments with stepped joints; toes hang in front of the bark, no grip: LF-BRANCH, T1-T3",
+  "A-C To tail reads as a separate tube joined with a gap: LS-LINEUP, CK-RIVALS; same notch on Khiao drab",
+  "P-C stepped horizontal stripes under the branch read as water or a render glitch: all branch frames, strongest T1, LS-LINEUP, CK",
+  "R-C full flush reads yellow-gold, not orange; throat puff of the display barely reads: CK-KHIAO lower left",
+  "R-C UT11 UT12 set is flat circles, two plain poles, block-strip bark; reads as flat vector, not a painted forest: all branch frames",
+  "M LF-SKIN: green top reads as turf over soil; arrows stop inside the top face; crystals pale on pale; lower 40% empty",
+  "M female peach flank blush not visible; CK-KHIAO drab faces the other way",
+  "Page text: lede and facts still say no pictures yet; B01-SH01 row says on a big leaf, look shows a branch"
+ ]
+}

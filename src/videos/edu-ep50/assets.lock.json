@@ -1,0 +1,162 @@
+{
+  "public/audio/edu/EDU-EP50-SHORT-draft-stem-v1.wav": {
+    "store": "projects/edu/EDU/audio/ep50/EDU-EP50-SHORT-draft-stem-v1.wav",
+    "sha256": "35a1226281663e7b62e7c752c435dc0b136f7c1493b60834e57d9c23dcb1b8a1"
+  },
+  "public/audio/edu/EDU-EP50-SHORT-voice-mix-v1.wav": {
+    "store": "projects/edu/EDU/audio/ep50/EDU-EP50-SHORT-voice-mix-v1.wav",
+    "sha256": "a2583548ac7453fdb5c2243f1628d5a368ebdc1d9afa3fa7b9de2d78334f1893"
+  },
+  "public/narration/EDU-EP50-SHORT-narration-v1.wav": {
+    "store": "projects/edu/EDU/voice/ep50/ep50-voice-track-x1.00-VOICE-R1.wav",
+    "sha256": "f65950d0795bf468573418c709286f8c7241e87f65c7df63e103b00c097389f4"
+  },
+  "public/sfx/bed/bed_glass-pad-sustain_01.wav": {
+    "store": "library/sound/music/bed/bed_glass-pad-sustain_01.wav",
+    "sha256": "a6bd185258e64b16804382905f8ad704d0d2d4c2f7b7066362b3f4b13e9dd5ba"
+  },
+  "public/sfx/comedy/comedy_alto-sax-hold-note_01.wav": {
+    "store": "library/sound/music/comedy/comedy_alto-sax-hold-note_01.wav",
+    "sha256": "205ce1fa67bc571d19c23a1d47e41cefb090f71651154fefe07948fade6ee72b"
+  },
+  "public/sfx/comedy/comedy_alto-sax-romance-lick_01.wav": {
+    "store": "library/sound/music/comedy/comedy_alto-sax-romance-lick_01.wav",
+    "sha256": "d9431dcc956125d34486a3cc34840b8a5a7d89d834bc6e930df9b84476e9842b"
+  },
+  "public/sfx/comedy/comedy_bassoon-low-smug_01.wav": {
+    "store": "library/sound/music/comedy/comedy_bassoon-low-smug_01.wav",
+    "sha256": "29b75d08a2d6a10d9049ab91ee0cdc711c0674b5225e7addebef78672ba58ef4"
+  },
+  "public/sfx/comedy/comedy_buzz-riser-nasal-low_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_buzz-riser-nasal-low_01.wav",
+    "sha256": "784a467682ce36e7666fe52392afefc5ba8f146a2f51423f4e78e5b802166a63"
+  },
+  "public/sfx/comedy/comedy_buzz-riser-nasal_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_buzz-riser-nasal_01.wav",
+    "sha256": "e5b0ebf47354da3dcfc865cddd5387d374db3a899b2b5cc6726b0e2fca20af2d"
+  },
+  "public/sfx/comedy/comedy_droop-plink_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_droop-plink_01.wav",
+    "sha256": "7a078e69877251c737ac8c714d1b24177e625202e0661c9acd988098d028254f"
+  },
+  "public/sfx/comedy/comedy_marimba-band-sneaky-bar_01.wav": {
+    "store": "library/sound/music/comedy/comedy_marimba-band-sneaky-bar_01.wav",
+    "sha256": "7a468c198ddaee6c24f41b1e2485ee1f0dc2ac6e9ed3349e454908a3e1126f44"
+  },
+  "public/sfx/comedy/comedy_marimba-deadpan-phrase_01.wav": {
+    "store": "library/sound/music/comedy/comedy_marimba-deadpan-phrase_01.wav",
+    "sha256": "a77c7cdd46c92c9c9324c17c8312551f43ed72320bb2441f6664549c8f2b8a74"
+  },
+  "public/sfx/comedy/comedy_marimba-tiptoe_01.wav": {
+    "store": "library/sound/music/comedy/comedy_marimba-tiptoe_01.wav",
+    "sha256": "de45e0c376af486af2a73a74d3fdb65a404325aade0d63d9ee95b58016830a07"
+  },
+  "public/sfx/comedy/comedy_snort-nasal-snigger_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_snort-nasal-snigger_01.wav",
+    "sha256": "00b7f2b9b24caeeb7b4951e63a01b4fb3914af0e1a4a4dacfa6d248f63384e4c"
+  },
+  "public/sfx/comedy/comedy_trombone-wah-four-fall_01.wav": {
+    "store": "library/sound/music/comedy/comedy_trombone-wah-four-fall_01.wav",
+    "sha256": "ca125d73e65ad9cd86d7a77477d767a6a2e989490a95bc0cb29e6a3861ec4e17"
+  },
+  "public/sfx/comedy/comedy_tuba-bwomp-bend_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_tuba-bwomp-bend_01.wav",
+    "sha256": "5fa3ec117d2bd6aea57c19e42f622c535b21e2aa045402598ec03ff7f469f751"
+  },
+  "public/sfx/creature/creature_hiss-soft-breathy_01.wav": {
+    "store": "library/sound/sfx/creature/creature_hiss-soft-breathy_01.wav",
+    "sha256": "82df8ca88e82ff45b7a484d29d9e0abbe15fa95be6d11ba9eac57a5d8e6e2976"
+  },
+  "public/sfx/creature/creature_throat-swell-leather_01.wav": {
+    "store": "library/sound/sfx/creature/creature_throat-swell-leather_01.wav",
+    "sha256": "4b5a050b83057dcdea8e099e44d020c5cf6e1824dc0fd8d7cfb37704e5f2f298"
+  },
+  "public/sfx/foley/foley_balloon-puff-deep_01.wav": {
+    "store": "library/sound/sfx/foley/foley_balloon-puff-deep_01.wav",
+    "sha256": "8ed30ada55788a9c910c035e5fd75cbb3ab0cd1896a5c077d28fbfd18cc60f3e"
+  },
+  "public/sfx/foley/foley_balloon-puff-pair-tiny_01.wav": {
+    "store": "library/sound/sfx/foley/foley_balloon-puff-pair-tiny_01.wav",
+    "sha256": "11fffa257cc7638549e02e2111f6c34dad96786b345dc8adab211a5f78c69c71"
+  },
+  "public/sfx/foley/foley_balloon-puff-small_01.wav": {
+    "store": "library/sound/sfx/foley/foley_balloon-puff-small_01.wav",
+    "sha256": "1cb66fe5bb1114df974930ed816bc4cab5e92960a1d7d4582a06bfcf111795bb"
+  },
+  "public/sfx/foley/foley_bark-creak-small-press_01.wav": {
+    "store": "library/sound/sfx/foley/foley_bark-creak-small-press_01.wav",
+    "sha256": "f8467ff74f8304d396cdceccfa565e12433471360cbab9687b4b6781a397578d"
+  },
+  "public/sfx/foley/foley_bark-scratch-steps-four_01.wav": {
+    "store": "library/sound/sfx/foley/foley_bark-scratch-steps-four_01.wav",
+    "sha256": "823cd9d994d2c5d2cf36e9381e29c6c6bb75fe537d4226fdf79316592ecc20f9"
+  },
+  "public/sfx/foley/foley_eye-click-leaf-flex_01.wav": {
+    "store": "library/sound/sfx/foley/foley_eye-click-leaf-flex_01.wav",
+    "sha256": "ed1a442442defa92c229678494a864dba22af2eebb444cb94fc703c914594b77"
+  },
+  "public/sfx/foley/foley_eye-click-pair-heavy_01.wav": {
+    "store": "library/sound/sfx/foley/foley_eye-click-pair-heavy_01.wav",
+    "sha256": "5b1e8b299152a1e88d81094647031a672b302906f2e9ea6943b913512f7b3c04"
+  },
+  "public/sfx/foley/foley_eye-swivel-click-wet_01.wav": {
+    "store": "library/sound/sfx/foley/foley_eye-swivel-click-wet_01.wav",
+    "sha256": "06a95e87386106408c66ae497a834f0854c92972739d8bb698e3fe032d421fe7"
+  },
+  "public/sfx/foley/foley_green-branch-creak-dip_01.wav": {
+    "store": "library/sound/sfx/foley/foley_green-branch-creak-dip_01.wav",
+    "sha256": "df5771f2c8d6fe299a0d1794d51f12bd3ecab83172acf084003073a336196b7d"
+  },
+  "public/sfx/impact/impact_bass-pizz-bark-scrape_01.wav": {
+    "store": "library/sound/sfx/impact/impact_bass-pizz-bark-scrape_01.wav",
+    "sha256": "77eedf142f66309eac5a6d021e19d1feee6b69f6655fbb6cf2a25af09b0171c0"
+  },
+  "public/sfx/impact/impact_bass-pizz-step_01.wav": {
+    "store": "library/sound/sfx/impact/impact_bass-pizz-step_01.wav",
+    "sha256": "86396db2642d48bdd3ee5664bb69dfc04c685a026e3d681f16430b8d520c76be"
+  },
+  "public/sfx/nature/nature_leaf-settle-faint_01.wav": {
+    "store": "library/sound/sfx/nature/nature_leaf-settle-faint_01.wav",
+    "sha256": "2a8c81c7880f0b4462dbcceb4cfcbefae4e061fbe5d8fa9d80c2d20ff75c17b3"
+  },
+  "public/sfx/nature/nature_rainforest-insects-only_01.wav": {
+    "store": "library/sound/ambience/nature/nature_rainforest-insects-only_01.wav",
+    "sha256": "148628180beb8819c2eb38f74b5d57bfa645e752a5ea9381ddf6a5cbe00ff8ae"
+  },
+  "public/sfx/nature/nature_rainforest-morning-branch_01.wav": {
+    "store": "library/sound/ambience/nature/nature_rainforest-morning-branch_01.wav",
+    "sha256": "242c2b5e01c131dfd10c0e7eb0b93f186f4a7a7e0f15fa4263b31597dfae6357"
+  },
+  "public/sfx/reveal/reveal_brass-swell-warm_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_brass-swell-warm_01.wav",
+    "sha256": "448a28afce4de1947aac1ce39ec0b0e899daff5605bb376454c88984cf2ac944"
+  },
+  "public/sfx/reveal/reveal_crystal-bell-ding_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_crystal-bell-ding_01.wav",
+    "sha256": "5575231610b41e45b4958807a23be3eeeccf2d475fb860fcb9e152cfc263cc8f"
+  },
+  "public/sfx/reveal/reveal_glass-shimmer-fall_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_glass-shimmer-fall_01.wav",
+    "sha256": "29bed3f231308179c741c600385e99306804b9c025a1e6a89dfb6f2beb16e505"
+  },
+  "public/sfx/reveal/reveal_glass-shimmer-rise-short_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_glass-shimmer-rise-short_01.wav",
+    "sha256": "3d74a620ae1c9e14b10b32e6d0281e9a3656ef4d09636646b5c7a1bbd9efade6"
+  },
+  "public/sfx/stinger/stinger_marimba-pluck-deadpan_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_marimba-pluck-deadpan_01.wav",
+    "sha256": "bbf5368f07c75bb9f0826c41c3ebcea2f9fe29f8df9ebb72b2af88382f1fdd34"
+  },
+  "public/sfx/stinger/stinger_standoff-brass-woodblock_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_standoff-brass-woodblock_01.wav",
+    "sha256": "4741c9127fcc7f04325784a23d59e521b7f4eb7291486bd3cd0e6f00215b4579"
+  },
+  "public/sfx/ui/ui_glass-tick-seven-step_01.wav": {
+    "store": "library/sound/sfx/ui/ui_glass-tick-seven-step_01.wav",
+    "sha256": "ce61c43e63d4b03f6dfb31fc8b7c286ef1c1bf5ef13467d76d24e564e36f9453"
+  },
+  "public/sfx/ui/ui_glass-tick-soft_01.wav": {
+    "store": "library/sound/sfx/ui/ui_glass-tick-soft_01.wav",
+    "sha256": "5a18e31497403f6139e1c1eb92b23d6dd2a584a7bef5359bbc5cf79cd477c18a"
+  }
+}
