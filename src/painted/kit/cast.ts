@@ -187,6 +187,8 @@ export type FigPose = {
   runPump?: boolean;
   /** Three-quarter front: false = the side plane glaze before 13 Nov 2026 (a light glaze that lifted dark cloth pale). Default true: the side is painted as the cloth itself a shade darker (KIT-RUN-ARMS). The open jacket's side in the jacket colour is the orbit-turn fix and has no opt-out. */
   sideCloth?: boolean;
+  /** Profile only: soften the front shoulder-to-chest contour on the shirt and outer layer. */
+  roundedProfileChest?: boolean;
   /** Profile `run` only: 0..1 (default 1) blends the legs from a planted two-foot stance to the stride, the grounded foot staying put (EDU-EP05 R1.9 FR28). */
   runMix?: number;
   /** Front view, standing legs only (EDU-EP15 shot 2 knee kicks): flex per leg in degrees, `r`/`l` = the character's right/left (screen left/right). The thigh shortens by cos(hip), the shank folds by hip+knee; the other fields stay as the standing leg. Absent = straight legs. */
@@ -363,6 +365,20 @@ export const shoulderPoint = (def: CastDef, g: Pt, unit: number, pose: BodyField
   const r = v - f.hip0, vv = f.hipV + r * f.tScale + f.rise * clamp01(r / (f.shV - f.hip0));
   const a = -f.tilt, dv = vv - f.hipV;
   return [g[0] + (profile ? dir : 1) * (f.hipU + u * Math.cos(a) - dv * Math.sin(a)) * unit, g[1] - (f.hipV + u * Math.sin(a) + dv * Math.cos(a) + f.lift) * unit];
+};
+
+/** Front contour from the shoulder line to the hem, with a vertical tangent at the chest. */
+const profileChest = (top: Pt, chest: Pt, hem: Pt, shoulderRound: number): Pt[] => {
+  const curve = (a: Pt, b: Pt, c: Pt, d: Pt): Pt[] => Array.from({length: 10}, (_, i): Pt => {
+    const t = (i + 1) / 10, m = 1 - t;
+    return [0, 1].map((k) => a[k] * m ** 3 + 3 * b[k] * m ** 2 * t + 3 * c[k] * m * t ** 2 + d[k] * t ** 3) as Pt;
+  });
+  const drop = top[1] - chest[1], fall = chest[1] - hem[1];
+  return [
+    top,
+    ...curve(top, [top[0] + shoulderRound, top[1]], [chest[0], chest[1] + drop * 0.55], chest),
+    ...curve(chest, [chest[0], chest[1] - fall * 0.36], [hem[0], hem[1] + fall * 0.34], hem),
+  ];
 };
 
 /**
@@ -975,6 +991,10 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
       const front: Pt = [Math.max(0.3 * HD, kn[0] + 0.03), Math.min(kn[1] - 0.03, o.skirtHem ?? 9)], back: Pt = [-0.32 * HD + hipU, Math.min(hipV - 0.06, kn[1])];
       fill(o.skirt, [...Uq([[-0.24 * HD, hip0 + 0.034], [0.2 * HD, hip0 + 0.034]]), S(front), S(back)], true, 8);
     } else if (o.skirt) fill(o.skirt, [...Uq([[-0.24 * HD, hip0 + 0.034], [0.2 * HD, hip0 + 0.034]]), ...Sq([[pHemX[1], o.skirtHem ?? kneeV - 0.19], [pHemX[0], o.skirtHem ?? kneeV - 0.19]])], true, 8);
+    const chestFront = (top: number, middle: number, bottom: number, hemY: number, oldDrop: number): Pt[] =>
+      pose.roundedProfileChest
+        ? profileChest([top * HD, shV], [middle * HD, shV - Math.min(0.13, (shV - hemY) * 0.38)], [bottom * HD, hemY], 0.045 * HD)
+        : [[top * HD, shV], [middle * HD, shV - oldDrop], [bottom * HD, hemY]];
     if (coat) {
       // The hem hangs to the knee when standing and follows the torso when bent (hands on knees), blended by `bend`:
       // a hem pinned to the knee in plate space reads as a kicked leg (SS-R3.2 S04-SH01 defect).
@@ -983,15 +1003,15 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
         const a = S([u, hem]), b = U([u, v]);
         return [lerp(a[0], b[0], bend), lerp(a[1], b[1], bend)];
       };
-      fill(coat, [...Uq([[-0.19 * HD, shV], [0.14 * HD, shV], [0.24 * HD, shV - 0.0935], [0.2 * HD, hip0]]), hemPt(0.3 * HD + 0.06 * bend, hip0 - 0.14), hemPt(-0.32 * HD, hip0 - 0.14), ...Uq([[-0.26 * HD, hip0], [-0.24 * HD, shV - 0.064]])]);
+      fill(coat, [...Uq([[-0.19 * HD, shV], ...chestFront(0.14, 0.24, 0.2, hip0, 0.0935)]), hemPt(0.3 * HD + 0.06 * bend, hip0 - 0.14), hemPt(-0.32 * HD, hip0 - 0.14), ...Uq([[-0.26 * HD, hip0], [-0.24 * HD, shV - 0.064]])]);
       if (pose.wet && !sil) for (let i = 0; i < 5; i++) inkLine(p, seed * 1000 + 60 + i, [U([-0.06 + i * 0.03, shV - 0.06 - 0.08 * (i % 3)]), U([-0.06 + i * 0.03, shV - 0.13 - 0.08 * (i % 3)])], {color: '#8fa6b8', weight: 0.8, closed: false});
     } else {
       // The shirt and jacket reach the top of the trousers (hip0 + 0.0255): a shorter hem left a notch at the hip in
       // profile, where the far hanging hand showed through (SS-R3.2 profile hip gap, S03-SH07 and S04-SH02).
-      fill(o.shirt, Uq([[-0.18 * HD, shV], [0.14 * HD, shV], [0.22 * HD, shV - 0.085], [0.18 * HD, hip0 + 0.0255], [-0.2 * HD, hip0 + 0.0255], [-0.21 * HD, shV - 0.064]]));
+      fill(o.shirt, Uq([[-0.18 * HD, shV], ...chestFront(0.14, 0.22, 0.18, hip0 + 0.0255, 0.085), [-0.2 * HD, hip0 + 0.0255], [-0.21 * HD, shV - 0.064]]));
       // The jacket hem reaches the trouser front (0.18 H) at the hip: a shorter front corner left a step in the profile
       // silhouette (Boss r3, S03-SH07 and S04-SH02 thigh notch).
-      if (o.jacket) fill(o.jacket, Uq([[-0.19 * HD, shV], [0.12 * HD, shV], [0.16 * HD, shV - 0.085], [0.18 * HD, hip0 + 0.0255], [-0.23 * HD, hip0 + 0.0255], [-0.23 * HD, shV - 0.064]]));
+      if (o.jacket) fill(o.jacket, Uq([[-0.19 * HD, shV], ...chestFront(0.12, pose.roundedProfileChest ? 0.19 : 0.16, 0.18, hip0 + 0.0255, 0.085), [-0.23 * HD, hip0 + 0.0255], [-0.23 * HD, shV - 0.064]]));
       if (o.apron) fill(o.apron, Uq([[0.18 * HD, shV - 0.0935], [0.24 * HD, shV - 0.085], [0.26 * HD, hip0 - 0.136], [0.18 * HD, hip0 - 0.136]]), true, 8);
     }
   }
