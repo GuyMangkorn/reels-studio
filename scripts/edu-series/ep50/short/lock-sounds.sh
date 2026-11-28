@@ -1,0 +1,40 @@
+#!/bin/sh
+# EDU-EP50-SHORT: lock the cue sheet sounds into src/videos/edu-ep50/assets.lock.json. Run from the repo root.
+set -e
+python3 -I scripts/store.py use library/sound/ambience/nature/nature_rainforest-morning-branch_01.wav public/sfx/nature/nature_rainforest-morning-branch_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/ambience/nature/nature_rainforest-insects-only_01.wav public/sfx/nature/nature_rainforest-insects-only_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_buzz-riser-nasal_01.wav public/sfx/comedy/comedy_buzz-riser-nasal_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_eye-swivel-click-wet_01.wav public/sfx/foley/foley_eye-swivel-click-wet_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_droop-plink_01.wav public/sfx/comedy/comedy_droop-plink_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_marimba-band-sneaky-bar_01.wav public/sfx/comedy/comedy_marimba-band-sneaky-bar_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_balloon-puff-small_01.wav public/sfx/foley/foley_balloon-puff-small_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_marimba-tiptoe_01.wav public/sfx/comedy/comedy_marimba-tiptoe_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_eye-click-leaf-flex_01.wav public/sfx/foley/foley_eye-click-leaf-flex_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/impact/impact_bass-pizz-bark-scrape_01.wav public/sfx/impact/impact_bass-pizz-bark-scrape_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_green-branch-creak-dip_01.wav public/sfx/foley/foley_green-branch-creak-dip_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/impact/impact_bass-pizz-step_01.wav public/sfx/impact/impact_bass-pizz-step_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_bassoon-low-smug_01.wav public/sfx/comedy/comedy_bassoon-low-smug_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/creature/creature_throat-swell-leather_01.wav public/sfx/creature/creature_throat-swell-leather_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_buzz-riser-nasal-low_01.wav public/sfx/comedy/comedy_buzz-riser-nasal-low_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_tuba-bwomp-bend_01.wav public/sfx/comedy/comedy_tuba-bwomp-bend_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_eye-click-pair-heavy_01.wav public/sfx/foley/foley_eye-click-pair-heavy_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_balloon-puff-deep_01.wav public/sfx/foley/foley_balloon-puff-deep_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/stinger/stinger_standoff-brass-woodblock_01.wav public/sfx/stinger/stinger_standoff-brass-woodblock_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_balloon-puff-pair-tiny_01.wav public/sfx/foley/foley_balloon-puff-pair-tiny_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/bed/bed_glass-pad-sustain_01.wav public/sfx/bed/bed_glass-pad-sustain_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/reveal/reveal_crystal-bell-ding_01.wav public/sfx/reveal/reveal_crystal-bell-ding_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/reveal/reveal_glass-shimmer-rise-short_01.wav public/sfx/reveal/reveal_glass-shimmer-rise-short_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/ui/ui_glass-tick-soft_01.wav public/sfx/ui/ui_glass-tick-soft_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/ui/ui_glass-tick-seven-step_01.wav public/sfx/ui/ui_glass-tick-seven-step_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/reveal/reveal_glass-shimmer-fall_01.wav public/sfx/reveal/reveal_glass-shimmer-fall_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/reveal/reveal_brass-swell-warm_01.wav public/sfx/reveal/reveal_brass-swell-warm_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_bark-scratch-steps-four_01.wav public/sfx/foley/foley_bark-scratch-steps-four_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_alto-sax-romance-lick_01.wav public/sfx/comedy/comedy_alto-sax-romance-lick_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_alto-sax-hold-note_01.wav public/sfx/comedy/comedy_alto-sax-hold-note_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/creature/creature_hiss-soft-breathy_01.wav public/sfx/creature/creature_hiss-soft-breathy_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_snort-nasal-snigger_01.wav public/sfx/comedy/comedy_snort-nasal-snigger_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_trombone-wah-four-fall_01.wav public/sfx/comedy/comedy_trombone-wah-four-fall_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_bark-creak-small-press_01.wav public/sfx/foley/foley_bark-creak-small-press_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/music/comedy/comedy_marimba-deadpan-phrase_01.wav public/sfx/comedy/comedy_marimba-deadpan-phrase_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/stinger/stinger_marimba-pluck-deadpan_01.wav public/sfx/stinger/stinger_marimba-pluck-deadpan_01.wav --episode edu-ep50
+python3 -I scripts/store.py use library/sound/sfx/nature/nature_leaf-settle-faint_01.wav public/sfx/nature/nature_leaf-settle-faint_01.wav --episode edu-ep50

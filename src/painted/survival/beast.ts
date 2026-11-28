@@ -35,7 +35,7 @@ export type {L3, Key};
  * one value when that flank faces away from the camera (far limbs behind the near ones at every yaw). `fold` draws wrinkle rings every n stations. */
 export type Part = {bone: string; keys: Key[]; m: number; col: (u: number, side: number) => string; side?: 1 | -1; cap?: boolean; fold?: number; ink?: string; /** skin texture: each front quad is cut into n x n scale cells whose colour varies by `amp` (0..1 toward a darker or lighter tone, seeded per cell, so it is stable), `scale` draws a darker scale edge on that share of the cells */ tex?: {n: number; amp: number; scale?: number; warm?: string; /** B-R15B-03: target cell size in screen px; when set the quad is cut into as many cells as keep them about this big (never fewer than `n`, at most `TEX_MAX_N` a side), so a close creature shows fine scales, not a mosaic. Unset = fixed `n` x `n` (other creatures unchanged). */ px?: number}};
 /** A flat facet in local metres (frill, wing membrane, claw) of bone `bone`. `two` = seen from both sides; `op` < 255 = translucent wash. */
-export type Flat = {bone: string; pts: L3[]; col: string; two?: boolean; op?: number; veins?: L3[][]; ink?: string};
+export type Flat = {bone: string; pts: L3[]; col: string; two?: boolean; op?: number; veins?: L3[][]; ink?: string; /** depth-sort bias toward the lens (m): a small sheet that must paint over parts at about the same depth (EDU-EP50 eyelid) */ bias?: number};
 /** A bone: `parent` null for the root; `joint` names the entry of `Build.joints` where it hangs on its parent (the pivot it rotates about). */
 export type Bone = {id: string; parent: string | null; joint: string | null};
 /** A built creature in one pose: the parts, its skeleton (`bones`, `joints` in creature-local metres) and the anchors the shot code reads. */
@@ -194,7 +194,7 @@ export const paintBeast = (p: Painter | null, c: YCam, B: Build, o: BeastPlace):
     if (!toward(ctr, nl)) { if (!fl.two) return; nl = mul(nl, -1); }
     const col = fl.op !== undefined && fl.op < 255 ? mixColor(fl.col, shade(fl.col, nl, 0, ctr), 0.3) : shade(fl.col, nl, 0, ctr), qq = q as Pt[];   // translucent sheets stay pale, only lightly shaded
     all.push(...qq); drawn.push({bone: fl.bone, poly: qq});
-    items.push({d: camDepth(c, W(ctr)), f: () => {
+    items.push({d: camDepth(c, W(ctr)) - (fl.bias ?? 0), f: () => {
       if (!p) return;
       if (fl.op !== undefined && fl.op < 255) washAt(p, seed + 300000 + k, col, fl.op, qq, 0, 0.15); else hardFill(p, seed + 300000 + k, col, grow(qq, 0.5));
       (fl.veins ?? []).forEach((v, vi) => { const vq = v.map((x) => camPoint(c, W(x))); if (vq.every(Boolean)) inkLine(p, seed + 310000 + k * 40 + vi, vq as Pt[], {closed: false, weight: 0.55, color: fl.ink ?? mixColor(col, '#2a1a14', 0.6), still: true}); });
@@ -219,7 +219,7 @@ export const paintBeast = (p: Painter | null, c: YCam, B: Build, o: BeastPlace):
     B.bones.forEach((b, i) => { const z = b.parent ? camPoint(c, W(B.joints[b.joint!])) : camPoint(c, W(rootPos)); if (z) hardFill(p, seed + 710000 + i, b.parent ? '#e0301e' : '#2a6ae0', Array.from({length: 10}, (_, k) => [z[0] + 6 * Math.cos((k / 10) * 6.283), z[1] + 6 * Math.sin((k / 10) * 6.283)] as Pt)); });
   }
   const xs = all.map((q) => q[0]), ys = all.map((q) => q[1]);
-  return {drawn, toWorld: (q) => W(q), pt: (n) => (B.anchors[n] ? camPoint(c, W(B.anchors[n])) : null), world: (n) => W(B.anchors[n] ?? [0, 0, 0]), left: Math.min(...xs), right: Math.max(...xs), top: Math.min(...ys), bottom: Math.max(...ys)};
+  return {drawn, toWorld: (q) => W(q), pt: (n) => (B.anchors[n] ? camPoint(c, W(B.anchors[n])) : null), world: (n) => W(B.anchors[n] ?? [0, 0, 0]), left: xs.reduce((m, v) => Math.min(m, v), Infinity), right: xs.reduce((m, v) => Math.max(m, v), -Infinity), top: ys.reduce((m, v) => Math.min(m, v), Infinity), bottom: ys.reduce((m, v) => Math.max(m, v), -Infinity)};   // reduce, not spread: a fine loft (EDU-EP50 chameleon, sub 6) passed V8's argument limit
 };
 
 
