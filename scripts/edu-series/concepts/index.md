@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C178**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C184**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -138,5 +138,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C175 | ทำไมดำน้ำลึกแล้วห้ามรีบโผล่: วิศวกรที่คุมสร้างสะพานผ่านกล้องส่องทางไกล (CAT02) | pitched | - | R30 | [C175.md](C175.md) |
 | C176 | ทำไมไม่มีใครยิ้มเลย ในรูปถ่ายโบราณ (wild card) (CAT02) | pitched | - | R30 | [C176.md](C176.md) |
 | C177 | ทำไมต้องพูดเยอรมันกับหมาตำรวจ (dog) (CAT01) | picked | - | R30 | [C177.md](C177.md) |
+| C178 | ทำไมล้อรถในคลิปถึงหมุนถอยหลัง (CAT01) | pitched | - | R31 | [C178.md](C178.md) |
+| C179 | ทำไมคนหลงป่าถึงเดินวนเป็นวงกลม (CAT04) | pitched | - | R31 | [C179.md](C179.md) |
+| C180 | ทำไมกระดุมเสื้อผู้หญิงกับผู้ชายถึงติดคนละฝั่ง (CAT02) | dropped | - | R31 | [C180.md](C180.md) |
+| C181 | ทำไมเห็นคนอื่นโดนเตะเป้า แล้วเราเสียวแปลบตาม (CAT04) | pitched | - | R31 | [C181.md](C181.md) |
+| C182 | ทำไมกิ้งก่าคาเมเลียนถึงเปลี่ยนสี (CAT01) | pitched | - | R31 | [C182.md](C182.md) |
+| C183 | ทำไมในอวกาศถึงร้องไห้แล้วน้ำตาไม่ไหล (wild card) (CAT01) | pitched | - | R31 | [C183.md](C183.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
