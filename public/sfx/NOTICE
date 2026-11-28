@@ -77,3 +77,31 @@ License: Stability AI Community License (generated audio; commercial-use eligibi
 EDU-EP48-SHORT (Ton). Generated with audio-studio-mcp / Stable Audio 3 medium, measured, not listened: bed_pizz-nosy-intro-112_01, bed_pizz-nosy-climb-112_01, tension_pizz-tremolo-hold_01, comedy_pizz-two-deadpan_01, bed_airy-pad-thin-explain_01, bed_pizz-calm-settled-112_01, comedy_pizz-three-deadpan_01, stinger_pizz-smug-low-high_01, comedy_kettle-breath-whistle_01, comedy_kettle-breath-whistle-far_01, foley_pen-cap-pull-click_01, foley_tube-breath-hiss_01, whoosh_tube-air-swish_01, whoosh_tube-air-swish_02, whoosh_air-pulse-small-thin_01, foley_wood-tick-soft_01, foley_pen-cap-tap-slide_01, room_air-faint-macro_01, room_exam-hall-quiet_01, mechanical_classroom-clock-tick_01, foley_pen-scratch-exam_01, foley_cap-chew-squeak_01, foley_cap-chew-squeak_02, foley_cap-chew-crunch_01, foley_breath-inhale-sharp_01, foley_cap-tock-muffled_01, foley_chair-scrape-tile_01, foley_pen-tap-desk_01, foley_classroom-chairs-shuffle_01, reveal_glass-glow-soft_01, reveal_glass-glow-soft_02, foley_straw-thin-puff_01, foley_paper-card-slide_01, reveal_celesta-ding-bright_01, room_hospital-corridor-beeps_01, foley_wheelchair-roll-near_01, foley_shoe-squeak-double_01, room_ward-bay-curtained_01, electric_monitor-beep-calm_01, foley_forceps-clink-tiny_01, foley_zip-bag-crinkle_01, comedy_plastic-pop-cheeky_01.
 License: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
 EDU-EP48-SHORT W5.3 level fix (Ton), same generator and license: comedy_kettle-breath-whistle-far_02, comedy_plastic-pop-cheeky_03.
+
+EDU-EP49-SHORT (Ton, 28 Nov 2026): library copies locked in src/videos/edu-ep49/assets.lock.json (built by scripts/edu-series/ep49/short/sound-build.py).
+Generator: audio-studio-mcp (MIT) / Stable Audio 3 medium, generated locally.
+Licence: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
+Status: picked by measurement; NOT listened to by a person.
+  sfx/comedy/comedy_pluck-left-right_01
+  sfx/comedy/comedy_woodblock-count-rise_01
+  sfx/comedy/comedy_woodblock-count-rise_02
+  sfx/comedy/comedy_woodblock-count-rise_03
+  sfx/comedy/comedy_woodblock-deadpan-stop_01
+  sfx/foley/foley_boot-skid-dirt_01
+  sfx/foley/foley_hiker-pant-short_01
+  sfx/foley/foley_pencil-loop-scribble_01
+  sfx/foley/foley_trail-march-heavy_03
+  sfx/foley/foley_trail-walk-brisk_01
+  sfx/foley/foley_trail-walk-relaxed_03
+  sfx/foley/foley_xmark-stamp-soft_01
+  sfx/nature/nature_bush-part-rustle_01
+  sfx/reveal/reveal_map-chime-whimsy_01
+  sfx/reveal/reveal_marimba-curve-resolve_01
+  sfx/stinger/stinger_pizz-deadpan-drop_02
+  sfx/stinger/stinger_pizz-low-eerie_01
+  sfx/tension/tension_bowed-swell-shock_01
+  sfx/tension/tension_ghost-wind-shimmer_01
+  sfx/ui/ui_highlight-ding-clean_01
+  sfx/vehicle/vehicle_car-horn-double-tap_01
+  sfx/vehicle/vehicle_parked-cooling-ticks_01
+  sfx/whoosh/whoosh_mist-snap-away_01

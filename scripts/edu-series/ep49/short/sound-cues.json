@@ -1,0 +1,1099 @@
+{
+ "deliverable": "EDU-EP49-SHORT",
+ "revision": "EDU-EP49-CUES-R2",
+ "sceneSheets": "EDU-EP49-BOARD-R2",
+ "voice": "EDU-EP49-VOICE-R1 (public/narration/EDU-EP49-SHORT-narration-v1.wav)",
+ "video": "src/videos/edu-ep49",
+ "sources": [
+  "src/videos/edu-ep49",
+  "scripts/edu-series/ep49/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1673,
+ "frameClock": "Composition-global frames at 30 fps. frame = FILE START (placement); anchorFrame = picture/voice event; onsetSec = seconds from file start to that event. gainEnvelope = [global frame, dB]; -90 = silent. gainDb are starting values against filed masters (sfx peak -1 dBFS, music/ambience about -14 LUFS); Editor mixes to levels.checks.",
+ "cueCount": 32,
+ "cues": [
+  {
+   "cue": "AMB-FOREST",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "anchorFrame": 0,
+   "onsetSec": 0,
+   "brief": "Cold hollow forest wind through pines with faint dry leaf rustle; cold, creepy-curious; runs B01-B03.",
+   "id": "nature_pine-mist-wind_01",
+   "origin": "generated",
+   "path": "audio/nature/nature_pine-mist-wind_01.wav",
+   "layer": "ambience",
+   "gainDb": -20,
+   "durationFrames": 842,
+   "note": "Loop file 12.9 s (loop it). Under 2 s fade-down into the insert at f842. B03 may sit about +2 dB with the denser mist.",
+   "listened": "no",
+   "loop": true,
+   "fileOffsetSec": 0.0,
+   "gainEnvelope": [
+    [
+     0,
+     -20
+    ],
+    [
+     614,
+     -18
+    ],
+    [
+     830,
+     -18
+    ],
+    [
+     842,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-PULSE",
+   "shot": "B01-SH03",
+   "frame": 131,
+   "anchorFrame": 131,
+   "onsetSec": 0.0,
+   "brief": "Soft curious marimba pulse enters under the sunless-canopy line and continues under Kong strutting in.",
+   "id": "bed_marimba-curious-pulse_01",
+   "origin": "generated",
+   "path": "audio/bed/bed_marimba-curious-pulse_01.wav",
+   "layer": "bed",
+   "gainDb": -21,
+   "durationFrames": 209,
+   "note": "Hands over to MUS-STRUT at f326-340. No music before f131.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     131,
+     -26
+    ],
+    [
+     145,
+     -21
+    ],
+    [
+     326,
+     -21
+    ],
+    [
+     340,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-PLUCK-HOOK",
+   "shot": "B01-SH02",
+   "frame": 91,
+   "anchorFrame": 91,
+   "onsetSec": 0.0,
+   "brief": "Low eerie pizzicato pluck on the \"not ghosts\" line; the hook flip.",
+   "id": "stinger_pizz-low-eerie_01",
+   "origin": "generated",
+   "path": "sfx/stinger/stinger_pizz-low-eerie_01.wav",
+   "layer": "accent",
+   "gainDb": -12,
+   "durationFrames": 41,
+   "note": "Prominent cue: candidates for the user in openCandidates.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-MIST-SNAP",
+   "shot": "B01-SH02",
+   "frame": 86,
+   "anchorFrame": 98,
+   "onsetSec": 0.4,
+   "brief": "Soft mist-whoosh that snaps away as the ghostly wisp dissipates.",
+   "id": "whoosh_mist-snap-away_01",
+   "origin": "generated",
+   "path": "sfx/whoosh/whoosh_mist-snap-away_01.wav",
+   "layer": "texture",
+   "gainDb": -15,
+   "durationFrames": 15,
+   "note": "File peak (about 0.40 s) lands on f98 (word onset of the ghost phrase, 3.26 s). Move with the picture snap if it differs.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-STEPS-STRUT",
+   "shot": "B02-SH01",
+   "frame": 239,
+   "anchorFrame": 243,
+   "onsetSec": 0.133,
+   "brief": "Crunchy dirt and leaf footsteps fade in; Kong strutting in.",
+   "id": "foley_trail-walk-relaxed_03",
+   "origin": "generated",
+   "path": "sfx/foley/foley_trail-walk-relaxed_03.wav",
+   "layer": "texture",
+   "gainDb": -18,
+   "durationFrames": 87,
+   "note": "R2 (fixlist D-01): steps re-laid on the picture footfalls: f243, 252, 262, 276, soft 292 (trailing foot closes) and 302 (turn plant). Place at f239, no start shift, no fade-in and no early fade-out (replaces the Editor ENV f239-303). Replaces foley_trail-walk-relaxed_01.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     239,
+     -18
+    ],
+    [
+     320,
+     -18
+    ],
+    [
+     326,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-STRUT",
+   "shot": "B02-SH02",
+   "frame": 328,
+   "anchorFrame": 331,
+   "onsetSec": 0.1,
+   "brief": "Confident upbeat acoustic/pizzicato strum under Kong brag; music drops dead on \"ten minutes ago\".",
+   "id": "bed_pizz-strut-jaunty_01",
+   "origin": "generated",
+   "path": "audio/bed/bed_pizz-strut-jaunty_01.wav",
+   "layer": "bed",
+   "gainDb": -21,
+   "durationFrames": 249,
+   "note": "Runs through B02-SH03. HARD STOP at f577 (no tail), same frame as SFX-WB-DROP.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     328,
+     -21
+    ],
+    [
+     576,
+     -21
+    ],
+    [
+     577,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-STEPS-BRISK",
+   "shot": "B02-SH03",
+   "frame": 412,
+   "anchorFrame": 412,
+   "onsetSec": 0.01,
+   "brief": "Brisk footsteps as Kong marches past the landmarks and stops at the tree.",
+   "id": "foley_trail-walk-brisk_01",
+   "origin": "generated",
+   "path": "sfx/foley/foley_trail-walk-brisk_01.wav",
+   "layer": "texture",
+   "gainDb": -19,
+   "durationFrames": 93,
+   "note": "Steps 0.40 s apart. Stops by f505 where he halts.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     412,
+     -19
+    ],
+    [
+     498,
+     -19
+    ],
+    [
+     505,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-TICK1",
+   "shot": "B02-SH03",
+   "frame": 427,
+   "anchorFrame": 427,
+   "onsetSec": 0.0,
+   "brief": "Rising pitched woodblock tick 1 of 3 on the boulder.",
+   "id": "comedy_woodblock-count-rise_01",
+   "origin": "generated",
+   "path": "sfx/comedy/comedy_woodblock-count-rise_01.wav",
+   "layer": "accent",
+   "gainDb": -13,
+   "durationFrames": 6,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-TICK2",
+   "shot": "B02-SH03",
+   "frame": 467,
+   "anchorFrame": 467,
+   "onsetSec": 0.0,
+   "brief": "Rising pitched woodblock tick 2 of 3 on the bush.",
+   "id": "comedy_woodblock-count-rise_02",
+   "origin": "generated",
+   "path": "sfx/comedy/comedy_woodblock-count-rise_02.wav",
+   "layer": "accent",
+   "gainDb": -13,
+   "durationFrames": 6,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-TICK3",
+   "shot": "B02-SH03",
+   "frame": 507,
+   "anchorFrame": 507,
+   "onsetSec": 0.0,
+   "brief": "Rising pitched woodblock tick 3 of 3 on the ribbon tree.",
+   "id": "comedy_woodblock-count-rise_03",
+   "origin": "generated",
+   "path": "sfx/comedy/comedy_woodblock-count-rise_03.wav",
+   "layer": "accent",
+   "gainDb": -13,
+   "durationFrames": 6,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-WB-DROP",
+   "shot": "B02-SH04",
+   "frame": 577,
+   "anchorFrame": 577,
+   "onsetSec": 0.0,
+   "brief": "Music drops dead with one dry woodblock hit on \"ten minutes ago\".",
+   "id": "comedy_woodblock-deadpan-stop_01",
+   "origin": "generated",
+   "path": "sfx/comedy/comedy_woodblock-deadpan-stop_01.wav",
+   "layer": "accent",
+   "gainDb": -10,
+   "durationFrames": 11,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-DRONE",
+   "shot": "B03-SH01",
+   "frame": 614,
+   "anchorFrame": 844,
+   "onsetSec": 0.75,
+   "brief": "Low eerie bowed drone fading in, swelling with Kong panic, peak in B03-SH03, then clears for the science insert.",
+   "id": "tension_bowed-drone-rise-d_01",
+   "origin": "generated",
+   "path": "audio/tension/tension_bowed-drone-rise-d_01.wav",
+   "layer": "bed",
+   "gainDb": -22,
+   "durationFrames": 228,
+   "note": "File audible from about 0.75 s, loudest about 7.7 s (f844). Fade out f830-842.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     614,
+     -22
+    ],
+    [
+     830,
+     -19
+    ],
+    [
+     842,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-STEPS-MARCH",
+   "shot": "B03-SH01",
+   "frame": 614,
+   "anchorFrame": 620,
+   "onsetSec": 0.2,
+   "brief": "Faster, heavier footsteps; stubborn marching.",
+   "id": "foley_trail-march-heavy_03",
+   "origin": "generated",
+   "path": "sfx/foley/foley_trail-march-heavy_03.wav",
+   "layer": "texture",
+   "gainDb": -19,
+   "durationFrames": 88,
+   "note": "R2 (fixlist D-02): six steps on the run-cycle touchdowns f620, 635, 650, 665, 680, 695 (0.50 s apart, as the picture runs). Place at f614. Replaces foley_trail-march-heavy_01.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     614,
+     -19
+    ],
+    [
+     697,
+     -19
+    ],
+    [
+     702,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-BREATHS",
+   "shot": "B03-SH01",
+   "frame": 618,
+   "anchorFrame": 619,
+   "onsetSec": 0.04,
+   "brief": "Short breaths of the stubborn march (unvoiced).",
+   "id": "foley_hiker-pant-short_01",
+   "origin": "generated",
+   "path": "sfx/foley/foley_hiker-pant-short_01.wav",
+   "layer": "texture",
+   "gainDb": -22,
+   "durationFrames": 81,
+   "note": "Cut by f700.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     618,
+     -22
+    ],
+    [
+     694,
+     -22
+    ],
+    [
+     700,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-SKID",
+   "shot": "B03-SH02",
+   "frame": 702,
+   "anchorFrame": 704,
+   "onsetSec": 0.07,
+   "brief": "Heavy skid footstep as Kong halts (f1 of the shot).",
+   "id": "foley_boot-skid-dirt_01",
+   "origin": "generated",
+   "path": "sfx/foley/foley_boot-skid-dirt_01.wav",
+   "layer": "texture",
+   "gainDb": -13,
+   "durationFrames": 34,
+   "note": "Ends before the KONG line (23.57 s = f707) is far in; keep under the voice.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-SWELL",
+   "shot": "B03-SH02",
+   "frame": 702,
+   "anchorFrame": 708,
+   "onsetSec": 0.2,
+   "brief": "Eerie low drone swell behind Kong gasp (f5 of the shot).",
+   "id": "tension_bowed-swell-shock_01",
+   "origin": "generated",
+   "path": "sfx/tension/tension_bowed-swell-shock_01.wav",
+   "layer": "accent",
+   "gainDb": -16,
+   "durationFrames": 60,
+   "note": "Onset about f708, loudest about f743, over the KONG line: accent over speech, hold at dV 12 or more.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-GHOST-SHIMMER",
+   "shot": "B03-SH03",
+   "frame": 762,
+   "anchorFrame": 767,
+   "onsetSec": 0.17,
+   "brief": "Ghostly wind shimmer at the tension peak in the mist.",
+   "id": "tension_ghost-wind-shimmer_01",
+   "origin": "generated",
+   "path": "sfx/tension/tension_ghost-wind-shimmer_01.wav",
+   "layer": "texture",
+   "gainDb": -17,
+   "durationFrames": 64,
+   "note": "Loudest about f790. The \"drone peak\" of this shot is MUS-DRONE.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-ROOM",
+   "shot": "B04-SH01",
+   "frame": 842,
+   "anchorFrame": 842,
+   "onsetSec": 0.0,
+   "brief": "Clean near-dry room tone, soft paper/air bed under the inserts (B04, B05-SH01).",
+   "id": "room_paper-air-soft_02",
+   "origin": "generated",
+   "path": "audio/room/room_paper-air-soft_02.wav",
+   "layer": "ambience",
+   "gainDb": -30,
+   "durationFrames": 486,
+   "note": "Loop file 7.1 s (loop it). Cut at f1328 (the silent beat).",
+   "listened": "no",
+   "loop": true,
+   "fileOffsetSec": 0.0,
+   "gainEnvelope": [
+    [
+     842,
+     -60
+    ],
+    [
+     854,
+     -30
+    ],
+    [
+     1327,
+     -30
+    ],
+    [
+     1328,
+     -90
+    ]
+   ]
+  },
+  {
+   "cue": "MUS-SCIENCE",
+   "shot": "B04-SH01",
+   "frame": 842,
+   "anchorFrame": 842,
+   "onsetSec": 0.0,
+   "brief": "Drone clears to a clean bright analytical marimba/synth bed (B04).",
+   "id": "bed_marimba-explainer-clean_01",
+   "origin": "generated",
+   "path": "audio/bed/bed_marimba-explainer-clean_01.wav",
+   "layer": "bed",
+   "gainDb": -22,
+   "durationFrames": 388,
+   "note": "Fade out f1215-1230 after the riser resolves; no music under the B05-SH01 map or after.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     842,
+     -30
+    ],
+    [
+     856,
+     -22
+    ],
+    [
+     1215,
+     -22
+    ],
+    [
+     1230,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-DING",
+   "shot": "B04-SH01",
+   "frame": 914,
+   "anchorFrame": 914,
+   "onsetSec": 0.0,
+   "brief": "Crisp highlight ding on \"nobody walked straight\".",
+   "id": "ui_highlight-ding-clean_01",
+   "origin": "generated",
+   "path": "sfx/ui/ui_highlight-ding-clean_01.wav",
+   "layer": "accent",
+   "gainDb": -15,
+   "durationFrames": 25,
+   "note": "ui_notification-ding_01 was tested and rejected (see libraryChecks).",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-X-STAMP",
+   "shot": "B04-SH02",
+   "frame": 982,
+   "anchorFrame": 982,
+   "onsetSec": 0.0,
+   "brief": "Soft X-stamp thud as the uneven-legs idea is crossed out (f15).",
+   "id": "foley_xmark-stamp-soft_01",
+   "origin": "generated",
+   "path": "sfx/foley/foley_xmark-stamp-soft_01.wav",
+   "layer": "texture",
+   "gainDb": -13,
+   "durationFrames": 11,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-PLUCK-LR",
+   "shot": "B04-SH02",
+   "frame": 1052,
+   "anchorFrame": 1052,
+   "onsetSec": 0.0,
+   "brief": "Playful left-right panned pluck on \"left one time, right another\".",
+   "id": "comedy_pluck-left-right_01",
+   "origin": "generated",
+   "path": "sfx/comedy/comedy_pluck-left-right_01.wav",
+   "layer": "accent",
+   "gainDb": -15,
+   "durationFrames": 23,
+   "note": "Second pluck (right) is 0.40 s later, f1064. Stereo: do not mono the file.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-RISER",
+   "shot": "B04-SH03",
+   "frame": 1154,
+   "anchorFrame": 1208,
+   "onsetSec": 1.8,
+   "brief": "Subtle curving marimba/synth riser resolving cleanly on \"the same place\" (f115).",
+   "id": "reveal_marimba-curve-resolve_01",
+   "origin": "generated",
+   "path": "sfx/reveal/reveal_marimba-curve-resolve_01.wav",
+   "layer": "accent",
+   "gainDb": -17,
+   "durationFrames": 76,
+   "note": "The D6 resolve is 1.8 s into the file = f1208. Tail ends by f1230.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1154,
+     -17
+    ],
+    [
+     1218,
+     -17
+    ],
+    [
+     1230,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-MAP-CHIME",
+   "shot": "B05-SH01",
+   "frame": 1230,
+   "anchorFrame": 1230,
+   "onsetSec": 0.0,
+   "brief": "Whimsical map-reveal chime.",
+   "id": "reveal_map-chime-whimsy_01",
+   "origin": "generated",
+   "path": "sfx/reveal/reveal_map-chime-whimsy_01.wav",
+   "layer": "accent",
+   "gainDb": -15,
+   "durationFrames": 49,
+   "note": "",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-SCRIBBLE",
+   "shot": "B05-SH01",
+   "frame": 1244,
+   "anchorFrame": 1244,
+   "onsetSec": 0.0,
+   "brief": "Fast pencil/GPS trace scribble as the path draws.",
+   "id": "foley_pencil-loop-scribble_01",
+   "origin": "generated",
+   "path": "sfx/foley/foley_pencil-loop-scribble_01.wav",
+   "layer": "texture",
+   "gainDb": -18,
+   "durationFrames": 61,
+   "note": "Shift to the first frame of the animated trace if Boss starts it elsewhere; must end before f1326.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-CAR-HORN",
+   "shot": "B05-SH02",
+   "frame": 1338,
+   "anchorFrame": 1338,
+   "onsetSec": 0.0,
+   "brief": "Sharp realistic two-tap car horn right behind the leaves, after the near-silence (f10).",
+   "id": "vehicle_car-horn-double-tap_01",
+   "origin": "generated",
+   "path": "sfx/vehicle/vehicle_car-horn-double-tap_01.wav",
+   "layer": "accent",
+   "gainDb": -2.5,
+   "durationFrames": 12,
+   "note": "f1328-1337 is silent (no ambience, no music). R2 (fixlist D-03), supersedes S-01: first tap -2.5 dB (was -9), down to -15 dB by f1341, before the first word of L15; the rest of the file, second tap included, stays at -15 dB.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1338,
+     -2.5
+    ],
+    [
+     1340,
+     -2.5
+    ],
+    [
+     1341,
+     -15
+    ]
+   ]
+  },
+  {
+   "cue": "AMB-FOREST-B05",
+   "shot": "B05-SH02",
+   "frame": 1341,
+   "anchorFrame": 1341,
+   "onsetSec": 0.0,
+   "brief": "Cold mist wind returns briefly after the horn, until the bushes part.",
+   "id": "nature_pine-mist-wind_01",
+   "origin": "generated",
+   "path": "audio/nature/nature_pine-mist-wind_01.wav",
+   "layer": "ambience",
+   "gainDb": -22,
+   "durationFrames": 11,
+   "note": "Crossfades into AMB-LOT at f1346-1352.",
+   "listened": "no",
+   "fileOffsetSec": 2.0,
+   "gainEnvelope": [
+    [
+     1341,
+     -30
+    ],
+    [
+     1346,
+     -22
+    ],
+    [
+     1352,
+     -60
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-BUSH",
+   "shot": "B05-SH02",
+   "frame": 1342,
+   "anchorFrame": 1346,
+   "onsetSec": 0.14,
+   "brief": "Crisp bush rustle as Kong parts the leaves (f18).",
+   "id": "nature_bush-part-rustle_01",
+   "origin": "generated",
+   "path": "sfx/nature/nature_bush-part-rustle_01.wav",
+   "layer": "texture",
+   "gainDb": -14,
+   "durationFrames": 30,
+   "note": "Under narration: keep dV 18 or more.",
+   "listened": "no"
+  },
+  {
+   "cue": "AMB-LOT",
+   "shot": "B05-SH02",
+   "frame": 1346,
+   "anchorFrame": 1346,
+   "onsetSec": 0.0,
+   "brief": "Warm sunny afternoon: gentle birdsong, faint distant road hum, soft breeze; the release, held 2 s at the end.",
+   "id": "outdoor_lot-afternoon-birds_01",
+   "origin": "generated",
+   "path": "audio/outdoor/outdoor_lot-afternoon-birds_01.wav",
+   "layer": "ambience",
+   "gainDb": -22,
+   "durationFrames": 327,
+   "note": "Loop file 13.6 s. Fade in over 6 f with the bush parting; about +4 dB across the end hold from f1612. Runs to the last frame (f1672).",
+   "listened": "no",
+   "loop": true,
+   "fileOffsetSec": 0.0,
+   "gainEnvelope": [
+    [
+     1346,
+     -34
+    ],
+    [
+     1352,
+     -22
+    ],
+    [
+     1612,
+     -22
+    ],
+    [
+     1620,
+     -18
+    ],
+    [
+     1672,
+     -18
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-CAR-TICK",
+   "shot": "B05-SH03",
+   "frame": 1434,
+   "anchorFrame": 1434,
+   "onsetSec": 0.0,
+   "brief": "Car window/idle tick beside the friend in the parked car.",
+   "id": "vehicle_parked-cooling-ticks_01",
+   "origin": "generated",
+   "path": "sfx/vehicle/vehicle_parked-cooling-ticks_01.wav",
+   "layer": "texture",
+   "gainDb": -20,
+   "durationFrames": 36,
+   "note": "Three small cooling ticks.",
+   "listened": "no"
+  },
+  {
+   "cue": "SFX-STING-END",
+   "shot": "B05-SH04",
+   "frame": 1604,
+   "anchorFrame": 1604,
+   "onsetSec": 0.0,
+   "brief": "UT15: one dry two-note deadpan pizzicato sting, high to low, about 0.6 s, on the last word; then the 2 s warm hold.",
+   "id": "stinger_pizz-deadpan-drop_02",
+   "origin": "generated",
+   "path": "sfx/stinger/stinger_pizz-deadpan-drop_02.wav",
+   "layer": "accent",
+   "gainDb": -12,
+   "durationFrames": 24,
+   "note": "R2 (fixlist D-03), supersedes S-02: first note -12 dB under the last word (as before); second note moved from 0.25 to 0.30 s (f1613, after the voice ends at f1612) and raised to -1.5 dB. Same pizzicato take as SFX-PLUCK-HOOK and SFX-PLUCK-LR. Replaces stinger_pizz-deadpan-drop_01. Prominent cue: candidates in openCandidates.",
+   "listened": "no",
+   "gainEnvelope": [
+    [
+     1604,
+     -12
+    ],
+    [
+     1612,
+     -12
+    ],
+    [
+     1613,
+     -1.5
+    ]
+   ]
+  },
+  {
+   "cue": "SFX-CAR-TICK-END",
+   "shot": "B05-SH04",
+   "frame": 1636,
+   "anchorFrame": 1636,
+   "onsetSec": 0.0,
+   "brief": "Soft car idle tick in the hold as Kong stares blankly (brief Ending, UT15).",
+   "id": "vehicle_parked-cooling-ticks_01",
+   "origin": "generated",
+   "path": "sfx/vehicle/vehicle_parked-cooling-ticks_01.wav",
+   "layer": "texture",
+   "gainDb": -18,
+   "durationFrames": 36,
+   "note": "Same file as SFX-CAR-TICK; ends before f1672.",
+   "listened": "no"
+  }
+ ],
+ "swaps": [],
+ "exempt": [{"src": "EDU-EP49-SHORT-voice-mix-v1.wav", "reason": "Editor mix of the locked VOICE-R1 track (sound-mix.py)"}, {"src": "EDU-EP49-SHORT-draft-stem-v1.wav", "reason": "Editor bake of exactly the cue sheet sounds (sound-mix.py)"}],
+ "levels": {
+  "stems": {
+   "voice": "out/EDU-EP49-SHORT/stems/voice.wav",
+   "bed": "out/EDU-EP49-SHORT/stems/bed.wav",
+   "ambience": "out/EDU-EP49-SHORT/stems/ambience.wav",
+   "texture": "out/EDU-EP49-SHORT/stems/texture.wav",
+   "accent": "out/EDU-EP49-SHORT/stems/accent.wav"
+  },
+  "note": "EP08b defaults. Extra rows: B02 drop and B05 silent beat (30 or silent), B02 the \"ten minutes ago\" line (20), horn and ending sting as accents at voice level (both brush a word), end-hold ambience never above the voice. No bed gap rows: line gaps are 0.30-0.45 s, under the 0.5 s threshold.",
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 0.03,
+    "toSec": 7.79,
+    "min": 15
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 0.03,
+    "toSec": 7.79,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B01",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 0.03,
+    "toSec": 7.79,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 0.03,
+    "toSec": 7.79,
+    "min": 18
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 0.03,
+    "toSec": 7.79,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 8.15,
+    "toSec": 20.28,
+    "min": 15
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 8.15,
+    "toSec": 20.28,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 8.15,
+    "toSec": 20.28,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 8.15,
+    "toSec": 20.28,
+    "min": 18
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 8.15,
+    "toSec": 20.28,
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 20.64,
+    "toSec": 27.88,
+    "min": 15
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 20.64,
+    "toSec": 27.88,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B03",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 20.64,
+    "toSec": 27.88,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 20.64,
+    "toSec": 27.88,
+    "min": 18
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 20.64,
+    "toSec": 27.88,
+    "min": 12
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 28.24,
+    "toSec": 40.83,
+    "min": 15
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 28.24,
+    "toSec": 40.83,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B04",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 28.24,
+    "toSec": 40.83,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 28.24,
+    "toSec": 40.83,
+    "min": 18
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 28.24,
+    "toSec": 40.83,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 41.19,
+    "toSec": 44.19,
+    "min": 15
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 41.19,
+    "toSec": 44.19,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 41.19,
+    "toSec": 44.19,
+    "min": 18
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 41.19,
+    "toSec": 44.19,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 45.3,
+    "toSec": 53.3,
+    "min": 15
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 45.3,
+    "toSec": 53.3,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 45.3,
+    "toSec": 53.3,
+    "min": 18
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 45.3,
+    "toSec": 53.3,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "drop",
+    "fromSec": 19.35,
+    "toSec": 20.4,
+    "min": 30
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "drop",
+    "fromSec": 44.32,
+    "toSec": 44.55,
+    "min": 30
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "drop",
+    "fromSec": 44.32,
+    "toSec": 44.55,
+    "min": 30
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 44.55,
+    "toSec": 45.05,
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 53.45,
+    "toSec": 54.2,
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "peak",
+    "fromSec": 53.8,
+    "toSec": 55.75,
+    "min": 0
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 18.14,
+    "toSec": 20.28,
+    "min": 20
+   }
+  ]
+ },
+ "libraryChecks": [
+  {
+   "cue": "SFX-DING",
+   "candidate": "ui_notification-ding_01",
+   "result": "rejected",
+   "reason": "0.85 s with a broad low wash at about 100-400 Hz under the tones and a floor only 32 dB below peak; the brief asks for a crisp highlight ding. New take: clean 2.64 kHz bell, floor 89 dB down, 0.8 s."
+  }
+ ],
+ "openCandidates": [
+  {
+   "cue": "SFX-PLUCK-HOOK",
+   "picked": "/Users/mangkornkatawong/ReelsStore/library/sound/sfx/stinger/stinger_pizz-low-eerie_01.wav (D3)",
+   "alternatives": [
+    "/Users/mangkornkatawong/ReelsStore/library/sound/_raw/ep49_d_pluck-hook_b-bb2.wav"
+   ]
+  },
+  {
+   "cue": "SFX-STING-END",
+   "picked": "/Users/mangkornkatawong/ReelsStore/library/sound/sfx/stinger/stinger_pizz-deadpan-drop_02.wav (A4 to D4, second note at 0.30 s)",
+   "alternatives": [
+    "/Users/mangkornkatawong/ReelsStore/library/sound/_raw/ep49_d_sting_b-d4-a3.wav",
+    "/Users/mangkornkatawong/ReelsStore/library/sound/_raw/ep49_d_sting_c-a4-eb4.wav"
+   ]
+  },
+  {
+   "cue": "SFX-CAR-HORN",
+   "picked": "/Users/mangkornkatawong/ReelsStore/library/sound/sfx/vehicle/vehicle_car-horn-double-tap_01.wav",
+   "alternatives": [
+    "/Users/mangkornkatawong/ReelsStore/library/sound/_raw/ep49_car-horn_v3.wav (first two taps, 0.0-0.65 s)",
+    "/Users/mangkornkatawong/ReelsStore/library/sound/_raw/ep49_car-horn_v2.wav (three taps)"
+   ]
+  }
+ ]
+}

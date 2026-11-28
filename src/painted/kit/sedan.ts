@@ -173,9 +173,37 @@ export type CarOpts = {
    *  deck x <= -1.55) are painted before what is inside, not after: no line of sight to the open tub crosses them, and the rear deck painted
    *  after her ran as a pink line across her face through the glass (as `bonnetLens` found in BG2). Absent = every other lens exactly as before (B01-SH02 shows the same thin line; BG1's call). */
   bonnetBehind?: boolean;
+  /** EDU-EP49 W5.2 hard: the soft contact shadow (`paintSoftCarShadow`) instead of the hard rectangle pair. Absent = the shadow as before. */
+  softShadow?: boolean;
+  /** EDU-EP49 fix R1 (F-01): fair weather, no rain beads on the glass. Absent = the beads as before. */
+  dry?: boolean;
+  /** EDU-EP49 fix R1 (F-01, F-02): the near-side front window (the driver's, +z) is rolled down: no glass tint and no diagonal sheen streak
+   *  over the driver. Absent = the glass as before. */
+  clearDriverWindow?: boolean;
 };
 
 const ok = (q: Pt[]) => q.length >= 3;
+
+/** Rounded ground footprint (superellipse) of half sizes hx, hz, metres, car space. */
+const roundRect = (hx: number, hz: number, y: number, n = 36): V3[] => Array.from({length: n}, (_, i): V3 => {
+  const a = (i / n) * Math.PI * 2, cx = Math.cos(a), sz = Math.sin(a);
+  return [hx * Math.sign(cx) * Math.abs(cx) ** 0.45, y, hz * Math.sign(sz) * Math.abs(sz) ** 0.45];
+});
+/**
+ * Soft contact shadow (`CarOpts.softShadow`, EDU-EP49 W5.2 hard, 28 Nov 2026): three nested rounded footprints that darken toward the
+ * centre, then a dark contact patch under each tyre. Replaces the hard-edged rectangle pair, which read as a flat grey quad on a light
+ * ground once a tone lifted it. Colours go through the tone (`#121519` the shade, `#0d0f12` the tyre contact).
+ */
+const paintSoftCarShadow = (p: Painter, cw: YCam, T: Tone, S: number) => {
+  ([[2.75, 1.2, 34], [2.45, 1.02, 48], [2.15, 0.88, 70]] as const).forEach(([hx, hz, op], i) => {
+    const q = wp(cw, roundRect(hx, hz, 0.002 + i * 0.0005));
+    if (ok(q)) washAt(p, S + 1 + i * 3, T('#121519'), op, q, 0.45, 0.25);
+  });
+  for (const x of [CAR.wheelX, -CAR.wheelX]) for (const s of [1, -1]) {
+    const q = wp(cw, Array.from({length: 14}, (_, i): V3 => { const a = (i / 14) * Math.PI * 2; return [x + Math.cos(a) * 0.36, 0.004, s * 0.72 + Math.sin(a) * 0.14]; }));
+    if (ok(q)) washAt(p, S + 20 + (x > 0 ? 0 : 2) + (s > 0 ? 0 : 1), T('#0d0f12'), 120, q, 0.3, 0.2);
+  }
+};
 
 /** Picture silhouette of the whole car (hull of every body and greenhouse corner). */
 export const carSilhouette = (c: YCam): Pt[] => {
@@ -217,10 +245,13 @@ export const paintCarExterior = (p: Painter, cw: YCam, o: CarOpts = {}) => {
   // Boss W5.2 BG4: `c` sees the (sagged) body; `cw` the road, the contact shadow and the tyres (identical without `sag`)
   const c = o.sag ? sagCam(cw, o.sag) : cw;
   // contact shadow under the car, then the far-side wheels (seen under the sill from a low lens)
-  const sh = wp(cw, [[-2.4, 0.002, -1.0], [2.4, 0.002, -1.0], [2.4, 0.002, 1.0], [-2.4, 0.002, 1.0]]);
-  if (ok(sh)) washAt(p, S + 1, T('#121519'), 230, sh, 0.15, 0.2);
-  const core = wp(cw, [[-2.0, 0.003, -0.8], [2.0, 0.003, -0.8], [2.0, 0.003, 0.8], [-2.0, 0.003, 0.8]]);
-  if (ok(core)) hardFill(p, S + 2, T('#0d0f12'), core);
+  if (o.softShadow) paintSoftCarShadow(p, cw, T, S);
+  else {
+    const sh = wp(cw, [[-2.4, 0.002, -1.0], [2.4, 0.002, -1.0], [2.4, 0.002, 1.0], [-2.4, 0.002, 1.0]]);
+    if (ok(sh)) washAt(p, S + 1, T('#121519'), 230, sh, 0.15, 0.2);
+    const core = wp(cw, [[-2.0, 0.003, -0.8], [2.0, 0.003, -0.8], [2.0, 0.003, 0.8], [-2.0, 0.003, 0.8]]);
+    if (ok(core)) hardFill(p, S + 2, T('#0d0f12'), core);
+  }
   if (!o.bonnetLens) for (const x of [CAR.wheelX, -CAR.wheelX]) paintWheel(p, cw, x, -1, T, S + 10 + (x > 0 ? 0 : 5));
   // greenhouse interior seen through the glass (dark cabin, lighter toward the far-side windows), then what is inside
   const gfaces = greenhouseFaces().filter((f) => facing(c, f));
@@ -301,12 +332,14 @@ export const paintCarExterior = (p: Painter, cw: YCam, o: CarOpts = {}) => {
     windowPolys(f.kind).forEach((w, j) => {
       const wq = wp(c, w);
       if (!ok(wq)) return;
+      const open = o.clearDriverWindow && f.kind === 'glassR' && j === 0;
+      if (open) return;
       washAt(p, S + 150 + i * 4 + j, T(CAR.glass), o.glassOp ?? 70, wq, 0.05, 0.2);
       const [s0, s1, v0, v1] = WINDOWS[f.kind][j];
       const sm = s0 + (s1 - s0) * 0.62;
       const streak = wp(c, [ghPt(f.kind, sm, v0), ghPt(f.kind, sm + (s1 - s0) * 0.16, v0), ghPt(f.kind, sm - (s1 - s0) * 0.05, v1), ghPt(f.kind, sm - (s1 - s0) * 0.2, v1)]);
       if (ok(streak)) washAt(p, S + 170 + i * 4 + j, T('#b3c1d0'), 56, clipConvex(streak, wq), 0.2, 0.3);
-      for (let k = 0; k < 22; k++) {
+      for (let k = 0; k < (o.dry ? 0 : 22); k++) {
         const a = ghPt(f.kind, s0 + (s1 - s0) * hash(S + 200 + k * 3 + i * 97 + j * 31), v0 + (v1 - v0) * hash(S + 201 + k * 3 + i * 97 + j * 31));
         const b = [a[0], a[1] - 0.03 - 0.05 * hash(S + 202 + k), a[2]] as V3;
         const qa = camPoint(c, a), qb = camPoint(c, b);
