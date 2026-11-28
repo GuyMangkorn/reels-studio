@@ -1,0 +1,42 @@
+{
+ "B05-SH01": {
+  "hash": "00589c3fa1eb7567",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1372-1452",
+  "round": 1,
+  "blindRead": "Seated old woman, mouth wide open, tongue up; one bent arm raises a hand with the index finger up to her own mouth; the other holds a small cup on her lap.",
+  "userNote": "แก้มือยายที่ชี้หน่อย",
+  "noteResolved": true,
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B05-SH01-W56-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "The index tip stops at the chin line just under the open mouth; at phone size it still reads as pointing at the mouth, and can faintly read as a finger on the chin.",
+    "fix": "decided",
+    "fixNote": "Row note only; no fix round."
+   }
+  ]
+ },
+ "B05-SH03": {
+  "hash": "2324d24631ab7ffe",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1541-1597",
+  "round": 1,
+  "blindRead": "Old woman in profile on the bench holding a small cup in both hands on her lap, elbow bent back at the waist; behind her the boy looks, then drinks.",
+  "userNote": "แก้การงอแขนที่ถือแก้วของยายหน่อย",
+  "noteResolved": true,
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B05-SH03-W56-M1",
+    "severity": "M",
+    "class": "H",
+    "fault": "Her two mittens and the caption cover much of the small cup; the lid, straw and (when no caption covers it) green drink still identify it.",
+    "fix": "decided",
+    "fixNote": "Row note only; no fix round."
+   }
+  ]
+ }
+}

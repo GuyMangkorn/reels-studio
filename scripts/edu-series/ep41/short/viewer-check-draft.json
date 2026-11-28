@@ -1,0 +1,400 @@
+{
+ "B01-SH01": {
+  "hash": "3f4e6579ad9cc2d7",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f0-63",
+  "round": 1,
+  "blindRead": "A sweating boy sucks a huge red slush through a straw, eyes shut.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B01-SH01-D1-M1",
+    "severity": "M",
+    "class": "H",
+    "fault": "K01 covers the top of the 20.- sticker on the first frames.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B01-SH02": {
+  "hash": "18f3231a1dc02682",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f63-113",
+  "round": 1,
+  "blindRead": "The same boy keeps sucking; a small red ring flicks on his forehead.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B01-SH02-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "K02 lies on the cup lid (y about 1210-1230).",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B01-SH02-D1-M2",
+    "severity": "M",
+    "class": "R",
+    "fault": "The ring pulse is small and short.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B01-SH03": {
+  "hash": "8475ecdbb465ccad",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f113-230",
+  "round": 1,
+  "blindRead": "Bus stop: a boy drinks in the sun, an old woman sits in the shade; a no-drink sign pops up.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B01-SH04": {
+  "hash": "b0e4b91c88b86a1f",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f230-333",
+  "round": 1,
+  "blindRead": "The boy looks at the viewer, taps the 20 price and keeps his drink.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B02-SH01": {
+  "hash": "c65521b33eaa4101",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f333-455",
+  "round": 1,
+  "blindRead": "Three sips: bliss, then eyes open, then wide.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B02-SH02": {
+  "hash": "1bdfe6dec331eb3b",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f455-524",
+  "round": 1,
+  "blindRead": "A burst hits his forehead; he throws one hand to it and holds the cup up high, mouth open.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B02-SH02-D1-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "Cup crosses the face for a few frames on the way up (about f461).",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B02-SH02-D1-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "Cup ends above head height rather than wrist at temple.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B02-SH03": {
+  "hash": "1834398d8821e861",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f524-603",
+  "round": 1,
+  "blindRead": "Cutaway head: brain is normal, only the roof of the mouth frosts over.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B02-SH04": {
+  "hash": "6cb1e0053031eb9a",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f603-699",
+  "round": 1,
+  "blindRead": "Two yellow nerves meet and run to a small dial in the brain.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B02-SH05": {
+  "hash": "1c7d50633161304c",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f699-786",
+  "round": 1,
+  "blindRead": "The dial wavers, lands on the forehead lamp, and the forehead glows.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B03-SH01": {
+  "hash": "804b2e868a335002",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f786-834",
+  "round": 1,
+  "blindRead": "Over the boy's shoulder, a bus appears far down the road.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B03-SH01-D1-M1",
+    "severity": "M",
+    "class": "H",
+    "fault": "The cup is not visible in the back view.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B03-SH02": {
+  "hash": "34ca9f3ce21cfd74",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f834-881",
+  "round": 1,
+  "blindRead": "He drinks faster with both hands, glancing back toward the bus.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B03-SH02-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "The bus grows very little in this shot.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B03-SH03": {
+  "hash": "9f6c91f2f3c9fd4c",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f881-1049",
+  "round": 1,
+  "blindRead": "He keeps drinking as the bus nears; a book with a slush cup pops up and gets circled.",
+  "grade": "pass",
+  "findings": []
+ },
+ "B03-SH04": {
+  "hash": "e618c024cd2c02d0",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1049-1141",
+  "round": 1,
+  "blindRead": "The bus pulls in while he holds his head and keeps drinking.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B03-SH04-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "The bus approaches and leaves frame left; it is not seen passing behind him.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B03-SH04-D1-M2",
+    "severity": "M",
+    "class": "R",
+    "fault": "Watery red eyes are too small to read.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B04-SH01": {
+  "hash": "32f8dd83f1d5c65c",
+  "result": "fail",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1141-1200",
+  "round": 1,
+  "blindRead": "He relaxes and smiles; at first a dark oval patch sits on his hair.",
+  "grade": "fail",
+  "findings": [
+   {
+    "id": "B04-SH01-D1-C1",
+    "severity": "C",
+    "class": "A",
+    "fault": "Fading pain mark renders as a dark grey-mauve oval on the black hair (f1141 to about f1160); reads as a bald patch or hole.",
+    "fix": "decided",
+    "fixNote": "Owner boss-apply. Target: f1141-1170 show no grey or dark patch on hair or forehead; the fading mark is the red pain-star colour (centre R minus G at least 60) on forehead skin below the hairline, fading by alpha to zero by local 20, or is removed."
+   },
+   {
+    "id": "B04-SH01-D1-M2",
+    "severity": "M",
+    "class": "A",
+    "fault": "Forehead hand rests at the upper right of the head like a pad.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B04-SH02": {
+  "hash": "cd86c81b551f76f0",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1200-1335",
+  "round": 1,
+  "blindRead": "He lifts the cup in triumph, then happily drinks again.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B04-SH02-D1-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "Cup is raised only to head height, a weak trophy lift.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B04-SH03": {
+  "hash": "01fd8f53043c3c43",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1335-1372",
+  "round": 1,
+  "blindRead": "A big burst on the forehead, cold flash, eyes pop, straw drops from his mouth.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B04-SH03-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "K24 covers the clear lid and part of the straw; star, mouth and the gap below the lips stay clear.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B04-SH03-D1-M2",
+    "severity": "M",
+    "class": "H",
+    "fault": "The red slush left in the cup reads as a heart-shaped blob.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B05-SH01": {
+  "hash": "80d4209db0b0871e",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1372-1452",
+  "round": 1,
+  "blindRead": "The old woman opens wide, tongue up, pointing at her mouth; the boy holds his forehead.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B05-SH01-D1-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "The open mouth is very large and can read as a shout or a face-pull before the cutaway explains it.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B05-SH02": {
+  "hash": "1f71deb1300cdf8a",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1452-1541",
+  "round": 1,
+  "blindRead": "Cutaway: a warm tongue rises to the roof of the mouth and the frost softens.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B05-SH02-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "K27/K28 cross the paper shirt collar; nothing informative is covered.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B05-SH03": {
+  "hash": "2982ec982b7cdb6b",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1541-1597",
+  "round": 1,
+  "blindRead": "He looks at her, lowers his hand and goes back to drinking.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B05-SH03-D1-M1",
+    "severity": "M",
+    "class": "R",
+    "fault": "The chin-up turn away is hardly visible; the caption carries the misread.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B05-SH03-D1-M2",
+    "severity": "M",
+    "class": "H",
+    "fault": "The parked bus behind reads mostly as a plain beige box.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B06-SH01": {
+  "hash": "499355cf7236f0f4",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1597-1638",
+  "round": 1,
+  "blindRead": "He tips the cup for the last drop, then squeezes the empty cup and stares.",
+  "grade": "pass (2 M noted)",
+  "findings": [
+   {
+    "id": "B06-SH01-D1-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "About f1615-1621: during the swing down the cup and straw pass across the face and the straw leaves the lips.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   },
+   {
+    "id": "B06-SH01-D1-M2",
+    "severity": "M",
+    "class": "H",
+    "fault": "The crush reads as a pinched waist; the dome lid popping off is not seen.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B06-SH02": {
+  "hash": "1fad97356dc634e7",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1638-1675",
+  "round": 1,
+  "blindRead": "Holding his head, he climbs into a bus that has a no-drink sticker.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B06-SH02-D1-M1",
+    "severity": "M",
+    "class": "A",
+    "fault": "His legs show faintly through the glass door pane.",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B06-SH03": {
+  "hash": "adec6f9e87facce8",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1675-1737",
+  "round": 1,
+  "blindRead": "Inside, the driver turns and looks at the boy and his crushed cup.",
+  "grade": "pass (1 M noted)",
+  "findings": [
+   {
+    "id": "B06-SH03-D1-M1",
+    "severity": "M",
+    "class": "P",
+    "fault": "Large driver head (known from the look frames).",
+    "fix": "decided",
+    "fixNote": "Accepted (fast lane); row note only."
+   }
+  ]
+ },
+ "B06-SH04": {
+  "hash": "dc079027352cad79",
+  "result": "pass",
+  "still": "out/EDU-EP41-SHORT/clips/_draft_cut.mp4 f1737-1887",
+  "round": 1,
+  "blindRead": "The boy looks from the driver to the cup, lowers his hand and goes flat-faced.",
+  "grade": "pass",
+  "findings": []
+ }
+}
