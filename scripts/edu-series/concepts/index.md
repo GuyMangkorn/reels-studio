@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C184**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C190**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -144,5 +144,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C181 | ทำไมเห็นคนอื่นโดนเตะเป้า แล้วเราเสียวแปลบตาม (CAT04) | pitched | - | R31 | [C181.md](C181.md) |
 | C182 | ทำไมกิ้งก่าคาเมเลียนถึงเปลี่ยนสี (CAT01) | picked | EDU-EP50-SHORT | R31 | [C182.md](C182.md) |
 | C183 | ทำไมในอวกาศถึงร้องไห้แล้วน้ำตาไม่ไหล (wild card) (CAT01) | pitched | - | R31 | [C183.md](C183.md) |
+| C184 | ทำไมกระดาษบาดนิ้ว ถึงเจ็บกว่ามีดบาด (CAT01) | picked | - | R32 | [C184.md](C184.md) |
+| C185 | ทำไมกินกาแฟตอนเช้าแล้วปวดอึแทบจะทันที (CAT01) | picked | - | R32 | [C185.md](C185.md) |
+| C186 | ทำไมแปรงฟันเสร็จแล้วกินน้ำส้ม ถึงขมปี๋เหมือนยา (CAT01) | picked | - | R32 | [C186.md](C186.md) |
+| C187 | ทำไมอาบน้ำอุ่นทีไร ม่านห้องน้ำถึงพุ่งมาแปะขาทุกที (CAT01) | picked | - | R32 | [C187.md](C187.md) |
+| C188 | ทำไมเวลาจ้องท้องฟ้าแล้วเห็นเส้นใส ๆ ลอยไปมาในตา (wild card) (CAT01) | picked | - | R32 | [C188.md](C188.md) |
+| C189 | ทำไมซูเปอร์มาร์เก็ตถึงซ่อนนมกับไข่ไว้ลึกสุดหลังร้าน (CAT05) | pitched | - | R32 | [C189.md](C189.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
