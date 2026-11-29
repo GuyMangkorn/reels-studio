@@ -1,4 +1,4 @@
-import {BONE, H, SKIRT_LATE, bodyFrame, ikElbow, type CastDef, type FigAnchors, type FigPose, type Outfit} from './cast';
+import {BONE, H, SKIRT_LATE, bodyFrame, ikElbow, unionEdges, type CastDef, type FigAnchors, type FigPose, type Outfit} from './cast';
 import {INK, VD18, capsule, ell, flatFistAt, glaze, inkLine, limb, lineOf, modelPart, solid, toneOf, washAt} from './draw';
 import {hatFront} from './gear';
 import {CHIN, HEAD_SPAN, headOutline, type HeadStyle} from './head';
@@ -305,10 +305,18 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
     const p0 = part, l0 = line;
     part = p0 + 1;
     line = l0 + 1;
-    fill(o.longSleeves ? o.sleeve : skin, capsule(a.E, a.T, 0.056 * unit * sc, 0.046 * unit * sc), true, 4);
+    // `armShade.join` + long sleeves (opt-in; EDU-EP54 R1 FX54-13, AN15): the arm's top sinks by half its width so its round cap sits flush
+    // with the shirt's shoulder corner instead of standing out as a separate pill, and the whole arm is inked as ONE outline (the union of
+    // sleeve and forearm, cast.ts `unionEdges`), so no line crosses the elbow. Fills and seeds are the ones they had before.
+    const one = !!pose.armShade?.join && o.longSleeves && !sil;
+    const sdx = a.E[0] - a.Sh[0], sdy = a.E[1] - a.Sh[1], sdl = Math.hypot(sdx, sdy) || 1, sink = one ? Math.min(0.039 * unit * sc, sdl * 0.3) : 0;
+    const Sh: Pt = [a.Sh[0] + (sdx / sdl) * sink, a.Sh[1] + (sdy / sdl) * sink];
+    const lo = capsule(a.E, a.T, 0.056 * unit * sc, 0.046 * unit * sc), up = capsule(Sh, a.E, 0.078 * unit * sc, 0.07 * unit * sc);
+    fill(o.longSleeves ? o.sleeve : skin, lo, !one, 4);
     part = p0;
     line = l0;
-    fill(o.sleeve, capsule(a.Sh, a.E, 0.078 * unit * sc, 0.07 * unit * sc));
+    fill(o.sleeve, up, !one);
+    if (one) unionEdges(up, lo).forEach((run, i) => inkLine(p, seed * 1000 + 470 + (s === 1 ? 0 : 10) + i, run, {closed: false, weight: L ? VD18.lineOuter : 1.0, color: lineOf(toneOf(o.sleeve, L), L)}));
     part = p0 + 2;
     line = l0 + 2;
     const dx = a.T[0] - a.E[0], dy = a.T[1] - a.E[1], d = Math.hypot(dx, dy) || 1;

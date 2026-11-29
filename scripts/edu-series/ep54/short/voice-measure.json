@@ -1,0 +1,1005 @@
+{
+ "deliverable": "EDU-EP54-SHORT",
+ "script": "EDU-EP54-SCRIPT-R2",
+ "revision": "EDU-EP54-VOICE-R4 (VOICE-R3 with 37 f of silence inserted at frame 1674 and the end hold cut to 1792 f; no line changed)",
+ "timingStatus": "audio-measured on the assembled x1.00 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), RV r2 style with the ตี๋ tone clause; x1.00, no atempo (user pick, 29 Nov 2026); no script trim",
+ "casting": {
+  "NARR": "Kore",
+  "TEE": "Puck, L02 L03 L13 L17 L19 (L19 take picked in R3)",
+  "OWNER": "Algenib, L06",
+  "NEWBIE": "Fenrir, L08",
+  "NUN": "Sulafat, L12 L14"
+ },
+ "picks": {
+  "L02": "L02_TEE_t2",
+  "L03": "L03_TEE_t1",
+  "L06": "L06_OWNER_t2",
+  "L08": "L08_NEWBIE_t2",
+  "L12": "L12_NUN_t1",
+  "L13": "L13_TEE_t1",
+  "L14": "L14_NUN_t1",
+  "L17": "L17_TEE_t1",
+  "L19": "L19_TEE_t2"
+ },
+ "narratorTake": "narr-t3-tone.wav (take narr-t3; ตี๋ vowel pitch re-drawn in L05 and L16, voice-tone-fix.py)",
+ "lineGainDb": {
+  "L02": 1.7,
+  "L03": 3.1,
+  "L06": 0.2,
+  "L08": 0.4,
+  "L12": -0.5,
+  "L13": 1.1,
+  "L14": 2.3,
+  "L17": 0.8,
+  "L19": 0.7
+ },
+ "track": {
+  "file": "public/narration/EDU-EP54-SHORT-narration-v4.wav",
+  "store": "projects/edu/EDU/voice/ep54/",
+  "build": "scripts/edu-series/ep54/short/voice-recut-R4.py (on the voice-lock-build.py R3 track)",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gaps": {
+   "between lines": 0.26,
+   "before L07": 0.5,
+   "end hold": 1.27,
+   "added before L19": 1.233
+  },
+  "innerPausesShortenedSourceSec": {
+   "L03": [
+    [
+     0.69,
+     0.51,
+     0.3
+    ]
+   ],
+   "L05": [
+    [
+     1.39,
+     0.45,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     1.88,
+     0.34,
+     0.22
+    ]
+   ],
+   "L10": [
+    [
+     1.34,
+     0.37,
+     0.22
+    ]
+   ],
+   "L11": [
+    [
+     0.72,
+     0.31,
+     0.22
+    ],
+    [
+     1.79,
+     0.47,
+     0.22
+    ]
+   ],
+   "L15": [
+    [
+     1.01,
+     0.39,
+     0.22
+    ]
+   ],
+   "L18": [
+    [
+     0.46,
+     0.66,
+     0.45
+    ]
+   ],
+   "L19": [
+    [
+     0.34,
+     0.35,
+     0.18
+    ]
+   ]
+  },
+  "speechEndSec": 58.46,
+  "totalSec": 59.733,
+  "narratorSpeechSec": 32.85,
+  "characterSpeechSec": 18.36,
+  "samplePeak": 0.818,
+  "loudness": {
+   "integratedLUFS": -16.0,
+   "LRA": 2.6,
+   "truePeakDBFS": -1.7
+  },
+  "totalFrames30": 1792,
+  "recut": {
+   "from": "public/narration/EDU-EP54-SHORT-narration-v3.wav",
+   "insertSilenceAtFrame": 1674,
+   "insertFrames": 37,
+   "endHoldSec": 1.27
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 3.99,
+  "characterSyllablesPerSec": 3.32,
+  "basis": "script syllable counts over line spans (inner pauses included)"
+ },
+ "speakingShare": {
+  "characterShareOfSpeech": 0.359,
+  "method": "sum of line lengths, gaps and hold excluded"
+ },
+ "lengthCheck": {
+  "totalSec": 59.733,
+  "target": "about 50-60 s",
+  "limit": "63.0 s, waived by the user for this read"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 2.17,
+   "length": 2.14,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     0.49,
+     0.57
+    ],
+    [
+     0.79,
+     0.92
+    ],
+    [
+     1.01,
+     1.1
+    ]
+   ]
+  },
+  "L02": {
+   "who": "TEE",
+   "start": 2.49,
+   "end": 4.42,
+   "length": 1.93,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     3.82,
+     3.98
+    ]
+   ]
+  },
+  "L03": {
+   "who": "TEE",
+   "start": 4.74,
+   "end": 7.15,
+   "length": 2.42,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     4.97,
+     5.29
+    ],
+    [
+     5.41,
+     5.7
+    ],
+    [
+     5.93,
+     6.02
+    ]
+   ]
+  },
+  "L04": {
+   "who": "NARR",
+   "start": 7.47,
+   "end": 10.53,
+   "length": 3.06,
+   "activeRmsDb": -12.5,
+   "pausesTrackSec": [
+    [
+     7.61,
+     7.69
+    ],
+    [
+     8.0,
+     8.24
+    ],
+    [
+     8.63,
+     8.72
+    ],
+    [
+     9.64,
+     9.76
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 10.85,
+   "end": 15.4,
+   "length": 4.55,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     11.86,
+     11.95
+    ],
+    [
+     12.21,
+     12.43
+    ],
+    [
+     12.54,
+     12.63
+    ],
+    [
+     12.97,
+     13.19
+    ],
+    [
+     13.91,
+     14.02
+    ],
+    [
+     14.4,
+     14.63
+    ],
+    [
+     14.77,
+     14.88
+    ],
+    [
+     15.12,
+     15.22
+    ]
+   ]
+  },
+  "L06": {
+   "who": "OWNER",
+   "start": 15.72,
+   "end": 19.28,
+   "length": 3.55,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     16.25,
+     16.4
+    ],
+    [
+     17.18,
+     17.41
+    ],
+    [
+     17.49,
+     17.66
+    ],
+    [
+     18.04,
+     18.15
+    ],
+    [
+     18.22,
+     18.38
+    ],
+    [
+     18.68,
+     18.81
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "start": 19.84,
+   "end": 22.05,
+   "length": 2.21,
+   "activeRmsDb": -15.0,
+   "pausesTrackSec": [
+    [
+     20.01,
+     20.15
+    ],
+    [
+     21.67,
+     21.77
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NEWBIE",
+   "start": 22.37,
+   "end": 23.75,
+   "length": 1.39,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": [
+    [
+     22.74,
+     22.85
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 24.07,
+   "end": 28.36,
+   "length": 4.29,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     25.27,
+     25.35
+    ],
+    [
+     25.47,
+     25.56
+    ],
+    [
+     25.92,
+     26.14
+    ],
+    [
+     27.37,
+     27.63
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "start": 28.68,
+   "end": 31.39,
+   "length": 2.71,
+   "activeRmsDb": -13.0,
+   "pausesTrackSec": [
+    [
+     29.69,
+     29.79
+    ],
+    [
+     29.99,
+     30.21
+    ],
+    [
+     31.11,
+     31.25
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 31.71,
+   "end": 35.21,
+   "length": 3.5,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     32.4,
+     32.62
+    ],
+    [
+     33.38,
+     33.6
+    ],
+    [
+     34.56,
+     34.64
+    ],
+    [
+     34.82,
+     34.91
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NUN",
+   "start": 35.53,
+   "end": 36.92,
+   "length": 1.39,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": []
+  },
+  "L13": {
+   "who": "TEE",
+   "start": 37.24,
+   "end": 38.84,
+   "length": 1.6,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     37.83,
+     38.03
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NUN",
+   "start": 39.16,
+   "end": 41.26,
+   "length": 2.1,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     39.85,
+     40.13
+    ],
+    [
+     40.63,
+     40.71
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 41.58,
+   "end": 46.41,
+   "length": 4.83,
+   "activeRmsDb": -14.3,
+   "pausesTrackSec": [
+    [
+     41.95,
+     42.07
+    ],
+    [
+     42.16,
+     42.27
+    ],
+    [
+     42.56,
+     42.78
+    ],
+    [
+     43.06,
+     43.14
+    ],
+    [
+     44.4,
+     44.5
+    ],
+    [
+     44.83,
+     45.12
+    ]
+   ]
+  },
+  "L16": {
+   "who": "NARR",
+   "start": 46.73,
+   "end": 49.3,
+   "length": 2.57,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     48.03,
+     48.13
+    ]
+   ]
+  },
+  "L17": {
+   "who": "TEE",
+   "start": 49.62,
+   "end": 52.26,
+   "length": 2.64,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     49.82,
+     50.19
+    ],
+    [
+     50.85,
+     51.18
+    ]
+   ]
+  },
+  "L18": {
+   "who": "NARR",
+   "start": 52.58,
+   "end": 55.57,
+   "length": 2.99,
+   "activeRmsDb": -13.0,
+   "pausesTrackSec": [
+    [
+     53.01,
+     53.46
+    ],
+    [
+     54.08,
+     54.45
+    ],
+    [
+     54.77,
+     54.86
+    ]
+   ]
+  },
+  "L19": {
+   "who": "TEE",
+   "start": 57.12,
+   "end": 58.46,
+   "length": 1.34,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     57.43,
+     57.61
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ลิฟต์",
+    "onsetSec": 0.22,
+    "match": 0.8
+   },
+   {
+    "line": "L01",
+    "word": "กระจก",
+    "onsetSec": 0.98,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "บานใหญ่",
+    "onsetSec": 1.58,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "โอ๊ย",
+    "onsetSec": 2.49,
+    "match": 0.75
+   },
+   {
+    "line": "L02",
+    "word": "ช้า",
+    "onsetSec": 3.18,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "เต่า",
+    "onsetSec": 3.82,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "เอ๊ะ",
+    "onsetSec": 4.74,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ผม",
+    "onsetSec": 5.89,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ทรงดี",
+    "onsetSec": 6.03,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "นี่",
+    "onsetSec": 7.47,
+    "match": 0.33
+   },
+   {
+    "line": "L04",
+    "word": "ตี๋",
+    "onsetSec": 7.47,
+    "match": 0.33
+   },
+   {
+    "line": "L04",
+    "word": "สามวิ",
+    "onsetSec": 8.98,
+    "match": 0.4
+   },
+   {
+    "line": "L04",
+    "word": "ลืมเลย",
+    "onsetSec": 9.92,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L05",
+    "word": "เรื่องเล่า",
+    "onsetSec": 10.94,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ตึก",
+    "onsetSec": 12.3,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "บ่น",
+    "onsetSec": 13.36,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ตี๋",
+    "onsetSec": 14.74,
+    "match": 0.67
+   },
+   {
+    "line": "L05",
+    "word": "เป๊ะ",
+    "onsetSec": 14.96,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "เปลี่ยน",
+    "onsetSec": 15.72,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ขายตึก",
+    "onsetSec": 17.41,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "เด็กใหม่",
+    "onsetSec": 19.84,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "จิตวิทยา",
+    "onsetSec": 20.63,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ยกมือ",
+    "onsetSec": 21.43,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ติดกระจก",
+    "onsetSec": 22.37,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ที่รอ",
+    "onsetSec": 22.92,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ส่องหน้า",
+    "onsetSec": 24.48,
+    "match": 0.88
+   },
+   {
+    "line": "L09",
+    "word": "แอบ",
+    "onsetSec": 26.02,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ลืมบ่น",
+    "onsetSec": 27.7,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ไม่ได้",
+    "onsetSec": 28.79,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "เร็วขึ้น",
+    "onsetSec": 29.07,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "เงียบ",
+    "onsetSec": 30.75,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L11",
+    "word": "กระจก",
+    "onsetSec": 31.78,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "อีกงาน",
+    "onsetSec": 32.76,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "สำคัญ",
+    "onsetSec": 33.66,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ตี๋",
+    "onsetSec": 34.58,
+    "match": 0.67
+   },
+   {
+    "line": "L12",
+    "word": "น้อง",
+    "onsetSec": 35.53,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ขอกระจก",
+    "onsetSec": 35.72,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "พี่",
+    "onsetSec": 37.24,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "เซ็ตผม",
+    "onsetSec": 37.36,
+    "match": 0.83
+   },
+   {
+    "line": "L14",
+    "word": "เปล่า",
+    "onsetSec": 39.16,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ถอยออก",
+    "onsetSec": 40.29,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ลิฟต์แคบ",
+    "onsetSec": 41.58,
+    "match": 0.62
+   },
+   {
+    "line": "L15",
+    "word": "กระจก",
+    "onsetSec": 42.61,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "รถเข็น",
+    "onsetSec": 44.21,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ข้างหลัง",
+    "onsetSec": 45.25,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ถอยออก",
+    "onsetSec": 45.89,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ถอยออก",
+    "onsetSec": 47.08,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "เนียน",
+    "onsetSec": 47.6,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ตี๋",
+    "onsetSec": 48.02,
+    "match": 0.67
+   },
+   {
+    "line": "L16",
+    "word": "เข้าซอง",
+    "onsetSec": 48.62,
+    "match": 0.86
+   }
+  ],
+  "B04": [
+   {
+    "line": "L17",
+    "word": "ค่อยยัง",
+    "onsetSec": 50.19,
+    "match": 0.57
+   },
+   {
+    "line": "L17",
+    "word": "กระจก",
+    "onsetSec": 50.97,
+    "match": 0.4
+   },
+   {
+    "line": "L17",
+    "word": "ว่าง",
+    "onsetSec": 51.39,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "ประตูปิด",
+    "onsetSec": 52.58,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "ชั้นเมื่อกี้",
+    "onsetSec": 52.97,
+    "match": 0.83
+   },
+   {
+    "line": "L18",
+    "word": "ตี๋",
+    "onsetSec": 54.55,
+    "match": 0.67
+   },
+   {
+    "line": "L19",
+    "word": "เฮ้ย",
+    "onsetSec": 57.12,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "เลยชั้น",
+    "onsetSec": 57.61,
+    "match": 0.71,
+    "source": "energy: end of the L19 pause"
+   },
+   {
+    "line": "L19",
+    "word": "แล้ว",
+    "onsetSec": 58.05,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมลิฟต์ชอบติดกระจกเงาบานใหญ่",
+   "whisper": "ทำไมลิฟท์ชอบติดกระจกเงาบานใหญ่",
+   "ratio": 0.97
+  },
+  "L02": {
+   "expected": "โอ๊ย ลิฟต์อะไร ช้าเป็นเต่า",
+   "whisper": "โอ้ยลิฟต์อะไรช้าเป็นเต่า",
+   "ratio": 0.96
+  },
+  "L03": {
+   "expected": "เอ๊ะ วันนี้ผมทรงดีแฮะ",
+   "whisper": "เอ๊ะวันนี้ผมทรงดีฮะ",
+   "ratio": 0.97
+  },
+  "L04": {
+   "expected": "นี่ตี๋ บ่นลิฟต์ช้าได้สามวิ แล้วก็ลืมเลย",
+   "whisper": "นิติบ่นลิฟท์ชาร์จได้3วิแล้วก็ลืมเลย",
+   "ratio": 0.78
+  },
+  "L05": {
+   "expected": "มีเรื่องเล่าคลาสสิกว่า ตึกนึง คนบ่นลิฟต์ช้า เหมือนตี๋เป๊ะ",
+   "whisper": "มีเรื่องเล่าคลาสสิกว่าตึกหนึ่งคนบ่นลิฟท์ช้าเหมือนตีเป๊ะ",
+   "ratio": 0.95
+  },
+  "L06": {
+   "expected": "เปลี่ยนลิฟต์ใหม่เหรอ ขายตึกก่อนดีกว่า",
+   "whisper": "เปลี่ยนลิฟต์ใหม่เหรอขายตึกก่อนดีกว่า",
+   "ratio": 1.0
+  },
+  "L07": {
+   "expected": "เด็กใหม่สายจิตวิทยาเลยยกมือ",
+   "whisper": "เด็กใหม่สายจิตวิทยาเลยยกมือ",
+   "ratio": 1.0
+  },
+  "L08": {
+   "expected": "ติดกระจกตรงที่รอลิฟต์สิครับ",
+   "whisper": "ติดกระจกตรงที่รอลิฟท์สิครับ",
+   "ratio": 0.96
+  },
+  "L09": {
+   "expected": "คนมัวแต่ส่องหน้าตัวเอง แอบส่องคนข้าง ๆ จนลืมบ่น",
+   "whisper": "คนมัวแต่สองหน้าตัวเองแอบสองคนข้างๆจนลืมบ่น",
+   "ratio": 0.98
+  },
+  "L10": {
+   "expected": "ลิฟต์ไม่ได้เร็วขึ้นสักวิ แต่เสียงบ่นเงียบกริบ",
+   "whisper": "ลิปไม่ได้เร็วขึ้นสักวิแต่เสียงบนเงียบกริบ",
+   "ratio": 0.94
+  },
+  "L11": {
+   "expected": "แต่กระจกในลิฟต์ มีอีกงาน ที่สำคัญกว่าทรงผมตี๋",
+   "whisper": "แต่กระจกในลิฟต์มีอีกงานที่สำคัญกว่าทรงผมตี",
+   "ratio": 0.99
+  },
+  "L12": {
+   "expected": "น้อง ขอกระจกหน่อยนะ",
+   "whisper": "น้องขอกระจกหน่อยนะ",
+   "ratio": 1.0
+  },
+  "L13": {
+   "expected": "พี่จะเซ็ตผมด้วยเหรอครับ",
+   "whisper": "พี่จะเซตผมด้วยเหรอครับ",
+   "ratio": 0.98
+  },
+  "L14": {
+   "expected": "เปล่า พี่จะถอยออก",
+   "whisper": "เปล่าพี่จะถอยออก",
+   "ratio": 1.0
+  },
+  "L15": {
+   "expected": "ในลิฟต์แคบ ๆ กระจกมีไว้ให้คนนั่งรถเข็น ดูข้างหลังตอนถอยออก",
+   "whisper": "ในลิปแคบๆกระจกมีไว้ให้คนนั่งรถเข็นดูข้างหลังตอนถอยออก",
+   "ratio": 0.96
+  },
+  "L16": {
+   "expected": "พี่เขาถอยออกเนียนกว่าตี๋ถอยรถเข้าซองอีก",
+   "whisper": "พี่เขาถอยออกเนียนกว่าตีถอยรถเข้าสองอีก",
+   "ratio": 0.96
+  },
+  "L17": {
+   "expected": "ค่อยยังชั่ว กระจกว่างแล้ว",
+   "whisper": "ข้อยอย่างชั่วข้าจกว่างแล้ว",
+   "ratio": 0.72
+  },
+  "L18": {
+   "expected": "ประตูปิด ชั้นเมื่อกี้ ชั้นตี๋เองแหละ",
+   "whisper": "ประตูปิดฉันเมื่อกี้ฉันตี่เองแหละ",
+   "ratio": 0.88
+  },
+  "L19": {
+   "expected": "เฮ้ย! เลยชั้นแล้ว!",
+   "whisper": "เฮ้ย!เลยฉันแล้ว!",
+   "ratio": 0.9
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -30 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}
