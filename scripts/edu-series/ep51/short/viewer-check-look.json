@@ -1,0 +1,117 @@
+{
+ "LF-BRAIN": {
+  "hash": "f30c7620a6be297d",
+  "result": "pass"
+ },
+ "LF-LINEUP": {
+  "hash": "4c4698368ce69f0e",
+  "result": "pass"
+ },
+ "LF-SOFA": {
+  "hash": "894906d1fce8a9cf",
+  "result": "pass"
+ },
+ "LF-TORSO": {
+  "hash": "f7dcab5bb35123aa",
+  "result": "pass"
+ },
+ "LS-CLIP-BALL-AFTER": {
+  "hash": "f278a500dd9b73a6",
+  "result": "pass"
+ },
+ "LS-CLIP-BALL-FREEZE": {
+  "hash": "14450326ba6878f6",
+  "result": "pass"
+ },
+ "LS-CLIP-BALL-HIT": {
+  "hash": "d57129054022bc30",
+  "result": "pass"
+ },
+ "LS-CLIP-CAT-AFTER": {
+  "hash": "f144603feb258f01",
+  "result": "pass"
+ },
+ "LS-CLIP-CAT-LAND": {
+  "hash": "350c30a3d710a635",
+  "result": "pass"
+ },
+ "LS-CLIP-CAT-LEAP": {
+  "hash": "acb99ca2803eb72d",
+  "result": "pass"
+ },
+ "LS-CLIP-CAT-PERCH": {
+  "hash": "d20955a257bbdb17",
+  "result": "pass"
+ },
+ "LS-JAY-CURL": {
+  "hash": "1f210fcc7deb9d6b",
+  "result": "pass"
+ },
+ "LS-JAY-SIT": {
+  "hash": "7cc944a84bd4a825",
+  "result": "pass"
+ },
+ "LS-JAY-SIT-Q30": {
+  "hash": "3ff45c2edaa9c18f",
+  "result": "pass"
+ },
+ "LS-JAY-SPILL": {
+  "hash": "85b4712323423eb4",
+  "result": "pass"
+ },
+ "LS-JAY-WINCE": {
+  "hash": "316300a4a3299870",
+  "result": "pass"
+ },
+ "SP51-3-S1": {
+  "hash": "eb8678acbba7a50e",
+  "result": "pass"
+ },
+ "_findings": [
+  "C LF-TORSO: H/R no nerve wire is readable at 270 px joining the two lowered dots to the belly; only a dashed centre line and the navel ring show, so 'wire still plugged in at the belly' (row and caption) does not read",
+  "M LF-TORSO: figure reads as a front-sitting doll more than a fetus; dots small and pale",
+  "M SP51-3-S1: two dots by the kidneys are small and pale on pale skin; same doll read",
+  "M LF-SOFA: Jay upright not slouched, wince small, long thin neck; phone insert covers his side and arm",
+  "M LF-BRAIN: phone small and nearly touching the nose; white outline on hair spikes reads cut-out",
+  "M LF-LINEUP: spot faint on the tan wall; Jay's open mouth can read as a yawn or shout; set plain with empty upper half (UT12)",
+  "M LS-JAY-SIT / LS-JAY-SIT-Q30: upright perch more than relaxed; phone held low at the side; bowl hand mostly hidden; long thin neck",
+  "M LS-JAY-WINCE: long thin neck, shoulders not raised",
+  "M LS-JAY-SPILL: bowl stands upright and clean on the rug (reads as placed, not dropped); spill on lap is a translucent patch",
+  "M LS-JAY-CURL: arm is a flat straight bar on the back; hips a separate grey ball with shoes beside it; round hair loses Jay's spikes; small stray strokes above the back cushions",
+  "M LS-CLIP-CAT-PERCH: thighs read as a tube skirt, seated contact weak; cat floats slightly beside the shoulder",
+  "M LS-CLIP-CAT-LEAP: cat overlaps the owner's chin and chest",
+  "M LS-CLIP-CAT-LAND: burst hides most of the cat (ears and tail only); the mug disappears",
+  "M LS-CLIP-CAT-AFTER: only a slight bend; hands clutch high, near the chest; mug gone"
+ ],
+ "_findings_r1": [
+  "C LF-BRAIN: insert head is pale peach, Jay is brown; the push-in dissolve reads as another person (brief INSERT-BRAIN colour #f1d9c4; Film decision)",
+  "C LF-LINEUP: Jay's jolt and the spot do not read at 270 px; all four look alike, 'one in four' fails the B03-SH03 acceptance",
+  "C LF-TORSO: baby reads as a snowman/doll (detached head, plain circle for womb); wires and ghost rings nearly invisible",
+  "C LS-CLIP-CAT (PERCH, LEAP, LAND, AFTER): owner reads as standing in front of the sofa, so there is no lap for the cat",
+  "M LF-SOFA: Jay upright, not slouched; seat contact weak; long thin neck, no raised shoulders; wince small",
+  "M LF-SOFA: white steam strokes read as a cable from phone to bowl; card does not connect to his phone; sleeves detach from torso",
+  "M LF-SOFA: lamp is a blank cream disc at the edge, bare rug fills lower third, evening barely reads (UT01, UT04, UT12)",
+  "M LF-BRAIN: phone glyph covers the nose, mouth line pokes past the profile",
+  "M LF-LINEUP: eyes front rather than on the phones; chair floor slabs read as cardboard; much empty cream (UT03)",
+  "M LF-TORSO: arm bar crosses the kidneys and clutters the organ read",
+  "M LS-CLIP-CAT-LEAP: cat cut by the card's right edge; dashed trail on the edge reads as an artifact",
+  "M LS-CLIP-CAT: owner's raised arm waves at nothing; arms in AFTER loop with no elbows",
+  "M LS-CLIP-BALL: red sliver beside player 7's shirt; AFTER stars cut at left edge, far kicker floats",
+  "M stills: w31 LS-CLIP-CAT-LAND.png is stale (raised arm on the other side from current code); sheet-clips.png and sheet-fixes.png do not match the current PNGs; re-render before publishing"
+ ],
+ "_round": {
+  "date": "2026-11-28",
+  "round": 1,
+  "rows": "EDU-EP51-BOARD-R1 (look entries not yet in review-rows.json)",
+  "stills": "out/edu51/looks/w31/",
+  "thumbnails": {
+   "SET-SOFA": "T1",
+   "INSERT-BRAIN": "T1",
+   "SET-LINEUP": "T2",
+   "INSERT-TORSO": "T1"
+  },
+  "excluded": [
+   "LS-JAY-CURL (being rebuilt)"
+  ]
+ }
+}
