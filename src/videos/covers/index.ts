@@ -31,6 +31,7 @@ import {EDU38_COVER_STYLE, EDU38_COVERS, EDU38_PICS} from './edu-ep38';
 import {EDU47_COVER_STYLE, EDU47_COVERS, EDU47_PICS} from './edu-ep47';
 import {EDU41_COVER_STYLE, EDU41_COVERS, EDU41_PICS} from './edu-ep41';
 import {EDU50_COVER_STYLE, EDU50_COVERS, EDU50_PICS} from './edu-ep50';
+import {EDU51_COVER_STYLE, EDU51_COVERS, EDU51_PICS} from './edu-ep51';
 import {EDU48_COVER_STYLE, EDU48_COVERS, EDU48_PICS} from './edu-ep48';
 import {EDU49_COVER_STYLE, EDU49_COVERS, EDU49_PICS} from './edu-ep49';
 import {EG_COVER_STYLE, EG_COVERS} from './everyone-gone';
@@ -122,6 +123,8 @@ const covers: EpisodeVideos = {
     coversVideo('EDU-EP49-SHORT', EDU49_COVERS, EDU49_COVER_STYLE),
     {...coversVideo('EDU-EP50-SHORT-PIC', EDU50_PICS, EDU50_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
     {...coversVideo('EDU-EP50-SHORT', EDU50_COVERS, EDU50_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    {...coversVideo('EDU-EP51-SHORT-PIC', EDU51_PICS, EDU51_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    {...coversVideo('EDU-EP51-SHORT', EDU51_COVERS, EDU51_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
   ],
 };
 export default covers;

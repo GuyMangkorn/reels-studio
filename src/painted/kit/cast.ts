@@ -173,6 +173,8 @@ export type FigPose = {
    * front view takes it as `crouch`). `run`: run phase in cycles (profile stride, flight bounce; the front view lifts alternate feet).
    */
   sit?: number;
+  /** Front `sit` only, 0..1: the knees pull in until they touch (a cringe or a jolt), the hips and ankles stay. Default absent/0 = drawn as before (EDU-EP51, 28 Nov 2026). */
+  kneesIn?: number;
   floorSit?: number;
   kneel?: number;
   squat?: number;
@@ -303,7 +305,7 @@ export const shoulderHeight = (def: CastDef, crouch = 0): number => {
 };
 
 /** Fields of a pose that decide the body frame (hip height, torso tilt, leg mode). */
-export type BodyFields = Pick<FigPose, 'crouch' | 'bend' | 'walk' | 'stride' | 'lean' | 'rise' | 'sit' | 'floorSit' | 'kneel' | 'squat' | 'run' | 'runMix' | 'lift'>;
+export type BodyFields = Pick<FigPose, 'crouch' | 'bend' | 'walk' | 'stride' | 'lean' | 'rise' | 'sit' | 'floorSit' | 'kneel' | 'squat' | 'run' | 'runMix' | 'lift' | 'kneesIn'>;
 export type BodyFrame = {
   hip0: number; shV: number; hipV: number; hipU: number; tScale: number; rise: number; tilt: number; lift: number;
   /** Crouch after the front-view squat mapping, 0..1. */
@@ -339,7 +341,7 @@ export const bodyFrame = (def: CastDef, pose: BodyFields & {view: FigPose['view'
   const walk = pose.walk;
   const ph = walk === undefined ? 0 : walk * Math.PI * 2;
   const bob = walk === undefined ? 0 : 0.018 * Math.abs(Math.sin(ph)) * (pose.stride ?? 1);
-  const mode = m ? modeLegs({hip0, ankleV, L1: hip0 - knee0, L2: knee0 - ankleV}, profile ? 'profile' : 'front', m.kind === 'run' ? {kind: 'run', amount: m.amount * Math.PI * 2, mix: def.outfit.skirt ? Math.min(pose.runMix ?? 1, SARONG_STEP) : pose.runMix} : m) : undefined;
+  const mode = m ? modeLegs({hip0, ankleV, L1: hip0 - knee0, L2: knee0 - ankleV}, profile ? 'profile' : 'front', m.kind === 'run' ? {kind: 'run', amount: m.amount * Math.PI * 2, mix: def.outfit.skirt ? Math.min(pose.runMix ?? 1, SARONG_STEP) : pose.runMix} : m.kind === 'sit' && pose.kneesIn ? {...m, kneesIn: pose.kneesIn} : m) : undefined;
   const hipDrop = 0.47 * c * (Ht / 1.7) + bob;
   return {
     hip0, shV, c, bend, ph, bob, mode,

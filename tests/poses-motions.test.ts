@@ -488,3 +488,24 @@ test('every posed hand is attached to the end of its arm: the painted hand sits 
     }
   }
 });
+
+test('front sit kneesIn: 0 paints the same mark list as absent; 1 brings the knees together and keeps hips and ankles', () => {
+  for (const def of [PEOPLE['man-spiky'], PEOPLE['woman-bob']]) {
+    const plain: FigPose = {view: 'front', face: NEUTRAL, sit: 1};
+    const a = recorder(), b = recorder();
+    drawFigure(makePainter(a.brush, {t: 0, frame: 0}), def, g, unit, plain, 0.4, 5);
+    drawFigure(makePainter(b.brush, {t: 0, frame: 0}), def, g, unit, {...plain, kneesIn: 0}, 0.4, 5);
+    assert.ok(a.log.length > 50);
+    assert.deepEqual(b.log, a.log, `kneesIn 0`);
+  }
+  const d = {hip0: 0.71, ankleV: 0.038, L1: 0.336, L2: 0.336};
+  const base = modeLegs(d, 'front', {kind: 'sit', amount: 1}), zero = modeLegs(d, 'front', {kind: 'sit', amount: 1, kneesIn: 0}), inn = modeLegs(d, 'front', {kind: 'sit', amount: 1, kneesIn: 1});
+  assert.deepEqual(zero, base);
+  inn.legs.forEach((l, i) => {
+    assert.ok(Math.abs(l.knee[0]) < Math.abs(base.legs[i].knee[0]) - 0.05, 'knees move in');
+    assert.ok(Math.abs(l.knee[0]) >= 0.05, 'knee discs meet, not cross');
+    assert.deepEqual([l.hip, l.ankle, l.knee[1]], [base.legs[i].hip, base.legs[i].ankle, base.legs[i].knee[1]]);
+  });
+  // profile ignores it
+  assert.deepEqual(modeLegs(d, 'profile', {kind: 'sit', amount: 1, kneesIn: 1}), modeLegs(d, 'profile', {kind: 'sit', amount: 1}));
+});
