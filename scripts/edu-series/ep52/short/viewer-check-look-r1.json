@@ -1,0 +1,131 @@
+{
+ "LF-GUT": {
+  "hash": "825048326a1db392",
+  "result": "fail",
+  "findings": [
+   "reads as: cartoon digestive tract with a tiny worker in the stomach pulling something and a spark running down a dashed line",
+   "H-C: bell does not read (small mustard wedge, edge-on). Enlarge to about 2.2x (~100 px wide at 1080), draw dome, flared rim, clapper, ring arcs, brighter yellow",
+   "R-C: large-intestine squeeze is not visible (outline unchanged, only faint ticks). Pinch the right descending colon about 35% at bell height, bulge above and below",
+   "H-C: worker, lever and box too small to read as a lever pull at phone size (UT02). Scale the group about 1.6x inside the stomach, lever about 3x thicker with a knob",
+   "R-C: tube ends are flat cuts: small-intestine lower end does not join the large intestine, ascending-colon bottom ends open. Join SI to colon lower left and round the cecum",
+   "P-C: background panel does not fill the frame: lighter/darker band about 108 px at top and strip about 27 px at right (UT03). Extend the backdrop past 1080x1920",
+   "R-M: main frame colours are duller than thumbnail T1; match T1",
+   "R-M: dashed signal wire is faint"
+  ]
+ },
+ "LF-GUT-T1": {
+  "hash": "8ba4ae04df878339",
+  "result": "pass",
+  "findings": [
+   "picked: whole chain stomach, small intestine, large intestine is visible; shares the finished-frame faults"
+  ]
+ },
+ "LF-GUT-T2": {
+  "hash": "0d9241c77311d478",
+  "result": "pass",
+  "findings": [
+   "not picked. R-M: spark and wire nearly vanish on cream"
+  ]
+ },
+ "LF-GUT-T3": {
+  "hash": "ebb86309d4b266b2",
+  "result": "pass",
+  "findings": [
+   "not picked. R-M: mechanism reads larger but the left leg of the U colon is cropped away"
+  ]
+ },
+ "LF-TAXI": {
+  "hash": "93abd9c80c161069",
+  "result": "fail",
+  "findings": [
+   "reads as: a queasy office worker holding iced coffee and his stomach in a vehicle back seat",
+   "P-C: feet hang in front of the seat face above the floor line, no contact shadow (UT17). Lower feet below the seat-floor junction (about 60-90 px at 1080) and add contact shadows",
+   "A-C: no thighs: knees are two dark discs laid over the shirt, so he reads as neither sitting nor standing (UT17). Draw foreshortened thighs from hip to knee as continuous trouser shapes",
+   "A-M: upper arms are capsule shapes with rounded caps over the shirt; cup forearm nearly hidden",
+   "A-M: belly hand shows no clear thumb (UT14)",
+   "H-M: translucent brown rectangle at left does not read as any car part; make it an opaque seat back or remove",
+   "A-M: nose is a detached vertical bar; sweat drop floats off the head",
+   "R-M: flat grey seat and floor fill the lower third (UT12)"
+  ]
+ },
+ "LF-TAXI-T1": {
+  "hash": "c77fb1a84306e3f6",
+  "result": "pass",
+  "findings": [
+   "not picked: same framing as finished frame"
+  ]
+ },
+ "LF-TAXI-T2": {
+  "hash": "a178b672d55a6a38",
+  "result": "pass",
+  "findings": [
+   "not picked. R-M: darker cabin dulls the pale face and coffee"
+  ]
+ },
+ "LF-TAXI-T3": {
+  "hash": "060c54d541b15b6a",
+  "result": "pass",
+  "findings": [
+   "picked: closer, face and coffee larger (UT13, UT02); legs need the same fix"
+  ]
+ },
+ "LF-STREET": {
+  "hash": "77bc905c80acc15d",
+  "result": "fail",
+  "findings": [
+   "reads as: morning street, an office worker with a bag walks toward a green-and-yellow taxi",
+   "H-C: iced coffee is a tiny dark mark merged with the hand/body (UT02), judged from the 270 px sheet. Bring the right hand forward so the cup clears the torso, cup about 1.5x, clear plastic, dark fill, black straw",
+   "R-C: countdown pole and box sit right behind Non's head and merge with it. Keep at least one head width of clear sky or wall between them",
+   "R-C: coffee-shop cup sign is cut off by the left edge so the shop does not read (UT01). Move the sign fully inside, at least 60 px from the edge and below the watermark",
+   "P-M: sidewalk and road have no clear curb, taxi can read as parked on the pavement",
+   "P-M: tree crown and bushes float without trunk or contact",
+   "A-M: laptop bag reads as a box at the waist, strap on the left shoulder unclear",
+   "R-M: flat-fill pavement and walls (UT12)"
+  ]
+ },
+ "LF-STREET-T1": {
+  "hash": "de5bb0bf86a6120b",
+  "result": "pass",
+  "findings": [
+   "picked: sets up the distant countdown box and taxi"
+  ]
+ },
+ "LF-STREET-T2": {
+  "hash": "649db2b5b7d16278",
+  "result": "pass",
+  "findings": [
+   "not picked. R-M: Non is larger but the countdown setup is lost and the shop icon is not visible"
+  ]
+ },
+ "LF-STREET-T3": {
+  "hash": "3dec295fe96c87c3",
+  "result": "pass",
+  "findings": [
+   "not picked. R-M: Non too small (UT13)"
+  ]
+ },
+ "LS-COUNTDOWN-BLANK": {
+  "hash": "635aa1ccf4170579",
+  "result": "pass",
+  "findings": [
+   "reads as: a blank countdown box with a red light on a roadside pole",
+   "P-M: stray second red dot with a thin dark stick at the pole top; pole foot has no contact shadow"
+  ]
+ },
+ "LS-COUNTDOWN-180": {
+  "hash": "748b737229a8b6ab",
+  "result": "pass",
+  "findings": [
+   "readable: 180, digits about 170 px tall at 1080",
+   "R-M: unlit segments are bright brown and muddy the digits; darken to about #2a1a18"
+  ]
+ },
+ "LS-COUNTDOWN-147": {
+  "hash": "3433fdca792eb5c9",
+  "result": "pass",
+  "findings": [
+   "readable: 147",
+   "R-M: same unlit-segment mud"
+  ]
+ }
+}

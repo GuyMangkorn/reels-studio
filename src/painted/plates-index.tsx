@@ -6,11 +6,12 @@ import {AbsoluteFill, Composition, registerRoot, useVideoConfig} from 'remotion'
 import {BrushCanvas, type PaintContext} from './BrushCanvas';
 import {PLATES, type PlateEntry} from './kit/plates';
 import {drawPlate} from './plate';
+import {plateOnlyShots} from './plate-only-shots';
 import {paintedShots} from './registry';
 
 const Plate = ({entry}: {entry: PlateEntry}) => {
   const {fps, width, height} = useVideoConfig();
-  const shot = paintedShots[entry.shot], tl = entry.t;
+  const shot = paintedShots[entry.shot] ?? plateOnlyShots[entry.shot], tl = entry.t;
   const paint = useCallback(({brush}: PaintContext) => drawPlate(brush, shot, {tl, fps, width, height}), [shot, tl, fps, width, height]);
   const Overlay = shot.Overlay;
   return (

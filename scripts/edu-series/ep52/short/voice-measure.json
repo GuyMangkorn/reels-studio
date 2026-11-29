@@ -1,0 +1,1079 @@
+{
+ "deliverable": "EDU-EP52-SHORT",
+ "script": "EDU-EP52-SCRIPT-R2",
+ "revision": "EDU-EP52-VOICE-R2 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\", x1.00, no atempo (user RV pick, 28 Nov 2026); no script trim taken",
+ "casting": {
+  "NARR": "Kore",
+  "NON": "Puck, L03a L05 L07 L09b L13 L14a L16a",
+  "DRIVER": "Charon, L06 L07a L09a L17"
+ },
+ "picks": {
+  "L03a": "r2/chars/L03a_NON_t1",
+  "L05": "chars/L05_NON_t1",
+  "L06": "chars/L06_DRIVER_t1",
+  "L07": "r2/chars/L07_NON_t1",
+  "L07a": "r2/chars/L07a_DRIVER_t2",
+  "L09a": "r2/chars/L09a_DRIVER_t1",
+  "L09b": "r2/chars/L09b_NON_t2",
+  "L13": "r2/chars/L13_NON_t2",
+  "L14a": "r2/chars/L14a_NON_t1",
+  "L16a": "chars/L05_NON_t1",
+  "L17": "chars/L17_DRIVER_t1"
+ },
+ "apiCalls": 12,
+ "apiCallsNote": "R2: 1 narrator read (L03, L10), 11 character takes; unused L07 t2, L07a t1, L09b t1, L13 t1. L16a: no call (cut from the VOICE-R1 L05 take)",
+ "cutAtSourceSec": {
+  "L16a": 1.465
+ },
+ "lineGainDbAtX100": {
+  "L07": 3.0
+ },
+ "track": {
+  "file": "public/narration/EDU-EP52-SHORT-narration-v2.wav",
+  "store": "projects/edu/EDU/voice/ep52/",
+  "build": "scripts/edu-series/ep52/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gapsAtX100": {
+   "between lines": 0.26,
+   "end hold": 2.0,
+   "L17 over L16a (overlap)": 0.1
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L01": [
+    [
+     1.67,
+     0.53,
+     0.22
+    ]
+   ],
+   "L03": [
+    [
+     1.61,
+     0.31,
+     0.22
+    ]
+   ],
+   "L04": [
+    [
+     0.93,
+     0.57,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     0.34,
+     0.66,
+     0.36
+    ]
+   ],
+   "L07": [
+    [
+     0.47,
+     0.51,
+     0.36
+    ]
+   ],
+   "L08": [
+    [
+     1.96,
+     0.36,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     1.0,
+     0.47,
+     0.22
+    ],
+    [
+     3.34,
+     0.43,
+     0.22
+    ]
+   ],
+   "L09b": [
+    [
+     1.16,
+     0.88,
+     0.36
+    ]
+   ],
+   "L10": [
+    [
+     2.35,
+     0.7,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     0.69,
+     0.38,
+     0.22
+    ]
+   ],
+   "L13": [
+    [
+     0.27,
+     0.62,
+     0.36
+    ],
+    [
+     3.44,
+     0.56,
+     0.36
+    ]
+   ],
+   "L15": [
+    [
+     1.1,
+     0.41,
+     0.22
+    ]
+   ],
+   "L16a": [
+    [
+     0.34,
+     0.66,
+     0.36
+    ]
+   ],
+   "L17": [
+    [
+     0.74,
+     0.78,
+     0.36
+    ]
+   ]
+  },
+  "speechEndSec": 60.29,
+  "totalSec": 62.29,
+  "narratorSpeechSec": 29.76,
+  "characterSpeechSec": 24.43,
+  "samplePeak": 0.759,
+  "loudness": {
+   "integratedLUFS": -16.4,
+   "LRA": 4.2,
+   "truePeakDBFS": -2.4
+  }
+ },
+ "lengthCheck": {
+  "totalSec": 62.29,
+  "target": "about 55-60 s",
+  "limit": "63.0 s"
+ },
+ "speakingShare": {
+  "characterSec": 24.43,
+  "narratorSec": 29.76,
+  "characterShareOfSpeech": 0.451,
+  "NON": 16.91,
+  "DRIVER": 7.52,
+  "method": "sum of line lengths (inner pauses included, gaps and hold excluded)"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 2.89,
+   "length": 2.86,
+   "activeRmsDb": -12.9,
+   "pausesTrackSec": [
+    [
+     0.67,
+     0.75
+    ],
+    [
+     1.09,
+     1.2
+    ],
+    [
+     1.37,
+     1.53
+    ],
+    [
+     1.67,
+     1.89
+    ],
+    [
+     2.11,
+     2.19
+    ],
+    [
+     2.5,
+     2.63
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "start": 3.21,
+   "end": 5.39,
+   "length": 2.18,
+   "activeRmsDb": -12.8,
+   "pausesTrackSec": []
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 5.71,
+   "end": 8.51,
+   "length": 2.8,
+   "activeRmsDb": -14.8,
+   "pausesTrackSec": [
+    [
+     7.29,
+     7.51
+    ],
+    [
+     7.52,
+     7.64
+    ],
+    [
+     8.01,
+     8.12
+    ]
+   ]
+  },
+  "L03a": {
+   "who": "NON",
+   "start": 8.83,
+   "end": 10.64,
+   "length": 1.81,
+   "activeRmsDb": -15.2,
+   "pausesTrackSec": [
+    [
+     9.33,
+     9.41
+    ],
+    [
+     9.61,
+     9.83
+    ]
+   ]
+  },
+  "L04": {
+   "who": "NARR",
+   "start": 10.96,
+   "end": 13.58,
+   "length": 2.62,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     11.08,
+     11.3
+    ],
+    [
+     11.66,
+     11.75
+    ],
+    [
+     11.86,
+     12.08
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NON",
+   "start": 13.9,
+   "end": 15.6,
+   "length": 1.7,
+   "activeRmsDb": -15.1,
+   "pausesTrackSec": [
+    [
+     14.21,
+     14.57
+    ],
+    [
+     14.98,
+     15.08
+    ]
+   ]
+  },
+  "L06": {
+   "who": "DRIVER",
+   "start": 15.92,
+   "end": 17.56,
+   "length": 1.64,
+   "activeRmsDb": -14.1,
+   "pausesTrackSec": [
+    [
+     16.31,
+     16.42
+    ],
+    [
+     16.59,
+     16.81
+    ],
+    [
+     16.88,
+     17.13
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NON",
+   "start": 17.88,
+   "end": 20.02,
+   "length": 2.15,
+   "activeRmsDb": -16.2,
+   "pausesTrackSec": [
+    [
+     18.32,
+     18.68
+    ]
+   ]
+  },
+  "L07a": {
+   "who": "DRIVER",
+   "start": 20.34,
+   "end": 21.96,
+   "length": 1.62,
+   "activeRmsDb": -16.2,
+   "pausesTrackSec": [
+    [
+     20.48,
+     20.68
+    ],
+    [
+     21.71,
+     21.8
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 22.28,
+   "end": 25.81,
+   "length": 3.53,
+   "activeRmsDb": -14.9,
+   "pausesTrackSec": [
+    [
+     23.01,
+     23.09
+    ],
+    [
+     23.34,
+     23.42
+    ],
+    [
+     23.87,
+     23.99
+    ],
+    [
+     24.21,
+     24.43
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 26.13,
+   "end": 30.32,
+   "length": 4.19,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     26.22,
+     26.3
+    ],
+    [
+     26.67,
+     26.76
+    ],
+    [
+     26.88,
+     27.01
+    ],
+    [
+     27.1,
+     27.32
+    ],
+    [
+     29.19,
+     29.41
+    ],
+    [
+     29.48,
+     29.57
+    ]
+   ]
+  },
+  "L09a": {
+   "who": "DRIVER",
+   "start": 30.64,
+   "end": 32.86,
+   "length": 2.22,
+   "activeRmsDb": -16.2,
+   "pausesTrackSec": [
+    [
+     31.43,
+     31.83
+    ]
+   ]
+  },
+  "L09b": {
+   "who": "NON",
+   "start": 33.18,
+   "end": 35.71,
+   "length": 2.53,
+   "activeRmsDb": -15.0,
+   "pausesTrackSec": [
+    [
+     33.73,
+     33.9
+    ],
+    [
+     34.31,
+     34.67
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "start": 36.03,
+   "end": 39.83,
+   "length": 3.8,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     36.23,
+     36.36
+    ],
+    [
+     38.35,
+     38.57
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "start": 40.15,
+   "end": 42.21,
+   "length": 2.06,
+   "activeRmsDb": -13.0,
+   "pausesTrackSec": [
+    [
+     40.81,
+     41.03
+    ],
+    [
+     41.28,
+     41.37
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NON",
+   "start": 42.53,
+   "end": 47.88,
+   "length": 5.35,
+   "activeRmsDb": -14.1,
+   "pausesTrackSec": [
+    [
+     42.77,
+     43.13
+    ],
+    [
+     43.89,
+     43.99
+    ],
+    [
+     44.42,
+     44.71
+    ],
+    [
+     45.68,
+     46.04
+    ],
+    [
+     46.64,
+     46.94
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "start": 48.2,
+   "end": 50.0,
+   "length": 1.8,
+   "activeRmsDb": -12.9,
+   "pausesTrackSec": [
+    [
+     49.19,
+     49.29
+    ]
+   ]
+  },
+  "L14a": {
+   "who": "NON",
+   "start": 50.32,
+   "end": 52.59,
+   "length": 2.27,
+   "activeRmsDb": -14.5,
+   "pausesTrackSec": [
+    [
+     50.43,
+     50.68
+    ],
+    [
+     51.11,
+     51.4
+    ],
+    [
+     51.74,
+     51.82
+    ],
+    [
+     52.06,
+     52.17
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 52.91,
+   "end": 56.83,
+   "length": 3.92,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": [
+    [
+     53.98,
+     54.2
+    ],
+    [
+     54.9,
+     54.98
+    ],
+    [
+     55.22,
+     55.31
+    ]
+   ]
+  },
+  "L16a": {
+   "who": "NON",
+   "start": 57.15,
+   "end": 58.26,
+   "length": 1.1,
+   "activeRmsDb": -15.0,
+   "pausesTrackSec": [
+    [
+     57.46,
+     57.82
+    ]
+   ]
+  },
+  "L17": {
+   "who": "DRIVER",
+   "start": 58.22,
+   "end": 60.26,
+   "length": 2.04,
+   "activeRmsDb": -15.3,
+   "pausesTrackSec": [
+    [
+     58.45,
+     58.54
+    ],
+    [
+     58.93,
+     59.29
+    ],
+    [
+     59.96,
+     60.04
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 0.0,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "กาแฟ",
+    "onsetSec": 0.46,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ปวดอึ",
+    "onsetSec": 1.04,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ไม่กี่",
+    "onsetSec": 1.96,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "อึกเอง",
+    "onsetSec": 2.26,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ทั้งที่",
+    "onsetSec": 3.09,
+    "match": 0.71
+   },
+   {
+    "line": "L02",
+    "word": "ยังไปไม่ถึง",
+    "onsetSec": 3.8,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ลำไส้ใหญ่",
+    "onsetSec": 4.38,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L03",
+    "word": "นนท์",
+    "onsetSec": 5.66,
+    "match": 0.5
+   },
+   {
+    "line": "L03",
+    "word": "กาแฟดำเย็น",
+    "onsetSec": 6.23,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "แท็กซี่",
+    "onsetSec": 7.74,
+    "match": 1.0
+   },
+   {
+    "line": "L03a",
+    "word": "สีลม",
+    "onsetSec": 8.84,
+    "match": 0.75
+   },
+   {
+    "line": "L03a",
+    "word": "ประชุม",
+    "onsetSec": 9.71,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "จิบ",
+    "onsetSec": 10.82,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "สองอึก",
+    "onsetSec": 11.3,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ท้อง",
+    "onsetSec": 12.01,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "เรียกประชุม",
+    "onsetSec": 12.48,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "พี่ครับ",
+    "onsetSec": 13.86,
+    "match": 0.86
+   },
+   {
+    "line": "L05",
+    "word": "ไฟแดง",
+    "onsetSec": 14.39,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "กี่วิ",
+    "onsetSec": 14.96,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ร้อยแปดสิบ",
+    "onsetSec": 16.06,
+    "match": 0.8
+   },
+   {
+    "line": "L07",
+    "word": "ผมอั้น",
+    "onsetSec": 18.36,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "สามสิบ",
+    "onsetSec": 18.36,
+    "match": 0.17
+   },
+   {
+    "line": "L07a",
+    "word": "รถผม",
+    "onsetSec": 20.32,
+    "match": 0.75
+   },
+   {
+    "line": "L07a",
+    "word": "เพิ่งล้าง",
+    "onsetSec": 20.74,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L08",
+    "word": "บางคน",
+    "onsetSec": 22.18,
+    "match": 0.8
+   },
+   {
+    "line": "L08",
+    "word": "สี่นาที",
+    "onsetSec": 23.36,
+    "match": 0.71
+   },
+   {
+    "line": "L08",
+    "word": "ลำไส้ใหญ่",
+    "onsetSec": 24.32,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "บีบ",
+    "onsetSec": 25.16,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "กระเพาะ",
+    "onsetSec": 26.5,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ปุ๊บ",
+    "onsetSec": 26.82,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "สัญญาณ",
+    "onsetSec": 27.4,
+    "match": 0.83
+   },
+   {
+    "line": "L09",
+    "word": "ลำไส้ใหญ่",
+    "onsetSec": 28.52,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "เคลียร์",
+    "onsetSec": 29.48,
+    "match": 1.0
+   },
+   {
+    "line": "L09a",
+    "word": "เมื่อวาน",
+    "onsetSec": 30.52,
+    "match": 0.88
+   },
+   {
+    "line": "L09a",
+    "word": "กินอะไร",
+    "onsetSec": 31.16,
+    "match": 1.0
+   },
+   {
+    "line": "L09b",
+    "word": "ข้าวมันไก่",
+    "onsetSec": 33.18,
+    "match": 0.8
+   },
+   {
+    "line": "L09b",
+    "word": "ทำไม",
+    "onsetSec": 34.43,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ของที่",
+    "onsetSec": 35.98,
+    "match": 0.83
+   },
+   {
+    "line": "L10",
+    "word": "ไม่ใช่กาแฟ",
+    "onsetSec": 36.9,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "หรอก",
+    "onsetSec": 38.08,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "จาน",
+    "onsetSec": 38.5,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "นั่นแหละ",
+    "onsetSec": 39.46,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L12",
+    "word": "วันรุ่งขึ้น",
+    "onsetSec": 40.16,
+    "match": 0.91
+   },
+   {
+    "line": "L12",
+    "word": "ดีแคฟ",
+    "onsetSec": 41.68,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ไม่มีคาเฟอีน",
+    "onsetSec": 42.9,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ไม่มีปัญหา",
+    "onsetSec": 44.43,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ท้องจ๋า",
+    "onsetSec": 45.82,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "คุยกัน",
+    "onsetSec": 46.7,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ท้องนนท์",
+    "onsetSec": 48.14,
+    "match": 0.75
+   },
+   {
+    "line": "L14",
+    "word": "ฉลาก",
+    "onsetSec": 49.4,
+    "match": 1.0
+   },
+   {
+    "line": "L14a",
+    "word": "ไม่จริง",
+    "onsetSec": 50.28,
+    "match": 0.71
+   },
+   {
+    "line": "L14a",
+    "word": "ดีแคฟ",
+    "onsetSec": 51.5,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ไม่ใช่แค่",
+    "onsetSec": 52.8,
+    "match": 0.78
+   },
+   {
+    "line": "L15",
+    "word": "บางคน",
+    "onsetSec": 54.08,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ดีแคฟ",
+    "onsetSec": 54.66,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "บีบ",
+    "onsetSec": 56.04,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L16a",
+    "word": "พี่ครับ",
+    "onsetSec": 57.1,
+    "match": 0.86
+   },
+   {
+    "line": "L16a",
+    "word": "ไฟแดง",
+    "onsetSec": 57.64,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "ร้อยแปดสิบ",
+    "onsetSec": 58.12,
+    "match": 0.2
+   },
+   {
+    "line": "L17",
+    "word": "เหมือนเมื่อวาน",
+    "onsetSec": 58.71,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมกินกาแฟแล้วปวดอึ, แค่ไม่กี่อึกเอง",
+   "whisper": "ทำไมกินกาแฟแล้วปวดอึแค่ไม่กี่อึกเองทั",
+   "ratio": 0.97
+  },
+  "L02": {
+   "expected": "ทั้งที่กาแฟ, ยังไปไม่ถึงลำไส้ใหญ่เลย",
+   "whisper": "้งที่กาแฟยังไปไม่ถึงลำไส้ใหญ่เลย",
+   "ratio": 0.97
+  },
+  "L03": {
+   "expected": "นนท์ ซื้อกาแฟดำเย็น ขึ้นแท็กซี่",
+   "whisper": "นนซื้อกาแฟดำเย็นขึ้นแท็กซี่",
+   "ratio": 0.96
+  },
+  "L03a": {
+   "expected": "สีลมครับพี่, ประชุมเก้าโมง",
+   "whisper": "ีลมครับพี่ประชุม9โมง",
+   "ratio": 0.86
+  },
+  "L04": {
+   "expected": "จิบไปสองอึก, ท้องขอเรียกประชุมด่วนก่อน",
+   "whisper": "จิบไปสองอึกท้องขอเรียกประชุมด่วนก่อนพ",
+   "ratio": 0.99
+  },
+  "L05": {
+   "expected": "พี่ครับ, ไฟแดงนี้กี่วิ",
+   "whisper": "ี่ครับไฟแดงนี่กี่วิร้",
+   "ratio": 0.88
+  },
+  "L06": {
+   "expected": "ร้อยแปดสิบครับ",
+   "whisper": "อยแปดสิบครับ",
+   "ratio": 0.92
+  },
+  "L07": {
+   "expected": "ผมอั้นไม่ถึงสามสิบ",
+   "whisper": "ผมอั้นไม่ถึง30",
+   "ratio": 0.75
+  },
+  "L07a": {
+   "expected": "รถผมเพิ่งล้างนะครับ",
+   "whisper": "ถผมเพิ่งล้างนะครับบ",
+   "ratio": 0.95
+  },
+  "L08": {
+   "expected": "บางคน กินกาแฟไปแค่สี่นาที ลำไส้ใหญ่ก็บีบแล้ว",
+   "whisper": "างคนกินกาแฟไปแค่4นาทีลำไส้ใหญ่ก็บีบแล้วก",
+   "ratio": 0.93
+  },
+  "L09": {
+   "expected": "กาแฟลงกระเพาะปุ๊บ, ก็มีสัญญาณวิ่งไปบอกลำไส้ใหญ่ ว่าเคลียร์ทางได้",
+   "whisper": "าแฟลงกระเพาะปุ๊บก็มีสัญญานวิ่งไปบอกลำไส้ใหญ่ว่าเคลียร์ทางได้เ",
+   "ratio": 0.97
+  },
+  "L09a": {
+   "expected": "เมื่อวานกินอะไรมาครับ",
+   "whisper": "มื่อวานกินอะไรมาครับข",
+   "ratio": 0.95
+  },
+  "L09b": {
+   "expected": "ข้าวมันไก่, ทำไมครับ",
+   "whisper": "้าวมันไกลทำไมครับข",
+   "ratio": 0.89
+  },
+  "L10": {
+   "expected": "ของที่จะออกมา ไม่ใช่กาแฟแก้วนี้หรอก, จานเมื่อวานนั่นแหละ",
+   "whisper": "องที่จะออกมาไม่ใช่กาแฟแก้วนี้หรอกจานเมื่อวานนั่นแหละว",
+   "ratio": 0.98
+  },
+  "L12": {
+   "expected": "วันรุ่งขึ้น นนท์เปลี่ยนเป็นดีแคฟ",
+   "whisper": "ันรุ่งขึ้นนนเปลี่ยนเป็นดีแคฟ",
+   "ratio": 0.95
+  },
+  "L13": {
+   "expected": "ไม่มีคาเฟอีน, ไม่มีปัญหา, ท้องจ๋า คุยกันดี ๆ นะ",
+   "whisper": "ไม่มีคาเฟอีนไม่มีปัญหาท้องจ๋าคุยกันดีๆนะแ",
+   "ratio": 0.99
+  },
+  "L14": {
+   "expected": "แต่ท้องนนท์ ไม่ได้อ่านฉลาก",
+   "whisper": "่ท้องนนไม่ได้อ่านฉลากไ",
+   "ratio": 0.89
+  },
+  "L14a": {
+   "expected": "ไม่จริง, นี่ดีแคฟนะ",
+   "whisper": "่จริงนี่ดีแคฟนะไ",
+   "ratio": 0.91
+  },
+  "L15": {
+   "expected": "ไม่ใช่แค่คาเฟอีนนะ, บางคนกินดีแคฟ ลำไส้ใหญ่ก็บีบเหมือนกัน",
+   "whisper": "่ใช่แค่คาเฟอีนนะบางคนกินดีแคฟลำไส้ใหญ่ก็บีบเหมือนกันพ",
+   "ratio": 0.97
+  },
+  "L16a": {
+   "expected": "พี่ครับ, ไฟแดงนี้",
+   "whisper": "ี่ครับไฟแดงนี้180",
+   "ratio": 0.88
+  },
+  "L17": {
+   "expected": "ร้อยแปดสิบ, เหมือนเมื่อวานครับ",
+   "whisper": "นี้180เหมือนเมื่อวานครับ",
+   "ratio": 0.73
+  }
+ },
+ "whisperLineRepass": [],
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}
