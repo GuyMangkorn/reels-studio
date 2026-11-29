@@ -155,6 +155,6 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C192 | ทำไมเสาไฟหน้าร้านตัดผมทั่วโลก ถึงต้องเป็นลายหมุนสีแดงขาว (CAT02) | picked | - | R33 | [C192.md](C192.md) |
 | C193 | ทำไมเผลอกัดกระดาษฟอยล์ห่อข้าว ถึงเสียวฟันจี๊ดเหมือนโดนไฟช็อตในปาก (wild card) (CAT01) | picked | - | R33 | [C193.md](C193.md) |
 | C194 | ทำไมเดินเข้าห้องแล้วลืมทันทีว่าเมื่อกี้เดินมาหยิบอะไร (CAT04) | pitched | - | R33 | [C194.md](C194.md) |
-| C195 | ทำไมลิฟต์แทบทุกตัวในตึกสูง ถึงต้องติดกระจกเงาบานใหญ่ไว้ข้างใน (CAT05) | picked | - | R33 | [C195.md](C195.md) |
+| C195 | ทำไมลิฟต์แทบทุกตัวในตึกสูง ถึงต้องติดกระจกเงาบานใหญ่ไว้ข้างใน (CAT05) | picked | EDU-EP54-SHORT | R33 | [C195.md](C195.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
