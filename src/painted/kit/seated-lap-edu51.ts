@@ -222,7 +222,7 @@ export const legs3DAt = (def: CastDef, hip: V3, o: Lap = {}, cam?: {x: number; z
   // fix round 2: the legs are squared to the lens like the torso card (facing = toward the camera on the floor plane, not the room's +z), so
   // a yawed camera sees both thighs as a symmetric V instead of the near thigh as a side bar (B02-SH01 wide)
   const facing: [number, number] = cam ? [cam.x - root[0], cam.z - root[2]] : [0, 1];
-  const seated = seatedLegs3D(root, facing, {seatDepth: depth, hipSpread: LEG3D.hipHalf * S, kneeSpread: kneeHalf, kneeDrop: drop, footForward: ff, floorY: 0});
+  const seated = seatedLegs3D(root, facing, {seatDepth: depth, hipSpread: LEG3D.hipHalf * S, kneeSpread: kneeHalf, kneeDrop: drop, footForward: ff, floorY: 0, stagger: 0});
   // fix round 1: the sock 0.09 m long instead of 0.14 (a toe aimed at the lens drew a long white tag)
   for (const l of seated.legs) l.toe = [l.ankle[0] + (l.toe[0] - l.ankle[0]) * 0.65, l.toe[1], l.ankle[2] + (l.toe[2] - l.ankle[2]) * 0.65];
   const {right} = charBasis(facing);
@@ -247,7 +247,7 @@ export const paintLap3D = (p: Painter, c: YCam, def: CastDef, hip: V3, o: Lap = 
   const order = [...seated.legs].sort((a, b) => Math.hypot(c.x - b.knee[0], c.z - b.knee[2]) - Math.hypot(c.x - a.knee[0], c.z - a.knee[2]));
   order.forEach((leg, i) => {
     const d = i === 0 ? {...def, outfit: {...def.outfit, pants: mixColor(def.outfit.pants, '#000000', 0.14)}} : def;
-    paintLegs3D(p, c, d, [leg], {seed: def.seed + i, scale: S, round: true});
+    paintLegs3D(p, c, d, [leg], {seed: def.seed + i, scale: S, round: true, flatTubes: true});
     // the lit top of the thigh (the lap catches the lamp): a lighter plane along the thigh's upper face, no outline
     const a = camPoint(c, [leg.hip[0], leg.hip[1] + 0.035, leg.hip[2] + 0.02]), b = camPoint(c, [leg.knee[0], leg.knee[1] + 0.035, leg.knee[2] - 0.02]);
     if (a && b) {
@@ -259,7 +259,7 @@ export const paintLap3D = (p: Painter, c: YCam, def: CastDef, hip: V3, o: Lap = 
   const pr = [seated.legs[0].hip, seated.legs[1].hip].map((v) => camPoint(c, v)), pk = [seated.kneeR, seated.kneeL].map((v) => camPoint(c, v));
   const px: LapPx | null = pr.every(Boolean) && pk.every(Boolean) ? {roots: pr as Pt[], knees: pk as Pt[], uk: camUnit(c, seated.kneeL)} : null;
   // the knees are nearer the lens than the top's hem, so the caller paints them again over the torso card
-  const knees = (q: Painter) => order.forEach((leg, i) => paintLegs3D(q, c, i === 0 ? {...def, outfit: {...def.outfit, pants: mixColor(def.outfit.pants, '#000000', 0.14)}} : def, [leg], {seed: def.seed + i, scale: S, kneesOnly: 0.35}));
+  const knees = (q: Painter) => order.forEach((leg, i) => paintLegs3D(q, c, i === 0 ? {...def, outfit: {...def.outfit, pants: mixColor(def.outfit.pants, '#000000', 0.14)}} : def, [leg], {seed: def.seed + i, flatTubes: true, scale: S, kneesOnly: 0.35}));
   return {kneeR: seated.kneeR, kneeL: seated.kneeL, px, knees};
 };
 

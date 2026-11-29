@@ -1,13 +1,11 @@
 import {AbsoluteFill} from 'remotion';
-import {inkLine} from '../../kit/draw';
 import {speechOpen} from '../../kit/lip-sync';
 import type {Pt} from '../../kit/painter';
 import {cardBox, PhoneCardOn} from '../card51';
 import {ClipBallLive} from '../clip-ball';
 import {ClipCook, ClipView, Flick} from '../clip-feed';
 import {JAY_ENV} from '../jay-env';
-import {PROP} from '../jay';
-import {camOf, easeOut, frameOf, lerp, orbitMix, shot51, smooth, span, type Orbit} from '../shot51';
+import {camOf, easeOut, frameOf, orbitMix, shot51, smooth, span, type Orbit} from '../shot51';
 import {jayHandPx, paintSlurp, paintSofaFrame} from '../sofa51';
 import {ARMS_B01, B01_A} from './B01-SH01';
 
