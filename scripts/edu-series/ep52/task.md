@@ -4,7 +4,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-29, 
 
 ## EDU-EP52-SHORT
 
-**Now:** scheduled on YouTube for 2026-12-04 18:00 (UaA1C23uJdY); W8.4 kit intake done (29 Nov); nothing committed **Next:** commit when the user asks; `publish --posted` after 4 Dec
+**Now:** scheduled on YouTube for 2026-12-04 18:00 (UaA1C23uJdY); W8.4 kit intake done (29 Nov); committed, PR #468 open **Next:** user merges the PR; `publish --posted` after 4 Dec
 
 - [x] W0 Ideation
   - [x] W0.1 Preaw concepts (R32, C185)
