@@ -182,6 +182,7 @@ const WARD_WHO: Record<WardId, {adult: PersonId; child?: PersonId}> = {
   'yai-blouse': {adult: 'woman-elder'}, 'driver-shirt': {adult: 'man-elder'},
   'student-th-shorts': {adult: 'man-spiky', child: 'boy-school'}, 'teacher-th': {adult: 'woman-tied'},
   'office-shirt': {adult: 'man-parted'},
+  'wellness-set': {adult: 'woman-ponytail'},
 };
 // 1600s head and collar details (paint1600s) as EDU-EP47 wears them.
 const WARD_1600S: Record<Outfit1600sId, Pick<Wear1600s, 'wig' | 'coif' | 'moustache'>> = {'count-1600s': {wig: {}, moustache: true}, 'physician-1600s': {wig: false, coif: true}, 'gown-1600s': {wig: {color: '#d8b265'}}};

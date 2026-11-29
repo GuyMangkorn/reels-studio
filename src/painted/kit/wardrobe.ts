@@ -18,6 +18,7 @@ export const OUTFIT_IDS = [
   'student-th-trousers', 'student-th-skirt', 'student-th-shorts', 'school-jp-sailor', 'school-jp-gakuran', 'office', 'office-shirt',
   'teacher-th', 'police', 'nurse', 'doctor', 'monk', 'vendor', 'rider', 'driver-shirt', 'hoodie', 'guard', 'yukata', 'kimono',
   'kitchen-apron', 'yai-blouse', 'teal-fleece', 'park-casual', 'home-lounge', 'eva-suit', 'trainer-vest', 'commuter',
+  'wellness-set',
 ] as const;
 export type OutfitId = (typeof OUTFIT_IDS)[number];
 
@@ -149,6 +150,7 @@ export const WARDROBE: Record<OutfitId, Outfit> = {
     shoulder: 0.35, shirt: '#7fc4bb', sleeve: '#7fc4bb', longSleeves: true, skirt: '#2b2a33', skirtHem: 0.16, pants: '#a8724a', shoes: '#2a2220',
     gear: {collar: {kind: 'v', color: '#5a9f96', trim: '#e8efe9', depth: 0.05}, pockets: true},
   },
+  'wellness-set': {shoulder: 0.35, shirt: '#c9b6de', sleeve: '#c9b6de', longSleeves: true, pants: '#c9b6de', shoes: '#f6f4f0'},
 };
 
 export type OutfitInfo = {
@@ -191,6 +193,7 @@ export const WARDROBE_INFO: Record<OutfitId, OutfitInfo> = {
   'driver-shirt': {group: 'work', description: 'School minibus or service driver: light blue short-sleeve shirt, dark grey trousers.'},
   'yai-blouse': {group: 'casual', description: 'Hot-day elder woman: pale pink short-sleeve blouse, plum wrap skirt, brown sandals.', bareLegs: true},
   'teal-fleece': {group: 'casual', description: 'Morning zip-up fleece: light teal long-sleeve top with darker stand-up collar and chest pocket, dark skirt, brown shoes.'},
+  'wellness-set': {group: 'casual', description: 'Matching wellness loungewear: lavender long-sleeve top and same-colour trousers, white socks, no outdoor shoes (EDU-EP53 streamer; flat colour, no rib texture).'},
 };
 
 /**
