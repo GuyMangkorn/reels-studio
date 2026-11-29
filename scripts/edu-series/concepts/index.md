@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C190**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C196**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -150,5 +150,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C187 | ทำไมอาบน้ำอุ่นทีไร ม่านห้องน้ำถึงพุ่งมาแปะขาทุกที (CAT01) | picked | - | R32 | [C187.md](C187.md) |
 | C188 | ทำไมเวลาจ้องท้องฟ้าแล้วเห็นเส้นใส ๆ ลอยไปมาในตา (wild card) (CAT01) | picked | - | R32 | [C188.md](C188.md) |
 | C189 | ทำไมซูเปอร์มาร์เก็ตถึงซ่อนนมกับไข่ไว้ลึกสุดหลังร้าน (CAT05) | pitched | - | R32 | [C189.md](C189.md) |
+| C190 | ทำไมศอกกระแทกขอบโต๊ะทีเดียว ถึงชาจี๊ดเหมือนโดนไฟช็อตไปถึงนิ้วก้อย (CAT01) | picked | - | R33 | [C190.md](C190.md) |
+| C191 | ทำไมเดินขึ้นบันไดเลื่อนที่ดับอยู่ ขาถึงสะดุดแปลก ๆ ทั้งที่มันก็แค่บันไดธรรมดา (CAT04) | picked | - | R33 | [C191.md](C191.md) |
+| C192 | ทำไมเสาไฟหน้าร้านตัดผมทั่วโลก ถึงต้องเป็นลายหมุนสีแดงขาว (CAT02) | picked | - | R33 | [C192.md](C192.md) |
+| C193 | ทำไมเผลอกัดกระดาษฟอยล์ห่อข้าว ถึงเสียวฟันจี๊ดเหมือนโดนไฟช็อตในปาก (wild card) (CAT01) | picked | - | R33 | [C193.md](C193.md) |
+| C194 | ทำไมเดินเข้าห้องแล้วลืมทันทีว่าเมื่อกี้เดินมาหยิบอะไร (CAT04) | pitched | - | R33 | [C194.md](C194.md) |
+| C195 | ทำไมลิฟต์แทบทุกตัวในตึกสูง ถึงต้องติดกระจกเงาบานใหญ่ไว้ข้างใน (CAT05) | picked | - | R33 | [C195.md](C195.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
