@@ -1,4 +1,5 @@
-import {paintHandMacro, type HandAnchors} from '../kit/hands';
+import {type HandAnchors} from '../kit/hands';
+import {paintHandMacro} from '../legacy/hands-paint';
 import type {Painter} from '../kit/painter';
 import {camMove, camOf} from '../kit/cam-moves';
 import type {FigAnchors} from '../kit/cast';

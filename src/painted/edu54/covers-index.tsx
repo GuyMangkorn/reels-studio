@@ -34,7 +34,7 @@ const DIM_PAL = Object.fromEntries(Object.entries(LIFT_PAL_WARM).map(([k, v]) =>
 /** P1: B01-SH02 (mirror's side), hand in hair at the smug beat, face lowered under the headline band. */
 const face = (): Pic => {
   const base = sh0102(10), c = reframe(CAM.CLOSE0, 1.04, [540, 640], [545, 1000]);
-  const tee = {...teeHair(), pose: undefined, mid: {r: {gesture: 'relaxed' as const, w: [0.05, 0.4, -0.03] as [number, number, number], f: [-0.5, 0.85, 0] as [number, number, number], b: [0.6, 0.2, 0.75] as [number, number, number]}}, three: true};
+  const tee = {...teeHair(), pose: undefined, mid: {r: {gesture: 'relaxed' as const, w: [0.05, 0.4, -0.03] as [number, number, number], f: [-0.5, 0.85, 0] as [number, number, number], b: [0.6, 0.2, 0.75] as [number, number, number]}}};
   return {...base, paint: (p) => paintMirrorSide(p, c, {floor: '2', doors: 0, tee, pal: DIM_PAL}), hands3d: {cam: c, arms: figHands3D(c, tee)}};
 };
 /** P2: B01-SH01 (over the shoulder), pushed in until the giant mirror fills the frame. */

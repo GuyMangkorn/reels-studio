@@ -1,7 +1,8 @@
 import type {ReactNode} from 'react';
 import {AbsoluteFill} from 'remotion';
 import {BrushCanvas, type Brush, type PaintContext} from '../BrushCanvas';
-import {paintPovHand, ring} from '../kit/hands';
+import {ring} from '../kit/hands';
+import {paintPovHand} from '../legacy/hands-paint';
 import {ZC_HAND} from '../zcpaint/hand';
 import {makePainter, type Pt} from '../kit/painter';
 import {INFECTED, INFECTED_LEAN, INFECTED_SCALE, INFECTED_STOOP, YOU, YOU_DAY3, ZC_FACES, paintDay3Face, paintDay3Shirt, paintInfectedSide, paintRageFront} from '../zcpaint/cast';

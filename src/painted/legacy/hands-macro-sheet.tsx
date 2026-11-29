@@ -1,3 +1,4 @@
+// LEGACY (moved from src/painted/kit on 30 Nov 2026): EDU-EP09 check sheet for the p5 hand painter; not a reference for new hands.
 // Hand macro check stills (KIT-HAND-MACRO; EDU-EP09 SP1-SP3): one 1080x1920 still per spec id, rendered with
 //   node scripts/painted-kit/hand-macro.mjs --out=DIR [--only=POV-flat,TRY-tp] [--list]
 // then tiled at 270 px with `scripts/qa-sheet.sh`. Specs: SP1 (CAM-POV and CAM-TRY x the poses), SP2 spike (see-through hand with
@@ -6,15 +7,16 @@
 import {createElement, Fragment, type ComponentType} from 'react';
 import {AbsoluteFill, Composition, registerRoot} from 'remotion';
 import {BrushCanvas} from '../BrushCanvas';
-import {hardFill} from './draw';
-import {HAND_CAMS, HAND_SPECS, SP1_CAMS, SP3} from './hands-macro-specs';
-import {BOY_WRIST, boy} from './hands-macro-specs';
-import {inkLine, macroHandTarget, macroSkeleton, paintHandMacro, type HandMacro} from './hands';
-import {makePainter, type Painter, type Pt} from './painter';
-import {paintFigureAt} from './figure-at';
-import {PEOPLE} from './people';
-import type {V3} from './space';
-import {camPoint, camPoly, type YCam} from './ycam';
+import {hardFill} from '../kit/draw';
+import {HAND_CAMS, HAND_SPECS, SP1_CAMS, SP3} from '../kit/hands-macro-specs';
+import {BOY_WRIST, boy} from '../kit/hands-macro-specs';
+import {inkLine, macroHandTarget, macroSkeleton, type HandMacro} from '../kit/hands';
+import {paintHandMacro} from './hands-paint';
+import {makePainter, type Painter, type Pt} from '../kit/painter';
+import {paintFigureAt} from '../kit/figure-at';
+import {PEOPLE} from '../kit/people';
+import type {V3} from '../kit/space';
+import {camPoint, camPoly, type YCam} from '../kit/ycam';
 
 const paintTable = (p: Painter, cam: YCam) => {
   const w = hardFill, T = (x: number, z: number): V3 => [x, 0, z];

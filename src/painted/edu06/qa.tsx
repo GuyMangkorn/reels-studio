@@ -7,7 +7,7 @@ import {paintCatFace} from '../kit/catface';
 import {paintEyeMacro} from '../kit/eye';
 import {glareGrade, glarePainter} from '../kit/glare';
 import {GlareVeil, GlowPass} from '../kit/glow';
-import {paintVisitorHand} from '../kit/hands';
+import {paintVisitorHand} from '../legacy/hands-paint';
 import {makePainter, tintPainter, type Painter, type Pt} from '../kit/painter';
 import {Grain} from '../kit/screen';
 import {seatedPose} from '../kit/poses-seated';

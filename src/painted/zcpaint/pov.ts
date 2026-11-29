@@ -1,6 +1,6 @@
 import type {PaintContext} from '../BrushCanvas';
 import {makePainter, mixColor, type Pt} from '../kit/painter';
-import {paintEdgeGrip, paintPovHand, type EdgeGrip, type PovHand} from '../kit/hands';
+import {paintEdgeGrip, paintPovHand, type EdgeGrip, type PovHand} from '../legacy/hands-paint';
 import {ZC_HAND} from './hand';
 import {ell, INK} from './ctx';
 import {flatKit, type Flat} from './sets';

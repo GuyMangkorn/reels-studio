@@ -1,4 +1,4 @@
-import {paintHandMacro} from '../../kit/hands';
+import {paintHandMacro} from '../../legacy/hands-paint';
 import {boyHand, paintHandTable} from '../handclose';
 import {liftB02SH01, withLifts} from '../tracks';
 import {CloseOverlay, camAt, lookMove, makeShot} from '../stage';

@@ -3,7 +3,8 @@
 import {ell, hardFill, rectPts, washAt} from '../kit/draw';
 import {hash} from '../kit/hash';
 import {camMove, camOf} from '../kit/cam-moves';
-import {macroHand, MACRO_TONES, paintHandMacro, macroSkeleton, type HandMacro} from '../kit/hands';
+import {macroHand, MACRO_TONES, macroSkeleton, type HandMacro} from '../kit/hands';
+import {paintHandMacro} from '../legacy/hands-paint';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
 import {camPoint, camUnit, type YCam} from '../kit/ycam';
 import {paintDrop14, REFRACT_REAL} from './drop';

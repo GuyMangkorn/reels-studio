@@ -3,7 +3,8 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import type {Brush} from '../src/painted/BrushCanvas';
 import {makePainter} from '../src/painted/kit/painter';
-import {capsule, paintPovHand, type Pt} from '../src/painted/kit/hands';
+import {capsule, type Pt} from '../src/painted/kit/hands';
+import {paintPovHand} from '../src/painted/legacy/hands-paint';
 
 const polygons = (forearmElbowScale?: number, sleeveCuffFraction?: number, crispFill?: boolean) => {
   const calls: Pt[][] = [];

@@ -10,4 +10,6 @@ Your passes: (1) review rows for the review page (review-rows.json); (2) re-timi
 
 Out of scope: anything that designs or judges the look (ideation annotation, the visual/technical brief, the first write of the storyboard and scene sheets, look frames, any painting, a fix that needs a new design) and covers or titles (the cover agent). When the brief or a note needs one of these, do not decide it: finish the rest and return that item to the coordinator as "needs film" with the reason.
 
+Shot packet (docs/delivery-workflow.md#ai11): when the brief names a shot packet (out/packets/*.md from scripts/shot-packet.mjs), read it first; it holds the cast section, the shot blocks, kit entries, Build start points and the note lines for those shots with file:line ranges. Read further by those ranges with sed -n; regenerate it (node scripts/shot-packet.mjs <ep> <shots|batch> --out <same path>) after the storyboard or notes change instead of grepping them.
+
 Checkpoint (docs/delivery-workflow.md#agent-invocation AI09): count your own tool calls. At about 80 calls or about 250k context, stop at the next clean point: finish the edit in hand, record progress, open items and evidence paths in the episode's build-notes.md, and return with what is done and what is left. Do not push on to finish the scope; the coordinator starts a fresh invocation for the rest.
