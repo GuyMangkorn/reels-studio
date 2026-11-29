@@ -1,6 +1,6 @@
 # EP54 Short publish copy (Cover, W6d)
 
-Revision `EDU-EP54-PUBLISH-R1` (Cover, 2026-11-29). Not posted, not scheduled. Written by the [publishing-copy skill](../../../.agents/skills/publishing-copy/SKILL.md) from [script](short/script.md) `EDU-EP54-SCRIPT-R2`, [fact-check](short/fact-check.md) `EDU-EP54-FACTCHECK-R1` (O3; read on R1, only L19 changed since), [research](research.md) `EDU-EP54-RESEARCH-R1`, [cover notes](short/cover/notes.md), [cover data](../../../src/videos/covers/edu-ep54.ts) and [delivery](delivery.md). Series check (this checkout): `ep54` exists only under `scripts/edu-series/`; its files are not committed yet.
+Revision `EDU-EP54-PUBLISH-R1` (Cover, 2026-11-29). YouTube `N1ttcoMXTBA` scheduled 2026-12-06 12:00 +07:00; not yet posted. Written by the [publishing-copy skill](../../../.agents/skills/publishing-copy/SKILL.md) from [script](short/script.md) `EDU-EP54-SCRIPT-R2`, [fact-check](short/fact-check.md) `EDU-EP54-FACTCHECK-R1` (O3; read on R1, only L19 changed since), [research](research.md) `EDU-EP54-RESEARCH-R1`, [cover notes](short/cover/notes.md), [cover data](../../../src/videos/covers/edu-ep54.ts) and [delivery](delivery.md). Series check (this checkout): `ep54` exists only under `scripts/edu-series/`; its files are not committed yet.
 
 ## EP54 · ทำไมลิฟต์ชอบติดกระจกเงาบานใหญ่?
 

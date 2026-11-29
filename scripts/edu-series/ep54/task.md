@@ -4,7 +4,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-29, 
 
 ## EDU-EP54-SHORT
 
-**Now:** W8.4 kit intake **Next:** User schedules and posts (W8.3)
+**Now:** W8.3 scheduled on YouTube 2026-12-06 12:00 **Next:** Merge PR 471; record posted date (publish --posted)
 
 - [x] W0 Ideation
   - [x] W0.1 Preaw concepts (R33, C195)
@@ -43,5 +43,5 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-29, 
 - [ ] W8 Deliver
   - [x] W8.1 Assembled from the cache, picture lock
   - [x] W8.2 Delivery render, cover and publish copy published (`publish/edu/EDU/EDU-EP54-SHORT/`)
-  - [ ] W8.3 **Time** Scheduled on YouTube (video ID, time; `publish --scheduled`) and posted (date; `publish --posted`)
+  - [x] W8.3 **Time** YouTube N1ttcoMXTBA scheduled 2026-12-06 12:00 +07:00 (cover set, AI label off); IG/TikTok not posted (user picked YouTube only); posted date pending
   - [x] W8.4 Kit intake N/A — no new PEOPLE, reusable WARDROBE or ANIMALS entry: cast is existing PEOPLE + office-shirt; lanyard, watch, psych-book, tie are episode props (KIT-P01)
