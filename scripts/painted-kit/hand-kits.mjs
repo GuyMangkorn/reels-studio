@@ -1,6 +1,6 @@
 // Render the hand kit sheets (src/painted/kit/hand-kits-sheet.tsx): KIT-POV-HANDS (first-person, pov-hands.ts) or KIT-MID-HANDS (1.3 m thigh-up figure,
 // mid-hands.ts). One 1080x1920 PNG per action, one bundle, one Chrome.
-// Usage: node scripts/painted-kit/hand-kits.mjs --kit=pov|mid --out=DIR [--only=wave,stop] [--engine=three|svg|painted (pov; mid: three|painted; default three: Three.js toon hands and props, user 18 Nov 2026)] [--look=pianist (pov: the macro's fuller hand look)]   -> DIR/<action>.png (no --only: every action)
+// Usage: node scripts/painted-kit/hand-kits.mjs --kit=pov|mid --out=DIR [--only=wave,stop] [--engine removed 30 Nov 2026 (Three.js only: Three.js toon hands and props, user 18 Nov 2026)] [--look=pianist (pov: the macro's fuller hand look)]   -> DIR/<action>.png (no --only: every action)
 // Tile with `scripts/qa-sheet.sh OUT.png --cols 5 DIR/*.png` (270 px tiles).
 import {bundleTemp as bundle} from '../bundle-temp.mjs';
 import {openBrowser, selectComposition} from '@remotion/renderer';

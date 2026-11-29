@@ -1,4 +1,5 @@
-import {paintPovHand, type HandTone} from '../kit/hands';
+import {type HandTone} from '../kit/hands';
+import {paintPovHand} from '../legacy/hands-paint';
 import {PEOPLE} from '../kit/people';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
 import {VD18} from '../kit/draw';

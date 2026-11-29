@@ -7,6 +7,6 @@ const R = rangeOf('B01-SH02');
 // R1 G2c: the hand is the three.js hand (`three`), the arm one outline with a round elbow (Tee's `armShade.join` in lift-world.ts).
 export const shot: ShotFn = (f) => {
   const c = camLine(CAM.CLOSE0, CAM.CLOSE1, f, 0, 24);
-  const tee: Fig = {def: TEE, at: TEE_M, facing: TO_MIRROR, face: f >= 16 ? 'happy' : 'smug', seed: 54100, tee: {watch: true}, mid: {r: mixHand(HANDS.crown, HANDS.temple, seg(f, 0, 14))}, three: true};
+  const tee: Fig = {def: TEE, at: TEE_M, facing: TO_MIRROR, face: f >= 16 ? 'happy' : 'smug', seed: 54100, tee: {watch: true}, mid: {r: mixHand(HANDS.crown, HANDS.temple, seg(f, 0, 14))}};
   return {paper: PAPER, ...labelsAt(R.start + f), paint: (p) => paintMirrorSide(p, c, {floor: '2', doors: 0, tee}), hands3d: {cam: c, arms: figHands3D(c, tee)}};
 };

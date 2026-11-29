@@ -4,12 +4,12 @@
 // read its thumb line on the reference sheet (scripts/painted-kit/hand-kits.mjs --kit=pov), and reuse `povScene` / `paintPovScene`.
 // Rules: .claude/skills/hand-drawing/SKILL.md. No Remotion import.
 import {type GestureId, type HandSide} from './hand-gestures';
-import {PROPS, frameOf, paintQuad, type Frame3, type PropId} from './hand-props';
-import {LANDMARKS, cross3, dist3, dot3, elbowIK, forwardFor, mid3, norm3, paintTube, specHand, toneFromSkin, type HandSpec, type Sk} from './hand-place';
-import {macroSkeleton, paintHandMacro, type HandMacro, type MacroTone} from './hands';
+import {frameOf, paintQuad, type Frame3, type PropId} from './hand-props';
+import {LANDMARKS, cross3, dist3, dot3, elbowIK, forwardFor, mid3, norm3, specHand, toneFromSkin, type HandSpec, type Sk} from './hand-place';
+import {macroSkeleton, type HandMacro, type MacroTone} from './hands';
 import {type Painter} from './painter';
 import {add3, scale3, sub3, type V3} from './space';
-import {camDepth, type YCam} from './ycam';
+import {type YCam} from './ycam';
 
 /** The POV camera: eye 1.6 m, 10 cm ahead of the shoulders, looking along -z and down 34 degrees; near 4 cm so forearms reaching the lens still draw. */
 export const POV_CAM: YCam = {x: 0, y: 1.6, z: -0.1, yaw: 0, pitch: -0.6, f: 860, hy: 900, near: 0.04};
@@ -268,17 +268,3 @@ export const paintPovRoom = (p: Painter, cam: YCam, scene: KitScene) => {
 export const povElbow = (h: HandMacro): V3 => { const side: HandSide = h.side === 1 ? 'right' : 'left'; return elbowIK(POV_SHOULDER[side], h.wrist, POLE[side]); };
 /** Wrist reach from its shoulder (m); a POV arm holds together up to 0.55. */
 export const povReach = (h: HandMacro) => dist3(POV_SHOULDER[h.side === 1 ? 'right' : 'left'], h.wrist);
-
-/** Paint a POV scene (`crisp`: flat fills for the SVG painter; default painted): props behind, each arm far to near (hand and forearm, then its sleeve), props marked `front`. `sleeve` is the tee colour. */
-export const paintPovScene = (p: Painter, cam: YCam, scene: KitScene, sleeve = POV_TONE.sleeve, crisp = false, look: HandMacro['look'] = 'classic') => {
-  const arms = scene.hands.map((h) => {
-    const E = povElbow(h), S = POV_SHOULDER[h.side === 1 ? 'right' : 'left'];
-    return {h: {...h, elbow: E, crisp, look, ...(scene.plane !== undefined ? {plane: scene.plane, shadowAlpha: 0.35} : {})} as HandMacro, E, S};
-  });
-  // The tee sleeve (cuff just below the elbow -> shoulder) goes over the forearm's elbow end, so it is painted after its hand.
-  const sleeveOf = ({h, E, S}: (typeof arms)[number], k: number) => paintTube(p, cam, 2900 + k * 4, add3(h.wrist, scale3(sub3(E, h.wrist), 0.82)), S, 0.042, 0.058, sleeve);
-  const propsAt = (front: boolean) => scene.props.filter((q) => !!q.front === front).forEach((q, k) => PROPS[q.id].paint(p, cam, 9000 + (front ? 600 : 0) + k * 300, q.frame));
-  propsAt(false);
-  [...arms].map((a, k) => ({a, k})).sort((x, y) => camDepth(cam, y.a.h.wrist) - camDepth(cam, x.a.h.wrist)).forEach(({a, k}) => { paintHandMacro(p, cam, a.h); sleeveOf(a, k); });
-  propsAt(true);
-};

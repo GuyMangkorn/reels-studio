@@ -8,7 +8,7 @@ import {paintCatFace} from '../src/painted/kit/catface';
 import {paintEyeMacro} from '../src/painted/kit/eye';
 import {glareGrade, glarePainter, GLARE} from '../src/painted/kit/glare';
 import {GLOW_PEAK, glowBloom, glowMotes} from '../src/painted/kit/glow';
-import {paintVisitorHand, visitorTone} from '../src/painted/kit/hands';
+import {paintVisitorHand, visitorTone} from '../src/painted/legacy/hands-paint';
 import {makePainter, tintPainter, type Painter, type Pt} from '../src/painted/kit/painter';
 import {PEOPLE} from '../src/painted/kit/people';
 import {seatedPose, SEATED_POSE_IDS} from '../src/painted/kit/poses-seated';

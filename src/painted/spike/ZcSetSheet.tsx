@@ -1,7 +1,7 @@
 import {AbsoluteFill, useCurrentFrame} from 'remotion';
 import {BrushCanvas, type PaintContext} from '../BrushCanvas';
 import {makePainter} from '../kit/painter';
-import {paintEdgeGrip, paintPovHand} from '../kit/hands';
+import {paintEdgeGrip, paintPovHand} from '../legacy/hands-paint';
 import {ZC_HAND} from '../zcpaint/hand';
 import {ell} from '../zcpaint/ctx';
 import {paintPovBackdrop} from '../zcpaint/pov';

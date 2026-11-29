@@ -3,7 +3,7 @@ import {seatedGround} from '../kit/car-seat';
 import {ell, hardFill, inkLine, openHandParts, washAt} from '../kit/draw';
 import {paintFigureAt} from '../kit/figure-at';
 import {handCentre} from '../kit/hand-gestures';
-import {macroSkeleton, paintHandMacro} from '../kit/hands';
+import {macroSkeleton} from '../kit/hands';
 import {LANDMARKS} from '../kit/hand-place';
 import {bodyFor, placeMidHand, type MidHand, type MidPlaced} from '../kit/mid-hands';
 import type {Hand3DArm} from '../kit/hand3d';
@@ -47,9 +47,6 @@ export type Fig = {
   rE?: V3;
   /** Five-finger hands (kit mid-hands, body frame; front and back views only). */
   mid?: {r?: MidHand; l?: MidHand};
-  /** R1 G2 (user, 29 Nov 2026 "มือใช้ three นะ"): the `mid` hands are three.js hands (`Hands3D`, laid over the canvas from `figHands3D`),
-   *  not painted; the painted arm still runs to the wrist, the watch and comb are still painted (under the 3D hand). */
-  three?: boolean;
   /** Tee's props: lanyard + watch (front card), the comb in the RIGHT hand. */
   tee?: {watch?: boolean; comb?: boolean};
   seed: number; shadow?: number; tint?: {to: string; u: number};
@@ -104,8 +101,8 @@ export const figMidHands = (c: YCam, f: Fig): MidPlaced[] => {
     return m ? [placeMidHand(body, k === 'r' ? 'right' : 'left', m, f.seed + 700 + j * 240)] : [];
   });
 };
-/** The `three` figure's hands for `Hands3D` (hand only: the painted arm runs to the wrist). */
-export const figHands3D = (c: YCam, f: Fig | null | undefined): Hand3DArm[] => (f?.three ? figMidHands(c, f).map((q) => ({hand: q.hand, elbow: q.E, handOnly: true})) : []);
+/** The `mid` hands for `Hands3D` (always three.js: user R1 G2, 29 Nov 2026 "มือใช้ three นะ"; the p5 fallback was removed on 30 Nov 2026) (hand only: the painted arm runs to the wrist). */
+export const figHands3D = (c: YCam, f: Fig | null | undefined): Hand3DArm[] => (f ? figMidHands(c, f).map((q) => ({hand: q.hand, elbow: q.E, handOnly: true})) : []);
 /** Tee's long sleeves grow out of the shirt's shoulder as one outline (kit `armShade.join`; the shade is the sleeve colour, so no form
  *  gradient shows): no line across a bent elbow (AN15, R1 G2c) and no separate pill at the top of a hanging back-view arm (R1 FX54-13). */
 const TEE_JOIN = {key: [0.55, -0.83] as Pt, shade: TEE.outfit.sleeve, join: true};
@@ -152,10 +149,9 @@ export const paintFig = (p: Painter, c: YCam, f0: Fig): FigAnchors | null => {
     [...H.creases, H.thumbCrease].forEach((cr, i) => inkLine(tp, f.seed + 972 + i, cr, {closed: false, weight: 1.2, curve: 0.5, color: '#4a2c1c'}));
   }
   for (const q of placed) {
-    if (!f.three) paintHandMacro(tp, c, {...q.hand, crisp: false});
     const w = camPoint(c, q.hand.wrist), e = camPoint(c, q.E);
     if (q.side === 'left' && f.tee?.watch && w && e) paintWatch(tp, f.seed + 950, w, e, u0);
-    if (q.side === 'right' && f.tee?.comb && w && f.three) {
+    if (q.side === 'right' && f.tee?.comb && w) {
       // R1 FX54-09: held in the power grip, the comb runs through the fist along the knuckle row and stands out of its thumb side (teeth up
       // past the thumb); painted under the 3D hand, so the fist covers its handle end
       const sk = macroSkeleton(q.hand), g = camPoint(c, LANDMARKS.grip(sk, 0.008)), ti = camPoint(c, sk.fingers.index.joints[0]), tl = camPoint(c, sk.fingers.little.joints[0]);

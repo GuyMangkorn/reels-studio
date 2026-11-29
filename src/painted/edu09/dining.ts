@@ -12,7 +12,8 @@ import {elbowOnTable, seatedHandsOnTable} from '../kit/poses-seated';
 import type {V3} from '../kit/space';
 import {flatCircle, hull, paintBox, qy, qz, wFill, wInk} from '../kit/world';
 import {camPoint, camPoly, camUnit, type YCam} from '../kit/ycam';
-import {paintHandMacro, macroHand, type HandAnchors, type HandMacro, type HandPoseId, type MacroTone} from '../kit/hands';
+import {macroHand, type HandAnchors, type HandMacro, type HandPoseId, type MacroTone} from '../kit/hands';
+import {paintHandMacro} from '../legacy/hands-paint';
 import {BOY_TONE, C, ELDER_TONE} from './palette';
 
 export const BOY: CastDef = PEOPLE['boy-school'];

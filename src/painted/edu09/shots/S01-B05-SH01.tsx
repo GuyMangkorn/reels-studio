@@ -1,4 +1,5 @@
-import {blendHand, paintHandMacro} from '../../kit/hands';
+import {blendHand} from '../../kit/hands';
+import {paintHandMacro} from '../../legacy/hands-paint';
 import {boyHand, paintHandTable} from '../handclose';
 import {liftFinger} from '../../kit/hands';
 import {CloseOverlay, camAt, lookMove, makeShot, ramp} from '../stage';

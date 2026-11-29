@@ -10,14 +10,12 @@ import {Bubbles, Flash, Shafts, Spot, Vignette} from './glow';
 import {drawFigure, type CastDef, type FigPose} from './cast';
 import {paintHeadFront, paintHeadSide, type FaceState} from './head';
 import {CAST, type Who} from '../worldfog/cast';
-import {paintEdgeGrip, paintPovHand, thumbShape, type HandTone} from './hands';
 import {hash} from './hash';
 import {makePainter, mixColor, ramp, range, ring, rot, tintPainter, type Painter, type Pt} from './painter';
 import {CaptionShade, Grade, Grain} from './screen';
 import {bump, cardProjector, ease, hermite, pchip, smoothstep} from './space';
 
 const W = 1600, COLS = 4, CW = 400, CH = 400, TOP = 120, ROWS = 4, H = 2470 + CH;
-const TONE: HandTone = {skin: '#d9a77c', shade: '#c08a60', deep: '#b07c55', nail: '#efd2bd', crease: '#9c6f52', sleeve: '#4f6f8a', sleeveShade: '#3f5a72'};
 const h = createElement;
 
 type Cell = {title: string; note: string; paint?: (p: Painter, brush: Brush) => void; dom?: ReactNode};
@@ -80,15 +78,6 @@ const CELLS: Cell[] = [
     if (cut.length) washAt(p, 65, '#6d8fa8', 210, cut, 0.1, 0.3);
     const d = formDir(body, [0.3, 1]);
     inkLine(p, 66, [[120, 160], [120 + d[0] * 60, 160 + d[1] * 60]], {color: '#a2402f', closed: false, weight: 1.6});
-  }},
-  {title: 'hands · paintPovHand', note: 'paintPovHand(p,{side,base,wrist,dir,size,curl,spread,thumb,pinch,tone,…}) curl 0 flat..1 fist; shown 0, .5, 1; tone passed in', paint: (p) => {
-    [[75, 0], [200, 0.5], [325, 1]].forEach(([x, curl], i) => paintPovHand(p, {side: i === 1 ? -1 : 1, base: 100 + i * 70, wrist: [x, 275], dir: -Math.PI / 2, size: 0.3, curl, tone: TONE}));
-  }},
-  {title: 'hands · paintEdgeGrip / thumbShape', note: 'paintEdgeGrip(p,{base,tone,wrist,knuckles,lip,tips,thumb,width,scale}) · thumbShape(B,T,bones,widths,tipR) · twoBone', paint: (p) => {
-    solid(p, 71, '#8a6a46', rectPts(50, 120, 350, 250), 5);
-    paintEdgeGrip(p, {base: 200, tone: TONE, wrist: [200, 40], knuckles: [[130, 95], [170, 90], [210, 90], [250, 95]], lip: [[130, 130], [170, 128], [210, 128], [250, 130]], tips: [[132, 195], [172, 200], [212, 200], [252, 195]], thumb: {base: [112, 100], tip: [100, 170]}, width: 40, scale: 0.55});
-    const t = thumbShape([320, 60], [350, 150], [50, 45], [22, 18, 18, 14], 9);
-    [t.prox, t.dist, t.tip].forEach((s, i) => solid(p, 75 + i, TONE.skin, s, 4));
   }},
   {title: 'painter · mixColor / ramp / hash', note: 'mixColor(a,b,u) · ramp(t,a,b) smoothstep · clamp01 · lerp(a,b,u) · hash(n) 0..1 repeatable noise (dots)', paint: (p) => {
     for (let i = 0; i < 9; i++) p.flat(mixColor('#a2402f', '#3f6f6a', i / 8), rectPts(40 + i * 35, 40, 40 + i * 35 + 33, 80));

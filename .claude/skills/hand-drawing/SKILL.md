@@ -57,7 +57,7 @@ A fist shows its back (the knuckles) unless the shot turns the curled fingers to
 
 ## 4. Scale: mitten or five fingers
 
-<a id="hd-three-render"></a>**Requirement — five-finger hands render in Three.js (user, 23 Nov 2026):** every five-finger hand in a new shot (close-up, gesture kit, POV, close shot) is drawn by `Hands3D` in [hand3d.tsx](../../../src/painted/kit/hand3d.tsx): toon-shaded meshes with an ink hull, props as meshes from [hand-props3d.ts](../../../src/painted/kit/hand-props3d.ts). The p5 painter `paintHandMacro` is **legacy**: kept only so EDU-EP09, EP14, EP16, EP33 and EP35 still re-render, never used for a new hand or a new episode, and not a source for a look. The skeleton (`macroHand`, `gestureHand`, `specHand`, `macroSkeleton`) is shared and stays the way to pose the hand; only the drawing moves to Three.js. Figure-scale mittens (below) are unchanged.
+<a id="hd-three-render"></a>**Requirement — five-finger hands render in Three.js (user, 23 Nov 2026):** every five-finger hand in a new shot (close-up, gesture kit, POV, close shot) is drawn by `Hands3D` in [hand3d.tsx](../../../src/painted/kit/hand3d.tsx): toon-shaded meshes with an ink hull, props as meshes from [hand-props3d.ts](../../../src/painted/kit/hand-props3d.ts). The p5 painters (`paintHandMacro`, `paintPovHand`, `paintVisitorHand`, `paintEdgeGrip`) are **legacy**: moved out of the kit to `src/painted/legacy/hands-paint.ts` (user, 30 Nov 2026) and kept only so the old work on the allowlist in `tests/legacy-hands.test.ts` still re-renders; a new import fails that test. Never a fallback (EP54 painted its hands through a `three: false` fallback until R1 G2), never a source for a look. The skeleton (`macroHand`, `gestureHand`, `specHand`, `macroSkeleton`) is shared and stays the way to pose the hand; only the drawing moves to Three.js. Figure-scale mittens (below) are unchanged.
 
 - **Figure scale** (full figure, or any camera farther than 1.5 m: fingers are too small to read, about 11 px at 2 m): the mitten of [UT14](../../../docs/user-taste.md#ut-simple-hands) (no drawn fingers). Set its thumb with `mittenThumbSide`.
 - **Close shot, 1–1.5 m** (thigh-up, so hands at rest stay in the frame; fingers about 20–30 px): the five-finger 3D hand (`Hands3D` via `midHands3D`, close-shot kit, section 6). User, 21 Nov 2026; until then the mitten was the default here and the 3D hand was Film's recorded choice.
@@ -70,7 +70,7 @@ A fist shows its back (the knuckles) unless the shot turns the curled fingers to
 
 ```ts
 const hand = gestureHand('point', {side: 'right', wrist: [x, y, z], base: 4000, size: 1, unit: 0.01, tone: MACRO_TONES.boy, yaw, pitch, roll, elbow, sleeve});
-<Hands3D cam={cam} arms={[{hand, elbow}]} />   // Three.js; paintHandMacro(p, cam, hand) is legacy (old episodes only)
+<Hands3D cam={cam} arms={[{hand, elbow}]} />   // Three.js; the p5 paintHandMacro is in src/painted/legacy (old episodes only)
 ```
 
 - `side` makes the hand. **Never mirror a hand to get the other one**: mirroring keeps the thumb on the wrong edge. Make the other side with `side`.

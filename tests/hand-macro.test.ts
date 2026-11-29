@@ -2,7 +2,8 @@ import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import type {Brush} from '../src/painted/BrushCanvas';
 import {makePainter} from '../src/painted/kit/painter';
-import {FINGER_IDS, HAND_POSES, liftFinger, macroAnchors, macroHand, macroSkeleton, MACRO_TONES, paintHandMacro, TP_LIFTS, type HandMacro} from '../src/painted/kit/hands';
+import {FINGER_IDS, HAND_POSES, liftFinger, macroAnchors, macroHand, macroSkeleton, MACRO_TONES, TP_LIFTS, type HandMacro} from '../src/painted/kit/hands';
+import {paintHandMacro} from '../src/painted/legacy/hands-paint';
 import {BOY_WRIST, HAND_CAMS, HAND_SPECS, SP3} from '../src/painted/kit/hands-macro-specs';
 import {camPoint, type YCam} from '../src/painted/kit/ycam';
 

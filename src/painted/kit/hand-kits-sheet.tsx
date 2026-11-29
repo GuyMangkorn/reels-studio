@@ -14,7 +14,7 @@ import {MID_ACTIONS, MID_ACTION_IDS, MID_HAND_SIZE, MID_VIEWS, midCell, midHands
 import {PEOPLE, type PersonId} from './people';
 import {PLAIN_ARM, type CastDef} from './cast';
 import {makePainter, type Painter, type Pt} from './painter';
-import {POV_ACTIONS, POV_ACTION_IDS, POV_SHOULDER, POV_TONE, paintPovRoom, paintPovScene, povCam, povElbow, povReach, type PovActionId} from './pov-hands';
+import {POV_ACTIONS, POV_ACTION_IDS, POV_SHOULDER, POV_TONE, paintPovRoom, povCam, povElbow, povReach, type PovActionId} from './pov-hands';
 import {Hands3D, type Hand3DArm} from './hand3d';
 import {svgPainter, SvgMarks} from './svg-painter';
 import {camPoint, camUnit, type YCam} from './ycam';
@@ -28,26 +28,22 @@ const ring = (p: Painter, cam: YCam, h: HandMacro, id: number) => {
 const line = (cam: YCam, h: HandMacro) => { const f = handFacing(cam, h); return `${h.side === 1 ? 'RIGHT' : 'LEFT'} hand · sees ${f.shows} · thumb screen ${f.thumbOnScreen.toUpperCase()}`; };
 const font = {fontFamily: 'Helvetica, Arial, sans-serif', color: '#2b2622'};
 
-const PovStill = ({action, engine = 'three', look = 'classic'}: {action: PovActionId; engine?: 'painted' | 'svg' | 'three'; look?: 'classic' | 'pianist'}) => {
-  const a = POV_ACTIONS[action], scene = a.build(), cam = povCam(scene), svg = engine !== 'painted', three = engine === 'three';
-  // 'three': the room stays SVG behind; arms and every prop are 3D meshes (hand3d.tsx, hand-props3d.ts); the thumb rings go on top.
-  const paint = (p: Painter) => {
-    paintPovRoom(p, cam, scene);
-    if (!three) paintPovScene(p, cam, scene, undefined, svg, look);
-    if (!three) scene.hands.forEach((h, k) => ring(p, cam, h, 95000 + k * 2));
-  };
-  const rec = svg ? svgPainter() : null;
-  if (rec) paint(rec.painter);
-  const top = three ? svgPainter() : null;
-  if (top) scene.hands.forEach((h, k) => ring(top.painter, cam, h, 95000 + k * 2));
+// Three.js only (Requirement hd-three-render, user 23 Nov 2026): the painted and SVG hand engines moved out with the legacy painters on 30 Nov 2026.
+const PovStill = ({action}: {action: PovActionId}) => {
+  const a = POV_ACTIONS[action], scene = a.build(), cam = povCam(scene);
+  // The room stays SVG behind; arms and every prop are 3D meshes (hand3d.tsx, hand-props3d.ts); the thumb rings go on top.
+  const rec = svgPainter();
+  paintPovRoom(rec.painter, cam, scene);
+  const top = svgPainter();
+  scene.hands.forEach((h, k) => ring(top.painter, cam, h, 95000 + k * 2));
   const arms: Hand3DArm[] = scene.hands.map((h) => ({hand: h, elbow: povElbow(h), shoulder: POV_SHOULDER[h.side === 1 ? 'right' : 'left'], sleeve: POV_TONE.sleeve}));
   return (
     <AbsoluteFill style={{background: '#e9dfcb', ...font}}>
-      {rec ? <SvgMarks marks={rec.marks} /> : <BrushCanvas paint={({brush}) => paint(makePainter(brush, {t: 0, frame: 0}))} />}
-      {three ? <Hands3D cam={cam} arms={arms} props={scene.props} /> : null}
-      {top ? <SvgMarks marks={top.marks} /> : null}
+      <SvgMarks marks={rec.marks} />
+      <Hands3D cam={cam} arms={arms} props={scene.props} />
+      <SvgMarks marks={top.marks} />
       <div style={{position: 'absolute', left: 40, top: 30, width: 1000}}>
-        <div style={{fontSize: 52, fontWeight: 700}}>POV · {action}{three ? ' · 3D' : svg ? ' · SVG' : ''}</div>
+        <div style={{fontSize: 52, fontWeight: 700}}>POV · {action} · 3D</div>
         <div style={{fontSize: 30, marginTop: 6}}>{a.verb} · {a.th}</div>
       </div>
       <div style={{position: 'absolute', left: 40, bottom: 30, width: 1000, fontSize: 26, lineHeight: 1.35, background: 'rgba(239,230,210,.85)', padding: '8px 12px'}}>
@@ -58,9 +54,9 @@ const PovStill = ({action, engine = 'three', look = 'classic'}: {action: PovActi
   );
 };
 
-const MidStill = ({action, engine = 'three', debug = false}: {action: MidActionId; engine?: 'painted' | 'three'; debug?: boolean}) => {
-  const a = MID_ACTIONS[action], cells = MID_VIEWS.map((v, k) => midCell(action, v, k)), three = engine === 'three';
-  // 'three' (user, 18 Nov 2026): the figures are painted without hands; each cell lays its 3D hands and props over them, clipped to the cell.
+const MidStill = ({action, debug = false}: {action: MidActionId; debug?: boolean}) => {
+  const a = MID_ACTIONS[action], cells = MID_VIEWS.map((v, k) => midCell(action, v, k));
+  // Three.js hands (user, 18 Nov 2026; Requirement hd-three-render): the figures are painted without hands; each cell lays its 3D hands and props over them, clipped to the cell.
   const rings = svgPainter();
   cells.forEach((c, k) => c.hands.forEach((h, j) => ring(rings.painter, c.cam, h, 95000 + k * 8 + j * 2)));
   return (
@@ -68,16 +64,16 @@ const MidStill = ({action, engine = 'three', debug = false}: {action: MidActionI
       <BrushCanvas paint={({brush}) => {
         const p = makePainter(brush, {t: 0, frame: 0});
         // Each cell covers the cell above's legs before it paints (the figure below the waist runs on down the page).
-        cells.forEach((c, k) => { if (k) hardFill(p, 2 + k, '#e9dfcb', [[0, c.box[1]], [1080, c.box[1]], [1080, 1920], [0, 1920]]); paintMidCell(p, c, {hands: !three}); hardFill(p, 6 + k, '#e9dfcb', [[0, c.box[1] + c.box[3]], [1080, c.box[1] + c.box[3]], [1080, c.box[1] + c.box[3] + 50], [0, c.box[1] + c.box[3] + 50]]); });
+        cells.forEach((c, k) => { if (k) hardFill(p, 2 + k, '#e9dfcb', [[0, c.box[1]], [1080, c.box[1]], [1080, 1920], [0, 1920]]); paintMidCell(p, c); hardFill(p, 6 + k, '#e9dfcb', [[0, c.box[1] + c.box[3]], [1080, c.box[1] + c.box[3]], [1080, c.box[1] + c.box[3] + 50], [0, c.box[1] + c.box[3] + 50]]); });
       }} />
-      {three ? cells.map((c) => (
+      {cells.map((c) => (
         <div key={c.view} style={{position: 'absolute', left: 0, top: c.box[1], width: 1080, height: c.box[3], overflow: 'hidden'}}>
           <div style={{position: 'absolute', left: 0, top: -c.box[1], width: 1080, height: 1920}}>{(() => { const m = midHands3D(c); return <><Hands3D cam={c.cam} {...m.behind} debugOccluders={debug} /><Hands3D cam={c.cam} {...m.front} /></>; })()}</div>
         </div>
-      )) : null}
+      ))}
       <SvgMarks marks={rings.marks} />
       <div style={{position: 'absolute', left: 40, top: 24, width: 1000}}>
-        <div style={{fontSize: 48, fontWeight: 700}}>CLOSE 1.3 m · {action}{three ? ' · 3D' : ''}</div>
+        <div style={{fontSize: 48, fontWeight: 700}}>CLOSE 1.3 m · {action} · 3D</div>
         <div style={{fontSize: 28, marginTop: 4}}>{a.verb} · {a.th}</div>
       </div>
       {cells.map((c) => (
@@ -109,7 +105,7 @@ const HandSizeStill = ({action, person = 'man-crop', size = MID_HAND_SIZE, foreS
   const wrist = PLAIN_ARM.wrist * (foreScale ?? 1), abs = size * (def.armScale ?? 1);
   return (
     <AbsoluteFill style={{background: '#e9dfcb', ...font}}>
-      <BrushCanvas paint={({brush}) => paintMidCell(makePainter(brush, {t: 0, frame: 0}), c, {hands: false})} />
+      <BrushCanvas paint={({brush}) => paintMidCell(makePainter(brush, {t: 0, frame: 0}), c)} />
       <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 1920}}>{(() => { const m = midHands3D(c); return <><Hands3D cam={c.cam} {...m.behind} /><Hands3D cam={c.cam} {...m.front} /></>; })()}</div>
       <div style={{position: 'absolute', left: 0, top: 0, width: 1080, height: 150, background: '#e9dfcb', padding: '18px 36px', boxSizing: 'border-box'}}>
         <div style={{fontSize: 50, fontWeight: 700}}>{label ? `${label} · ` : ''}hand {abs.toFixed(2)} · wrist {wrist.toFixed(3)} m</div>

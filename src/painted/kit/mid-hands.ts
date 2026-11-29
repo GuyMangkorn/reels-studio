@@ -8,9 +8,9 @@ import {paintFigureAt} from './figure-at';
 import {type ExpressionId} from './expressions';
 import {type GestureId, type HandSide} from './hand-gestures';
 import {blinking} from './head';
-import {PROPS, frameOf, type Frame3} from './hand-props';
+import {frameOf, type Frame3} from './hand-props';
 import {LANDMARKS, cross3, dist3, dot3, elbowIK, forwardFor, norm3, specHand, toneFromSkin, type HandSpec, type Sk} from './hand-place';
-import {macroSkeleton, paintHandMacro, type HandMacro} from './hands';
+import {macroSkeleton, type HandMacro} from './hands';
 import {type Occluder3D} from './hand3d';
 import {type Painter, type Pt} from './painter';
 import {PEOPLE, type PersonId} from './people';
@@ -165,16 +165,11 @@ export const midArm = (c: MidCell, q: MidPlaced): Arm => {
   return c.view === 'back' ? {to: mirrorX(g, to), via: mirrorX(g, via), noHand: true} : {to, via, noHand: true};
 };
 
-/** Paint a mid cell: hands behind the torso first, the figure with hand-less arms to the wrists, then the near hands and props.
- * `hands: false` paints the figure only, for the 3D hands (`midHands3D`) laid over it. */
-export const paintMidCell = (p: Painter, c: MidCell, {hands = true}: {hands?: boolean} = {}) => {
-  const torso = camDepth(c.cam, bodyAt(c.body, [0, c.body.def.height * 0.62, 0]));
-  const behind = (h: HandMacro) => camDepth(c.cam, macroSkeleton(h).palmCentre) > torso + 0.06;
-  const props = (front: boolean, hidden: boolean) => c.props.forEach((q, k) => { if (!!q.front === front && behind(c.hands[0]) === hidden) PROPS[q.id].paint(p, c.cam, 20000 + c.box[0] + k * 300 + (front ? 150 : 0), q.frame); });
-  if (hands) { props(false, true); c.hands.filter(behind).forEach((h) => paintHandMacro(p, c.cam, {...h, crisp: false})); props(true, true); }
+/** Paint a mid cell's figure with hand-less arms to the wrists; the five-finger hands and props are 3D layers over it (`midHands3D`,
+ * Requirement hd-three-render). The p5-painted hand branch moved out with the legacy painters on 30 Nov 2026. */
+export const paintMidCell = (p: Painter, c: MidCell) => {
   const [r, l] = c.placed;
   paintFigureAt(p, c.cam, c.body.def, {at: c.body.at, view: c.view, t: openEyesT(c.body.def.seed), face: c.face, shadow: false, fig: {rArm: midArm(c, r), lArm: midArm(c, l), ...(c.foreScale ? {foreScale: c.foreScale} : {})}});
-  if (hands) { props(false, false); c.hands.filter((h) => !behind(h)).forEach((h) => paintHandMacro(p, c.cam, {...h, crisp: false})); props(true, false); }
 };
 
 

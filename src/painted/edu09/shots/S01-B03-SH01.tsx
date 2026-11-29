@@ -1,4 +1,4 @@
-import {paintHandMacro} from '../../kit/hands';
+import {paintHandMacro} from '../../legacy/hands-paint';
 import {boyHand, diagCam, paintHandTable} from '../handclose';
 import {diagramSH01, paintTendons} from '../tendons';
 import {CloseOverlay, makeShot} from '../stage';

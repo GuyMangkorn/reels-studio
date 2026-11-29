@@ -1,6 +1,6 @@
 import {hash} from '../kit/hash';
 import {ell, hardFill, inkLine, rectPts, solid, washAt} from '../kit/draw';
-import {paintPovHand, wristAtKnuckles} from '../kit/hands';
+import {paintPovHand, wristAtKnuckles} from '../legacy/hands-paint';
 import {lerp, ramp, makePainter, type Painter, type Pt} from '../kit/painter';
 import {HANAKO_HAND, HK, paintDoorFace} from './look';
 

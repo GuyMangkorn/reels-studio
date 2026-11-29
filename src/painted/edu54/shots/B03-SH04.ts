@@ -11,7 +11,7 @@ const A = lens(0.1, 1.25, -1.05, 180, 3, 950, 720), B = lens(0.1, 1.25, -0.98, 1
 export const shot: ShotFn = (f) => {
   const c = camLine(A, B, f, 0, 71);
   const tee: Fig = {def: TEE, at: mixV(TEE_NUN2, TEE_WALL, seg(f, 30, 50)), facing: TO_MIRROR, face: 'surprised', seed: 54100, tee: {watch: true, comb: true},
-    mid: {r: mixHand(HANDS.comb, {...HANDS.comb, w: [0.06, -0.42, 0.18]}, seg(f, 4, 30))}, three: true};
+    mid: {r: mixHand(HANDS.comb, {...HANDS.comb, w: [0.06, -0.42, 0.18]}, seg(f, 4, 30))}};
   return {paper: PAPER, ...labelsAt(R.start + f), paint: (p) => paintMirrorSide(p, c, {floor: f < 8 ? '7' : f < 20 ? '8' : '9', doors: seg(f, 28, 52), landing: '9',
     tee, nun: nunAt(0, {face: 'neutral', faceState: {mouth: 'smile', open: talkOpen(f, [[2, 22], [33, 68]])}})}), hands3d: {cam: c, arms: figHands3D(c, tee)}};
 };

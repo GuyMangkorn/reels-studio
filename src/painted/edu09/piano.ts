@@ -3,7 +3,8 @@
 // surround, black lacquer case with no logo. Look-frame code for LF04 (S01-B04-SH01). The pianist's hand placement here is a PLACEHOLDER key
 // contact (a curved-finger pose solved so the playing fingertip lands on its key); the real piano wrist/key poses are W5 work (brief N8).
 import {hardFill, inkLine} from '../kit/draw';
-import {macroHand, macroSkeleton, paintHandMacro, type HandAnchors, type HandMacro, type LongFingerId} from '../kit/hands';
+import {macroHand, macroSkeleton, type HandAnchors, type HandMacro, type LongFingerId} from '../kit/hands';
+import {paintHandMacro} from '../legacy/hands-paint';
 import {mixColor, type Painter, type Pt} from '../kit/painter';
 import type {V3} from '../kit/space';
 import {camPoly, type YCam} from '../kit/ycam';

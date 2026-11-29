@@ -51,7 +51,7 @@ export const shot: ShotFn = (f) => {
   const up = seg(b, 28, 32) * (1 - seg(b, 80, 85)) + seg(b, 88, 91) * (1 - seg(b, 96, 104));
   const down: [number, number] = [0, 0.5 * seg(b, 80, 85)];
   const blink = (b >= 95 && b < 97) || (b >= 111 && b < 113);
-  const tee: Fig = {def: TEE, at: TEE_D, facing: TO_MIRROR, face: faceAt(b), seed: 54100, tee: {watch: true}, three: true,
+  const tee: Fig = {def: TEE, at: TEE_D, facing: TO_MIRROR, face: faceAt(b), seed: 54100, tee: {watch: true},
     faceState: {look: [mix(down[0], -0.35, up), mix(down[1], -1, up)], open: talkOpen(b, [[40, 80]]), squint: blink ? 1 : 0.4 * slump, bags: 0.4 * slump, ...(b >= 33 && b < 40 ? {mouth: 'flat' as const} : b >= 40 && b < 54 ? {mouth: 'shout' as const} : b >= 54 && b < 80 ? {mouth: 'talk' as const} : b >= 93 ? {mouth: 'frown' as const} : {})}, fig: {rise, nod: [0, bob + droop]},
     mid: {r: nudge(r, [0, -0.01 * st + rise - 0.015 * slump, -0.03 * st]), l: nudge(l, [0, b >= 40 ? rise - 0.015 * slump : 0, 0])}};
   const c = b < 40 ? CAM.MED0 : b < 45 ? mixYCam(CAM.MED0, PUSH, seg(b, 40, 45, easeOut)) : mixYCam(PUSH, END, seg(b, 45, 117));
