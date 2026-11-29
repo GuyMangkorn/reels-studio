@@ -15,9 +15,9 @@ import {mixColor} from './painter';
 //   so characters without `gear` draw exactly as before.
 
 export const OUTFIT_IDS = [
-  'student-th-trousers', 'student-th-skirt', 'school-jp-sailor', 'school-jp-gakuran', 'office', 'police', 'nurse', 'doctor',
-  'monk', 'vendor', 'rider', 'hoodie', 'guard', 'yukata', 'kimono', 'kitchen-apron', 'park-casual', 'home-lounge', 'eva-suit',
-  'trainer-vest', 'commuter',
+  'student-th-trousers', 'student-th-skirt', 'student-th-shorts', 'school-jp-sailor', 'school-jp-gakuran', 'office', 'office-shirt',
+  'teacher-th', 'police', 'nurse', 'doctor', 'monk', 'vendor', 'rider', 'driver-shirt', 'hoodie', 'guard', 'yukata', 'kimono',
+  'kitchen-apron', 'yai-blouse', 'teal-fleece', 'park-casual', 'home-lounge', 'eva-suit', 'trainer-vest', 'commuter',
 ] as const;
 export type OutfitId = (typeof OUTFIT_IDS)[number];
 
@@ -131,6 +131,24 @@ export const WARDROBE: Record<OutfitId, Outfit> = {
   // EDU-EP21-SHORT DRIVER (KIT-P01 intake, W8.4, 17 Nov 2026; Film casting `woman-ponytail + new: commuter`, EDU-EP21-BRIEF-R1 N3). Copy of
   // edu21/cast.ts DRIVER.outfit colours (the episode keeps its own); the episode drew it on woman-ponytail's 0.36 shoulder.
   commuter: {shoulder: SHOULDER, shirt: '#d9a23a', sleeve: '#d9a23a', longSleeves: false, pants: '#2f3a55', shoes: '#2a2a2c'},
+  // Merged from wardrobe-edu41/42/48/52 into the central WARDROBE registry so Film and Editor can use them via `dress()`.
+  'student-th-shorts': {
+    shoulder: SHOULDER, shirt: '#f4f1ea', sleeve: '#f4f1ea', longSleeves: false, pants: '#26334d', shorts: {sock: '#f2f0ea'}, shoes: '#1e1b1a',
+    gear: {badge: '#e9e6dc'},
+  },
+  'office-shirt': {
+    shoulder: SHOULDER, shirt: '#f2f0ea', sleeve: '#f2f0ea', longSleeves: true, pants: '#34363d', shoes: '#1e1a18',
+    gear: {tie: {color: '#9e2b2b'}},
+  },
+  'teacher-th': {
+    shoulder: 0.35, shirt: '#c9b9da', sleeve: '#c9b9da', longSleeves: false, skirt: '#2a3352', skirtHem: 0.16, pants: '#2a3352', shoes: '#2a2422',
+  },
+  'driver-shirt': {shoulder: SHOULDER, shirt: '#a9cbe6', sleeve: '#a9cbe6', longSleeves: false, pants: '#4a4c52', shoes: '#3a2e26'},
+  'yai-blouse': {shoulder: 0.35, shirt: '#f3c4cb', sleeve: '#f3c4cb', longSleeves: false, skirt: '#5a2f48', skirtHem: 0.16, pants: '#efc9a3', shoes: '#7a5236'},
+  'teal-fleece': {
+    shoulder: 0.35, shirt: '#7fc4bb', sleeve: '#7fc4bb', longSleeves: true, skirt: '#2b2a33', skirtHem: 0.16, pants: '#a8724a', shoes: '#2a2220',
+    gear: {collar: {kind: 'v', color: '#5a9f96', trim: '#e8efe9', depth: 0.05}, pockets: true},
+  },
 };
 
 export type OutfitInfo = {
@@ -167,6 +185,12 @@ export const WARDROBE_INFO: Record<OutfitId, OutfitInfo> = {
   'park-casual': {group: 'casual', description: 'Weekend park walk: mustard crew-neck tee, denim-blue knee-length shorts with bare shins and white socks, white sneakers, blue baseball cap (four views).'},
   'trainer-vest': {group: 'work', description: 'Dog trainer: open olive multi-pocket vest over a grey short-sleeve tee, khaki cargo trousers, dark belt with a brown treat pouch on the right hip, trail shoes (EDU-EP19; stopwatch = props.ts `paintStopwatch`).'},
   commuter: {group: 'casual', description: 'Weekday commuter: mustard short-sleeve blouse, navy trousers, dark flats; reads warm through tinted car glass (EDU-EP21 DRIVER on woman-ponytail, seated with car-seat.ts).'},
+  'student-th-shorts': {group: 'school', description: 'Thai lower-secondary boy: white short-sleeve shirt with blank badge, navy knee-length shorts, white socks, black shoes.'},
+  'office-shirt': {group: 'work', description: 'Office worker without the jacket: off-white long-sleeve shirt, red tie, charcoal trousers, black shoes.'},
+  'teacher-th': {group: 'work', description: 'Thai teacher: pale lilac short-sleeve blouse, long navy skirt, flat shoes (pair with head `glasses: true` if needed).', bareLegs: true},
+  'driver-shirt': {group: 'work', description: 'School minibus or service driver: light blue short-sleeve shirt, dark grey trousers.'},
+  'yai-blouse': {group: 'casual', description: 'Hot-day elder woman: pale pink short-sleeve blouse, plum wrap skirt, brown sandals.', bareLegs: true},
+  'teal-fleece': {group: 'casual', description: 'Morning zip-up fleece: light teal long-sleeve top with darker stand-up collar and chest pocket, dark skirt, brown shoes.'},
 };
 
 /**

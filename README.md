@@ -1,13 +1,13 @@
 <a id="from-storyboard-to-video"></a>
 # reels-studio
 
-A Thai YouTube studio that develops videos from scene handoffs, using Remotion for timing and export, and Three.js for 3D sets, cameras, depth and lighting. Existing 2D cut-out characters and screen overlays can be combined with 3D scenes when the scene handoff calls for them.
+A Thai YouTube studio that develops Shorts and long-form videos from written scene handoffs, using Remotion for timeline, narration, subtitles and export, and Painted 2D (`p5.brush` + `src/painted/kit/`) as the default visual engine (with Three.js available for 3D hands/props or 3D-card scenes when a brief calls for it).
 
-Choose Shorts, YouTube Long or both before scriptwriting through the [delivery workflow](docs/delivery-workflow.md). Each selected video has its own script, factual review, visual brief, scene-handoff set, timeline and audio/subtitle timing, using shared research and reusable assets. [Production requirements](docs/production-requirements.md#outputs-and-story-timing) define duration, dimensions and fps. Both means one Short and one Long by default; extra Shorts require explicit scope. Shorter scene handoff fragments and asset demos are development previews.
+Choose Shorts, YouTube Long or both before scriptwriting through the [delivery workflow](docs/delivery-workflow.md). Each selected video has its own script, factual review, visual brief, timed scene sheets, timeline, sound cue sheet, cover and publish copy. [Production requirements](docs/production-requirements.md#outputs-and-story-timing) define duration, dimensions and fps. Both means one Short and one Long by default; extra Shorts require explicit scope.
 
 Agents start at [AGENTS.md](AGENTS.md), the task router for authoritative workflows and requirements. Agent-facing documentation is English; narration, subtitles and other viewer-facing copy remain Thai.
 
-Pick a [style profile and pipeline tier](docs/delivery-workflow.md#style-profile) per video: the full illustrated-story pipeline, a lighter script→brief→edit path, or Editor alone on user-supplied footage ([direct intake](docs/editor-workflow.md#direct-intake)). The full planning handoff is **Boat research → Preaw script → Boat fact-check → Film visual/technical brief and written scene handoff → Boss shared assets → Editor integration/editing**. [Film](docs/film-visual-brief-workflow.md) chooses suitable 2D/3D/hybrid techniques, lighting and camera language, and specifies how the parts can work together. [Film](docs/mark-storyboard-workflow.md) develops the brief into written scene sheets for Editor. Sets, characters and interaction props may all use 2D or 3D as appropriate; actual capabilities still require checkout verification. Agent files, including role instructions, live in `.codex/agents/`; this is a handoff convention, not an automatic runner.
+The full pipeline is **Ideation (Preaw + Film) → Boat research → Preaw script → Boat fact-check → Film visual/technical brief and timed scene sheets → Boss shared assets and Ton sounds (in parallel) → Editor integration/editing → Cover cover/title and publish copy** ([delivery workflow](docs/delivery-workflow.md#pipeline-tiers)). Lighter paths (script→brief→edit or Editor [direct intake](docs/editor-workflow.md#direct-intake)) are chosen per video when appropriate. Role instructions live in `.claude/agents/` and are kept in parity across harnesses ([coordinator and agent parity](docs/coordinator.md#coordinator-and-agent-parity)); these are handoff conventions, not an automatic runner.
 
 [docs/remotion-toolkit.md](docs/remotion-toolkit.md) maps the installed animation, text layout, noise, captions, transitions, sound and SVG tools to reusable scene components, with examples and integration checks. Run `npm run lint` for the Remotion, TypeScript and React Hooks checks.
 
@@ -23,11 +23,9 @@ Written packs stay under `storyboards/<episode>/<selected-variant>/` with scene 
 
 ## Current implementation
 
-The JSON scene pipeline already exists in [SceneRenderer](src/scenes/SceneRenderer.tsx), [scene types](src/scenes/types.ts) and [timeline validation](src/scenes/timeline.ts). [Root.tsx](src/Root.tsx) registers every composition declared by an episode registry under `src/videos/<episode>/index.ts`, with duration derived from the timeline; see [Videos and parallel work](#videos-and-parallel-work). `Rig2DDemo` and the original seven-second hand-written rig demo are historical APIs.
+Production episodes are built primarily on the **Painted 2D** engine (`src/painted/`): reusable characters, outfits, animals, poses, motions, expressions and camera/world helpers live in [src/painted/kit/](src/painted/kit/README.md), while episode-specific shots, sets and props stay in `src/painted/<episode>/`. [Root.tsx](src/Root.tsx) auto-discovers every composition declared by an episode registry under `src/videos/<episode>/index.ts`, with duration derived from the timeline; see [Videos and parallel work](#videos-and-parallel-work).
 
-The historical `main` baseline ships the reusable 2D human/cat/dog library and a five-shot JSON demo. Three.js integration and episode-specific assets are under development on working branches. The intended home for shared 3D staging is `src/three/`, with cameras under `src/camera/`. Check the active branch's source and validator for available sets and camera fields; a requested asset or planned POV example is not automatically implemented.
-
-[docs/archive/character-toolkit.md](docs/archive/character-toolkit.md) documents the existing rig, pose tracks and JSON layout. [Planned visual components](docs/planned-visual-components.md) contains overlay and POV designs, explicitly separate from the [runtime contract](docs/runtime-contract.md).
+The earlier JSON scene pipeline ([SceneRenderer](src/scenes/SceneRenderer.tsx), [scene types](src/scenes/types.ts), [timeline validation](src/scenes/timeline.ts)) remains available for timeline-driven scenes, subtitles and endings. The legacy 2D skeleton rig (`src/rig/`, [archive](docs/archive/character-toolkit.md)) and 3D helpers (`src/three/`, `src/camera/`) are kept for historical compositions and optional hybrid shots; check the active branch before assuming a capability exists.
 
 ## Setup and preview
 
@@ -124,15 +122,15 @@ Two videos can be produced at the same time without colliding:
 | Path | Responsibility |
 | --- | --- |
 | `src/Root.tsx`, `src/index.ts` | Generic composition registration (auto-discovers episode registries) and Remotion entry; no per-episode edits |
-| `src/videos/<episode>/` | One episode's composition list (ID, format, timeline, ending, narration) and any episode-only components |
+| `src/painted/kit/` | Shared Painted 2D library (`PEOPLE`, `WARDROBE`, `ANIMALS`, `POSES`, `MOTIONS`, `EXPRESSIONS`, camera/world/hand helpers); see [kit README](src/painted/kit/README.md) |
+| `src/painted/<episode>/` | Episode-specific painted shots, sets, props and cast overrides (stay in the episode; promote to `kit/` only on second use) |
+| `src/videos/<episode>/` | One episode's composition list (ID, format, timeline, ending, narration) and `assets.lock.json` |
 | `src/scenes/` | Scene contracts, validation, sequencing, subtitles and endings |
-| `src/rig/` | Shared 2D skeletons, poses, appearance and animation drivers |
-| `src/assets/` | Reusable 2D backgrounds, props and screen overlays as implemented |
-| `src/three/` | Shared 3D stage, sets, geometry/material helpers and cut-out integration; under development |
-| `src/camera/` | Shared camera behavior; under development |
-| `storyboards/` | Written scene sheets, visual briefs and sequence indices; created on first use |
-| `scripts/` | Episode/chapter JSON and narration/render helpers |
-| `public/` | Licensed fonts and local media |
+| `src/rig/`, `src/assets/`, `src/three/`, `src/camera/` | Legacy 2D rig/assets and optional 3D stage/camera helpers |
+| `storyboards/` | Written scene sheets, visual briefs and sequence indices |
+| `scripts/` | Episode scripts/tasks/timelines, narration, render, store and QA helpers |
+| `channels/` | Per-channel identity, rules (`channel.md`, `script.md`, `look.md`, `edit.md`, `cover.md`) and performance logs |
+| `public/` | Licensed fonts, committed final narration, and gitignored store cache (`store.py fetch`) |
 
 ## Documentation map
 

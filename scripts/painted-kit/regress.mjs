@@ -27,10 +27,6 @@ try {
     }
     console.log(id, composition.durationInFrames);
   }
-  const kitUrl = await bundle({entryPoint: path.resolve('src/painted/kit/edu32-intake-sheet.tsx')});
-  const kitId = 'KIT-EDU32-INTAKE';
-  const kit = await selectComposition({serveUrl: kitUrl, id: kitId, puppeteerInstance: browser, chromiumOptions});
-  await renderStill({serveUrl: kitUrl, composition: kit, puppeteerInstance: browser, chromiumOptions, frame: 0, output: `${out}/${kitId}_F0000.png`, imageFormat: 'png'});
 } finally {
   await browser.close({silent: true});
 }

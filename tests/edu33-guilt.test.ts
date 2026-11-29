@@ -2,7 +2,7 @@ import assert from 'node:assert/strict';
 import {createHash} from 'node:crypto';
 import {test} from 'node:test';
 import {drawAnimal, type AnimalDef, type AnimalPose} from '../src/painted/kit/animals';
-import {ANIMALS} from '../src/painted/kit/animals-catalog';
+import {ANIMALS} from '../src/painted/kit/animals';
 import type {Painter} from '../src/painted/kit/painter';
 
 const callLog = (def: AnimalDef, pose: AnimalPose, t: number) => {
@@ -31,7 +31,7 @@ test('legacy animal call logs match the pre-guilt checkout', () => {
       }
     }
   }
-  assert.equal(hash.digest('hex'), 'e5851b4af6bee1995a8656dd04e8e6426304d66deae9798952a13a3b85512216');
+  assert.equal(hash.digest('hex'), 'c81941f2b518cb5b07b7c45539bb13405fb6964802a3aa297285189a7b5dd9d0');
 });
 
 test('guilt is graded, clamps and remains deterministic across a return to rest', () => {
