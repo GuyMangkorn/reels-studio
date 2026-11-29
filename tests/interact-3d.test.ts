@@ -60,8 +60,9 @@ test('paintSandwich calls back -> actor -> front in strict order', () => {
 test('seatedLegs3D places knees forward along facing and feet on floorY', () => {
   const res = seatedLegs3D([0, 0.52, 0], [0, 1], {seatDepth: 0.42, floorY: 0});
   assert.equal(res.legs.length, 2);
-  near(res.kneeR[2], 0.42);
-  near(res.kneeL[2], 0.42);
+  near((res.kneeR[2] + res.kneeL[2]) / 2, 0.42);
+  assert.ok(res.kneeR[2] > res.kneeL[2]); // default stagger keeps side-view legs distinct
+  assert.equal(res.legs[0].seatShadow, true);
   near(res.footR[1], 0.06);
   assert.ok(res.lap[2] > 0.15 && res.lap[2] < 0.35);
 
@@ -88,6 +89,18 @@ test('solveArmIK3D clamps unreachable targets to 2*BONE and reachWorldArm sets e
 
   const reached = reachWorldArm(jay, c, [0, 0, 0], [0, 1], 'r', {to: [-0.15, 0.85, 0.38]});
   assert.ok(reached !== null);
-  assert.equal(reached!.arm.exact, true);
-  assert.equal(reached!.arm.over, true);
+  expectExact(reached!);
+});
+
+const expectExact = (r: {arm: {exact?: boolean; over?: boolean}}) => {
+  assert.equal(r.arm.exact, true);
+  assert.equal(r.arm.over, true);
+};
+
+test('shoulderWorld shifts forward and down with forwardLean', () => {
+  const jay = PEOPLE['man-crop'];
+  const upright = shoulderWorld(jay, [0, 0, 0], [0, 1], 'r', {sit: 1}, 0);
+  const leaned = shoulderWorld(jay, [0, 0, 0], [0, 1], 'r', {sit: 1}, 0.5);
+  assert.ok(leaned[2] > upright[2] + 0.15);
+  assert.ok(leaned[1] < upright[1]);
 });
