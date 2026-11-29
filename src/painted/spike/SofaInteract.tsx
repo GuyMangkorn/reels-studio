@@ -137,11 +137,12 @@ const paintStepScene = (p: Painter, c: YCam) => {
   });
 };
 
-type Mode = 'sit-45' | 'sit-15' | 'counter-45' | 'step-45';
+type Mode = 'sit-45' | 'sit-15' | 'sit-0' | 'counter-45' | 'step-45';
 
 const LABELS: Record<Mode, {badge: string; title: string; sub: string; color: string}> = {
   'sit-45': {badge: 'INTERACT-3D', title: '1. นั่งโซฟา + ถือชาม (@ 45°)', sub: 'seatedLegs3D + reachR/L + paintSandwich', color: '#2b5f9e'},
   'sit-15': {badge: 'INTERACT-3D', title: '2. โค้ดเดิม หมุนกล้อง (@ 15°)', sub: 'มุมไหนก็ใช้ได้ ไม่หลุดเบาะ ไม่ต้องแก้ท่า', color: '#2e7d52'},
+  'sit-0': {badge: 'INTERACT-3D', title: '2b. โค้ดเดิม หน้าตรง (@ 0°)', sub: 'EDU-EP51 check: front-on seated legs', color: '#2e7d52'},
   'counter-45': {badge: 'INTERACT-3D', title: '3. ยืนเท้าเคาน์เตอร์ + จับแก้ว (@ 45°)', sub: 'reachR/L 3D IK + paintSandwich (ยืนขาปกติ)', color: '#8f5b28'},
   'step-45': {badge: 'INTERACT-3D', title: '4. ก้าวเหยียบกล่อง 3D (@ 45°)', sub: 'stepLegs3D + reachL + paintSandwich', color: '#6b4c8a'},
 };
@@ -150,9 +151,9 @@ const makeComp = (mode: Mode) => () => {
   const f = useCurrentFrame();
   const fn = useCallback(({brush}: PaintContext) => {
     const p = makePainter(brush, {t: 0, frame: f, fade: PAPER});
-    const az = mode === 'sit-15' ? 15 : 45;
+    const az = mode === 'sit-15' ? 15 : mode === 'sit-0' ? 0 : 45;
     const c = orbitYCam([0, 0.72, 0.18], 2.85, az * DEG, 1.24, 920, 920);
-    if (mode === 'sit-45' || mode === 'sit-15') paintSofaScene(p, c);
+    if (mode === 'sit-45' || mode === 'sit-15' || mode === 'sit-0') paintSofaScene(p, c);
     else if (mode === 'counter-45') paintCounterScene(p, c);
     else paintStepScene(p, c);
   }, [f]);
@@ -185,5 +186,6 @@ const makeComp = (mode: Mode) => () => {
 
 export const InteractSit45 = makeComp('sit-45');
 export const InteractSit15 = makeComp('sit-15');
+export const InteractSit0 = makeComp('sit-0');
 export const InteractCounter45 = makeComp('counter-45');
 export const InteractStep45 = makeComp('step-45');

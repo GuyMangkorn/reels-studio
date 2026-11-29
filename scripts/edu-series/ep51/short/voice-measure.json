@@ -1,0 +1,974 @@
+{
+ "deliverable": "EDU-EP51-SHORT",
+ "script": "EDU-EP51-SCRIPT-R3",
+ "revision": "EDU-EP51-VOICE-R2 (not user-approved; nobody listened; W4.3 open)",
+ "timingStatus": "audio-measured on the assembled x0.95 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), style \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\"; atempo 0.95 on the whole assembled track (user pick)",
+ "casting": {
+  "NARR": "Kore",
+  "JAY": "Puck, L02A L04 L05A L07 L09 L10 L15",
+  "OWNER": "Algenib, L12 (band-limited highpass=f=300,lowpass=f=3800)"
+ },
+ "picks": {
+  "L02A": "r3/chars/L02A_JAY_t3",
+  "L04": "chars/L04_JAY_t3",
+  "L05A": "r3/chars/L05A_JAY_t1",
+  "L07": "r3/chars/L07_JAY_t1",
+  "L09": "chars/L09_JAY_t1",
+  "L10": "r3/chars/L10_JAY_t2",
+  "L12": "r3/chars/L12_OWNER_t3",
+  "L15": "chars/L15_JAY_t4"
+ },
+ "narratorTake": "r3/narr.wav; L13 from r3/narr-t3.wav 20.99-23.92 s, L16 from r3/narr-t4.wav 29.15-31.7 s",
+ "lineGainDb": {
+  "L02A": 0.9,
+  "L04": 0.7,
+  "L05A": 0.2,
+  "L07": 0.6,
+  "L09": 3.2,
+  "L10": -0.4,
+  "L12": 3.8,
+  "L15": 0.8
+ },
+ "track": {
+  "file": "public/narration/EDU-EP51-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU/voice/ep51/",
+  "build": "scripts/edu-series/ep51/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 0.95,
+  "gaps": {
+   "between lines": 0.27,
+   "before L04 (ball hit)": 0.6,
+   "end hold": 2.0
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L02A": [
+    [
+     1.77,
+     0.56,
+     0.36
+    ]
+   ],
+   "L05": [
+    [
+     1.65,
+     0.36,
+     0.22
+    ]
+   ],
+   "L06": [
+    [
+     1.01,
+     0.39,
+     0.22
+    ]
+   ],
+   "L08": [
+    [
+     1.38,
+     0.36,
+     0.22
+    ]
+   ],
+   "L11": [
+    [
+     0.83,
+     0.38,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     0.37,
+     0.78,
+     0.36
+    ],
+    [
+     1.6,
+     0.7,
+     0.36
+    ]
+   ],
+   "L13": [
+    [
+     1.17,
+     0.33,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     1.08,
+     0.38,
+     0.22
+    ]
+   ],
+   "L16": [
+    [
+     1.17,
+     0.34,
+     0.22
+    ]
+   ]
+  },
+  "speechEndSec": 55.81,
+  "totalSec": 57.82,
+  "x100TotalSec": 54.95,
+  "narratorSpeechSec": 27.22,
+  "characterSpeechSec": 22.84,
+  "samplePeak": 0.837,
+  "loudness": {
+   "integratedLUFS": -16.2,
+   "LRA": 2.8,
+   "truePeakDBFS": -1.5
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 3.93,
+  "characterSyllablesPerSec": 2.45,
+  "basis": "script-notes hand count over line spans in the final x0.95 track"
+ },
+ "lengthCheck": {
+  "totalSec": 57.82,
+  "target": "55-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.9,
+   "start": 0.03,
+   "end": 3.57,
+   "length": 3.54,
+   "pausesTrackSec": [
+    [
+     0.78,
+     0.94
+    ],
+    [
+     1.66,
+     1.84
+    ],
+    [
+     2.55,
+     2.66
+    ],
+    [
+     2.96,
+     3.12
+    ]
+   ]
+  },
+  "L02": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.0,
+   "start": 3.91,
+   "end": 6.01,
+   "length": 2.1,
+   "pausesTrackSec": [
+    [
+     4.06,
+     4.16
+    ],
+    [
+     4.41,
+     4.53
+    ],
+    [
+     4.84,
+     5.12
+    ],
+    [
+     5.29,
+     5.39
+    ]
+   ]
+  },
+  "L02A": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.0,
+   "start": 6.35,
+   "end": 9.77,
+   "length": 3.42,
+   "pausesTrackSec": [
+    [
+     7.15,
+     7.52
+    ],
+    [
+     8.18,
+     8.56
+    ],
+    [
+     8.87,
+     9.01
+    ]
+   ]
+  },
+  "L04": {
+   "who": "JAY",
+   "activeRmsDbX100": -13.9,
+   "start": 10.43,
+   "end": 14.49,
+   "length": 4.06,
+   "pausesTrackSec": [
+    [
+     11.24,
+     11.44
+    ],
+    [
+     11.53,
+     11.77
+    ],
+    [
+     12.41,
+     12.72
+    ],
+    [
+     13.26,
+     13.46
+    ],
+    [
+     13.6,
+     13.7
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.7,
+   "start": 14.83,
+   "end": 17.91,
+   "length": 3.08,
+   "pausesTrackSec": [
+    [
+     16.53,
+     16.77
+    ]
+   ]
+  },
+  "L05A": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.0,
+   "start": 18.25,
+   "end": 21.24,
+   "length": 2.99,
+   "pausesTrackSec": [
+    [
+     18.9,
+     19.01
+    ],
+    [
+     19.91,
+     20.05
+    ],
+    [
+     20.71,
+     21.01
+    ]
+   ]
+  },
+  "L06": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.8,
+   "start": 21.58,
+   "end": 25.46,
+   "length": 3.88,
+   "pausesTrackSec": [
+    [
+     22.37,
+     22.45
+    ],
+    [
+     22.61,
+     22.84
+    ],
+    [
+     23.19,
+     23.29
+    ],
+    [
+     23.43,
+     23.51
+    ],
+    [
+     23.96,
+     24.07
+    ],
+    [
+     24.38,
+     24.47
+    ],
+    [
+     25.11,
+     25.22
+    ]
+   ]
+  },
+  "L07": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.0,
+   "start": 25.8,
+   "end": 27.67,
+   "length": 1.87,
+   "pausesTrackSec": [
+    [
+     26.47,
+     26.58
+    ],
+    [
+     26.96,
+     27.04
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.7,
+   "start": 28.01,
+   "end": 31.35,
+   "length": 3.34,
+   "pausesTrackSec": [
+    [
+     29.43,
+     29.66
+    ],
+    [
+     30.05,
+     30.16
+    ],
+    [
+     30.28,
+     30.42
+    ],
+    [
+     30.98,
+     31.07
+    ]
+   ]
+  },
+  "L09": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.5,
+   "start": 31.69,
+   "end": 33.75,
+   "length": 2.06,
+   "pausesTrackSec": [
+    [
+     32.41,
+     32.75
+    ],
+    [
+     33.39,
+     33.5
+    ]
+   ]
+  },
+  "L10": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.0,
+   "start": 34.08,
+   "end": 37.57,
+   "length": 3.49,
+   "pausesTrackSec": [
+    [
+     34.34,
+     34.42
+    ],
+    [
+     35.16,
+     35.47
+    ],
+    [
+     36.38,
+     36.64
+    ],
+    [
+     36.84,
+     36.98
+    ],
+    [
+     37.19,
+     37.27
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.1,
+   "start": 37.9,
+   "end": 40.2,
+   "length": 2.3,
+   "pausesTrackSec": [
+    [
+     38.17,
+     38.26
+    ],
+    [
+     38.75,
+     38.98
+    ],
+    [
+     39.23,
+     39.32
+    ],
+    [
+     39.61,
+     39.73
+    ],
+    [
+     39.85,
+     40.0
+    ]
+   ]
+  },
+  "L12": {
+   "who": "OWNER",
+   "activeRmsDbX100": -14.6,
+   "start": 40.54,
+   "end": 42.97,
+   "length": 2.43,
+   "pausesTrackSec": [
+    [
+     40.97,
+     41.27
+    ],
+    [
+     41.77,
+     42.12
+    ],
+    [
+     42.24,
+     42.35
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "activeRmsDbX100": -15.1,
+   "start": 43.31,
+   "end": 46.28,
+   "length": 2.97,
+   "pausesTrackSec": [
+    [
+     43.44,
+     43.52
+    ],
+    [
+     43.91,
+     43.99
+    ],
+    [
+     44.51,
+     44.74
+    ],
+    [
+     45.6,
+     45.73
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.5,
+   "start": 46.61,
+   "end": 50.06,
+   "length": 3.45,
+   "pausesTrackSec": [
+    [
+     47.72,
+     47.95
+    ],
+    [
+     48.18,
+     48.27
+    ],
+    [
+     48.67,
+     48.8
+    ],
+    [
+     48.97,
+     49.07
+    ]
+   ]
+  },
+  "L15": {
+   "who": "JAY",
+   "activeRmsDbX100": -14.1,
+   "start": 50.39,
+   "end": 52.91,
+   "length": 2.52,
+   "pausesTrackSec": [
+    [
+     50.49,
+     50.69
+    ],
+    [
+     50.93,
+     51.01
+    ]
+   ]
+  },
+  "L16": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.9,
+   "start": 53.25,
+   "end": 55.81,
+   "length": 2.56,
+   "pausesTrackSec": [
+    [
+     54.03,
+     54.16
+    ],
+    [
+     54.45,
+     54.68
+    ],
+    [
+     55.1,
+     55.21
+    ],
+    [
+     55.28,
+     55.4
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "บอล",
+    "onsetSec": 0.3,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "คนอื่น",
+    "onsetSec": 1.02,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "เสียว",
+    "onsetSec": 2.22,
+    "match": 0.8
+   },
+   {
+    "line": "L01",
+    "word": "ตาม",
+    "onsetSec": 2.98,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L02",
+    "word": "เจ",
+    "onsetSec": 3.91,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ก๋วยเตี๋ยว",
+    "onsetSec": 4.22,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ปลอดภัย",
+    "onsetSec": 4.94,
+    "match": 1.0
+   },
+   {
+    "line": "L02A",
+    "word": "ชีวิตดี",
+    "onsetSec": 8.24,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "อุ๊ย",
+    "onsetSec": 10.43,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "เจ็บแทน",
+    "onsetSec": 10.98,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "เอ้ย",
+    "onsetSec": 12.43,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ก๋วยเตี๋ยว",
+    "onsetSec": 13.2,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "คนในจอ",
+    "onsetSec": 14.83,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ลูกเดียว",
+    "onsetSec": 15.86,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ทั้งชาม",
+    "onsetSec": 17.12,
+    "match": 0.86
+   },
+   {
+    "line": "L05A",
+    "word": "ไม่ใช่",
+    "onsetSec": 18.48,
+    "match": 1.0
+   },
+   {
+    "line": "L05A",
+    "word": "เป้า",
+    "matchedAs": "ป้า",
+    "onsetSec": 18.88,
+    "match": 1.0
+   },
+   {
+    "line": "L05A",
+    "word": "เสียว",
+    "onsetSec": 19.91,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L06",
+    "word": "เพราะ",
+    "onsetSec": 21.58,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "สมอง",
+    "onsetSec": 22.74,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "วงจร",
+    "onsetSec": 23.43,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "บางส่วน",
+    "onsetSec": 24.85,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "นี่",
+    "onsetSec": 25.8,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "สมอง",
+    "onsetSec": 25.83,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "บลูทูธ",
+    "onsetSec": 26.69,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "คนราว",
+    "onsetSec": 28.01,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "หนึ่งในสี่",
+    "matchedAs": "1ใน4",
+    "onsetSec": 28.65,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ถึงขั้น",
+    "onsetSec": 29.46,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ตัวเอง",
+    "onsetSec": 30.44,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ผม",
+    "onsetSec": 31.76,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "หนึ่ง",
+    "onsetSec": 32.54,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L10",
+    "word": "งั้นปิด",
+    "onsetSec": 34.08,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "บลูทูธ",
+    "matchedAs": "Bluetooth",
+    "onsetSec": 34.52,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "คลิปแมว",
+    "onsetSec": 35.65,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ปลอดภัย",
+    "onsetSec": 36.47,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "แมวอ้วน",
+    "onsetSec": 37.9,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ลงเป้า",
+    "onsetSec": 38.9,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "เป๊ะ",
+    "onsetSec": 39.83,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "โอ๊ย",
+    "matchedAs": "เออ",
+    "onsetSec": 40.54,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ทำไม",
+    "onsetSec": 40.97,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "จุก",
+    "onsetSec": 41.85,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "เพราะ",
+    "onsetSec": 43.31,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ในท้องแม่",
+    "onsetSec": 43.78,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ไข่",
+    "onsetSec": 44.6,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ไต",
+    "matchedAs": "ใต้นู่น",
+    "onsetSec": 45.64,
+    "match": 0.86
+   },
+   {
+    "line": "L14",
+    "word": "ย้ายลง",
+    "onsetSec": 46.9,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "สายประสาท",
+    "onsetSec": 47.8,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "แถวท้อง",
+    "onsetSec": 49.3,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L15",
+    "word": "ปิด",
+    "onsetSec": 50.39,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "บลูทูธ",
+    "onsetSec": 50.48,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "เว้ย",
+    "onsetSec": 51.72,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "บลูทูธ",
+    "onsetSec": 53.25,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "สมอง",
+    "onsetSec": 54.74,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ปิดไม่ได้",
+    "onsetSec": 55.06,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมบอลอัดเป้าคนอื่น, แต่เราดันเสียวแปล๊บตาม",
+   "whisper": "ทำไมบอลอัดเป้าคนอื่นแต่เราดันเสี่ยวแปลบตาม",
+   "ratio": 0.98
+  },
+  "L02": {
+   "expected": "เจย์กินก๋วยเตี๋ยว, ปลอดภัยสุด ๆ",
+   "whisper": "เจกินก๋วยเตี๋ยวปลอดภัยสุดๆ",
+   "ratio": 0.96
+  },
+  "L02A": {
+   "expected": "ซู้ด, <sigh> ชีวิตดี",
+   "whisper": "อ่าชีวิตดี",
+   "ratio": 0.52
+  },
+  "L04": {
+   "expected": "อู๊ย, เจ็บแทน, เฮ้ย ก๋วยเตี๋ยว!",
+   "whisper": "อุ๊ยเจ็บแทนเอ้ยก๋วยเตี๋ยว",
+   "ratio": 0.92
+  },
+  "L05": {
+   "expected": "คนในจอโดนบอลลูกเดียว, เจย์โดนทั้งชาม",
+   "whisper": "คนในจอโดนบอลลูกเดียวเจโดนทั้งฉาม",
+   "ratio": 0.94
+  },
+  "L05A": {
+   "expected": "ไม่ใช่เป้าผมสักหน่อย, เสียวทำไมวะ",
+   "whisper": "ไม่ใช่ป้าเอาผมสักหน่อยเสียวทำไมวะ",
+   "ratio": 0.94
+  },
+  "L06": {
+   "expected": "เพราะเห็นคนอื่นเจ็บ สมองเปิดวงจรความเจ็บของเราเองบางส่วน",
+   "whisper": "เพราะเห็นคนอื่นเจ็บสมองเปิดวงจรความเจ็บของเราเองบางส่วน",
+   "ratio": 1.0
+  },
+  "L07": {
+   "expected": "นี่สมองแอบต่อบลูทูธเหรอเนี่ย",
+   "whisper": "นี่สมองแอบต่อบลูทูธเหรอเนี่ย",
+   "ratio": 1.0
+  },
+  "L08": {
+   "expected": "คนราว ๆ หนึ่งในสี่ ถึงขั้นเจ็บที่ตัวเองจริง ๆ",
+   "whisper": "คนราวๆ1ใน4ถึงขั้นเจ็บที่ตัวเองจริงๆ",
+   "ratio": 0.86
+  },
+  "L09": {
+   "expected": "ผมนี่แหละ, หนึ่งในสี่",
+   "whisper": "ผมนี่แหละหนึ่งในสี่",
+   "ratio": 1.0
+  },
+  "L10": {
+   "expected": "งั้นปิดบลูทูธ, ดูคลิปแมว ปลอดภัยกว่า",
+   "whisper": "งั้นปิดBluetoothดูคลิปแมวปลอดภัยกว่า",
+   "ratio": 0.78
+  },
+  "L11": {
+   "expected": "แมวอ้วนโดด, ลงเป้าเจ้าของเป๊ะ",
+   "whisper": "แมวอ้วนโดดลงเป้าเจ้าของเป๊ะ",
+   "ratio": 1.0
+  },
+  "L12": {
+   "expected": "โอ๊ย, ทำไมจุกท้อง",
+   "whisper": "เออทำไมจุกทอง",
+   "ratio": 0.79
+  },
+  "L13": {
+   "expected": "เพราะตอนอยู่ในท้องแม่, ไข่อยู่ข้าง ๆ ไตโน่น",
+   "whisper": "เพราะตอนอยู่ในท้องแม่ไข่อยู่ข้างๆใต้โน่น",
+   "ratio": 0.96
+  },
+  "L14": {
+   "expected": "แล้วค่อยย้ายลงมา, สายประสาทยังต่อจากแถวท้อง",
+   "whisper": "แล้วค่อยย้ายลงมาสายประสาทยังต่อจากแถวท้อง",
+   "ratio": 1.0
+  },
+  "L15": {
+   "expected": "ปิดบลูทูธแล้วนะเว้ย",
+   "whisper": "ปิดบลูทูธแล้วนะเว้ย",
+   "ratio": 1.0
+  },
+  "L16": {
+   "expected": "บลูทูธน่ะปิดได้, แต่สมองปิดไม่ได้",
+   "whisper": "บลูทูธนะปิดได้แต่สมองปิดไม่ได้",
+   "ratio": 0.98
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed, scaled by 1/0.95); pausesTrackSec are energy gaps >= 0.08 s below -26 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}

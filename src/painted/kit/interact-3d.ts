@@ -229,8 +229,12 @@ export const paintLegs3D = (
   c: YCam,
   def: CastDef,
   legs: readonly Leg3D[],
-  o: {seed?: number; tint?: FigureAtOpts['tint']} = {},
+  o: {seed?: number; tint?: FigureAtOpts['tint']; /** Width multiplier for a card drawn larger than true size (default 1; EDU-EP51 trial 1.12). */ scale?: number;
+    /** Round joints (default false = square-ended quads as before): each segment is a capsule (quad + end discs) whose strokes go under the
+     *  fills, so only the outer edge of thigh + knee + shin keeps a line (no corner at the knee), and the foot is a rounded sock. */ round?: boolean;
+    /** Paint only the knee cap and the top `partShin` (0..1) of the shin: a second pass over a torso card that covered the knees. */ kneesOnly?: number} = {},
 ) => {
+  const W = o.scale ?? 1;
   const q = o.tint ? tintPainter(p, o.tint.to, o.tint.u, o.tint.mul ? {mul: o.tint.mul} : undefined) : p;
   const seed0 = (o.seed ?? def.seed) * 100 + 800;
   const sorted = legs
@@ -247,8 +251,29 @@ export const paintLegs3D = (
     const aP = camPoint(c, leg.ankle), tP = camPoint(c, leg.toe);
     if (!hP || !kP || !aP || !tP) return;
 
-    const uh = camUnit(c, leg.hip), uk = camUnit(c, leg.knee), ua = camUnit(c, leg.ankle);
+    const uh = camUnit(c, leg.hip) * W, uk = camUnit(c, leg.knee) * W, ua = camUnit(c, leg.ankle) * W;
     const s = seed0 + idx * 30;
+    if (o.round || o.kneesOnly !== undefined) {
+      const oc = mixColor(pants, '#1b1612', 0.6), ow = 2.4;
+      const cap = (a: Pt, b: Pt, wa: number, wb: number): Pt[][] => [limb(a, b, wa, wb), ell(a[0], a[1], wa / 2, wa / 2, 16), ell(b[0], b[1], wb / 2, wb / 2, 16)];
+      const shinTo: Pt = o.kneesOnly !== undefined ? [kP[0] + (aP[0] - kP[0]) * o.kneesOnly, kP[1] + (aP[1] - kP[1]) * o.kneesOnly] : aP;
+      const shinW1 = o.kneesOnly !== undefined ? 0.095 * uk + (0.078 * ua - 0.095 * uk) * o.kneesOnly : 0.078 * ua;
+      const shin = cap(kP, shinTo, 0.095 * uk, shinW1), thigh = o.kneesOnly !== undefined ? [ell(kP[0], kP[1], 0.052 * uk, 0.052 * uk, 16)] : cap(hP, kP, 0.115 * uh, 0.104 * uk);
+      const foot = cap(aP, tP, 0.07 * ua, 0.06 * ua);
+      if (leg.shadow !== false && o.kneesOnly === undefined) washAt(q, s, '#3b3226', 60, ell(tP[0], tP[1] + 0.012 * ua, 0.11 * ua, 0.042 * ua, 14), 0.25, 0.3);
+      const parts = o.kneesOnly !== undefined ? [shin, thigh] : [foot, shin, thigh];
+      if (o.kneesOnly !== undefined) {
+        // second pass: fills only (the first pass already drew the outline; a stroke here would ring the knee and cut across the shin)
+        hardFill(q, s + 64, mixColor(pants, '#000000', 0.08), limb(kP, shinTo, 0.095 * uk, shinW1));
+        thigh.forEach((sh, j) => hardFill(q, s + 68 + j, pants, sh));
+        return;
+      }
+      parts.forEach((g, i) => g.forEach((sh, j) => inkLine(q, s + 40 + i * 4 + j, sh, {color: g === foot ? mixColor(shoes, '#1b1612', 0.5) : oc, weight: g === foot ? 1.0 : ow})));
+      if (o.kneesOnly === undefined) foot.forEach((sh, j) => hardFill(q, s + 60 + j, shoes, sh));
+      shin.forEach((sh, j) => hardFill(q, s + 64 + j, mixColor(pants, '#000000', 0.08), sh));
+      thigh.forEach((sh, j) => hardFill(q, s + 68 + j, pants, sh));
+      return;
+    }
 
     if (leg.shadow !== false) {
       washAt(q, s, '#3b3226', 60, ell(tP[0], tP[1] + 0.012 * ua, 0.11 * ua, 0.042 * ua, 14), 0.25, 0.3);

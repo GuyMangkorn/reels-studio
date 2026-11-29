@@ -113,7 +113,7 @@ export const kneelSolution = (d: LegDims, a0: number): KneelSolution => {
  * Hip height, hip shift and legs of a mode. `ph` is the run phase in radians. Profile legs are IK or explicit angles from the
  * hip; front legs are foreshortened by hand (thighs toward the camera). The far leg of a profile is listed first (drawn first).
  */
-export const modeLegs = (d: LegDims, view: 'front' | 'profile', mode: {kind: ModeKind; amount: number; mix?: number}): ModeLegs => {
+export const modeLegs = (d: LegDims, view: 'front' | 'profile', mode: {kind: ModeKind; amount: number; mix?: number; /** front `sit`: knees together 0..1 */ kneesIn?: number}): ModeLegs => {
   const {hip0, ankleV, L1, L2} = d, k = sc(d), a = mode.amount;
   const legs: ModeLeg[] = [];
   const prof = view === 'profile';
@@ -132,8 +132,11 @@ export const modeLegs = (d: LegDims, view: 'front' | 'profile', mode: {kind: Mod
         const {knee, ankle} = kneeFor(hip, ank, L1, L2);
         legs.push({hip, knee, ankle, far});
       } else {
+        // `kneesIn` (EDU-EP51 twinge/jolt): the knee centres move in to 0.052 m off the centre line, so the two trouser legs meet at the
+        // knee (knee disc r 0.05); hips and ankles stay, the shins splay a little. 0 or absent paints exactly as before.
+        const kin = clamp01(mode.kneesIn ?? 0), kx = 0.077 + 0.04 * s;
         for (const sg of [-1, 1]) {
-          const hip: Pt = [sg * 0.0725, hipV], knee: Pt = [sg * (0.077 + 0.04 * s), ankleV + L2 + 0.025 * s], ankle: Pt = [sg * 0.08, ankleV];
+          const hip: Pt = [sg * 0.0725, hipV], knee: Pt = [sg * (kin > 0 ? lerp(kx, 0.052, ease(kin)) : kx), ankleV + L2 + 0.025 * s], ankle: Pt = [sg * 0.08, ankleV];
           legs.push({hip, knee, ankle, far: false});
         }
       }
