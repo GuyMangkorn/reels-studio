@@ -55,10 +55,12 @@ The **coordinator** is the chat session the user talks to (Claude Code, Codex, C
 <a id="native-antigravity-role-calls"></a>
 ## Native Antigravity role calls
 
-**Default.** Antigravity loads root [AGENTS.md](../AGENTS.md) as project rules, `.agents/skills/` as skills, and the workspace plugin `.agents/plugins/reels-creator/` for role subagents (`agents/<role>.md`) and local MCP servers (`mcp_config.json`). Role passes use `invoke_subagent` (`TypeName: <role>`).
+**Default.** Antigravity loads root [AGENTS.md](../AGENTS.md) as project rules, `.agents/skills/` as skills, and the workspace plugin `.agents/plugins/reels-creator/` for role subagents (`agents/<role>.md`) and local MCP servers (`mcp_config.json`).
 
+- **Multi-step stretches (orchestrator flow):** use `run_workflow` with the stage scripts in [scripts/antigravity-workflows/](../scripts/antigravity-workflows/README.md) (`ideation.py`, `r1_to_r2.py`, `r2_to_r3.py`, `r3_to_r4.py`) to run each autonomous fast-lane stretch between user rounds (`agent(type_name="<role>")`, `parallel()`, `phase()`). Because `run_workflow` cannot ask the user mid-run, the main Antigravity chat stays the coordinator for R1–R4 / RV questions, `delivery.md` / `task.md`, review-page publishing and `store.py publish`.
+- **Single-pass calls:** use `invoke_subagent` (`TypeName: <role>`) for one-off passes (e.g. W6d publish copy, W8.4 kit intake, or a single fix pass).
 - Edit Claude role files (or `.mcp.json`), then rerun `python3 -I scripts/antigravity-agents.py` (alongside the OpenCode/ZCode/Cursor generators) so every harness stays in sync; `tests/agents.test.ts` checks the copies.
-- Antigravity subagents inherit the coordinator's model by default (`Model: "inherit"`). Override per call when the user asks, or pass `Model: "flash"` / `"pro"` as needed.
+- Antigravity agents inherit the coordinator's model by default (`Model: "inherit"` in `invoke_subagent`, `"inherit"` in `run_workflow`). Override per call or via the workflow's `models` arg (`"flash"` / `"pro"`) when needed.
 
 <a id="resolve-the-selection"></a>
 ## Resolve the selection before writing
