@@ -6,7 +6,7 @@ import {createElement, Fragment, type CSSProperties} from 'react';
 import {AbsoluteFill, Composition, registerRoot} from 'remotion';
 import {BrushCanvas} from '../BrushCanvas';
 import {animalWalkSpeed, drawAnimal, type AnimalPose} from './animals';
-import {ANIMALS, ANIMAL_IDS, ANIMAL_INFO} from './animals-catalog';
+import {ANIMALS, ANIMAL_IDS, ANIMAL_INFO} from './animals';
 import {drawFigure} from './cast';
 import {EXPRESSIONS} from './expressions';
 import {makePainter, type Pt} from './painter';

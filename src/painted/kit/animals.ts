@@ -150,7 +150,7 @@ export type AnimalDef = {
 
 export const ANIMAL_IDS = [
   'dog-chihuahua', 'dog-pom', 'dog-thai', 'dog-golden', 'dog-black-lab',
-  'cat-orange-tabby', 'cat-gray-tabby', 'cat-black', 'cat-white', 'cat-siamese', 'cat-calico', 'cat-tuxedo',
+  'cat-orange-tabby', 'cat-gray-tabby', 'cat-gray-tabby-longhair', 'cat-black', 'cat-white', 'cat-siamese', 'cat-calico', 'cat-tuxedo',
 ] as const;
 export type AnimalId = (typeof ANIMAL_IDS)[number];
 
@@ -166,6 +166,7 @@ export const ANIMALS: Record<AnimalId, AnimalDef> = {
   'dog-black-lab': dog({height: 0.58, coat: '#2e2a2a', pattern: 'solid', ears: 'flop', tail: 'otter', muzzle: 1, head: 1, build: 1.1, eye: '#5a3a1a', seed: 905}),
   'cat-orange-tabby': cat({height: 0.25, coat: '#e09a4c', dark: '#b8632a', light: '#f4d6aa', pattern: 'tabby', eye: '#c9a43a', seed: 911}),
   'cat-gray-tabby': cat({height: 0.25, coat: '#9a9690', dark: '#4e4a48', light: '#d8d4cc', pattern: 'tabby', eye: '#8fae4a', seed: 912}),
+  'cat-gray-tabby-longhair': cat({height: 0.25, coat: '#9a9690', dark: '#4e4a48', light: '#d8d4cc', pattern: 'tabby', eye: '#8fae4a', soft: true, fluffy: true, seed: 918}),
   'cat-black': cat({height: 0.25, coat: '#26232a', pattern: 'solid', eye: '#d9b23a', seed: 913}),
   'cat-white': cat({height: 0.24, coat: '#f2eee6', pattern: 'solid', eye: '#6aa7d6', fluffy: true, seed: 914}),
   'cat-siamese': cat({height: 0.25, coat: '#eadcc4', dark: '#4a3428', pattern: 'points', eye: '#4f8fd0', build: 0.9, seed: 915}),
@@ -183,6 +184,7 @@ export const ANIMAL_INFO: Record<AnimalId, AnimalInfo> = {
   'dog-black-lab': {description: 'Black labrador: big, short black coat, floppy ears, thick otter tail (0.58 m).', use: 'Big dog in a night or mystery scene, a police or guard dog.'},
   'cat-orange-tabby': {description: 'Orange tabby cat with darker stripes and a pale chin, amber eyes.', use: 'Ordinary house cat, the default cat.'},
   'cat-gray-tabby': {description: 'Gray tabby cat with dark stripes, green eyes.', use: 'Street cat, a neighbour\'s cat.'},
+  'cat-gray-tabby-longhair': {description: 'Long-haired gray tabby with green eyes, rounded locks and a pale ruff (0.25 m).', use: 'House cat in close views or profile loaf poses.'},
   'cat-black': {description: 'All-black cat with yellow eyes.', use: 'Mystery, omen or ghost-story cat; night scenes.'},
   'cat-white': {description: 'Fluffy white cat with blue eyes.', use: 'Rich-house pet, a calm or elegant cat; a pale shape in the dark.'},
   'cat-siamese': {description: 'Siamese (วิเชียรมาศ): cream body, dark brown ears, face, legs and tail, blue eyes.', use: 'Thai heritage cat, a lucky cat, an older person\'s pet.'},
