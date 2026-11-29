@@ -22,7 +22,7 @@ export type PlateEntry = {
   palette: string[];
   /** ENV layers the set uses or would take (ENV-SKY, ENV-FALL:snow, ENV-FOG, ENV-GLOW, ENV-SEA). */
   kitLayers: string[];
-  /** Registered painted shot (src/painted/registry.ts) that paints the set. */
+  /** Painted shot that paints the set: registered (src/painted/registry.ts) or plate-only (src/painted/plate-only-shots.ts). */
   shot: string;
   /** Shot-local seconds of the still. */
   t: number;
@@ -150,6 +150,10 @@ export const PLATES: PlateEntry[] = [
   {id: 'PL-EDU-50-STANDOFF', episode: 'EDU', title: 'Rainforest branch, two orange chameleons facing off at a distance (side-on)', kind: 'exterior', time: 'day', mood: ['forest', 'standoff', 'comic'], palette: ['#162518', '#2d412a', '#5b6c42', '#778c53', '#8da966'], kitLayers: [], shot: 'EDU50-B03-SH02', t: 1.5},
   {id: 'PL-EDU-50-BARK-HIDE', episode: 'EDU', title: 'Wide high view down the branch: a small chameleon flattened and bark-coloured on it', kind: 'exterior', time: 'day', mood: ['forest', 'hiding', 'quiet'], palette: ['#172519', '#223624', '#365133', '#658450', '#86ab66'], kitLayers: [], shot: 'EDU50-B05-SH02', t: 3},
   {id: 'PL-EDU-50-INSERT-SKIN', episode: 'EDU', title: 'Skin cross-section insert: pigment layer, crystal lattice, ray in and bounced, colour chips and a round inset of the animal (explainer)', kind: 'diagram', time: 'day', mood: ['explainer', 'clean'], palette: ['#243b2b', '#aaa088', '#a8b9cb', '#dbca95', '#f8f2e6'], kitLayers: [], shot: 'EDU50-B03-SH05', t: 4.27},
+  {id: 'PL-EDU-52-TAXI-CAB', episode: 'EDU', title: 'Bangkok taxi back seat seen from the front: bench, headrest, laptop bag, kerb-side window onto the soi, rear windscreen', kind: 'interior', time: 'day', mood: ['city', 'traffic', 'warm'], palette: ['#4a4540', '#6a635b', '#9b8e82', '#b8b4a8', '#dad2c2'], kitLayers: [], shot: 'EDU52P-CAB', t: 0},
+  {id: 'PL-EDU-52-TAXI-STREET', episode: 'EDU', title: 'Bangkok soi: cafe shopfronts, a taxi sedan stopped at the kerb seen from behind, junction beyond', kind: 'exterior', time: 'day', mood: ['city', 'bright', 'everyday'], palette: ['#323d38', '#7a8158', '#b3ad95', '#ccc3b3', '#dce2dc'], kitLayers: [], shot: 'EDU52P-STREET', t: 0},
+  {id: 'PL-EDU-52-DRIVER-MIRROR', episode: 'EDU', title: 'Taxi rear-view mirror insert: the driver eyes in the glass, hanging garland, street through the windscreen', kind: 'interior', time: 'day', mood: ['comic', 'tense', 'close'], palette: ['#2d2e32', '#6a6769', '#ab9e8d', '#c7c6b7', '#f0e8d4'], kitLayers: [], shot: 'EDU52P-MIRROR', t: 0},
+  {id: 'PL-EDU-52-GUT-BOARD', episode: 'EDU', title: 'Comic gut schematic on navy: stomach with coffee, signal wire, bell, gut dispatcher on a lever, colon (explainer)', kind: 'diagram', time: 'day', mood: ['explainer', 'comic'], palette: ['#2a2d39', '#343540', '#806262', '#c78780', '#cfa396'], kitLayers: [], shot: 'EDU52P-GUT', t: 0},
 ];
 
 export type PlateQuery = Partial<{episode: string; kind: PlateKind; time: PlateTime; mood: string; layer: string}>;

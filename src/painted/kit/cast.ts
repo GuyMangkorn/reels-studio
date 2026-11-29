@@ -84,6 +84,10 @@ export type Arm = {to: Pt; out?: number; via?: Pt; behind?: 'upper' | 'all'; toC
    *  the own mouth), at the near arm's shade, with the `to`/`via` geometry unchanged (unlike `toCam`). Absent = the far arm goes under the
    *  torso as before. EDU-EP41 W5.6, 28 Nov 2026. */
   over?: boolean;
+  /** Profile only, far arm: its forearm is painted again over the torso where it passes in front of the torso's front edge (a far hand
+   *  on the belly or chest seen from the side), so the forearm runs from that edge to the wrist instead of the hand floating. Absent =
+   *  the far arm stays under the torso as before. EDU-EP52 W5.2 S6, 29 Nov 2026 (SB03). */
+  overFore?: boolean;
   /** With `fist` and not `InteriorLight.shaped` (T36, EDU-EP30): the unshaped hand is the `fistParts` fist in flat skin with its finger and thumb creases, centred on `to` (the held point), instead of the plain oval. The fist reaches at most 0.05 m past `to`. Absent = the oval as before. */
   flatFist?: boolean;
   /** T36 r2: called with a function that repaints this flat fist (same fill, ink, seeds) on another painter, so a caller can draw the fist over a prop painted after the figure. */
@@ -207,6 +211,17 @@ export type FigPose = {
    * widths (`PLAIN_ARM.foreElbow`, `PLAIN_ARM.wrist`), e.g. a child's height / 1.75. Absent = 1, the forearm as before. Opt-in, no default user.
    */
   foreScale?: number;
+  /**
+   * Unshaped capsule arm only (no `light`, not `toCam`; EDU-EP52 S1, 29 Nov 2026, LF-TAXI "flat white tubes"): a form shade so a plain
+   * sleeve reads round. Each arm segment keeps its one opaque fill and outline; inside the outline (inset by the ink) the half away from
+   * `key` (picture direction toward the light) steps in fine opaque bands from the fill colour to `shade`, so the lit and shade sides
+   * split along the arm's length by one soft gradient (no crease or seam lines, no translucent washes). Absent = the flat arm as before.
+   * `join` (near arms, every view but the back; EDU-EP52 W5.2, user 29 Nov 2026 "sleeves growing out of the shoulders"): the sleeve
+   * grows out of the shirt's shoulder instead of sitting on it as a tube. The arm's round top and its inner edge down to the armpit are
+   * covered by one opaque patch in the sleeve colour that joins the torso's shoulder line, one ink line runs from the shoulder line over
+   * the cap and down the outside of the arm, and the form shade fades out toward the shoulder. Opt-in.
+   */
+  armShade?: {key: Pt; shade: string; join?: boolean};
   /**
    * Profile only: paint the far arm BEFORE the legs, so the near thigh and the torso hide a hanging far hand (default absent: after
    * the legs, as the WFOG cast always drew it, which leaves a hand floating over the thigh). The pose library sets it in every profile.
@@ -379,6 +394,39 @@ const profileChest = (top: Pt, chest: Pt, hem: Pt, shoulderRound: number): Pt[] 
     ...curve(top, [top[0] + shoulderRound, top[1]], [chest[0], chest[1] + drop * 0.55], chest),
     ...curve(chest, [chest[0], chest[1] - fall * 0.36], [hem[0], hem[1] + fall * 0.34], hem),
   ];
+};
+
+/**
+ * The boundary of the union of two polygons as open runs: each outline is resampled every ~3 px and only the parts outside the other are
+ * kept. `b` yields where the two coincide (within 1 px of `a`), so one line is drawn there.
+ */
+export const unionEdges = (a: Pt[], b: Pt[]): Pt[][] => {
+  const inside = ([x, y]: Pt, q: Pt[]) => q.reduce((c, [x1, y1], i) => {
+    const [x2, y2] = q[(i + 1) % q.length];
+    return (y1 > y) !== (y2 > y) && x < x1 + ((y - y1) / (y2 - y1)) * (x2 - x1) ? !c : c;
+  }, false);
+  const near = ([x, y]: Pt, q: Pt[]) => q.some(([x1, y1], i) => {
+    const [x2, y2] = q[(i + 1) % q.length], dx = x2 - x1, dy = y2 - y1, t = Math.max(0, Math.min(1, ((x - x1) * dx + (y - y1) * dy) / (dx * dx + dy * dy || 1)));
+    return Math.hypot(x - x1 - t * dx, y - y1 - t * dy) < 1;
+  });
+  const runs = (q: Pt[], hidden: (pt: Pt) => boolean): Pt[][] => {
+    const pts = q.flatMap(([x1, y1], i): Pt[] => {
+      const [x2, y2] = q[(i + 1) % q.length], n = Math.max(1, Math.ceil(Math.hypot(x2 - x1, y2 - y1) / 3));
+      return Array.from({length: n}, (_, j): Pt => [x1 + ((x2 - x1) * j) / n, y1 + ((y2 - y1) * j) / n]);
+    });
+    const off = pts.findIndex(hidden);
+    if (off < 0) return [[...pts, pts[0]]];
+    const out: Pt[][] = [];
+    let run: Pt[] = [];
+    for (let i = 1; i <= pts.length; i++) {
+      const pt = pts[(off + i) % pts.length];
+      if (!hidden(pt)) run.push(pt);
+      else { if (run.length > 1) out.push(run); run = []; }
+    }
+    return out;
+  };
+  // `a` is hidden where it lies deeper than 1 px inside `b`; `b` is hidden inside `a` or on its edge
+  return [...runs(a, (pt) => inside(pt, b) && !near(pt, b)), ...runs(b, (pt) => inside(pt, a) || near(pt, a))];
 };
 
 /**
@@ -831,8 +879,94 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
       return [A.T[0] + ux * 0.045 * hu, A.T[1] + uy * 0.045 * hu] as Pt;
     }
     const fs = cam ? 1 : pose.foreScale ?? 1, W = PLAIN_ARM;
-    const upper = () => fillA(slc, capsule(A.Sh, A.E, W.shoulder * unit, (cam ? W.elbow + 0.03 * cam : W.elbow) * unit), true);
-    const fore = () => fillA(o.longSleeves ? slc : skinHand, capsule(A.E, A.T, (cam ? W.foreElbow + 0.04 * cam : W.foreElbow * fs) * unit, (cam ? W.wrist + 0.06 * cam : W.wrist * fs) * unit), true);
+    // EDU-EP52 S1 form shade (opt-in `pose.armShade`): opaque bands inside the inset outline, seeded apart from part/line so nothing else moves.
+    const AS = !cam && !L && !sil ? pose.armShade : undefined;
+    const shadeSeg = (color: string, a: Pt, b: Pt, w0: number, w1: number, n0: number, fadeTop = false, ins = 2.6) => {
+      if (!AS) return;
+      const dx = b[0] - a[0], dy = b[1] - a[1], dl = Math.hypot(dx, dy) || 1;
+      let nx = -dy / dl, ny = dx / dl;
+      if (nx * AS.key[0] + ny * AS.key[1] > 0) { nx = -nx; ny = -ny; } // n points to the shade side
+      const raw = capsule(a, b, Math.max(2, w0 - 2 * ins), Math.max(2, w1 - 2 * ins), 10);
+      const inner = far && clothHem !== undefined ? clipArmCloth(raw) : far && farHip ? clipFarHip(raw) : raw;
+      if (inner.length < 3) return;
+      const N = 12, u0 = 0.4; // the shade starts just lit-side of the arm's centre line and deepens to the edge
+      // `join`: the upper arm's shade fades in along its length (none at the shoulder, full from 0.55 of the arm) in 8 steps
+      const M = fadeTop ? 8 : 1, segs = Array.from({length: M}, (_, j) => (M === 1 ? {poly: inner, f: 1} : {poly: planeBand(inner, [dx, dy], j / M, (j + 1) / M), f: Math.min(1, ((j + 0.5) / M) / 0.55)}));
+      segs.forEach(({poly, f}) => {
+        if (poly.length < 3) return;
+        const ff = f * f * (3 - 2 * f);
+        for (let i = 0; i < N; i++) {
+          const band = planeBand(poly, [nx, ny], u0 + ((1 - u0) * i) / N, 1);
+          const tt = (i + 1) / N;
+          if (band.length > 2) hardFill(p, seed * 1000 + 820 + n0 + i, mixColor(color, AS.shade, ff * tt * tt * (3 - 2 * tt)), band);
+        }
+      });
+    };
+    // `join`: the sleeve grows out of the shirt's shoulder (see FigPose.armShade). One opaque patch in the sleeve colour (the hull of the
+    // arm's top cap, the shirt's shoulder line toward the neck and the armpit) covers the cap's inner arc and the arm's inner edge down to
+    // the armpit; one ink line runs along the patch's top from the shoulder line over the cap to the outside of the arm.
+    const joinOn = !!AS?.join && !far && !o.jacket && !o.coat;
+    // the shirt's shoulder line over the arm's joint: toward the neck (front/three-quarter) or toward the back (profile)
+    const joinNeck = (): Pt => (profile ? U([-0.0043 - 0.08, shV]) : U([(k === 0 ? -1 : 1) * (sw - 0.055), shV]));
+    // `join`: the arm's top end starts lower so its round cap is flush with the shirt's shoulder line instead of standing above it
+    const joinSh = (w0: number): Pt => {
+      if (!joinOn) return A.Sh;
+      const top = profile ? U([-0.0043, shV]) : U([(k === 0 ? -1 : 1) * (sw - 0.0255), shV]), dx = A.E[0] - A.Sh[0], dy = A.E[1] - A.Sh[1], dl = Math.hypot(dx, dy) || 1;
+      const rise = top[1] - (A.Sh[1] - w0 / 2), t = Math.max(0, Math.min(dl * 0.3, rise / Math.max(0.3, dy / dl)));
+      return [A.Sh[0] + (dx / dl) * t, A.Sh[1] + (dy / dl) * t];
+    };
+    const shoulderJoin = (color: string, Sh: Pt, w0: number, w1: number) => {
+      if (!joinOn) return;
+      const dx = A.E[0] - Sh[0], dy = A.E[1] - Sh[1], dl = Math.hypot(dx, dy) || 1, ux = dx / dl, uy = dy / dl;
+      const neck = joinNeck();
+      let nx = -uy, ny = ux;
+      if (nx * (neck[0] - Sh[0]) + ny * (neck[1] - Sh[1]) < 0) { nx = -nx; ny = -ny; } // toward the neck (or the back, in profile)
+      const along = (u: number, side: number): Pt => { const w = (w0 + (w1 - w0) * u) / 2; return [Sh[0] + dx * u + nx * w * side, Sh[1] + dy * u + ny * w * side]; };
+      const outer = along(0.32, -1), pit = along(0.4, 1.12);
+      const cap = Array.from({length: 24}, (_, i): Pt => [Sh[0] + (w0 / 2) * Math.cos((i / 24) * 2 * Math.PI), Sh[1] + (w0 / 2) * Math.sin((i / 24) * 2 * Math.PI)]);
+      const pts = [...cap, neck, outer, pit, along(0.2, -1), along(0.1, -1), along(0.15, 1.12), along(0.28, 1.12)];
+      // convex hull (monotone chain)
+      const q = pts.slice().sort((a, b) => a[0] - b[0] || a[1] - b[1]), cr = (o2: Pt, a: Pt, b: Pt) => (a[0] - o2[0]) * (b[1] - o2[1]) - (a[1] - o2[1]) * (b[0] - o2[0]);
+      const lo: Pt[] = [], hi: Pt[] = [];
+      for (const pt of q) { while (lo.length >= 2 && cr(lo[lo.length - 2], lo[lo.length - 1], pt) <= 0) lo.pop(); lo.push(pt); }
+      for (const pt of q.slice().reverse()) { while (hi.length >= 2 && cr(hi[hi.length - 2], hi[hi.length - 1], pt) <= 0) hi.pop(); hi.push(pt); }
+      const H = [...lo.slice(0, -1), ...hi.slice(0, -1)];
+      const base = toneOf(color, L);
+      hardFill(p, seed * 1000 + 960 + k * 4, base, H);
+      // the ink: walk the hull from `neck` to `outer` the way that passes the cap's top (smallest y)
+      const iN = H.indexOf(neck), iO = H.indexOf(outer);
+      if (iN < 0 || iO < 0) return;
+      const walk = (d: 1 | -1) => { const out: Pt[] = []; for (let i = iN; ; i = (i + d + H.length) % H.length) { out.push(H[i]); if (i === iO || out.length > H.length) break; } return out; };
+      // the way over the cap lies on the side away from the neck (both ways pass the neck point, so "highest point" tied and could pick
+      // the way round the armpit: a short line across the upper arm, EP52 F03)
+      const a1 = walk(1), a2 = walk(-1), side = (w: Pt[]) => w.reduce((a, pt) => a + (pt[0] - Sh[0]) * nx + (pt[1] - Sh[1]) * ny, 0) / w.length;
+      const chain = side(a1) <= side(a2) ? a1 : a2;
+      inkLine(p, seed * 1000 + 961 + k * 4, [...chain, along(0.45, -1)], {closed: false, weight: 1.0, curve: 0.5, color: lineOf(base, L)});
+    };
+    // `join` + long sleeves (EP52 F03, AN15): the whole arm is inked as ONE outline, the union of upper arm and forearm, so neither
+    // segment's round elbow cap draws a line across the other. Other arms keep each segment's own outline.
+    const oneLine = !!AS?.join && !!o.longSleeves && !only && !cam;
+    const upper = () => {
+      const w0 = W.shoulder * unit, w1 = (cam ? W.elbow + 0.03 * cam : W.elbow) * unit, Sh = joinSh(w0);
+      fillA(slc, capsule(Sh, A.E, w0, w1), !oneLine);
+      if (oneLine) {
+        const f0 = W.foreElbow * fs * unit, f1 = W.wrist * fs * unit;
+        let up = capsule(Sh, A.E, w0, w1), lo = capsule(A.E, A.T, f0, f1);
+        if (far && clothHem !== undefined) [up, lo] = [clipArmCloth(up), clipArmCloth(lo)];
+        else if (far && farHip) [up, lo] = [clipFarHip(up), clipFarHip(lo)];
+        // the shade to the full width first: the rim the inset shade leaves round the upper cap showed as a pale line across the elbow
+        shadeSeg(slc, Sh, A.E, w0, w1, k * 40, joinOn, 0);
+        const ink = lineOf(toneOf(slc, L), L);
+        unionEdges(up, lo).forEach((run) => inkLine(p, seed * 1000 + ++line, run, {closed: false, weight: 1.0, color: ink}));
+      }
+      shoulderJoin(slc, Sh, w0, w1);
+      shadeSeg(slc, Sh, A.E, w0, w1, k * 40, joinOn);
+    };
+    const fore = () => {
+      const w0 = (cam ? W.foreElbow + 0.04 * cam : W.foreElbow * fs) * unit, w1 = (cam ? W.wrist + 0.06 * cam : W.wrist * fs) * unit, col = o.longSleeves ? slc : skinHand;
+      fillA(col, capsule(A.E, A.T, w0, w1), !oneLine);
+      shadeSeg(col, A.E, A.T, w0, w1, k * 40 + 20);
+    };
     // Elbow joint (KIT-ARM-DEPTH D, 13 Nov 2026): a whole arm paints the forearm first and the sleeve over it, so the sleeve's round end
     // (0.068 U) covers the forearm's start cap (0.066 U) on the same elbow point: one round elbow, no skin cap and outline over the cloth.
     // The brush seeds of both parts are the ones they had before. An arm at the lens (`cam`) keeps its nearer forearm on top; a split arm
@@ -1206,6 +1340,19 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
     if (front(pose.lArm, 'l') !== null) lHand = drawArm(Lm, pose.lHold, 1, false, front(pose.lArm, 'l') ?? undefined);
     torchOf(pose.rHold, rHand);
     torchOf(pose.lHold, lHand);
+  }
+  if (profile) {
+    // `Arm.overFore` (profile far arm): the forearm in front of the torso's front edge (u 0.16 HD, the chest's front line) over the torso.
+    const farA = nearSide === 'r' ? pose.lArm : pose.rArm, FA = nearSide === 'r' ? Lm : R, fk = nearSide === 'r' ? 1 : 0;
+    if (farA?.overFore && !sil) {
+      const o0 = U([0, hip0 + 0.1]), o1 = U([1, hip0 + 0.1]), nl = Math.hypot(o1[0] - o0[0], o1[1] - o0[1]) || 1, n: Pt = [(o1[0] - o0[0]) / nl, (o1[1] - o0[1]) / nl];
+      const fp = U([0.16 * HD, hip0 + 0.1]), cut = clipHalf(capsule(FA.E, FA.T, PLAIN_ARM.foreElbow * unit, PLAIN_ARM.wrist * unit, 8), fp, [fp[0] - n[1], fp[1] + n[0]], [fp[0] + n[0], fp[1] + n[1]]);
+      part = line = 70 + fk * 10 + 6;
+      if (cut.length > 2) fill(o.longSleeves ? mixColor(sleeve, '#000000', 0.15) : skinHand, cut, true);
+    }
+  }
+  if (!profile) {
+    // front and three-quarter arms: painted above
   } else if (nearSide === 'r') {
     rHand = drawArm(R, pose.rHold, 0, false);
     torchOf(pose.rHold, rHand);

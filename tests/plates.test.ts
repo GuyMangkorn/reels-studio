@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import {FALL} from '../src/painted/kit/fall';
 import {PLATES, findPlates, plateStill} from '../src/painted/kit/plates';
 import {paintedShotIds} from '../src/painted/registry';
+import {plateOnlyShots} from '../src/painted/plate-only-shots';
 
 const LAYER = new RegExp(`^(ENV-SKY|ENV-FOG|ENV-GLOW|ENV-SEA|ENV-EARTH|ENV-GLITTER|ENV-FALL:(${Object.keys(FALL).join('|')}))$`);
 
@@ -12,7 +13,7 @@ test('every plate entry is complete and points at a registered shot', () => {
   for (const p of PLATES) {
     assert.match(p.id, /^PL-[A-Z]+-[A-Z0-9-]+$/, p.id);
     assert.ok(p.id.startsWith(`PL-${p.episode}-`), `${p.id} episode prefix`);
-    assert.ok(paintedShotIds.includes(p.shot), `${p.id}: shot ${p.shot} is not registered`);
+    assert.ok(paintedShotIds.includes(p.shot) || p.shot in plateOnlyShots, `${p.id}: shot ${p.shot} is not registered`);
     assert.ok(p.t >= 0, `${p.id} t`);
     assert.ok(p.title.trim().length > 0, `${p.id} title`);
     assert.ok(p.mood.length >= 1 && p.mood.length <= 4, `${p.id} mood tags`);

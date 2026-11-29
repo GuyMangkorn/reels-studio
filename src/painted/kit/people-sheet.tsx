@@ -22,6 +22,7 @@ import {OUTFIT_1600S_IDS, WARDROBE_1600S_INFO, dress1600s, paint1600s, type Outf
 import {OUTFIT_EDU42_IDS, WARDROBE_EDU42_INFO, dressEdu42, type OutfitEdu42Id} from './wardrobe-edu42';
 import {OUTFIT_EDU41_IDS, WARDROBE_EDU41_INFO, dressEdu41, type OutfitEdu41Id} from './wardrobe-edu41';
 import {OUTFIT_EDU48_IDS, WARDROBE_EDU48_INFO, dressEdu48, type OutfitEdu48Id} from './wardrobe-edu48';
+import {OUTFIT_EDU52_IDS, WARDROBE_EDU52_INFO, dressEdu52, type OutfitEdu52Id} from './wardrobe-edu52';
 
 const h = createElement;
 /** The lineup widens with the library: about 160 px per person, so the longest id fits one line. */
@@ -164,10 +165,10 @@ const Expressions = () => (
 );
 
 // ------------------------------------------------------------------------------------------------ KIT-WARDROBE
-const WARD_COLS = 5, WARD_CELL_W = 620, WARD_CELL_H = 760, WARD_W = WARD_COLS * WARD_CELL_W, WARD_H = 130 + Math.ceil((OUTFIT_IDS.length + PERIOD_OUTFIT_IDS.length + TRAVEL_OUTFIT_IDS.length + OUTFIT_1995_IDS.length + OUTFIT_EDU42_IDS.length + OUTFIT_FAIR_IDS.length + OUTFIT_1600S_IDS.length + OUTFIT_EDU41_IDS.length + OUTFIT_EDU48_IDS.length) / WARD_COLS) * WARD_CELL_H;
+const WARD_COLS = 5, WARD_CELL_W = 620, WARD_CELL_H = 760, WARD_W = WARD_COLS * WARD_CELL_W, WARD_H = 130 + Math.ceil((OUTFIT_IDS.length + PERIOD_OUTFIT_IDS.length + TRAVEL_OUTFIT_IDS.length + OUTFIT_1995_IDS.length + OUTFIT_EDU42_IDS.length + OUTFIT_FAIR_IDS.length + OUTFIT_1600S_IDS.length + OUTFIT_EDU41_IDS.length + OUTFIT_EDU48_IDS.length + OUTFIT_EDU52_IDS.length) / WARD_COLS) * WARD_CELL_H;
 const WARD_UNIT = 290, WARD_GROUND = 645;
 /** Who wears each outfit on the sheet (any PEOPLE adult fits) and, for the school uniforms, the child who wears it too. */
-type WardId = OutfitId | PeriodOutfitId | TravelOutfitId | Outfit1995Id | OutfitEdu42Id | OutfitFairId | Outfit1600sId | OutfitEdu41Id | OutfitEdu48Id;
+type WardId = OutfitId | PeriodOutfitId | TravelOutfitId | Outfit1995Id | OutfitEdu42Id | OutfitFairId | Outfit1600sId | OutfitEdu41Id | OutfitEdu48Id | OutfitEdu52Id;
 const WARD_WHO: Record<WardId, {adult: PersonId; child?: PersonId}> = {
   'student-th-trousers': {adult: 'man-spiky', child: 'boy-school'},
   'student-th-skirt': {adult: 'woman-ponytail', child: 'girl-school'},
@@ -185,10 +186,12 @@ const WARD_WHO: Record<WardId, {adult: PersonId; child?: PersonId}> = {
   'count-1600s': {adult: 'man-parted'}, 'physician-1600s': {adult: 'man-elder'}, 'gown-1600s': {adult: 'woman-blonde'},
   'yai-blouse': {adult: 'woman-elder'}, 'driver-shirt': {adult: 'man-elder'},
   'student-th-shorts': {adult: 'man-spiky', child: 'boy-school'}, 'teacher-th': {adult: 'woman-tied'},
+  'office-shirt': {adult: 'man-parted'},
 };
 // 1600s head and collar details (paint1600s) as EDU-EP47 wears them.
 const WARD_1600S: Record<Outfit1600sId, Pick<Wear1600s, 'wig' | 'coif' | 'moustache'>> = {'count-1600s': {wig: {}, moustache: true}, 'physician-1600s': {wig: false, coif: true}, 'gown-1600s': {wig: {color: '#d8b265'}}};
-const WARD_ALL: WardId[] = [...OUTFIT_IDS, ...PERIOD_OUTFIT_IDS, ...TRAVEL_OUTFIT_IDS, ...OUTFIT_1995_IDS, ...OUTFIT_EDU42_IDS, ...OUTFIT_FAIR_IDS, ...OUTFIT_1600S_IDS, ...OUTFIT_EDU41_IDS, ...OUTFIT_EDU48_IDS];
+const WARD_ALL: WardId[] = [...OUTFIT_IDS, ...PERIOD_OUTFIT_IDS, ...TRAVEL_OUTFIT_IDS, ...OUTFIT_1995_IDS, ...OUTFIT_EDU42_IDS, ...OUTFIT_FAIR_IDS, ...OUTFIT_1600S_IDS, ...OUTFIT_EDU41_IDS, ...OUTFIT_EDU48_IDS, ...OUTFIT_EDU52_IDS];
+const isEdu52 = (oid: WardId): oid is OutfitEdu52Id => (OUTFIT_EDU52_IDS as readonly string[]).includes(oid);
 const isEdu41 = (oid: WardId): oid is OutfitEdu41Id => (OUTFIT_EDU41_IDS as readonly string[]).includes(oid);
 const isEdu42 = (oid: WardId): oid is OutfitEdu42Id => (OUTFIT_EDU42_IDS as readonly string[]).includes(oid);
 const is1995 = (oid: WardId): oid is Outfit1995Id => (OUTFIT_1995_IDS as readonly string[]).includes(oid);
@@ -196,8 +199,8 @@ const isFair = (oid: WardId): oid is OutfitFairId => (OUTFIT_FAIR_IDS as readonl
 const isTravel = (oid: WardId): oid is TravelOutfitId => (TRAVEL_OUTFIT_IDS as readonly string[]).includes(oid);
 const is1600s = (oid: WardId): oid is Outfit1600sId => (OUTFIT_1600S_IDS as readonly string[]).includes(oid);
 const isEdu48 = (oid: WardId): oid is OutfitEdu48Id => (OUTFIT_EDU48_IDS as readonly string[]).includes(oid);
-const wardInfo = (oid: WardId) => isEdu48(oid) ? WARDROBE_EDU48_INFO[oid] : isEdu41(oid) ? WARDROBE_EDU41_INFO[oid] : is1600s(oid) ? WARDROBE_1600S_INFO[oid] : (WARDROBE_INFO as Record<string, typeof WARDROBE_INFO[OutfitId]>)[oid] ?? (isTravel(oid) ? WARDROBE_TRAVEL_INFO[oid] : is1995(oid) ? WARDROBE_1995_INFO[oid] : isEdu42(oid) ? WARDROBE_EDU42_INFO[oid] : isFair(oid) ? WARDROBE_FAIR_INFO[oid] : WARDROBE_1850S_INFO[oid as PeriodOutfitId]);
-const wardDress = (def: CastDef, oid: WardId) => isEdu48(oid) ? dressEdu48(def, oid) : isEdu41(oid) ? dressEdu41(def, oid) : is1600s(oid) ? dress1600s(def, oid) : (isTravel(oid) ? dressTravel(def, oid) : is1995(oid) ? dress1995(def, oid) : isEdu42(oid) ? dressEdu42(def, oid) : isFair(oid) ? dressFair(def, oid) : (PERIOD_OUTFIT_IDS as readonly string[]).includes(oid) ? dressPeriod(def, oid as PeriodOutfitId) : dress(def, oid as OutfitId));
+const wardInfo = (oid: WardId) => isEdu52(oid) ? WARDROBE_EDU52_INFO[oid] : isEdu48(oid) ? WARDROBE_EDU48_INFO[oid] : isEdu41(oid) ? WARDROBE_EDU41_INFO[oid] : is1600s(oid) ? WARDROBE_1600S_INFO[oid] : (WARDROBE_INFO as Record<string, typeof WARDROBE_INFO[OutfitId]>)[oid] ?? (isTravel(oid) ? WARDROBE_TRAVEL_INFO[oid] : is1995(oid) ? WARDROBE_1995_INFO[oid] : isEdu42(oid) ? WARDROBE_EDU42_INFO[oid] : isFair(oid) ? WARDROBE_FAIR_INFO[oid] : WARDROBE_1850S_INFO[oid as PeriodOutfitId]);
+const wardDress = (def: CastDef, oid: WardId) => isEdu52(oid) ? dressEdu52(def, oid) : isEdu48(oid) ? dressEdu48(def, oid) : isEdu41(oid) ? dressEdu41(def, oid) : is1600s(oid) ? dress1600s(def, oid) : (isTravel(oid) ? dressTravel(def, oid) : is1995(oid) ? dress1995(def, oid) : isEdu42(oid) ? dressEdu42(def, oid) : isFair(oid) ? dressFair(def, oid) : (PERIOD_OUTFIT_IDS as readonly string[]).includes(oid) ? dressPeriod(def, oid as PeriodOutfitId) : dress(def, oid as OutfitId));
 const wardCell = (i: number) => ({x: (i % WARD_COLS) * WARD_CELL_W, y: 130 + Math.floor(i / WARD_COLS) * WARD_CELL_H});
 
 const Wardrobe = () => (

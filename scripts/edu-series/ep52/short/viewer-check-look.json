@@ -1,0 +1,62 @@
+{
+ "LF-GUT": {
+  "hash": "30eedfefcfbeab0f",
+  "result": "pass"
+ },
+ "LF-GUT-T1": {
+  "hash": "8ba4ae04df878339",
+  "result": "pass"
+ },
+ "LF-GUT-T2": {
+  "hash": "0d9241c77311d478",
+  "result": "pass"
+ },
+ "LF-GUT-T3": {
+  "hash": "ebb86309d4b266b2",
+  "result": "pass"
+ },
+ "LF-STREET": {
+  "hash": "d556ab86212b53d9",
+  "result": "pass"
+ },
+ "LF-STREET-T1": {
+  "hash": "de5bb0bf86a6120b",
+  "result": "pass"
+ },
+ "LF-STREET-T2": {
+  "hash": "649db2b5b7d16278",
+  "result": "pass"
+ },
+ "LF-STREET-T3": {
+  "hash": "3dec295fe96c87c3",
+  "result": "pass"
+ },
+ "LF-TAXI": {
+  "hash": "908dda085c46e385",
+  "result": "fail"
+ },
+ "LF-TAXI-T1": {
+  "hash": "c77fb1a84306e3f6",
+  "result": "pass"
+ },
+ "LF-TAXI-T2": {
+  "hash": "a178b672d55a6a38",
+  "result": "pass"
+ },
+ "LF-TAXI-T3": {
+  "hash": "060c54d541b15b6a",
+  "result": "pass"
+ },
+ "LS-COUNTDOWN-147": {
+  "hash": "3433fdca792eb5c9",
+  "result": "pass"
+ },
+ "LS-COUNTDOWN-180": {
+  "hash": "748b737229a8b6ab",
+  "result": "pass"
+ },
+ "LS-COUNTDOWN-BLANK": {
+  "hash": "635aa1ccf4170579",
+  "result": "pass"
+ }
+}

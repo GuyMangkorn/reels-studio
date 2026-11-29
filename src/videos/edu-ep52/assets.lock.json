@@ -1,0 +1,170 @@
+{
+  "public/audio/edu/EDU-EP52-SHORT-draft-stem-v1.wav": {
+    "store": "projects/edu/EDU/audio/ep52/EDU-EP52-SHORT-draft-stem-v1.wav",
+    "sha256": "813d2791264e3ab32237fd56d81c4909f88bd26973fc2bd708fcbe12f18fa2c0"
+  },
+  "public/narration/EDU-EP52-SHORT-narration-v2.wav": {
+    "store": "projects/edu/EDU/voice/ep52/ep52-voice-track-x1.00-VOICE-R2.wav",
+    "sha256": "43170dffaae7be84fb47204dd3dae8d98bbea9dadf687ccd10b8ed895d2033ac"
+  },
+  "public/sfx/city/city_bangkok-road-morning-birds_01.wav": {
+    "store": "library/sound/ambience/city/city_bangkok-road-morning-birds_01.wav",
+    "sha256": "9f42250974a8e343a7b053a2b55cda5bc864459e1baa3d3bdd5fc1fdbc59d39e"
+  },
+  "public/sfx/comedy/comedy_bassoon-deadpan-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_bassoon-deadpan-note_01.wav",
+    "sha256": "e8b3a43dd3975c4ef3c103d2608b861977261648f07309d81e6585eea72db9c7"
+  },
+  "public/sfx/comedy/comedy_pizz-sneaky-tiptoe-120_01.wav": {
+    "store": "library/sound/music/comedy/comedy_pizz-sneaky-tiptoe-120_01.wav",
+    "sha256": "e7cd39dcf095a821e3a3b354052ccd8c05b9e518285dfa8ac0033bb63fb70467"
+  },
+  "public/sfx/comedy/comedy_squish-rubber-squeeze-long_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_squish-rubber-squeeze-long_01.wav",
+    "sha256": "eddca233d9d558d2f33c70bb6c196af54403f69b498cf6d4546b78e37b09ed1b"
+  },
+  "public/sfx/comedy/comedy_squish-rubber-squeeze_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_squish-rubber-squeeze_01.wav",
+    "sha256": "64952e93c400b194c7890538a65787f7bddcfd0b314e51b14a61f461b288d567"
+  },
+  "public/sfx/comedy/comedy_stomach-gurgle-alarm-long_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_stomach-gurgle-alarm-long_01.wav",
+    "sha256": "a5cd0589c78d51f280c9995a5b13ae99930803efbef52c3277d93a889dc31f0f"
+  },
+  "public/sfx/comedy/comedy_stomach-gurgle-alarm_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_stomach-gurgle-alarm_01.wav",
+    "sha256": "46f7f6d26e9fd1d08af067c2f35cb03164823c7873d327ced2b132cae0e7c991"
+  },
+  "public/sfx/comedy/comedy_stomach-gurgle-question_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_stomach-gurgle-question_01.wav",
+    "sha256": "48f8f4eda6aa9f63d18aa0b8005683608bd3a8026b362861465166c7ecb6f31e"
+  },
+  "public/sfx/comedy/comedy_stomach-gurgle-tiny_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_stomach-gurgle-tiny_01.wav",
+    "sha256": "2c680e487592c0a7cf662abc21245b35e74002aed81f42b641b07c60986423cb"
+  },
+  "public/sfx/comedy/comedy_toy-squeak-tiny_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_toy-squeak-tiny_01.wav",
+    "sha256": "bd5eb2b4ecb8916f5d069775f82e7d79136cedc4d4240a1dfbbe0cfd5d6edc55"
+  },
+  "public/sfx/comedy/comedy_trumpet-yawn-muted_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_trumpet-yawn-muted_01.wav",
+    "sha256": "08d3c02a74aa0f8e9ea6e2142fcb8e0b11db9d37023900e288990b0d469d81f2"
+  },
+  "public/sfx/comedy/comedy_tuba-bwomp-two-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_tuba-bwomp-two-note_01.wav",
+    "sha256": "840e8fd37f5443c6433a7454accfa4aaff807a15b3d240cc3b97b0cee8966db8"
+  },
+  "public/sfx/comedy/comedy_ukulele-smug-strum-stop_01.wav": {
+    "store": "library/sound/music/comedy/comedy_ukulele-smug-strum-stop_01.wav",
+    "sha256": "44efbcc0cfd41a1add08cd8acc596d3c1b711f27c5a9f4f952a2c6b2919f70c1"
+  },
+  "public/sfx/electric/electric_countdown-blip-soft_01.wav": {
+    "store": "library/sound/sfx/electric/electric_countdown-blip-soft_01.wav",
+    "sha256": "14c7b77eba7a6d448e20959c8e88e1ab449709271675a2f1bc34a40d4ce2a78e"
+  },
+  "public/sfx/electric/electric_taxi-meter-beep_01.wav": {
+    "store": "library/sound/sfx/electric/electric_taxi-meter-beep_01.wav",
+    "sha256": "670d4fa2a3d8c3c89588c5e44edc05c754e8dd83fde02323b362c99671fbc5bd"
+  },
+  "public/sfx/foley/foley_belly-two-pats_01.wav": {
+    "store": "library/sound/sfx/foley/foley_belly-two-pats_01.wav",
+    "sha256": "251513b16cb75078c9813c6ee8c6dc9cf95afc6c29c0f59c511dbb0ae9fa11af"
+  },
+  "public/sfx/foley/foley_car-door-click-thunk-38f_01.wav": {
+    "store": "library/sound/sfx/foley/foley_car-door-click-thunk-38f_01.wav",
+    "sha256": "3177f176058ff533590dd8c34f7db1d0c0a7e700ea551dbc6d4b0b21a696d914"
+  },
+  "public/sfx/foley/foley_ice-cup-click_01.wav": {
+    "store": "library/sound/sfx/foley/foley_ice-cup-click_01.wav",
+    "sha256": "3a5811ebbcdb8942e60dae22e219863c15a54befecb89357c7d4478cfd5956d9"
+  },
+  "public/sfx/foley/foley_leather-seat-creak-small_01.wav": {
+    "store": "library/sound/sfx/foley/foley_leather-seat-creak-small_01.wav",
+    "sha256": "303b96f5ae29b48759e45b6d3df799fdb714e5da09e6a1c8fe182cb78e808450"
+  },
+  "public/sfx/foley/foley_nail-tap-plastic-cup_01.wav": {
+    "store": "library/sound/sfx/foley/foley_nail-tap-plastic-cup_01.wav",
+    "sha256": "3b579dca72194ed7565a852b0cf9cb76b80fd8f3855e272208fa61547d3c7968"
+  },
+  "public/sfx/foley/foley_plastic-cup-tock_01.wav": {
+    "store": "library/sound/sfx/foley/foley_plastic-cup-tock_01.wav",
+    "sha256": "4c3b156a6f86facacd6b02fb27a500e411b7b8622c7ad8154e4949d8e0bfd0f5"
+  },
+  "public/sfx/foley/foley_straw-slurp-iced-cut_01.wav": {
+    "store": "library/sound/sfx/foley/foley_straw-slurp-iced-cut_01.wav",
+    "sha256": "614c5df4ea3f21074bbeff8d365e32f7fd13e302d0cae9c0bbb65fb38dd983e3"
+  },
+  "public/sfx/foley/foley_straw-two-sips-ice_01.wav": {
+    "store": "library/sound/sfx/foley/foley_straw-two-sips-ice_01.wav",
+    "sha256": "326ca543dab912008dfe8a430e5cd46668bbc6492dae8ffbbdad63b3f877e941"
+  },
+  "public/sfx/foley/foley_suitcase-zipper-shut_01.wav": {
+    "store": "library/sound/sfx/foley/foley_suitcase-zipper-shut_01.wav",
+    "sha256": "de54aa9e69bc8f87314ee25d1fd384b87b3d36ca9b3e45ccdce53adf8d55cd89"
+  },
+  "public/sfx/foley/foley_throat-gulp-tiny_01.wav": {
+    "store": "library/sound/sfx/foley/foley_throat-gulp-tiny_01.wav",
+    "sha256": "98619a2540db480e9fe69c49b889fc35d062dee0d260d38669475f3d73b71e83"
+  },
+  "public/sfx/foley/foley_vinyl-seat-creak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_vinyl-seat-creak_01.wav",
+    "sha256": "44be64ecb78e5cd05b4fa8139cc2800c5a2a01676d4cd68636b8a486d629861c"
+  },
+  "public/sfx/mechanical/mechanical_bell-fire-three-strike_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_bell-fire-three-strike_01.wav",
+    "sha256": "6ebd297b695e80377099c2264350dbb1babe09ed2bfdadc1df9e574aa42ce3cb"
+  },
+  "public/sfx/mechanical/mechanical_lever-ratchet-clunk_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_lever-ratchet-clunk_01.wav",
+    "sha256": "f9791029e7af943e090ed8e13a32170e669f3daf77afc6e6543c8d1a85a0f034"
+  },
+  "public/sfx/room/room_inside-belly-wash_01.wav": {
+    "store": "library/sound/ambience/room/room_inside-belly-wash_01.wav",
+    "sha256": "df5a8301736adb1c630a84f29de49aa889c82aa127cbb5137e0369192057e489"
+  },
+  "public/sfx/room/room_taxi-cab-idle-hush_01.wav": {
+    "store": "library/sound/ambience/room/room_taxi-cab-idle-hush_01.wav",
+    "sha256": "30c50e57176857341ec6291d63ec3719cbebb1add2a2163b515ea8c07993fac1"
+  },
+  "public/sfx/stinger/stinger_pluck-wow-bright_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_pluck-wow-bright_01.wav",
+    "sha256": "5406a061e9a01ec0cc6ceadbb40260e25728e5bdccfd0d9fcaeb1b8f8cc248cb"
+  },
+  "public/sfx/tension/tension_violin-tremolo-thin-rise_01.wav": {
+    "store": "library/sound/sfx/tension/tension_violin-tremolo-thin-rise_01.wav",
+    "sha256": "a99accf8c10c715c3e3b422931ee13cc3db9dd25c5ea041d80bb5c747569a53e"
+  },
+  "public/sfx/ui/ui_countdown-tick-low_01.wav": {
+    "store": "library/sound/sfx/ui/ui_countdown-tick-low_01.wav",
+    "sha256": "fb269c78c67efed5441364fcc09a326ad2130bbeeffc32298eddf7336088bdba"
+  },
+  "public/sfx/vehicle/vehicle_car-horn-far-single_01.wav": {
+    "store": "library/sound/sfx/vehicle/vehicle_car-horn-far-single_01.wav",
+    "sha256": "c2605c9af4a9594b1c3a908d1365deaa13c0a3c12724bef2d445e759b7d20cf7"
+  },
+  "public/sfx/vehicle/vehicle_sedan-brake-squeak-stop_01.wav": {
+    "store": "library/sound/sfx/vehicle/vehicle_sedan-brake-squeak-stop_01.wav",
+    "sha256": "ec6a22ad1e9cda73633ca958c9a23e85832540b849f7e2f4f50e18c5b685e450"
+  },
+  "public/sfx/vehicle/vehicle_sedan-pull-away-interior_01.wav": {
+    "store": "library/sound/sfx/vehicle/vehicle_sedan-pull-away-interior_01.wav",
+    "sha256": "b726fc3ee2e68a6f37372fda6b32b87a11131de6d67d85779f4ae0aabc4edc6a"
+  },
+  "public/sfx/water/water_plop-soft-settle_01.wav": {
+    "store": "library/sound/sfx/water/water_plop-soft-settle_01.wav",
+    "sha256": "8d9f8f4db1809aef42d5f81af7db16b5d75b1a02aa08afd2e126c5e7dd146164"
+  },
+  "public/sfx/water/water_splash-small-round_01.wav": {
+    "store": "library/sound/sfx/water/water_splash-small-round_01.wav",
+    "sha256": "f60db71aee9871181841d76a73fc3d324cb5202bd34fe1f561c54079d6d37125"
+  },
+  "public/sfx/whoosh/whoosh_soft-dive-in_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_soft-dive-in_01.wav",
+    "sha256": "353a5c9be7ad154a6f5c07290110ad1db144699486e517ea9fcc287786c0ed7b"
+  },
+  "public/sfx/whoosh/whoosh_zip-bright-falling_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_zip-bright-falling_01.wav",
+    "sha256": "59dd46ff6cbc13e7040b2d02c2e34db4145f98138e77b7f10ea5d4153f94e3ee"
+  }
+}

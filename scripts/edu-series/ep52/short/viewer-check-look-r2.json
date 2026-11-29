@@ -1,0 +1,42 @@
+{
+ "deliverable": "EDU-EP52-SHORT",
+ "stage": "look",
+ "round": 2,
+ "rows": "EDU-EP52-ROWS-R2",
+ "evidence": [
+  "out/EDU-EP52-SHORT/viewer-check/look/sheet-01.png",
+  "2 extra frames at 540x960: LF-TAXI, LF-GUT"
+ ],
+ "shots": {
+  "LF-GUT": {
+   "result": "pass",
+   "reads_as": "Cartoon gut diagram inside a shirt: a tiny worker in the stomach pulls a red lever and a yellow bell rings beside the large intestine.",
+   "findings": [
+    "R-M: the right-colon squeeze is very faint, especially at sheet size; deepen the pinch and add bulges above and below",
+    "R-M: signal wire is faint and the spark reads as a stack of dots; brighter wire and a single spark with a tail",
+    "R-M: bell hangs clear of the colon, so the link to it rests on proximity; end the wire or sound lines on the colon wall",
+    "H-M: the caption covers the middle of the small intestine"
+   ]
+  },
+  "LF-TAXI": {
+   "result": "fail",
+   "reads_as": "A pale, uneasy man in a vehicle holds an iced black coffee and a hand to his stomach; he looks as if standing in front of the seat in two-piece trousers.",
+   "findings": [
+    "A-C: legs do not read as one seated leg each: both thighs end in a closed rounded bulb with an outline across the knee, over a narrower straight shin, like knee pads or tall boots; the sit reads weakly (UT17, UT01). Change: draw each leg as one continuous trouser silhouette hip-knee-ankle with no closed outline across the knee (soft fold only), join the thighs to the waistband under the shirt hem, and make the seat cushion front edge and a contact shadow visibly pass under the thighs so the lap is on the seat. Keep the T3 camera",
+    "A-M: upper arms are rounded-end white tubes detached-looking at the shoulders",
+    "A-M: thumb of the belly hand is not clear (UT14)",
+    "A-M: nose is a floating stroke and the sweat drop floats off the head",
+    "P-M: translucent brown rectangle at left reads as no object; seat and floor are flat fills (UT12)"
+   ]
+  },
+  "LF-STREET": {
+   "result": "pass",
+   "reads_as": "A man with a shoulder bag walks from a corner cafe to a waiting green-and-yellow taxi on a sunny morning, holding a dark drink.",
+   "findings": [
+    "H-M: the coffee cup is still small at sheet size",
+    "R-M: the far countdown pole and box read as a small traffic light with a red lamp, not a blank countdown box",
+    "P-M: kerb edge, floating-looking tree, box-like bag, flat ground and wall fills (UT12)"
+   ]
+  }
+ }
+}
