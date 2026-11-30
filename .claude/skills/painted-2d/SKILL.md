@@ -82,6 +82,14 @@ The planned rig follows ton-sea's model, implemented in TypeScript under `src/pa
   anticipation, nods and impact springs on top.
 - **Lip-sync:** open the mouth from the narration amplitude, as `mouthAt()` does in `src/rig/drivers.ts`.
   Reuse that data rather than adding a second envelope.
+- <a id="speaker-mouth"></a>**Every on-screen speaker moves the mouth (Default; user, 30 Nov 2026):** each
+  character who has a spoken line (dialogue, a reply, an aside, a voice heard from a card, phone or TV
+  picture showing that person) opens and closes the mouth on that line's words, keyed from the same voice
+  amplitude, in every shot where the face is visible while the line plays, a small inset included. A
+  character who is not speaking keeps the mouth still in its expression, so the viewer can tell who talks.
+  Film names the speaker per line in the scene sheet; the frame check looks at one frame inside each line.
+  Added after EDU-EP51 R10 Z1 (user: the cat owner's mouth had to move on L12, or the viewer hears Jay's
+  voice change).
 - **Front-view arm depth:** bent elbows go back behind the torso, not out to the side; pick the pose type per
   action ([CP-P](../anatomy-check/references/proportions.md#cp-p-arm-depth)).
 - Approve a model sheet of every control before any acting shot.
