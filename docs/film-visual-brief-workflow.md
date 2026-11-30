@@ -80,6 +80,15 @@ Before `ready-for-mark`, review the table continuously: every section needs a vi
 | Set ID | Location and look notes | Camera setups | Chapters / scenes | Shots | Reason (sixth set or added setup only) |
 | --- | --- | --- | --- | ---: | --- |
 
+<a id="long-2-5d"></a>
+**Long 2.5D camera — Default for Long deliverables (user, 30 Nov 2026).** A Long's shots use the flat end of the [painted 3D camera](#painted-3d-camera), to cut checking and fix passes on a long timeline:
+1. **Camera:** truck, dolly or push only, with yaw held within ±25° of the setup's yaw and the eye at standing or seated height. No orbit, no high or low camera. The `cam:` line stays mandatory.
+2. **Characters:** body view `front`, `back`, `left` or `right` (`squareToCam`), poses from the [pose sheet](../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet). The eight-view `facing` cues stay off.
+3. **Interaction:** sitting, stepping or reaching for an object uses pattern 2 (flat card + depth sandwich, front/medium/close-up, 0–25°) or pattern 3 (side profile, 80–90°) of [3D interaction](#painted-3d-interaction). Pattern 1 (`interact-3d.ts`) is not used.
+4. **Hero shots:** at most **3 hero shots per chapter** may use the full painted 3D camera (orbit, high/low, pattern 1). Each one records its story reason in the scene sheet row (what the flat camera cannot show), the same way a sixth set is justified.
+
+Shorts keep the full painted 3D camera.
+
 <a id="technical-ba-ต้องตอบอะไรเมื่อผสม-2d-กับ-threejs"></a>
 <a id="painted-3d-camera"></a>
 ## Painted 3D camera — requirements (user, 5 Nov 2026)
