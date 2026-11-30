@@ -133,6 +133,9 @@ def bundle(args):
           f'and `{rel(os.path.join(rows_dir, f"viewer-check-{args.stage}-<round>.md"))}` with one table row per shot: '
           'reads as (one line, without the narration) | pass/fail against "what is seen" | each wrong pose, arm, hand or face against the poses below | '
           'each user-taste entry it breaks, by ID. Reply with the table only.', '',
+          'Cast read (docs/sequence-workflow.md#viewer-check-cast-read): on the first shot where each character appears, '
+          'say in one line the age, role and clothing it reads as before you look at its casting line (for example "boy about 8 in boxer shorts"); '
+          'an age off by a school stage, a parent who reads as a sibling, or clothing that reads as something else is an R-C finding.', '',
           'Tag every finding with a class and a severity, for example `A-C: left thumb bends backwards`. Classes: '
           'P perspective (horizon or vanishing lines that disagree, scale against the set, floating or missing contact, the space reads as another kind of space); '
           'A anatomy (hands, limbs, joints, clothes breaking the silhouette, face, facing); '
