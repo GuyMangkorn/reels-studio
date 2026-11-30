@@ -3,7 +3,7 @@ import {INK, palOf, capsule, ell, fistParts, flatFistAt, formDir, openHandParts,
 import {hatFront, hatSide, type HatKind} from './gear';
 import {CHIN, HEAD_SPAN, paintHeadFront, paintHeadSide, turnU, type FaceState, type HeadStyle} from './head';
 import {clamp01} from './space';
-import {modeLegs, modeOf, type ModeLegs} from './legs';
+import {knockLegs, modeLegs, modeOf, type Knock, type ModeLegs} from './legs';
 import {drawFigureBack, hoodUpHead} from './back';
 import {QUARTER_DEPTH, clipHalf, curvedEdge, quarterGeo, turnedCap} from './quarter';
 
@@ -179,6 +179,13 @@ export type FigPose = {
   sit?: number;
   /** Front `sit` only, 0..1: the knees pull in until they touch (a cringe or a jolt), the hips and ankles stay. Default absent/0 = drawn as before (EDU-EP51, 28 Nov 2026). */
   kneesIn?: number;
+  /**
+   * Standing knock-kneed legs, front and three-quarter front views (`legs.ts` `Knock`, `knockLegs`; EDU-EP55 K0, 30 Nov 2026): knees pressed
+   * together, feet apart and toed in, per-leg heel lift, foot lift and step, a pelvis dip, or the RIGHT leg crossed over the LEFT. Bone
+   * lengths are kept by lowering the hips. Ignored with a body mode (sit, kneel ...), a walk, the profile and (unless `knock.back`) the back view; with it, `crouch`
+   * no longer moves the hips. Default absent = the standing legs as before.
+   */
+  knock?: Knock;
   floorSit?: number;
   kneel?: number;
   squat?: number;
@@ -193,6 +200,9 @@ export type FigPose = {
   runPump?: boolean;
   /** Three-quarter front: false = the side plane glaze before 13 Nov 2026 (a light glaze that lifted dark cloth pale). Default true: the side is painted as the cloth itself a shade darker (KIT-RUN-ARMS). The open jacket's side in the jacket colour is the orbit-turn fix and has no opt-out. */
   sideCloth?: boolean;
+  /** Turned-body side plane darkness: the mix toward ink for the side of a three-quarter body (front 0.22, back three-quarter 0.3 when absent).
+   *  Opt-in (EDU-EP55 fix 2, 30 Nov 2026): a white shirt's side at the default read as a grey vest panel in a turn; e.g. 0.08 keeps a light form cue. */
+  sideShade?: number;
   /** Profile only: soften the front shoulder-to-chest contour on the shirt and outer layer. */
   roundedProfileChest?: boolean;
   /** Profile `run` only: 0..1 (default 1) blends the legs from a planted two-foot stance to the stride, the grounded foot staying put (EDU-EP05 R1.9 FR28). */
@@ -336,13 +346,15 @@ export const shoulderHeight = (def: CastDef, crouch = 0): number => {
 };
 
 /** Fields of a pose that decide the body frame (hip height, torso tilt, leg mode). */
-export type BodyFields = Pick<FigPose, 'crouch' | 'bend' | 'walk' | 'stride' | 'lean' | 'rise' | 'sit' | 'floorSit' | 'kneel' | 'squat' | 'run' | 'runMix' | 'lift' | 'kneesIn'>;
+export type BodyFields = Pick<FigPose, 'crouch' | 'bend' | 'walk' | 'stride' | 'lean' | 'rise' | 'sit' | 'floorSit' | 'kneel' | 'squat' | 'run' | 'runMix' | 'lift' | 'kneesIn' | 'knock' | 'quarter' | 'quarterDeg'>;
 export type BodyFrame = {
   hip0: number; shV: number; hipV: number; hipU: number; tScale: number; rise: number; tilt: number; lift: number;
   /** Crouch after the front-view squat mapping, 0..1. */
   c: number; bend: number; ph: number; bob: number;
   /** Leg mode (sit, floor, kneel, squat, run) with its legs; undefined = the original standing, walking and crouching legs. */
   mode?: ModeLegs;
+  /** `FigPose.knock` legs (front and three-quarter, standing); undefined when not in force. */
+  knock?: ReturnType<typeof knockLegs>;
 };
 /**
  * Body geometry shared by `drawFigure` and the pose library (`poses.ts` hangs arm targets from the shoulders it places): hip height
@@ -374,11 +386,13 @@ export const bodyFrame = (def: CastDef, pose: BodyFields & {view: FigPose['view'
   const bob = walk === undefined ? 0 : 0.018 * Math.abs(Math.sin(ph)) * (pose.stride ?? 1);
   const mode = m ? modeLegs({hip0, ankleV, L1: hip0 - knee0, L2: knee0 - ankleV}, profile ? 'profile' : 'front', m.kind === 'run' ? {kind: 'run', amount: m.amount * Math.PI * 2, mix: def.outfit.skirt ? Math.min(pose.runMix ?? 1, SARONG_STEP) : pose.runMix} : m.kind === 'sit' && pose.kneesIn ? {...m, kneesIn: pose.kneesIn} : m) : undefined;
   const hipDrop = 0.47 * c * (Ht / 1.7) + bob;
+  const kn = !mode && !profile && walk === undefined && pose.knock ? knockLegs({hip0, ankleV, L1: hip0 - knee0, L2: knee0 - ankleV}, pose.knock) : undefined;
   return {
-    hip0, shV, c, bend, ph, bob, mode,
+    hip0, shV, c, bend, ph, bob, mode, knock: kn,
     tScale: 1 - 0.4 * c,
-    hipV: mode ? mode.hipV : hip0 - hipDrop,
-    hipU: mode ? mode.hipU : 0,
+    hipV: mode ? mode.hipV : kn ? kn.hipV : hip0 - hipDrop,
+    // knock: the pelvis shift, in the body's u (the upper body is drawn through X, which scales by the turn's kt; the legs are not)
+    hipU: mode ? mode.hipU : kn ? (kn.hipX * (quarterGeo(pose)?.cos ?? 1)) / (quarterGeo(pose)?.kt ?? 1) : 0,
     rise: pose.rise ?? 0,
     tilt: profile ? dir * (pose.lean ?? 0) + bend * 1.05 : pose.lean ?? 0,
     lift: pose.lift ?? 0,
@@ -451,6 +465,28 @@ export const unionEdges = (a: Pt[], b: Pt[]): Pt[][] => {
  * Draw one character. `seed` separates this figure's fills from every other mark in the plate; `t` is the plate clock
  * (blink). Returns world anchors in plate px (head, hands, torch lens) for props, glows and other characters.
  */
+/** One leg outline hip-knee-ankle (half-widths at hip, knee, ankle): a round arc on the outside of the knee bend, the edges' meeting point on
+ *  the inside (knock legs, AN15). Local metres, any orientation. */
+export const legOutline = (h: Pt, k: Pt, a: Pt, w0: number, wk: number, w1: number): Pt[] => {
+  const nrm = (x: number, y: number): Pt => { const l = Math.hypot(x, y) || 1; return [x / l, y / l]; };
+  const d1 = nrm(k[0] - h[0], k[1] - h[1]), d2 = nrm(a[0] - k[0], a[1] - k[1]), n1: Pt = [-d1[1], d1[0]], n2: Pt = [-d2[1], d2[0]];
+  const side = (sg: 1 | -1): Pt[] => {
+    const outer = sg * (d2[0] * n1[0] + d2[1] * n1[1]) < 0; // the shin turns away from this side
+    if (outer) {
+      const a0 = Math.atan2(sg * n1[1], sg * n1[0]);
+      let da = Math.atan2(sg * n2[1], sg * n2[0]) - a0;
+      while (da > Math.PI) da -= 2 * Math.PI;
+      while (da < -Math.PI) da += 2 * Math.PI;
+      return Array.from({length: 7}, (_, i): Pt => [k[0] + wk * Math.cos(a0 + (da * i) / 6), k[1] + wk * Math.sin(a0 + (da * i) / 6)]);
+    }
+    // inner side: where the thigh edge and the shin edge cross (bisector at wk / cos(half bend))
+    const b = nrm(sg * (n1[0] + n2[0]), sg * (n1[1] + n2[1])), c = Math.max(0.3, b[0] * sg * n1[0] + b[1] * sg * n1[1]);
+    return [[k[0] + (b[0] * wk) / c, k[1] + (b[1] * wk) / c]];
+  };
+  const P = side(1), M = side(-1);
+  return [[h[0] + n1[0] * w0, h[1] + n1[1] * w0], ...P, [a[0] + n2[0] * w1, a[1] + n2[1] * w1], [a[0] - n2[0] * w1, a[1] - n2[1] * w1], ...M.reverse(), [h[0] - n1[0] * w0, h[1] - n1[1] * w0]];
+};
+
 export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: FigPose, t: number, seed = def.seed): FigAnchors => {
   // Three-quarter is a front- and back-view field (back added 13 Nov 2026, VA02): with a profile view it is ignored and the plain view is drawn.
   if (pose.quarter && pose.view !== 'front' && pose.view !== 'back') pose = {...pose, quarter: undefined, quarterDeg: undefined};
@@ -593,9 +629,27 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
   // ----------------------------------------------------------------- legs
   part = 10;
   line = 10;
-  const legs: {hip: Pt; knee: Pt; ankle: Pt; far: boolean; foot?: {c: Pt; a: number}; hide?: boolean}[] = [];
+  const legs: {hip: Pt; knee: Pt; ankle: Pt; far: boolean; foot?: {c: Pt; a: number}; hide?: boolean; shoe?: {c: Pt; rx: number; ry: number; a: number}; /** one outline, round knee (knock legs) */ one?: boolean}[] = [];
   if (mode) {
     legs.push(...mode.legs);
+  } else if (!profile && fr.knock) {
+    // Knock knees / crossed legs (FigPose.knock): 3D legs from `knockLegs`, projected by the turn (front: x only). The shoe ellipse turns
+    // with the foot's own angle plus the body turn (as the three-quarter shoe), a lifted heel raises its back and a lifted foot the whole shoe.
+    const ca = qg ? qg.cos : 1, sa = qg ? qdir * qg.sin : 0, qa = qg ? qdir * qg.qr : 0;
+    const pu = (q: [number, number, number]): Pt => [q[0] * ca + q[2] * sa, q[1]];
+    for (const l of fr.knock.legs) {
+      const psi = l.toe + qa, sp = Math.sin(psi), base = ankleV + l.lift;
+      const c0 = pu([l.ankle[0] + l.side * 0.017, 0, l.ankle[2]]);
+      legs.push({hip: pu(l.hip), knee: pu(l.knee), ankle: pu(l.ankle), far: !!qg && l.side === qdir, one: !o.shorts,
+        shoe: {c: [c0[0] + 0.07 * sp, base - 0.017 + 0.6 * l.heel], rx: 0.068 + 0.055 * Math.abs(sp) - 0.2 * l.heel, ry: 0.03 + 0.1 * l.heel, a: 0.22 * sp}});
+    }
+    // the crossed right leg is in front at the knee: drawn last; otherwise the far leg of a turn first
+    // a knee rolled in by a lifted heel is in front of the other: drawn last too
+    const kl = fr.knock.legs, top = (pose.knock?.cross ?? 0) > 0.3 ? 0 : kl[0].heel > kl[1].heel ? 0 : kl[1].heel > kl[0].heel ? 1 : -1;
+    const first = legs[0];
+    if (top === 0) legs.sort((a, b) => Number(a === first) - Number(b === first));
+    else if (top === 1) legs.sort((a, b) => Number(b === first) - Number(a === first));
+    else if (qg) legs.sort((a, b) => Number(b.far) - Number(a.far));
   } else if (!profile) {
     for (const s of [-1, 1]) {
       const lift = walk === undefined ? 0 : 0.06 * Math.max(0, Math.sin(ph + (s > 0 ? Math.PI : 0))) * (pose.stride ?? 1);
@@ -683,9 +737,15 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
   const paintLegs = () => {
   part = 10;
   line = 10;
-  for (const {hip, knee, ankle, far, foot, hide} of pose.seated ? [] : legs) {
+  for (const {hip, knee, ankle, far, foot, hide, shoe: shoeO, one} of pose.seated ? [] : legs) {
     // Front kneel: the thigh comes toward the camera, so it widens toward the knee (the knee is the nearest part).
     const near = hide && !profile && mode?.kind === 'kneel';
+    if (one) {
+      // Knock legs (FigPose.knock, AN15): the X bends the knee about 40 deg in the picture plane, where two flat-ended tubes and a disc left
+      // a point or a ledge on the outside of the bend and an outline across the joint. One outline instead: thigh and shin edges, a round
+      // arc of the knee half-width on the outside, the edges' meeting point on the inside.
+      fillL(legColor(far), SLq(legOutline(hip, knee, ankle, 0.055, 0.0475, 0.04)), true);
+    } else {
     fillL(legColor(far), SLq(limb(hip, knee, 0.11, near ? 0.125 : 0.095)), true);
     if (!hide && o.shorts) {
       // Shorts: bare shin and sock from under a denim cuff that reaches a little below the knee (same limb silhouette as trousers, so no overlay edge).
@@ -714,6 +774,7 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
         inkLine(p, seed * 1000 + line + 1, SLq(arc), {closed: false, weight: L ? palOf(L).lineOuter : 1.0, curve: 0.5, color: lineOf(toneOf(legColor(far), L), L)});
       }
     }
+    }
     if (hide || (pHem !== undefined && ankle[1] > pHem)) continue; // a foot lifted behind a skirt is under the cloth, not beside it
     if (c > 0.4) {
       // Crouched: the cloth bunches behind the knee (two short creases on the thigh just above it).
@@ -721,7 +782,8 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
       for (const d of [0.07, 0.13]) fold(legColor(far), SLq([[knee[0] - ux * d - uy * 0.035, knee[1] - uy * d + ux * 0.035], [knee[0] - ux * (d - 0.02), knee[1] - uy * (d - 0.02)], [knee[0] - ux * d + uy * 0.035, knee[1] - uy * d - ux * 0.035]]));
     }
     const shoe = far ? mixColor(o.shoes, '#000000', 0.2) : o.shoes;
-    if (o.boots && !foot) {
+    if (shoeO) fill(shoe, SLq(ell(shoeO.c[0], shoeO.c[1], shoeO.rx, shoeO.ry, 14, shoeO.a)));
+    else if (o.boots && !foot) {
       if (!profile) fill(shoe, SLq([[ankle[0] - 0.05, ankle[1] + 0.135], [ankle[0] + 0.05, ankle[1] + 0.135], [ankle[0] + 0.06, ankle[1] - 0.038], [ankle[0] - 0.06, ankle[1] - 0.038]]));
       else fill(shoe, SLq([[ankle[0] - 0.05, ankle[1] + 0.135], [ankle[0] + 0.05, ankle[1] + 0.135], [ankle[0] + 0.05, ankle[1] + 0.01], [ankle[0] + 0.13, ankle[1] - 0.02], [ankle[0] + 0.13, ankle[1] - 0.038], [ankle[0] - 0.055, ankle[1] - 0.038]]));
     } else if (!profile && qg) fill(shoe, SLq(ell(ankle[0] + qdir * (far ? 0.04 : 0.085) * sinq + Math.sign(ankle[0]) * 0.008, ankle[1] - 0.017, 0.068 + (far ? 0.03 : 0.055) * sinq, 0.03, 14, qdir * 0.22 * sinq)));
@@ -1273,7 +1335,7 @@ export const drawFigure = (p: Painter, def: CastDef, g: Pt, unit: number, pose: 
     planeShapes.forEach(({pts, color}, i) => {
       const part2 = clipHalf(pts, D1, D2, N);
       if (part2.length < 3) return;
-      const side = mixColor(color, '#0a0d12', 0.22);
+      const side = mixColor(color, '#0a0d12', pose.sideShade ?? 0.22);
       // KIT-RUN-ARMS (13 Nov 2026): a translucent glaze lifted dark cloth (a navy jacket's side came out lighter than its front), so the side
       // is painted as the cloth itself in the darker shade (with the light's tone, as `fill`); `sideCloth: false` keeps the glaze.
       if (pose.sideCloth === false) glaze(p, 7_700_000 + seed * 1000 + i, side, 110 + 60 * sinq, part2, {border: 0.25, bleed: 0.02});

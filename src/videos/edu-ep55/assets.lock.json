@@ -1,0 +1,186 @@
+{
+  "public/audio/edu/EDU-EP55-SHORT-draft-stem-v1.wav": {
+    "store": "projects/edu/EDU/audio/ep55/EDU-EP55-SHORT-draft-stem-v1b.wav",
+    "sha256": "b5f7d23ff6c8a6a15386a5d8ecbe0e7c8c66174c0aa7fb00c124b9eec70e320f"
+  },
+  "public/narration/EDU-EP55-SHORT-narration-v1.wav": {
+    "store": "projects/edu/EDU/voice/ep55/ep55-voice-track-x1.00-VOICE-R1.wav",
+    "sha256": "9ee256811eddd04335af36c83f00d92a9d267beeab664aaefa77548011aa9598"
+  },
+  "public/narration/EDU-EP55-SHORT-narration-v2.wav": {
+    "store": "projects/edu/EDU/voice/ep55/ep55-voice-track-x1.00-VOICE-R1-mumdoor.wav",
+    "sha256": "d9132c9e9a6728d9ef461ba98147c269bbb49d7e3d3a66ffcb9107025582dd10"
+  },
+  "public/sfx/bed/bed_alarm-vamp-brass-hat_01.wav": {
+    "store": "library/sound/music/bed/bed_alarm-vamp-brass-hat_01.wav",
+    "sha256": "5535bc4394a91c0e092c2b32d75bcfa852f58d0cc42ab834c66e5a39c899c382"
+  },
+  "public/sfx/bed/bed_boss-fight-drone-pulse_01.wav": {
+    "store": "library/sound/music/bed/bed_boss-fight-drone-pulse_01.wav",
+    "sha256": "d9b55298060b7586470c28c954c41270affb543035782bbfdd5d01f55ba422a3"
+  },
+  "public/sfx/bed/bed_lazy-halftime-pizz_01.wav": {
+    "store": "library/sound/music/bed/bed_lazy-halftime-pizz_01.wav",
+    "sha256": "e06a1f76e36fba77757cbe9a161e5331c544384de185b3739e4bb50317a19691"
+  },
+  "public/sfx/bed/bed_pee-tiptoe-groove_01.wav": {
+    "store": "library/sound/music/bed/bed_pee-tiptoe-groove_01.wav",
+    "sha256": "eb479d81809e2c9f5aeb6777777789df6c0fd156a40d817e3dad3b3248fa91b6"
+  },
+  "public/sfx/bed/bed_tense-tiptoe-groove_01.wav": {
+    "store": "library/sound/music/bed/bed_tense-tiptoe-groove_01.wav",
+    "sha256": "6c393c8964d6293b6adb9695c6676ef12d2a63f452107578af1edca09bf687eb"
+  },
+  "public/sfx/bed/bed_warm-fact-pad_01.wav": {
+    "store": "library/sound/music/bed/bed_warm-fact-pad_01.wav",
+    "sha256": "7e967a9028569cac960f8e51eebb5ffe848d5e49a1b81626442efcd3fce83cc0"
+  },
+  "public/sfx/city/city_soi-late-afternoon-birds_01.wav": {
+    "store": "library/sound/ambience/city/city_soi-late-afternoon-birds_01.wav",
+    "sha256": "c89c462487ed12ba442ed50b44511adc02a1adeb18ce71c789110708eea19860"
+  },
+  "public/sfx/city/city_traffic-idle-in-car_01.wav": {
+    "store": "library/sound/ambience/city/city_traffic-idle-in-car_01.wav",
+    "sha256": "0ad1bf29b24117a7f017fdbdb30ae9965e49b45452918f5a809ce80b14f62680"
+  },
+  "public/sfx/comedy/comedy_gloss-floor-squeak_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_gloss-floor-squeak_01.wav",
+    "sha256": "ad639e4a0de94000fbcb255a5f2b2ba69d5a981051fad89c43dab1c48f446c08"
+  },
+  "public/sfx/comedy/comedy_gloss-floor-squeak_02.wav": {
+    "store": "library/sound/sfx/comedy/comedy_gloss-floor-squeak_02.wav",
+    "sha256": "a181f17977b6ce082fe8cacf570f0f9d10eaa816e66155841dee4c54dc2ab3af"
+  },
+  "public/sfx/comedy/comedy_hall-elastic-stretch_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_hall-elastic-stretch_01.wav",
+    "sha256": "fc31435066497e6be02b314b9f13455785d4269e55da6802a8e86581f622cbc3"
+  },
+  "public/sfx/comedy/comedy_slide-whistle-droop_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_slide-whistle-droop_01.wav",
+    "sha256": "c445bfa1e22d033a0017b47358adfa55fb584d5fb7be2b1152e751ab3351d65a"
+  },
+  "public/sfx/comedy/comedy_two-tone-klaxon_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_two-tone-klaxon_01.wav",
+    "sha256": "5f2e12d9224563ea1d1da44c959d6f698f1d0fb97e46c4352d9a6c3881486a7b"
+  },
+  "public/sfx/foley/foley_grocery-bag-drop-tile_01.wav": {
+    "store": "library/sound/sfx/foley/foley_grocery-bag-drop-tile_01.wav",
+    "sha256": "c4ab6228ad9f7d807af361b4b5216578b5183382a86e719f34d05e64ef1f24b9"
+  },
+  "public/sfx/foley/foley_key-ring-jangle-big_01.wav": {
+    "store": "library/sound/sfx/foley/foley_key-ring-jangle-big_01.wav",
+    "sha256": "1adc2266f609333a74a55eae5f0507869ad19a0bc72f85e0df35e3678bf8f8cc"
+  },
+  "public/sfx/foley/foley_key-ring-jangle-big_02.wav": {
+    "store": "library/sound/sfx/foley/foley_key-ring-jangle-big_02.wav",
+    "sha256": "3cb69c1baf346dfa36ca4cfcc7e6f4426bbfc0dd8d29f330cb649001dc8e9f07"
+  },
+  "public/sfx/foley/foley_key-ring-rattle-lock-plate_01.wav": {
+    "store": "library/sound/sfx/foley/foley_key-ring-rattle-lock-plate_01.wav",
+    "sha256": "6d1fbce89bf0cff061cb1cf7dd2498a6a1bace99b134ef418682f5111b368444"
+  },
+  "public/sfx/foley/foley_key-ring-rattle-lock-plate_02.wav": {
+    "store": "library/sound/sfx/foley/foley_key-ring-rattle-lock-plate_02.wav",
+    "sha256": "570f6c4c8281bccb539f1a0b2c02d64de6eee88e29eaf241861437623d59b9b0"
+  },
+  "public/sfx/foley/foley_key-tink-brass-plate_01.wav": {
+    "store": "library/sound/sfx/foley/foley_key-tink-brass-plate_01.wav",
+    "sha256": "a8c354890b57093ed030cc927d29bb99f2557fbbcd21939eae0dae31b8e8f16f"
+  },
+  "public/sfx/foley/foley_leather-sole-taps-4f_01.wav": {
+    "store": "library/sound/sfx/foley/foley_leather-sole-taps-4f_01.wav",
+    "sha256": "46e261a2e781e728e44a02746854301b333cf827e994a570f754456aecc61de2"
+  },
+  "public/sfx/foley/foley_locked-knob-rattle-twice_01.wav": {
+    "store": "library/sound/sfx/foley/foley_locked-knob-rattle-twice_01.wav",
+    "sha256": "da5c3a4ff9d085bb4c15dab3e360cfa43409b1f7ce3919ef2270b7a7cdaf4e3a"
+  },
+  "public/sfx/foley/foley_phone-from-pocket_01.wav": {
+    "store": "library/sound/sfx/foley/foley_phone-from-pocket_01.wav",
+    "sha256": "f7a00572b626b610aadd0bf0b4926b18be788c499ac11cf72a2f85e96b93a14e"
+  },
+  "public/sfx/foley/foley_rubber-steps-toy-metal_01.wav": {
+    "store": "library/sound/sfx/foley/foley_rubber-steps-toy-metal_01.wav",
+    "sha256": "0b21f1265d054b112377ae5546009516ccf1ada7c3ec093a91398dd5332b2250"
+  },
+  "public/sfx/foley/foley_shoe-squeak-tight_02.wav": {
+    "store": "library/sound/sfx/foley/foley_shoe-squeak-tight_02.wav",
+    "sha256": "db7859ddb7d15c9de7835579353c2de3b85cf72eabbfd8e12ad808ea8db8bc02"
+  },
+  "public/sfx/foley/foley_sole-stamp-tile_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sole-stamp-tile_01.wav",
+    "sha256": "0d54f6829b54dceb8d069e02bb98b456794021fe77473b08059b5bfbeb6f9ec2"
+  },
+  "public/sfx/mechanical/mechanical_bathroom-extractor-hum_01.wav": {
+    "store": "library/sound/ambience/mechanical/mechanical_bathroom-extractor-hum_01.wav",
+    "sha256": "4268a772595331ac0e5c0dc18fff4f8f3cd8265c292f9b3a962fc0ce1da494a7"
+  },
+  "public/sfx/mechanical/mechanical_camera-shutter-single_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_camera-shutter-single_01.wav",
+    "sha256": "d3a2b23a8ca6558ff41ad3cd283fad93e8f52110e35b134327457f98ded0bd9a"
+  },
+  "public/sfx/mechanical/mechanical_key-into-lock-click_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_key-into-lock-click_01.wav",
+    "sha256": "1350c4911003a86b51c49dfa3711cfde40092f31d4da55a5ec7ddf783018850a"
+  },
+  "public/sfx/mechanical/mechanical_lock-turn-clack_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_lock-turn-clack_01.wav",
+    "sha256": "09a5fc1e4e59eea52266c7fb6f51748980ce8342cd67186afdc8803ae16f202f"
+  },
+  "public/sfx/mechanical/mechanical_mushroom-button-clunk_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_mushroom-button-clunk_01.wav",
+    "sha256": "4e0eb11b1fa70b8985f62334cd7bdf4e76ceafe5789d5ced16cc8cc19e22a4cc"
+  },
+  "public/sfx/mechanical/mechanical_pipe-knock-wall_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_pipe-knock-wall_01.wav",
+    "sha256": "3d67ccd09dd264f37148c8ef1f1d68f6499d8e4c121ae3516154e85013a529c9"
+  },
+  "public/sfx/mechanical/mechanical_wood-door-creak-open_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_wood-door-creak-open_01.wav",
+    "sha256": "45e8474213cc4563a0687fcfca620f2eee5c71c6e3b3cbcc4cc9c37e35f87859"
+  },
+  "public/sfx/room/room_hall-ceiling-fan-tick_01.wav": {
+    "store": "library/sound/ambience/room/room_hall-ceiling-fan-tick_01.wav",
+    "sha256": "cef615fca1804936980cea0a1ebdf550e04a2aab38a1791990ba87e28c4669d2"
+  },
+  "public/sfx/room/room_toy-control-room-servo_01.wav": {
+    "store": "library/sound/ambience/room/room_toy-control-room-servo_01.wav",
+    "sha256": "c04152d05ae4a85d2e2720665704b8ef281cfb176e84096978ad8eea5e61e1a3"
+  },
+  "public/sfx/stinger/stinger_brass-stab-triumphant_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_brass-stab-triumphant_01.wav",
+    "sha256": "942def57ed7a9cb6119c8bfa27032098e6cc589fad32c4fbfab95f7b0c7da6cb"
+  },
+  "public/sfx/ui/ui_block-swoosh-bonk_02.wav": {
+    "store": "library/sound/sfx/ui/ui_block-swoosh-bonk_02.wav",
+    "sha256": "50fcb42642a5aeee28515a09be58561b51106d94879f5e2ac1dda8b1b2004226"
+  },
+  "public/sfx/ui/ui_cartoon-monitor-blip_01.wav": {
+    "store": "library/sound/sfx/ui/ui_cartoon-monitor-blip_01.wav",
+    "sha256": "2fc231c871b4fbedfb276d2caf051475aebbfb92b56c72befb8a118dd5055058"
+  },
+  "public/sfx/ui/ui_notification-ding_01.wav": {
+    "store": "library/sound/sfx/ui/ui_notification-ding_01.wav",
+    "sha256": "b52e825f1dbe5a8d2cb3cb68ae9839c1d38a9a656aeeffc9a70ceffabde035b9"
+  },
+  "public/sfx/vehicle/vehicle_car-horn-far-single_01.wav": {
+    "store": "library/sound/sfx/vehicle/vehicle_car-horn-far-single_01.wav",
+    "sha256": "c2605c9af4a9594b1c3a908d1365deaa13c0a3c12724bef2d445e759b7d20cf7"
+  },
+  "public/sfx/vocal/vocal_muffled-humming-behind-door_01.wav": {
+    "store": "library/sound/sfx/vocal/vocal_muffled-humming-behind-door_01.wav",
+    "sha256": "facb13b7f8ec6c332e739fb14299e983d00d24f91753c9f5f1021896e9411ba3"
+  },
+  "public/sfx/water/water_hose-spray-loop_01.wav": {
+    "store": "library/sound/sfx/water/water_hose-spray-loop_01.wav",
+    "sha256": "5b49f81d1f4400356f0717405a39427364d417f0429ff41907cc6e71842dc8fa"
+  },
+  "public/sfx/water/water_shower-behind-door-onset_01.wav": {
+    "store": "library/sound/sfx/water/water_shower-behind-door-onset_01.wav",
+    "sha256": "457fe96990d571a5e9904a9aaf7dc1e6a04ce39804b89b060b36381e419ad6a4"
+  },
+  "public/sfx/whoosh/whoosh_rise-into-head-pop_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_rise-into-head-pop_01.wav",
+    "sha256": "08e0eaa6b5c43c36161d951a43805974b0df7d374a0f08aa10fd673cb18f9ac0"
+  }
+}

@@ -109,6 +109,90 @@ export const kneelSolution = (d: LegDims, a0: number): KneelSolution => {
   };
 };
 
+// ------------------------------------------------------------------------------------------------- knock knees and crossed legs
+/**
+ * Standing knock-kneed legs (`FigPose.knock`; EDU-EP55 K0, 30 Nov 2026: the pee dance). Front and three-quarter front views only (the
+ * profile and back views ignore it). All fields default-absent. Per-leg fields: `r`/`l` = the character's right/left.
+ */
+export type Knock = {
+  /** 0..1 knees pulled together: knee centres from the standing 0.077 m to 0.03 m off the centre line (the trouser legs press together),
+   *  ankles out to 0.15 m, toes in 15 deg, hips 0.025 m lower. Default 1. */
+  amount?: number;
+  /** Heel lift with the toe planted, metres (the bounce). */
+  heel?: {r?: number; l?: number};
+  /** Whole foot off the ground, metres (a waddle swing). */
+  lift?: {r?: number; l?: number};
+  /** Foot forward along the facing, metres (a waddle step; negative = back). */
+  step?: {r?: number; l?: number};
+  /** Extra pelvis drop, metres (the dip at each bounce). */
+  dip?: number;
+  /** Pelvis shift toward screen right in the front view (the character's left), metres: the weight rocking over one foot (waddle). Added to
+   *  the crossed stance's own shift, which keeps the pelvis over the middle of the two feet. */
+  shift?: number;
+  /** 0..1 the RIGHT leg crosses in front of the LEFT at the knee, its foot planted outside the LEFT foot; weight on both (blends from the knock). */
+  cross?: number;
+  /** Opt-in: draw the knock in the back view too (`back.ts`, mirrored: the character's right leg on screen right; EDU-EP55 D1b, 30 Nov 2026).
+   *  Default absent = the back view ignores the knock and draws its standing legs as before. */
+  back?: boolean;
+};
+type V3k = [number, number, number];
+export type KnockLeg = {
+  /** -1 = the character's right leg (screen left in the front view), +1 = the left. */
+  side: -1 | 1;
+  /** Figure frame metres: x toward screen right in the front view, y up, z forward (toward the facing side). */
+  hip: V3k; knee: V3k; ankle: V3k;
+  /** Foot angle in the ground plane, radians from forward, + toward screen right in the front view; heel lift and whole-foot lift, m. */
+  toe: number; heel: number; lift: number;
+};
+/** Knee for a hip and ankle with the knee held on the plane x = kx (the knock's lateral knee line): the circle intersection in (y, z)
+ *  that bends the knee forward. Bone lengths exact when reachable (the caller lowers the hip until it is). */
+const kneeOnX = (H: V3k, A: V3k, kx: number, L1: number, L2: number): V3k => {
+  const r1 = Math.sqrt(Math.max(1e-8, L1 * L1 - (kx - H[0]) ** 2)), r2 = Math.sqrt(Math.max(1e-8, L2 * L2 - (kx - A[0]) ** 2));
+  const dy = A[1] - H[1], dz = A[2] - H[2], d = Math.max(1e-6, Math.hypot(dy, dz));
+  const a = Math.min(r1, (r1 * r1 - r2 * r2 + d * d) / (2 * d)), h = Math.sqrt(Math.max(0, r1 * r1 - a * a));
+  const ey = dy / d, ez = dz / d;
+  // the two solutions are +/- h along the in-plane normal (-ez, ey); take the one with the knee forward (larger z)
+  const c1: V3k = [kx, H[1] + a * ey - h * ez, H[2] + a * ez + h * ey], c2: V3k = [kx, H[1] + a * ey + h * ez, H[2] + a * ez - h * ey];
+  return c1[2] >= c2[2] ? c1 : c2;
+};
+/** Lateral reach of the knock legs at rest (m): standing knee and ankle offsets, the knock targets, and the crossed stance. */
+const KNOCK_X = {knee0: 0.077, ankle0: 0.08, knee: 0.03, ankle: 0.15, toe: (15 * Math.PI) / 180, drop: 0.025};
+const CROSS_X = {rKnee: 0.025, rAnkle: 0.155, rFwd: 0.04, lKnee: 0.06, lAnkle: 0.055, drop: 0.035, shift: 0.075};
+/** A lifted heel rolls that knee in toward and over the other one by up to this much (m at a 0.04 m lift): the knees rub in turn. */
+const KNEE_ROLL = 0.022;
+/**
+ * Hip height and 3D legs of `FigPose.knock` (character's right first). Thigh and shin keep their lengths on every frame: the hip is lowered
+ * until both legs reach, so bending a knee (heel lift, dip) lowers the hips (AN04).
+ */
+export const knockLegs = (d: LegDims, kn: Knock): {hipV: number; /** pelvis shift along x, m */ hipX: number; legs: KnockLeg[]} => {
+  const {hip0, ankleV, L1, L2} = d, k = sc(d), a = ease(clamp01(kn.amount ?? 1)), cr = ease(clamp01(kn.cross ?? 0));
+  const hipX = CROSS_X.shift * cr + (kn.shift ?? 0);
+  const spec = ([-1, 1] as const).map((s) => {
+    const key = s < 0 ? 'r' : 'l';
+    let kx = s * lerp(KNOCK_X.knee0, KNOCK_X.knee, a), ax = s * lerp(KNOCK_X.ankle0, KNOCK_X.ankle, a), az = 0, toe = -s * KNOCK_X.toe * a;
+    if (cr > 0) {
+      // crossed: the right knee comes over to the left side in front of the left knee, the right foot lands outside the left foot
+      const ckx = s < 0 ? CROSS_X.rKnee : CROSS_X.lKnee, cax = s < 0 ? CROSS_X.rAnkle : CROSS_X.lAnkle;
+      kx = lerp(kx, ckx, cr); ax = lerp(ax, cax, cr); az = lerp(az, s < 0 ? CROSS_X.rFwd : 0, cr); toe = lerp(toe, s < 0 ? 0.1 : 0, cr);
+    }
+    const heel = Math.max(0, kn.heel?.[key] ?? 0), lift = Math.max(0, kn.lift?.[key] ?? 0);
+    kx -= s * KNEE_ROLL * a * (1 - cr) * Math.min(1, heel / 0.04);
+    return {s, kx, hx: hipX + s * 0.0725, A: [ax, ankleV + heel + lift, az + (kn.step?.[key] ?? 0)] as V3k, toe, heel, lift};
+  });
+  let hipV = hip0 - (lerp(KNOCK_X.drop * a, CROSS_X.drop, cr) * k + Math.max(0, kn.dip ?? 0));
+  for (const l of spec) {
+    // highest hip from which this leg still reaches its ankle with the knee on its x line (2 mm short of straight)
+    const r1 = Math.sqrt(Math.max(0, L1 * L1 - (l.kx - l.hx) ** 2)), r2 = Math.sqrt(Math.max(0, L2 * L2 - (l.kx - l.A[0]) ** 2));
+    const reach = r1 + r2 - 0.002;
+    hipV = Math.min(hipV, l.A[1] + Math.sqrt(Math.max(0, reach * reach - l.A[2] ** 2)));
+  }
+  const legs = spec.map((l): KnockLeg => {
+    const hip: V3k = [l.hx, hipV, 0];
+    return {side: l.s, hip, knee: kneeOnX(hip, l.A, l.kx, L1, L2), ankle: l.A, toe: l.toe, heel: l.heel, lift: l.lift};
+  });
+  return {hipV, hipX, legs};
+};
+
 /**
  * Hip height, hip shift and legs of a mode. `ph` is the run phase in radians. Profile legs are IK or explicit angles from the
  * hip; front legs are foreshortened by hand (thighs toward the camera). The far leg of a profile is listed first (drawn first).

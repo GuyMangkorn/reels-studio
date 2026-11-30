@@ -1,0 +1,966 @@
+{
+ "deliverable": "EDU-EP55-SHORT",
+ "script": "EDU-EP55-SCRIPT-R1",
+ "revision": "EDU-EP55-VOICE-R1",
+ "timingStatus": "audio-measured on the assembled x1.00 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\"; x1.00, no atempo (user pick at RV); no script trim",
+ "casting": {
+  "NARR": "Kore",
+  "BANK": "Puck, L02 L04 L06 L10 L12 L14 L16 L19",
+  "OPERATOR": "Fenrir, L09",
+  "MUM": "Gacrux, L17"
+ },
+ "picks": {
+  "L02": "L02_BANK_t1",
+  "L04": "L04_BANK_t1",
+  "L06": "L06_BANK_t1",
+  "L09": "L09_OPERATOR_t2",
+  "L10": "L10_BANK_t1",
+  "L12": "L12_BANK_t2",
+  "L14": "L14_BANK_t1",
+  "L16": "L16_BANK_t2",
+  "L17": "L17_MUM_t2",
+  "L19": "L19_BANK_t2"
+ },
+ "narratorTake": "narr-t2.wav; L11 from narr-t1.wav",
+ "lineGainDb": {
+  "L01": 0.0,
+  "L02": 0.6,
+  "L03": 0.0,
+  "L04": 2.2,
+  "L05": 0.0,
+  "L06": 1.5,
+  "L07": 0.0,
+  "L08": 0.0,
+  "L09": 1.0,
+  "L10": 1.7,
+  "L11": -0.2,
+  "L12": 1.1,
+  "L13": 0.0,
+  "L14": 1.1,
+  "L15": 0.0,
+  "L16": 0.2,
+  "L17": 0.9,
+  "L18": 0.0,
+  "L19": 0.7
+ },
+ "track": {
+  "file": "public/narration/EDU-EP55-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU/voice/ep55/",
+  "build": "scripts/edu-series/ep55/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gaps": {
+   "between lines": 0.26,
+   "before L14": 0.76,
+   "before L19": 0.76,
+   "end hold": 2.0
+  },
+  "innerPausesShortenedSourceSec": {
+   "L03": [
+    [
+     1.88,
+     0.45,
+     0.22
+    ]
+   ],
+   "L04": [
+    [
+     1.52,
+     0.68,
+     0.3
+    ]
+   ],
+   "L08": [
+    [
+     1.43,
+     0.35,
+     0.22
+    ]
+   ],
+   "L11": [
+    [
+     1.36,
+     0.41,
+     0.22
+    ]
+   ],
+   "L13": [
+    [
+     0.45,
+     0.33,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     1.14,
+     0.43,
+     0.3
+    ]
+   ],
+   "L15": [
+    [
+     1.33,
+     0.39,
+     0.22
+    ]
+   ],
+   "L16": [
+    [
+     0.93,
+     0.66,
+     0.3
+    ]
+   ]
+  },
+  "speechEndSec": 58.07,
+  "totalSec": 60.07,
+  "narratorSpeechSec": 30.45,
+  "characterSpeechSec": 20.82,
+  "samplePeak": 0.77,
+  "loudness": {
+   "integratedLUFS": -16.0,
+   "LRA": 2.1,
+   "truePeakDBFS": -1.7
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 4.07,
+  "characterSyllablesPerSec": 3.03,
+  "basis": "script syllable counts over line spans (inner pauses included)"
+ },
+ "speakingShare": {
+  "characterShareOfSpeech": 0.406,
+  "method": "sum of line lengths, gaps and hold excluded"
+ },
+ "lengthCheck": {
+  "totalSec": 60.07,
+  "target": "about 50-60 s",
+  "limit": "63.0 s"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 3.3,
+   "length": 3.27,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     0.35,
+     0.44
+    ],
+    [
+     1.08,
+     1.25
+    ],
+    [
+     1.37,
+     1.47
+    ],
+    [
+     2.28,
+     2.52
+    ]
+   ]
+  },
+  "L02": {
+   "who": "BANK",
+   "start": 3.62,
+   "end": 5.97,
+   "length": 2.35,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     3.75,
+     3.86
+    ],
+    [
+     3.87,
+     3.95
+    ],
+    [
+     5.05,
+     5.16
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 6.29,
+   "end": 9.93,
+   "length": 3.64,
+   "activeRmsDb": -14.3,
+   "pausesTrackSec": [
+    [
+     8.14,
+     8.36
+    ]
+   ]
+  },
+  "L04": {
+   "who": "BANK",
+   "start": 10.25,
+   "end": 13.45,
+   "length": 3.2,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     10.31,
+     10.45
+    ],
+    [
+     10.89,
+     11.09
+    ],
+    [
+     11.74,
+     12.03
+    ],
+    [
+     12.1,
+     12.19
+    ],
+    [
+     12.21,
+     12.3
+    ],
+    [
+     12.35,
+     12.43
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 13.77,
+   "end": 16.73,
+   "length": 2.96,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     14.33,
+     14.46
+    ],
+    [
+     15.57,
+     15.82
+    ]
+   ]
+  },
+  "L06": {
+   "who": "BANK",
+   "start": 17.05,
+   "end": 18.21,
+   "length": 1.16,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     17.13,
+     17.23
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "start": 18.53,
+   "end": 21.24,
+   "length": 2.71,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     19.14,
+     19.63
+    ],
+    [
+     20.06,
+     20.14
+    ],
+    [
+     20.75,
+     20.83
+    ],
+    [
+     20.88,
+     20.96
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 21.56,
+   "end": 25.09,
+   "length": 3.53,
+   "activeRmsDb": -13.1,
+   "pausesTrackSec": [
+    [
+     22.96,
+     23.18
+    ],
+    [
+     24.12,
+     24.38
+    ]
+   ]
+  },
+  "L09": {
+   "who": "OPERATOR",
+   "start": 25.41,
+   "end": 27.19,
+   "length": 1.78,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     25.61,
+     25.69
+    ],
+    [
+     26.25,
+     26.47
+    ],
+    [
+     26.63,
+     26.72
+    ]
+   ]
+  },
+  "L10": {
+   "who": "BANK",
+   "start": 27.51,
+   "end": 29.42,
+   "length": 1.91,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": []
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 29.74,
+   "end": 33.84,
+   "length": 4.1,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     31.07,
+     31.29
+    ],
+    [
+     32.49,
+     32.57
+    ],
+    [
+     32.65,
+     32.83
+    ],
+    [
+     33.33,
+     33.42
+    ]
+   ]
+  },
+  "L12": {
+   "who": "BANK",
+   "start": 34.16,
+   "end": 35.86,
+   "length": 1.7,
+   "activeRmsDb": -13.5,
+   "pausesTrackSec": [
+    [
+     34.75,
+     34.84
+    ],
+    [
+     35.29,
+     35.44
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 36.18,
+   "end": 38.75,
+   "length": 2.57,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     36.6,
+     36.82
+    ],
+    [
+     37.76,
+     38.0
+    ],
+    [
+     38.13,
+     38.32
+    ]
+   ]
+  },
+  "L14": {
+   "who": "BANK",
+   "start": 39.57,
+   "end": 42.05,
+   "length": 2.48,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     39.63,
+     39.74
+    ],
+    [
+     40.68,
+     40.98
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "start": 42.37,
+   "end": 47.87,
+   "length": 5.5,
+   "activeRmsDb": -13.6,
+   "pausesTrackSec": [
+    [
+     43.67,
+     43.89
+    ],
+    [
+     44.15,
+     44.24
+    ],
+    [
+     44.42,
+     44.6
+    ],
+    [
+     45.81,
+     46.1
+    ],
+    [
+     46.7,
+     46.78
+    ]
+   ]
+  },
+  "L16": {
+   "who": "BANK",
+   "start": 48.19,
+   "end": 51.16,
+   "length": 2.97,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     49.09,
+     49.39
+    ],
+    [
+     49.76,
+     49.86
+    ],
+    [
+     50.3,
+     50.43
+    ]
+   ]
+  },
+  "L17": {
+   "who": "MUM",
+   "start": 51.48,
+   "end": 53.64,
+   "length": 2.15,
+   "activeRmsDb": -13.3,
+   "pausesTrackSec": [
+    [
+     52.5,
+     52.75
+    ]
+   ]
+  },
+  "L18": {
+   "who": "NARR",
+   "start": 53.96,
+   "end": 56.13,
+   "length": 2.17,
+   "activeRmsDb": -14.0,
+   "pausesTrackSec": [
+    [
+     54.55,
+     54.64
+    ],
+    [
+     55.07,
+     55.45
+    ],
+    [
+     55.58,
+     55.68
+    ],
+    [
+     55.74,
+     55.82
+    ]
+   ]
+  },
+  "L19": {
+   "who": "BANK",
+   "start": 56.95,
+   "end": 58.07,
+   "length": 1.12,
+   "activeRmsDb": -13.4,
+   "pausesTrackSec": [
+    [
+     57.44,
+     57.52
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ปวดฉี่",
+    "onsetSec": 0.24,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ใกล้ถึง",
+    "onsetSec": 1.25,
+    "match": 0.71
+   },
+   {
+    "line": "L01",
+    "word": "ยิ่ง",
+    "onsetSec": 2.4,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ราด",
+    "onsetSec": 2.82,
+    "match": 0.67
+   },
+   {
+    "line": "L02",
+    "word": "เฮ้ย",
+    "onsetSec": 3.62,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "รถติด",
+    "onsetSec": 3.86,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ยังไหว",
+    "onsetSec": 4.57,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ตอนนี้",
+    "onsetSec": 5.35,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "อั้น",
+    "onsetSec": 6.82,
+    "match": 0.5
+   },
+   {
+    "line": "L03",
+    "word": "สุขุมวิท",
+    "onsetSec": 7.5,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "แพ้",
+    "onsetSec": 8.5,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "กุญแจ",
+    "onsetSec": 8.96,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ตัวเอง",
+    "onsetSec": 9.48,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "เข้าสิ",
+    "onsetSec": 10.25,
+    "match": 0.83
+   },
+   {
+    "line": "L04",
+    "word": "ดอกไหน",
+    "onsetSec": 12.04,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L05",
+    "word": "ปวดจน",
+    "onsetSec": 13.77,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ไขประตู",
+    "onsetSec": 14.54,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "มีชื่อ",
+    "onsetSec": 15.68,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "จริง",
+    "onsetSec": 16.18,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "มีชื่อ",
+    "onsetSec": 17.05,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ฝรั่ง",
+    "onsetSec": 18.53,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "อาการ",
+    "onsetSec": 19.42,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "เสียบประตู",
+    "onsetSec": 20.5,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L08",
+    "word": "เชื่อ",
+    "onsetSec": 21.56,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "สมอง",
+    "onsetSec": 22.03,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "เจอประตู",
+    "onsetSec": 23.03,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ได้ฉี่",
+    "onsetSec": 24.22,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ประตูบ้าน",
+    "onsetSec": 25.41,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "เตรียมตัว",
+    "onsetSec": 26.32,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ยังไม่ถึง",
+    "onsetSec": 27.51,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L11",
+    "word": "บางคน",
+    "onsetSec": 30.43,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ดูรูป",
+    "onsetSec": 31.43,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ปวดจน",
+    "onsetSec": 32.63,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ใครส่ง",
+    "onsetSec": 34.16,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "บล็อก",
+    "onsetSec": 35.37,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "บางคน",
+    "onsetSec": 36.18,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "เสียงน้ำ",
+    "onsetSec": 37.07,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ปวด",
+    "onsetSec": 38.11,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L14",
+    "word": "เข้าแล้ว",
+    "onsetSec": 39.57,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "รอดแล้ว",
+    "onsetSec": 40.88,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "คนไข้",
+    "onsetSec": 42.72,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ปวดพุ่ง",
+    "onsetSec": 44.04,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ห้องน้ำ",
+    "onsetSec": 45.2,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "เยอะกว่า",
+    "onsetSec": 46.24,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "เปิดประตู",
+    "onsetSec": 46.9,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "เมตร",
+    "onsetSec": 48.69,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ทำไม",
+    "onsetSec": 49.26,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "กิโล",
+    "onsetSec": 50.28,
+    "match": 1.0
+   }
+  ],
+  "B06": [
+   {
+    "line": "L17",
+    "word": "แม่อยู่",
+    "onsetSec": 51.48,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "แป๊บ",
+    "onsetSec": 52.61,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "แม่ก็",
+    "onsetSec": 54.09,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "ฝักบัว",
+    "onsetSec": 55.57,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "แม่",
+    "onsetSec": 56.95,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "อย่า",
+    "onsetSec": 57.31,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "เปิดน้ำ",
+    "onsetSec": 57.46,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ทำไมปวดฉี่… พอใกล้ถึงบ้าน ยิ่งจะราด",
+   "whisper": "ทำไมปวดฉี่พอกล้ายถึงบ้านยิ่งจะลาด",
+   "ratio": 0.92
+  },
+  "L02": {
+   "expected": "เฮ้ย! รถติดชั่วโมงนึงยังไหว… ทำไมมาตอนนี้!",
+   "whisper": "เฮ้ยรถติดชั่วโมงหนึ่งยังไหวทำไมมาตอนนี้",
+   "ratio": 0.97
+  },
+  "L03": {
+   "expected": "แบงค์อั้นได้ทั้งสุขุมวิท… แต่มาแพ้รูกุญแจบ้านตัวเอง",
+   "whisper": "แบงค์อ่านได้ถึงสุขุมวิทย์แต่มาแพ้ลูกกุญแจบ้านตัวเอง",
+   "ratio": 0.86
+  },
+  "L04": {
+   "expected": "เข้าสิ เข้าสิ… ดอกไหนเนี่ย!",
+   "whisper": "เขาสิเขาสิดอกไหนเนี่ย",
+   "ratio": 0.95
+  },
+  "L05": {
+   "expected": "ปวดจนเล็ดตอนไขประตูบ้านเนี่ย มีชื่อจริง ๆ นะ",
+   "whisper": "ปวดจนเล็ดตอนไขประตูบ้านเนี่ยมีชื่อจริงๆนะ",
+   "ratio": 1.0
+  },
+  "L06": {
+   "expected": "มีชื่อด้วย!?",
+   "whisper": "มีชื่อด้วย",
+   "ratio": 1.0
+  },
+  "L07": {
+   "expected": "ฝรั่งเรียก อาการกุญแจเสียบประตู",
+   "whisper": "ฝรั่งเรียกอาการกุญแจเสียบประตู",
+   "ratio": 1.0
+  },
+  "L08": {
+   "expected": "เชื่อกันว่าสมองจำได้ เจอประตูบ้านเมื่อไหร่ ได้ฉี่เมื่อนั้น",
+   "whisper": "เชื่อกันว่าสมองจำได้เจอประตูบ้านเมื่อไหร่ได้ฉี่เมนัน",
+   "ratio": 0.96
+  },
+  "L09": {
+   "expected": "ประตูบ้านมาแล้ว! เตรียมตัว!",
+   "whisper": "ประตูบ้านมาแล้วเตรียมตัว!",
+   "ratio": 1.0
+  },
+  "L10": {
+   "expected": "ยังไม่ถึงโว้ย!",
+   "whisper": "ยังไม่ถึงเว้ย!!!",
+   "ratio": 0.92
+  },
+  "L11": {
+   "expected": "คนมีอาการนี้บางคน แค่ดูรูปประตูบ้าน ก็ปวดจนเล็ดได้",
+   "whisper": "คนมีอาการนี้บางคนแค่ดูรูปประตูบ้านก็ปวดจนเล็ดได้",
+   "ratio": 1.0
+  },
+  "L12": {
+   "expected": "ใครส่งรูปบ้านมา บล็อกหมด!",
+   "whisper": "ใครส่งรูปบ้านมาบล็อกหมด",
+   "ratio": 1.0
+  },
+  "L13": {
+   "expected": "บางคน ได้ยินเสียงน้ำไหลก็ปวด",
+   "whisper": "บางคนได้ยินเสียงน้ำไหลก็ปวด",
+   "ratio": 1.0
+  },
+  "L14": {
+   "expected": "เข้าแล้ว! รอดแล้ว!",
+   "whisper": "เข้าแล้ว!รอดแล้ว!",
+   "ratio": 1.0
+  },
+  "L15": {
+   "expected": "แต่ถามคนไข้กลุ่มหนึ่ง คนปวดพุ่งตอนเดินไปห้องน้ำ มีเยอะกว่าตอนเปิดประตูบ้านอีก",
+   "whisper": "แต่ถามคนไข้กลุ่มหนึ่งคนปวดพุ่งตอนเดินไปห้องน้ำมีเยอะกว่าตอนเปิดประตูบ้านอีก",
+   "ratio": 1.0
+  },
+  "L16": {
+   "expected": "สามเมตร… ทำไมยาวเป็นกิโล!",
+   "whisper": "3เมตรทำไมยาวเป็นกิโล",
+   "ratio": 0.9
+  },
+  "L17": {
+   "expected": "แม่อยู่ลูก… แป๊บนึงนะ",
+   "whisper": "แม่อยู่ลูกแป๊บนึงนะ",
+   "ratio": 1.0
+  },
+  "L18": {
+   "expected": "แล้วแม่ก็… เปิดฝักบัว",
+   "whisper": "แล้วแม่ก็เปิดฝักบัว",
+   "ratio": 1.0
+  },
+  "L19": {
+   "expected": "แม่! อย่าเปิดน้ำ!",
+   "whisper": "แม่!อย่าเปิดน้ำ!",
+   "ratio": 1.0
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -30 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1."
+}

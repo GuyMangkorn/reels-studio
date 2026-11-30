@@ -1,0 +1,94 @@
+{
+ "B01-SH01": {
+  "hash": "4146d46046b2e130",
+  "result": "pass"
+ },
+ "B01-SH02": {
+  "hash": "2ea56c0a45c20b3e",
+  "result": "pass"
+ },
+ "B01-SH03": {
+  "hash": "21fa58831a935cd6",
+  "result": "pass"
+ },
+ "B01-SH04": {
+  "hash": "564a313fcd72dcf8",
+  "result": "pass"
+ },
+ "B01-SH05": {
+  "hash": "54a131941a36c038",
+  "result": "pass"
+ },
+ "B01-SH06": {
+  "hash": "cea4fbc96d663d9d",
+  "result": "pass"
+ },
+ "B02-SH01": {
+  "hash": "0f85ef89d2a73467",
+  "result": "pass"
+ },
+ "B02-SH02": {
+  "hash": "17ee67107272afcd",
+  "result": "pass"
+ },
+ "B02-SH03": {
+  "hash": "21b2495f0e395d8c",
+  "result": "pass"
+ },
+ "B03-SH01": {
+  "hash": "d9f12657a92922d5",
+  "result": "pass"
+ },
+ "B03-SH02": {
+  "hash": "09dc47c81873e1a3",
+  "result": "pass"
+ },
+ "B03-SH03": {
+  "hash": "14b41150f6a4315b",
+  "result": "pass"
+ },
+ "B03-SH04": {
+  "hash": "749d38e7c0fd21d9",
+  "result": "pass"
+ },
+ "B04-SH01": {
+  "hash": "94c8ec273c313cc4",
+  "result": "pass"
+ },
+ "B04-SH02": {
+  "hash": "2e672955062abf37",
+  "result": "fail"
+ },
+ "B04-SH03": {
+  "hash": "7dc5b5c281ad623f",
+  "result": "pass"
+ },
+ "B05-SH01": {
+  "hash": "fe3d3771bfdba9ed",
+  "result": "pass"
+ },
+ "B05-SH02": {
+  "hash": "5d513317950c8edf",
+  "result": "pass"
+ },
+ "B05-SH03": {
+  "hash": "f900ed45bed35d91",
+  "result": "pass"
+ },
+ "B06-SH01": {
+  "hash": "3f036b129389125c",
+  "result": "pass"
+ },
+ "B06-SH02": {
+  "hash": "4268a872b0bab112",
+  "result": "pass"
+ },
+ "B06-SH03": {
+  "hash": "133fc1d80945cb3c",
+  "result": "pass"
+ },
+ "B06-SH04": {
+  "hash": "38faf38f82b766de",
+  "result": "pass"
+ }
+}
