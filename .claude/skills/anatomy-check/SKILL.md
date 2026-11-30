@@ -42,7 +42,7 @@ Answer every item for every posed figure on every frame of the sheet.
 | AN02 Pairs | Left and right arm are the same length, and so are the legs. A limb drawn shorter carries a foreshortening cue (it overlaps itself, the near end is larger; hand at most 1.3 × and smaller than the face, [CP-P09](references/proportions.md#cp-p-pose-sheet)). |
 | **Chains** | |
 | AN03 Attached | Segments meet at every joint: upper arm in the shoulder, wrist in the sleeve, thigh in the pelvis, ankle in the shoe. |
-| AN04 Bone length | Every segment keeps its length on every frame of the motion: arms within 1.05 × bone, measured ([hand-drawing section 8](../hand-drawing/SKILL.md#8-arm-chain-and-body-contact-requirement-user-19-nov-2026)); thigh and shin constant, so bending the knees lowers the hips. |
+| AN04 Bone length | Every segment keeps its length on every frame of the motion: arms within 1.05 × bone (the cast's own `armBones(def)`, kit `cast.ts`; never `BONE`), measured ([hand-drawing section 8](../hand-drawing/SKILL.md#8-arm-chain-and-body-contact-requirement-user-19-nov-2026)); thigh and shin constant, so bending the knees lowers the hips. |
 | AN05 Joint direction | The elbow folds the forearm toward the front of the body, the knee folds the shin toward the back, and both stop at straight. In a front view a bent elbow goes back behind the torso ([CP-P02](references/proportions.md#cp-p-arm-depth)) and a bent knee comes toward the lens, shortening the thigh. |
 | AN06 Sides | Each right limb is on the screen side its view gives ([hand-drawing section 1](../hand-drawing/SKILL.md#1-which-arm-is-where)), through a turn too, and the far limb is the overlapped one. |
 | **Contact** | |

@@ -13,6 +13,7 @@ import {
   stepLegs3D,
 } from '../src/painted/kit/interact-3d';
 import {PEOPLE} from '../src/painted/kit/people';
+import {armBones} from '../src/painted/kit/cast';
 import {orbitYCam} from '../src/painted/kit/ycam';
 
 const DEG = Math.PI / 180;
@@ -80,12 +81,17 @@ test('stepLegs3D and kneelLegs3D produce valid 3D leg chains', () => {
   assert.equal(kneel[1].shadow, true);
 });
 
-test('solveArmIK3D clamps unreachable targets to 2*BONE and reachWorldArm sets exact: true', () => {
+test('solveArmIK3D clamps unreachable targets to the cast arm and reachWorldArm sets exact: true', () => {
   const jay = PEOPLE['man-crop'];
   const c = orbitYCam([0, 0.8, 0], 2.6, 40 * DEG, 1.25, 900, 900);
   const sh = shoulderWorld(jay, [0, 0, 0], [0, 1], 'r');
-  const ik = solveArmIK3D(sh, [sh[0], sh[1], sh[2] + 2.0], [0, -1, 0]);
-  assert.ok(Math.hypot(ik.wrist[0] - sh[0], ik.wrist[1] - sh[1], ik.wrist[2] - sh[2]) <= 0.521);
+  const [l1, l2] = armBones(jay);
+  const ik = solveArmIK3D(sh, [sh[0], sh[1], sh[2] + 2.0], [0, -1, 0], [l1, l2]);
+  const d = (a: number[], b: number[]) => Math.hypot(a[0] - b[0], a[1] - b[1], a[2] - b[2]);
+  assert.ok(d(ik.wrist, sh) <= l1 + l2 + 1e-6);
+  // a bent reach keeps both bones: upper arm l1, forearm l2
+  const bent = solveArmIK3D(sh, [sh[0], sh[1] - 0.2, sh[2] + 0.2], [0, -1, 0], [l1, l2]);
+  assert.ok(Math.abs(d(bent.elbow, sh) - l1) < 1e-6 && Math.abs(d(bent.wrist, bent.elbow) - l2) < 1e-6);
 
   const reached = reachWorldArm(jay, c, [0, 0, 0], [0, 1], 'r', {to: [-0.15, 0.85, 0.38]});
   assert.ok(reached !== null);
