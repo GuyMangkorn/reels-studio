@@ -5,7 +5,7 @@ import type {FaceState} from './head';
 import type {Pt} from './painter';
 import {PEOPLE, type PersonId} from './people';
 import {poseFor, poseMix, type AnyPoseId, type PoseFigure, type View} from './poses';
-import {sitFootOffset} from './legs';
+import {sitFootOffset, type Knock} from './legs';
 import {dress, type OutfitId} from './wardrobe';
 
 // Motion presets for the painted kit: a motion is a PURE function of shot-local time (seconds = frame / fps) that returns a
@@ -60,6 +60,8 @@ export type MotionBody = {
   kneel?: number;
   squat?: number;
   run?: number;
+  /** Knock-kneed or crossed standing legs (`FigPose.knock`, `legs.ts` `Knock`; EDU-EP55 K0): replaces the base pose's. */
+  knock?: Knock;
   head?: 'front' | 'left' | 'right';
 };
 
@@ -523,7 +525,7 @@ export type Layered = {
 
 const asFace = (f: ExpressionId | FaceState): FaceState => (typeof f === 'string' ? EXPRESSIONS[f] : f);
 const ADD = ['lean', 'rise', 'lift', 'headCock'] as const;
-const SET = ['crouch', 'bend', 'walk', 'stride', 'sit', 'floorSit', 'kneel', 'squat', 'run', 'head'] as const;
+const SET = ['crouch', 'bend', 'walk', 'stride', 'sit', 'floorSit', 'kneel', 'squat', 'run', 'knock', 'head'] as const;
 
 /**
  * Layer a motion on a person, an expression and a base pose: returns what to hand to `drawFigure(p, def, g, unit, pose, t, seed)`.

@@ -122,3 +122,51 @@ EDU-EP54-SHORT W5.2s (Ton), generator audio-studio-mcp / Stable Audio 3 medium, 
 Reused library files: comedy_woodblock-tension-tick_01, foley_shoe-squeak-single_01, whoosh_page-flip-paper_01 (foley_shoe-squeak-single_01 is a cut of foley_shoe-squeak-double_01).
 License: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
 EDU-EP54-SHORT R3 (Ton, 29 Nov 2026), same generator: comedy_record-scratch-wikka-stop_01 (two strokes of one take joined). License: Stability AI Community License.
+
+EDU-EP55-SHORT (Ton, 30 Nov 2026): library copies locked in src/videos/edu-ep55/assets.lock.json.
+Generator: audio-studio-mcp (MIT) / Stable Audio 3 medium, generated locally; library sidecars hold prompt, seed and edits.
+License: Stability AI Community License (generated audio; commercial-use eligibility is the user's decision, see the library NOTICE.md).
+Picked by measurement; NOT listened to by a person.
+  sfx/bed/bed_alarm-vamp-brass-hat_01
+  sfx/bed/bed_boss-fight-drone-pulse_01
+  sfx/bed/bed_lazy-halftime-pizz_01
+  sfx/bed/bed_pee-tiptoe-groove_01
+  sfx/bed/bed_tense-tiptoe-groove_01
+  sfx/bed/bed_warm-fact-pad_01
+  sfx/city/city_soi-late-afternoon-birds_01
+  sfx/city/city_traffic-idle-in-car_01
+  sfx/comedy/comedy_gloss-floor-squeak_01
+  sfx/comedy/comedy_gloss-floor-squeak_02
+  sfx/comedy/comedy_hall-elastic-stretch_01
+  sfx/comedy/comedy_slide-whistle-droop_01
+  sfx/comedy/comedy_two-tone-klaxon_01
+  sfx/foley/foley_grocery-bag-drop-tile_01
+  sfx/foley/foley_key-ring-jangle-big_01
+  sfx/foley/foley_key-ring-jangle-big_02
+  sfx/foley/foley_key-ring-rattle-lock-plate_01
+  sfx/foley/foley_key-ring-rattle-lock-plate_02
+  sfx/foley/foley_key-tink-brass-plate_01
+  sfx/foley/foley_leather-sole-taps-4f_01
+  sfx/foley/foley_locked-knob-rattle-twice_01
+  sfx/foley/foley_phone-from-pocket_01
+  sfx/foley/foley_rubber-steps-toy-metal_01
+  sfx/foley/foley_shoe-squeak-tight_02
+  sfx/foley/foley_sole-stamp-tile_01
+  sfx/mechanical/mechanical_bathroom-extractor-hum_01
+  sfx/mechanical/mechanical_camera-shutter-single_01
+  sfx/mechanical/mechanical_key-into-lock-click_01
+  sfx/mechanical/mechanical_lock-turn-clack_01
+  sfx/mechanical/mechanical_mushroom-button-clunk_01
+  sfx/mechanical/mechanical_pipe-knock-wall_01
+  sfx/mechanical/mechanical_wood-door-creak-open_01
+  sfx/room/room_hall-ceiling-fan-tick_01
+  sfx/room/room_toy-control-room-servo_01
+  sfx/stinger/stinger_brass-stab-triumphant_01
+  sfx/ui/ui_block-swoosh-bonk_02
+  sfx/ui/ui_cartoon-monitor-blip_01
+  sfx/ui/ui_notification-ding_01
+  sfx/vehicle/vehicle_car-horn-far-single_01
+  sfx/vocal/vocal_muffled-humming-behind-door_01
+  sfx/water/water_hose-spray-loop_01
+  sfx/water/water_shower-behind-door-onset_01
+  sfx/whoosh/whoosh_rise-into-head-pop_01

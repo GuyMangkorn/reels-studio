@@ -1,4 +1,4 @@
-import {BONE, H, SKIRT_LATE, bodyFrame, ikElbow, unionEdges, type CastDef, type FigAnchors, type FigPose, type Outfit} from './cast';
+import {BONE, H, SKIRT_LATE, bodyFrame, ikElbow, legOutline, unionEdges, type CastDef, type FigAnchors, type FigPose, type Outfit} from './cast';
 import {INK, VD18, capsule, ell, flatFistAt, glaze, inkLine, limb, lineOf, modelPart, solid, toneOf, washAt} from './draw';
 import {hatFront} from './gear';
 import {CHIN, HEAD_SPAN, headOutline, type HeadStyle} from './head';
@@ -56,13 +56,14 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
   const rise = pose.rise ?? 0, lean = pose.lean ?? 0, stride = pose.stride ?? 1;
   const ph = (pose.walk ?? 0) * Math.PI * 2;
   const bob = pose.walk === undefined ? 0 : Math.abs(Math.sin(ph)) * 0.012 * stride;
-  const shV = shV0 + rise;
   const skin = def.head.skin, skinShade = mixColor(skin, VD18.shadow, 0.2);
 
   const sitK = Math.max(0, Math.min(1, pose.sit ?? 0)), drop = sitK ? sitK * (hip0 - bodyFrame(def, {view: 'front', sit: 1}).hipV) : 0;
   // Body pose from behind (VA01): the front frame when crouch, kneel, floorSit or run is set; undefined = the old standing / walking / seated drawing.
   const fr = sitK ? undefined : bodyFrame(def, {...pose, view: 'front'});
-  const pm = fr && (fr.mode || fr.c > 0) ? fr : undefined;
+  // Knock legs from behind (EDU-EP55 D1b, opt-in `knock.back`): the front frame's knock legs mirrored (the character's right on screen right).
+  const kb = fr?.knock && pose.knock?.back && !fr.mode ? fr.knock : undefined;
+  const pm = fr && (fr.mode || fr.c > 0 || kb) ? fr : undefined;
   const pmDrop = pm ? hip0 - pm.hipV + (pm.mode ? 0 : pm.bob) : 0, tS = pm ? pm.tScale : 1;
   // Back three-quarter (VA02, `FigPose.quarter` with view 'back'): the body is the back block turned by `quarterDeg` so it faces away and
   // toward the screen side named. Its width takes the turned footprint `kt` (as the front three-quarter); the side of the block shows on
@@ -144,6 +145,7 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
   /** Legs of a body pose seen from behind (VA01): the front frame's hip, knee and ankle per leg (crouch legs as the front view draws them). */
   function paintPoseLegs() {
     if (!pm) return;
+    if (kb) { paintKnockBack(); return; }
     const legs0 = pm.mode ? pm.mode.legs : ([-1, 1] as const).map((s) => {
       const ankle: Pt = [s * (0.08 + 0.05 * pm.c), ankleV];
       return {hip: [s * 0.0725, pm.hipV] as Pt, knee: [s * (0.077 + 0.17 * pm.c), lerp((pm.hipV + ankle[1]) / 2, 0.46, pm.c)] as Pt, ankle, far: false, hide: false};
@@ -204,6 +206,46 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
       fill(pc, G0([[-hw - 0.024, hip0 - 0.05], [hw + 0.024, hip0 - 0.05], [hw + 0.03, hip0 - 0.12], [hw + 0.012, hip0 - 0.17], [-hw - 0.012, hip0 - 0.17], [-hw - 0.03, hip0 - 0.12]]));
       stroke(pc, G0([[0, hip0 - 0.07], [0, hip0 - 0.17]]), 0.8);
     }
+  }
+  /** Knock legs seen from behind (D1b): mirrored x, the hips under the pelvis (the knock's pelvis shift is not drawn from behind, so the feet keep
+   *  their floor spots), one outline per leg with a round outer knee (AN15), the knee rolled in by a lifted heel drawn first (it is in front of
+   *  the other knee seen from the front, so behind it from here), a lifted heel showing its sole with the toe still on the floor. */
+  function paintKnockBack() {
+    if (!kb || !pm) return;
+    const hemAbs = pm.hipV - 0.07, halfW = hw + 0.024, sole = mixColor(o.shoes, '#d8ccb6', 0.45);
+    const inside = ([u, v]: Pt) => Math.abs(u) < halfW && v > hemAbs;
+    const cr = (pose.knock?.cross ?? 0) > 0.3;
+    const legs = [...kb.legs].sort((a, b) => (cr ? Number(b.side < 0) - Number(a.side < 0) : b.heel - a.heel));
+    for (const l of legs) {
+      const s = -l.side as -1 | 1, pc = mixColor(o.pants, '#000000', s > 0 ? 0.05 : 0);
+      const hip: Pt = [s * 0.0725, l.hip[1]], knee: Pt = [-l.knee[0], l.knee[1]], ankle: Pt = [-l.ankle[0], l.ankle[1]];
+      let k0 = 0;
+      while (k0 < 0.9 && inside([hip[0] + (knee[0] - hip[0]) * k0, hip[1] + (knee[1] - hip[1]) * k0])) k0 += 0.05;
+      const top: Pt = [hip[0] + (knee[0] - hip[0]) * k0, hip[1] + (knee[1] - hip[1]) * k0];
+      fill(pc, legOutline(top, knee, ankle, lerp(0.055, 0.0475, k0), 0.0475, 0.04).map(S0));
+      const ground = ankleV + l.lift;
+      if (l.heel > 0.006) fill(mixColor(o.shoes, '#000000', 0.15), ell(ankle[0] + s * 0.006, ground - 0.014, 0.05, 0.022, 12).map((q) => S0(q as Pt)));
+      fill(o.shoes, shoe(ankle[0], ankle[1], s).map(S0));
+      if (l.heel > 0.006) fill(sole, ell(ankle[0] + s * 0.008, ankle[1] - 0.034, 0.044, Math.min(0.02, 0.006 + 0.4 * l.heel), 12).map((q) => S0(q as Pt)), false);
+    }
+    // Pelvis block over the thigh tops (AN03; EDU-EP55 fix, 30 Nov 2026). Its top edge is the torso's hem (through `U`, so it follows the lean and
+    // adds no band under the shirt); below, it narrows to the thighs as they roll in.
+    const pc = o.skirt ?? o.pants, top = hip0 - 0.068;
+    // The bottom corner sits on that side's own thigh edge, so no ledge shows as the knee rolls, steps or crosses.
+    const vc = hip0 - 0.172;
+    const edge = (s: 1 | -1) => {
+      const l = kb.legs.find((q) => -q.side === s)!, dv = l.knee[1] - l.hip[1], du = -l.knee[0] - s * 0.0725;
+      const t = Math.max(0, Math.min(1, (vc + bob - pmDrop - l.hip[1]) / dv));
+      return (s * 0.0725 + du * t + s * lerp(0.055, 0.0475, t) * (Math.hypot(du, dv) / Math.abs(dv))) / s;
+    };
+    const side = (s: 1 | -1): Pt[] => {
+      const w = edge(s);
+      return [U([s * (hw + 0.023), top]), ...Sq([[s * (hw + 0.015), hip0 - 0.115], [s * lerp(w, hw + 0.015, 0.4), hip0 - 0.146], [s * w, vc]])];
+    };
+    // No outline across the bottom (it read as a shorts hem over the thighs): only the two sides and the seat seam are inked.
+    fill(pc, [...side(-1), ...side(1).reverse()], false);
+    for (const s of [-1, 1] as const) stroke(pc, side(s), 1.0);
+    stroke(pc, Sq([[0, hip0 - 0.085], [0, hip0 - 0.178]]), 0.8);
   }
   if (sitK) { // seated: the pelvis block on the seat, no legs (they run away from the lens)
     const pc = o.skirt ?? o.pants;
@@ -295,6 +337,9 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
       T = U([s * (sw + 0.015) * armK(s), shV0 - 0.49 * (AB / BONE)]);
       E = ikElbow(Sh, T, Lpx, s);
     }
+    // Exact arm marked `behind: 'all'` (opt-in; EDU-EP55 F10): the hand is in front of his body, so from behind the whole arm is painted
+    // under the torso and shows only past its outline.
+    if (a?.exact && a.behind === 'all') return {Sh, E, T, raised: false, near: false};
     // Back three-quarter: the arm on the turned side hangs beside the side plane, nearer the lens than the back.
     return {Sh, E, T, raised: T[1] < U([0, shV0])[1] - 0.12 * unit, near: !!qb && s === qd};
   };
@@ -390,7 +435,7 @@ export const drawFigureBack = (p: Painter, def: CastDef, g: Pt, unit: number, po
     const D1 = U([udiv(sw), shV0 - 0.034]), D2 = U([udiv(hw + 0.013), hip0]), N = U([qd * sw, shV0 - 0.034]);
     planeShapes.forEach(({pts, color}, i) => {
       const part2 = clipHalf(pts, D1, D2, N);
-      if (part2.length > 2) glaze(p, 7_710_000 + seed * 1000 + i, mixColor(color, '#0a0d12', 0.3), 140 + 60 * qb.sin, part2, {border: 0.12, bleed: 0.02});
+      if (part2.length > 2) glaze(p, 7_710_000 + seed * 1000 + i, mixColor(color, '#0a0d12', pose.sideShade ?? 0.3), 140 + 60 * qb.sin, part2, {border: 0.12, bleed: 0.02});
     });
     inkLine(p, seed * 1000 + 451, [D1, D2], {closed: false, weight: 0.8, curve: 0.2, color: mixColor(toneOf(bodyC, L), INK, 0.55)});
   }

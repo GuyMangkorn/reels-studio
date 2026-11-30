@@ -1,5 +1,5 @@
 import {activityFace, sceneSetsMouth, type ActivityOpts} from './activity-mouths';
-import {bodyFrame, drawFigure, type CastDef, type FigAnchors, type FigPose} from './cast';
+import {bodyFrame, drawFigure, shoulderPoint, type CastDef, type FigAnchors, type FigPose} from './cast';
 import {ell, washAt} from './draw';
 import {EXPRESSIONS, type ExpressionId} from './expressions';
 import type {FaceState} from './head';
@@ -170,6 +170,16 @@ export const paintFigureAt = (p: Painter, c: YCam, def: CastDef, o: FigureAtOpts
   const cue = o.pitchCue ?? true;
   const pitch = cue ? headPitchOf(headElevation(c, o.at, def.height * (o.scale ?? 1))) : 0;
   const fp = {...pose, ...vf, face, ...(o.shadow === false ? {noShadow: true} : {}), ...(pitch ? {headPitch: pitch} : {}), ...(cue ? {headSize: headPerspective(c, o.at, def.height * (o.scale ?? 1))} : {}), ...(o.runPump === false ? {runPump: false} : {}), ...(o.sideCloth === false ? {sideCloth: false} : {}), ...o.fig} as FigPose;
+  // `fig.knock` (EDU-EP55 K0) moves the pelvis (dip, shift, cross): the pose's own arm targets travel with the shoulders, as `layerMotion`
+  // does for a motion's body. Arms set in `fig` are the caller's and stay; without `knock` nothing changes.
+  if (o.fig?.knock && fp.view === 'front') {
+    for (const side of ['r', 'l'] as const) {
+      const key = side === 'r' ? 'rArm' : 'lArm', arm = fp[key];
+      if (!arm || o.fig[key]) continue;
+      const s0 = shoulderPoint(def, g as Pt, u, {...pose, ...vf, view: 'front'}, side), s1 = shoulderPoint(def, g as Pt, u, fp, side), dx = s1[0] - s0[0], dy = s1[1] - s0[1];
+      fp[key] = {...arm, to: [arm.to[0] + dx, arm.to[1] + dy], via: arm.via && [arm.via[0] + dx, arm.via[1] + dy]};
+    }
+  }
   const pivot = o.roll ? hipAnchor(def, g as Pt, u, fp) : (g as Pt);
   const sy = cue ? cardSquash(c, o.at, def.height * (o.scale ?? 1), g as Pt, u) : 1;
   let a!: FigAnchors;

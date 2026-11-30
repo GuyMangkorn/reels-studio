@@ -180,6 +180,9 @@ export type CarOpts = {
   /** EDU-EP49 fix R1 (F-01, F-02): the near-side front window (the driver's, +z) is rolled down: no glass tint and no diagonal sheen streak
    *  over the driver. Absent = the glass as before. */
   clearDriverWindow?: boolean;
+  /** EDU-EP55 B01-SH04: no door mirror (a lens just ahead of it saw the flat mirror quad as a grey triangle on the door at the frame edge).
+   *  Absent = the mirror as before. */
+  noMirror?: boolean;
 };
 
 const ok = (q: Pt[]) => q.length >= 3;
@@ -374,7 +377,7 @@ export const paintCarExterior = (p: Painter, cw: YCam, o: CarOpts = {}) => {
     });
     [[0.2], [-0.62]].forEach(([x], k) => hardFill(p, S + 710 + k, T(CAR.trim), wp(c, [[x, 0.79, z], [x - 0.16, 0.79, z], [x - 0.16, 0.815, z], [x, 0.815, z]])));
     const m = wp(c, [[0.98, 0.95, side * 0.82], [0.8, 0.95, side * 0.82], [0.8, 0.95, side * 1.04], [0.82, 1.06, side * 1.04], [0.98, 1.06, side * 0.84]]);
-    if (ok(m)) { hardFill(p, S + 720, T(mixColor(CAR.red, CAR.shade, 0.35)), m); inkLine(p, S + 721, m, {weight: 0.9, color: T('#3a1210')}); }
+    if (ok(m) && !o.noMirror) { hardFill(p, S + 720, T(mixColor(CAR.red, CAR.shade, 0.35)), m); inkLine(p, S + 721, m, {weight: 0.9, color: T('#3a1210')}); }
   }
   // outline of the lower body silhouette and greenhouse (one thin ink line, characters-and-key-props rule)
   // From above the beltline the whole-car hull bridges the sky gaps over the rear screen and the bonnet (straight ink lines from the roof

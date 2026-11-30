@@ -1,0 +1,66 @@
+{
+ "LF-BRAIN": {
+  "hash": "ff8aa38e3f74d8e4",
+  "result": "pass"
+ },
+ "LF-HALL": {
+  "hash": "d26a413691fb50cc",
+  "result": "pass"
+ },
+ "LF-PHOTO": {
+  "hash": "335d06a8a355def7",
+  "result": "pass"
+ },
+ "LF-PORCH": {
+  "hash": "73ccf0eff30edcfc",
+  "result": "pass"
+ },
+ "LF-TRAFFIC": {
+  "hash": "6a968b5e110d6f21",
+  "result": "fail"
+ },
+ "TH-BRAIN-A": {
+  "hash": "bc56939eb95f32ca",
+  "result": "fail"
+ },
+ "TH-BRAIN-B": {
+  "hash": "07d720c42cfd3b45",
+  "result": "fail"
+ },
+ "TH-HALL-A": {
+  "hash": "63ec2cc023e01d24",
+  "result": "pass"
+ },
+ "TH-HALL-B": {
+  "hash": "19b2c459f8bc7b4b",
+  "result": "pass"
+ },
+ "TH-PHOTO-A": {
+  "hash": "7d43405aaf4a3fb4",
+  "result": "pass"
+ },
+ "TH-PHOTO-B": {
+  "hash": "ee2914270f5d2e04",
+  "result": "pass"
+ },
+ "TH-PORCH-A": {
+  "hash": "6033f89676445ace",
+  "result": "fail"
+ },
+ "TH-PORCH-B": {
+  "hash": "cb794a937076e4bf",
+  "result": "fail"
+ },
+ "TH-PORCH-C": {
+  "hash": "b6a4112220e47b7f",
+  "result": "fail"
+ },
+ "TH-TRAF-A": {
+  "hash": "345d1f40bc9868bc",
+  "result": "fail"
+ },
+ "TH-TRAF-B": {
+  "hash": "72f8cae349e3dd9a",
+  "result": "pass"
+ }
+}

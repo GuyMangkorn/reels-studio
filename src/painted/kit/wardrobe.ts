@@ -18,7 +18,7 @@ export const OUTFIT_IDS = [
   'student-th-trousers', 'student-th-skirt', 'student-th-shorts', 'school-jp-sailor', 'school-jp-gakuran', 'office', 'office-shirt',
   'teacher-th', 'police', 'nurse', 'doctor', 'monk', 'vendor', 'rider', 'driver-shirt', 'hoodie', 'guard', 'yukata', 'kimono',
   'kitchen-apron', 'yai-blouse', 'teal-fleece', 'park-casual', 'home-lounge', 'eva-suit', 'trainer-vest', 'commuter',
-  'wellness-set',
+  'wellness-set', 'hard-hat-coverall',
 ] as const;
 export type OutfitId = (typeof OUTFIT_IDS)[number];
 
@@ -151,6 +151,10 @@ export const WARDROBE: Record<OutfitId, Outfit> = {
     gear: {collar: {kind: 'v', color: '#5a9f96', trim: '#e8efe9', depth: 0.05}, pockets: true},
   },
   'wellness-set': {shoulder: 0.35, shirt: '#c9b6de', sleeve: '#c9b6de', longSleeves: true, pants: '#c9b6de', shoes: '#f6f4f0'},
+  'hard-hat-coverall': {
+    shoulder: SHOULDER, shirt: '#2c3b5e', sleeve: '#2c3b5e', longSleeves: true, pants: '#2c3b5e', shoes: '#2a2523',
+    gear: {hat: {kind: 'helmet', color: '#f2c230', band: '#d9a514'}, belt: {color: '#1d2742', h: 0.04}, pockets: true},
+  },
 };
 
 export type OutfitInfo = {
@@ -194,6 +198,7 @@ export const WARDROBE_INFO: Record<OutfitId, OutfitInfo> = {
   'yai-blouse': {group: 'casual', description: 'Hot-day elder woman: pale pink short-sleeve blouse, plum wrap skirt, brown sandals.', bareLegs: true},
   'teal-fleece': {group: 'casual', description: 'Morning zip-up fleece: light teal long-sleeve top with darker stand-up collar and chest pocket, dark skirt, brown shoes.'},
   'wellness-set': {group: 'casual', description: 'Matching wellness loungewear: lavender long-sleeve top and same-colour trousers, white socks, no outdoor shoes (EDU-EP53 streamer; flat colour, no rib texture).'},
+  'hard-hat-coverall': {group: 'work', description: 'Technician or plant operator: navy long-sleeve coverall with darker belt and breast pockets, yellow hard hat, dark shoes (EDU-EP55 brain operator; headset stays in that episode).'},
 };
 
 /**
