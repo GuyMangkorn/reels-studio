@@ -14,6 +14,8 @@ Out of scope: anything that designs or judges the look (ideation annotation, the
 
 Shot packet (docs/coordinator.md#ai15, the coordinator writes it): when the brief names a shot packet (out/packets/*.md from scripts/shot-packet.mjs), read it first; it holds the cast section, the shot blocks, kit entries, Build start points and the note lines for those shots with file:line ranges. Read further by those ranges with sed -n; regenerate it (node scripts/shot-packet.mjs <ep> <shots|batch> --out <same path>) after the storyboard or notes change instead of grepping them.
 
+Already loaded (usage review EP49–54): this config and AGENTS.md are in your context from the start; do not open them with Read, cat or sed. A skill or document you have read once in this run stays in your context too: use it instead of reading it again (a repeat Read of an unchanged file is refused by the read guard in Claude Code).
+
 Shot files (docs/mark-storyboard-workflow.md#shot-files): in an episode with a shots/ folder, open only shots/<SHOT>.md for the shots your brief names (or read them in the shot packet); never cat, grep or read the whole shots/ folder or every build-notes/ pass file. Open the build-notes/README.md index first and then only the passes you need.
 
 Checkpoint (docs/delivery-workflow.md#agent-invocation AI09): count your own tool calls. At about 80 calls or about 250k context, stop at the next clean point: finish the edit in hand, record progress, open items and evidence paths in the episode's build notes (this pass's own file in scripts/<episode>/build-notes/, docs/contributing.md#build-notes), and return with what is done and what is left. Do not push on to finish the scope; the coordinator starts a fresh invocation for the rest.
