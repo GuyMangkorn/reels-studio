@@ -24,7 +24,7 @@ A fact earns a memory when it is both **durable** (it will matter in later sessi
 | `project` | A decision, approval or constraint with its date | script R4 and voice v3 approved |
 | `reference` | Where something outside the repository lives | a dashboard URL, a quota tier |
 
-What the repository already states stays where it is: code, rule documents, Git history, an episode's `task.md` and `build-notes.md`. A look or taste note goes to [docs/user-taste.md](../../../docs/user-taste.md). A new rule for every agent is proposed for its rule document ([DP01](../../../docs/contributing.md#tools-and-document-improvements)); the memory records only that the user asked for it.
+What the repository already states stays where it is: code, rule documents, Git history, an episode's `task.md` and build notes. A look or taste note goes to [docs/user-taste.md](../../../docs/user-taste.md). A new rule for every agent is proposed for its rule document ([DP01](../../../docs/contributing.md#tools-and-document-improvements)); the memory records only that the user asked for it.
 
 Steps:
 

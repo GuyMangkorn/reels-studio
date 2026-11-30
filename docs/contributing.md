@@ -32,7 +32,7 @@ Stop when the success criteria and required checks pass. Repeat affected checks 
 
 **Requirement** for every role. The workflow improves from what agents find while building. Tools change freely. Rule documents change only after the user's review.
 
-**Build notes per episode.** Each episode keeps `scripts/<episode>/build-notes.md`; any role creates it on first use. Agents record what they find while working on that episode in it, under the two sections below. A note is not an instruction to any other role, and writing one sends no message.
+<a id="build-notes"></a>**Build notes per episode.** Each episode keeps its build notes in `scripts/<episode>/build-notes/` (Default; user, 30 Nov 2026, usage review EP49–54: single files reached 69–138K characters and every role re-read slices of them). One file per pass, `NN-<role>-<short-pass-name>.md` (NN the next number), written by the role doing that pass and not edited by later passes; `README.md` is the index: one row per pass (number, pass, file, one-line outcome) and the TL and DP sections of the template below. Any role creates the folder on first use. A reader opens the index, then only the passes it needs; `scripts/shot-packet.mjs` and `scripts/episode-files.mjs` read both this layout and an older episode's single `build-notes.md`, which stays as it is. Agents record what they find while working on that episode, under the two sections below. A note is not an instruction to any other role, and writing one sends no message.
 
 **TL — repeated procedures become scripts.**
 
@@ -56,10 +56,15 @@ Stop when the success criteria and required checks pass. Repeat affected checks 
 <a id="maintenance-window"></a>
 **MW — maintenance window (Requirement, user, 3 Nov 2026).** Tooling, runtime and rule work that no open deliverable is blocked on (new scripts, refactors, renderer speed-ups, doc restructures, DP04 batches) is collected as `TL` rows and `proposed` entries and done in one maintenance session per week, on a day the user picks. Work that unblocks an open deliverable may go in sooner; its PR names that deliverable. Open deliverables keep the rule set they started on ([DP04](#tools-and-document-improvements)). Evidence: of about 135 PRs merged 27 Oct–3 Nov 2026, about 49 were episode work; the rest changed tools or rules under work in progress.
 
-Template for `scripts/<episode>/build-notes.md`:
+Template for `scripts/<episode>/build-notes/README.md` (an older episode: `build-notes.md`):
 
 ```markdown
 # Build notes — <EPISODE>
+
+## Passes
+| # | Pass (role, date, revision) | File | Outcome |
+| --- | --- | --- | --- |
+| 1 | W3.1 Film look pass (film, 29 Nov, BOARD-R1) | [01-film-look-pass.md](01-film-look-pass.md) | 5 looks, LF54-01–05 |
 
 ## Tools (TL)
 | ID | Procedure (repeats seen) | Script / location | Status: episode / promoted (scripts/README.md) |
