@@ -28,6 +28,12 @@ const denied = (out: string) => out !== '' && JSON.parse(out).hookSpecificOutput
 
 test('a full-size frame is refused, a qa sheet and a contact sheet pass', () => {
   assert.ok(denied(run({tool_input: {file_path: png(path.join(dir, 'f0120.png'), 1080, 1920)}})));
+  assert.ok(denied(run({tool_input: {file_path: png(path.join(dir, 'wide.png'), 1920, 1080)}})));
+  // EDU-EP55 refusals that were sheets: a viewer-check strip, qa-sheet grids, a before/after strip, a 9:16 caption sheet
+  for (const [name, w, h] of [['s1.png', 818, 1932], ['draft-shots-1.png', 1096, 1160], ['shots-1.png', 1640, 964],
+    ['before-b.png', 1092, 1448], ['hem-all.png', 2136, 816], ['cap-sheet-a.png', 1452, 2572]] as const) {
+    assert.ok(!denied(run({tool_input: {file_path: png(path.join(dir, name), w, h)}})), name);
+  }
   assert.ok(!denied(run({tool_input: {file_path: png(path.join(dir, 'sheet.png'), 1092, 964)}})));
   assert.ok(!denied(run({tool_input: {file_path: png(path.join(dir, 'review-contact.png'), 2160, 3840)}})));
 });

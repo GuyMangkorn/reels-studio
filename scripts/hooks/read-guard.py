@@ -1,8 +1,11 @@
 """PreToolUse hook for Read: refuses two reads that cost tokens and add nothing (usage review EP49-54, user 30 Nov 2026).
 
-1. A full-size image (over MAX_PIXELS, e.g. a 1080x1920 frame, ~1.6K tokens that stay in context for the rest of the run).
-   CB03: view frames through scripts/qa-sheet.sh (270 px tiles, or --width 540 for one frame); for a pixel-level judgment
-   crop the region first. Boss's labelled contact sheets (`contact` in the file name) pass.
+1. A full-size frame: over MAX_PIXELS and frame-shaped (9:16 or 16:9 within 2%), e.g. a 1080x1920 render, ~1.6K tokens
+   that stay in context for the rest of the run. CB03: view frames through scripts/qa-sheet.sh (270 px tiles, or
+   --width 540 for one frame); for a pixel-level judgment crop the region first. Sheets pass at any size: a name with
+   `sheet` or `contact`, or any other shape (a qa-sheet grid, a before/after strip). The API bills a large image at the
+   same capped ~1.6K tokens, so one sheet of many frames is the cheap read; EDU-EP55 had 61 refusals, nearly all of
+   sheets made the right way, each costing the agent a turn to remake it (user, 30 Nov 2026).
 2. In a role agent's run (the hook input carries agent_id), the same file and range read again while the file is unchanged: it is already in context
    (EP49-54: 265 such reads, 88 of them a skill's SKILL.md). After a compaction, read it again with `sed -n`.
 
@@ -12,6 +15,11 @@ import hashlib, json, os, struct, sys, tempfile
 
 MAX_PIXELS = 1_250_000
 IMAGE = ('.png', '.jpg', '.jpeg', '.webp', '.gif')
+FRAME_ASPECTS = (9 / 16, 16 / 9)
+
+
+def frame_shaped(w, h):
+    return any(abs(w / h / a - 1) < 0.02 for a in FRAME_ASPECTS)
 
 
 def image_size(path):
@@ -40,10 +48,12 @@ def deny(reason):
 
 
 def image_check(path):
-    if not path.lower().endswith(IMAGE) or 'contact' in os.path.basename(path).lower(): return False
+    name = os.path.basename(path).lower()
+    if not path.lower().endswith(IMAGE) or 'contact' in name or 'sheet' in name: return False
     size = image_size(path)
     if not size or size[0] * size[1] <= MAX_PIXELS: return False
     w, h = size
+    if not frame_shaped(w, h): return False
     deny(f'read-guard: {os.path.basename(path)} is {w}x{h}. View frames small (AGENTS.md CB03): '
          f'scripts/qa-sheet.sh out/qa/<name>.png --width 540 {path} (or several frames in one sheet), then Read that. '
          'For a pixel-level judgment, crop the region first (ffmpeg -i IN -vf crop=W:H:X:Y OUT.png) and Read the crop.')
