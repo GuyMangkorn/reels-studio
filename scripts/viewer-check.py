@@ -31,14 +31,20 @@ def pose_descriptions():
 
 
 def scene_sections(rows_dir):
-    """Shot id -> its scene-sheet section text (the '## <id>' heading up to the next '## ')."""
+    """Shot id -> its scene-sheet section text (a '## <id>' or '### <id>' heading up to the next heading of that level).
+    Reads the deliverable's .md files and, in the split layout, shots/<SHOT>.md (scripts/episode-files.mjs)."""
     sec = {}
-    for f in sorted(os.listdir(rows_dir)):
+    files = [os.path.join(rows_dir, f) for f in sorted(os.listdir(rows_dir))]
+    shots = os.path.join(rows_dir, 'shots')
+    if os.path.isdir(shots):
+        files += [os.path.join(shots, f) for f in sorted(os.listdir(shots))]
+    for path in files:
+        f = os.path.basename(path)
         if not f.endswith('.md') or f.startswith(('viewer-check', 'user-review')):
             continue
-        text = open(os.path.join(rows_dir, f), encoding='utf-8').read()
-        for m in re.finditer(r'^## (\S+)[^\n]*\n(.*?)(?=^## |\Z)', text, re.M | re.S):
-            sec.setdefault(m.group(1).strip('`'), m.group(2))
+        text = open(path, encoding='utf-8').read()
+        for m in re.finditer(r'^(#{2,3}) (\S+)[^\n]*\n(.*?)(?=^#{2,3} |\Z)', text, re.M | re.S):
+            sec.setdefault(m.group(2).strip('`'), m.group(3))
     return sec
 
 
