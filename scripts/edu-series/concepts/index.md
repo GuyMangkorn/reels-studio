@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C196**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C202**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -156,5 +156,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C193 | ทำไมเผลอกัดกระดาษฟอยล์ห่อข้าว ถึงเสียวฟันจี๊ดเหมือนโดนไฟช็อตในปาก (wild card) (CAT01) | picked | - | R33 | [C193.md](C193.md) |
 | C194 | ทำไมเดินเข้าห้องแล้วลืมทันทีว่าเมื่อกี้เดินมาหยิบอะไร (CAT04) | pitched | - | R33 | [C194.md](C194.md) |
 | C195 | ทำไมลิฟต์แทบทุกตัวในตึกสูง ถึงต้องติดกระจกเงาบานใหญ่ไว้ข้างใน (CAT05) | picked | EDU-EP54-SHORT | R33 | [C195.md](C195.md) |
+| C196 | ทำไมเวลาปวดฉี่สุด ๆ พอเดินใกล้ถึงห้องน้ำหน้าบ้าน กลับยิ่งปวดจนแทบราด (CAT01) | picked | - | R34 | [C196.md](C196.md) |
+| C197 | ทำไมเวลากัดกระพุ้งแก้มตัวเองทีเดียว หลังจากนั้นถึงเผลอกัดซ้ำที่เดิมอีกสามรอบ (CAT01) | picked | - | R34 | [C197.md](C197.md) |
+| C198 | ทำไมเวลาเดินชนนิ้วก้อยเท้ากับขาโต๊ะ ถึงเจ็บเหมือนโลกจะแตก ทั้งที่มันเป็นนิ้วที่เล็กที่สุด (CAT01) | picked | - | R34 | [C198.md](C198.md) |
+| C199 | ทำไมเวลาเป่าลมใส่ซุปร้อนเราถึงทำปากจู๋ แต่เวลาเป่ามือให้อุ่นเราถึงอ้าปากกว้าง (wild card) (CAT01) | picked | - | R34 | [C199.md](C199.md) |
+| C200 | ทำไมเวลาส่องกระจกถึงรู้สึกว่าตัวเองดูดี แต่พอคนอื่นถ่ายรูปด้วยกล้องหลังกลับเหมือนคนละคน (CAT04) | picked | - | R34 | [C200.md](C200.md) |
+| C201 | ทำไมหลอดดูดน้ำถึงงอได้เหมือนข้อศอก ทั้งที่สมัยก่อนมันเป็นหลอดตรงทื่อ ๆ (CAT02) | picked | - | R34 | [C201.md](C201.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
