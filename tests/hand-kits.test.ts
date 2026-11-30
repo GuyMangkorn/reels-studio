@@ -6,7 +6,7 @@ import {POV_ACTIONS, POV_ACTION_IDS, povCam, povReach} from '../src/painted/kit/
 import {MID_ACTION_IDS, MID_VIEWS, midArm, midCell} from '../src/painted/kit/mid-hands';
 import {camPoint} from '../src/painted/kit/ycam';
 import {dot3} from '../src/painted/kit/hand-place';
-import {BONE} from '../src/painted/kit/cast';
+import {armBones} from '../src/painted/kit/cast';
 
 test('forwardFor puts the thumb along the axis and the back toward `back`, for both hands', () => {
   for (const side of ['right', 'left'] as const) for (const [A, B] of [[[0, 1, 0], [1, 0, 0]], [[-1, 0, 0], [0, 1, 0.3]], [[0, 0, -1], [0.3, 0.5, 0.2]]] as [number, number, number][][]) {
@@ -38,7 +38,7 @@ test('mid: the rig arm ends on the macro wrist, the right arm on the screen side
       const arm = midArm(c, q), w = camPoint(c.cam, q.hand.wrist)!;
       const to = view === 'back' ? [2 * g[0] - arm.to[0], arm.to[1]] : arm.to; // back.ts mirrors the target back
       assert.ok(Math.hypot(to[0] - w[0], to[1] - w[1]) < 1e-6, `${id} ${view} ${q.side}: arm end`);
-      assert.ok(Math.abs(dist3(q.S, q.E) - BONE * 1.08) < 1e-3, `${id} ${view} ${q.side}: upper arm length`);
+      assert.ok(Math.abs(dist3(q.S, q.E) - armBones(c.body.def)[0]) < 1e-3, `${id} ${view} ${q.side}: upper arm length`);
     }
     const [r] = c.placed, sr = camPoint(c.cam, r.S)!;
     assert.equal(sr[0] < g[0] ? 'left' : 'right', view === 'front' ? 'left' : 'right', `${id} ${view}: right shoulder side`);

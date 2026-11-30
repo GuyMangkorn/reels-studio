@@ -1,8 +1,8 @@
 // Hand size check (KIT-HAND-SIZE, 24 Nov 2026): measures a cast's hands on the model and compares them with the arm they join.
 // Hand dimensions come from the macro skeleton (`macroSkeleton` on a flat hand: FSPEC finger bases and widths, the PALM outline), the mitten
-// from `openHandParts`, the arm from `PLAIN_ARM`, `BONE` and `H` in cast.ts. Used by scripts/hand-size.mjs and tests/hand-size.test.ts.
+// from `openHandParts`, the arm from `PLAIN_ARM`, `armBones` and `H` in cast.ts. Used by scripts/hand-size.mjs and tests/hand-size.test.ts.
 // Pure functions, no Remotion or Three import.
-import {BONE, H, PLAIN_ARM, type CastDef} from './cast';
+import {armBones, H, PLAIN_ARM, type CastDef} from './cast';
 import {openHandParts} from './draw';
 import {macroSkeleton, type HandMacro} from './hands';
 import {MID_HAND_SIZE} from './mid-hands';
@@ -53,7 +53,7 @@ export type HandSizeRow = {
 export const measureHand = (def: CastDef, path: HandSizeRow['path'], o: {size?: number; foreScale?: number} = {}): HandSizeRow => {
   const k = def.height / 1.75, size = o.size ?? MID_HAND_SIZE * (def.armScale ?? 1), fs = o.foreScale ?? (path === 'close' ? def.armScale ?? 1 : 1), m = mittenDims();
   const d = path === 'close' ? handDims(size) : {length: m.length, knuckle: m.across, thenar: m.across};
-  const arm = {wrist: PLAIN_ARM.wrist * fs, foreWidest: PLAIN_ARM.foreElbow * fs, bone: BONE * (def.armScale ?? 1), head: H * (def.headScale ?? 1), mitten: m.length};
+  const arm = {wrist: PLAIN_ARM.wrist * fs, foreWidest: PLAIN_ARM.foreElbow * fs, bone: armBones(def)[1] /* the forearm the close-shot arm draws (user, 30 Nov 2026; was BONE x armScale) */, head: H * (def.headScale ?? 1), mitten: m.length};
   const ratios: Record<HandRatioId, number> = {
     knuckleWrist: d.knuckle / arm.wrist, thenarFore: d.thenar / arm.foreWidest, lengthBone: d.length / arm.bone,
     lengthHead: d.length / arm.head, lengthMitten: d.length / arm.mitten,

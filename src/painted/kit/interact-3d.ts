@@ -7,7 +7,7 @@
 //      (table bowl, doorknob, armrest, steering wheel, railing), projected with `Arm.exact: true`.
 //   4. `paintInteractFigureAt` — unified entry point combining `paintFigureAt`, optional `legs3D`, and
 //      optional 3D world hand targets (`reachR` / `reachL`).
-import {BONE, bodyFrame, type Arm, type BodyFields, type CastDef, type FigAnchors, type FigPose} from './cast';
+import {armBones, bodyFrame, type Arm, type BodyFields, type CastDef, type FigAnchors, type FigPose} from './cast';
 import {seatedGround} from './car-seat';
 import {ell, hardFill, inkLine, limb, shapedLimb, washAt} from './draw';
 import {EXPRESSIONS} from './expressions';
@@ -428,17 +428,18 @@ export const shoulderWorld = (
   return localToWorld(at, facing, [s * sw, shY, shFwd]);
 };
 
-/** Solve 2-bone 3D arm IK (`BONE` = 0.26 m each) from shoulder `sh` to target `to`, bending toward `pole`. */
-export const solveArmIK3D = (sh: V3, to: V3, pole: V3): {wrist: V3; elbow: V3; dist: number; reach: number} => {
-  const L = BONE, max = 2 * L * 0.999;
+/** Solve 2-bone 3D arm IK from shoulder `sh` to target `to`, bending toward `pole`, on the cast's bones `[upper, forearm]`
+ *  (`armBones(def)`, user 30 Nov 2026; was `BONE` 0.26 m for both bones of every cast). */
+export const solveArmIK3D = (sh: V3, to: V3, pole: V3, [l1, l2]: [number, number]): {wrist: V3; elbow: V3; dist: number; reach: number} => {
+  const max = (l1 + l2) * 0.999;
   const d0 = sub3(to, sh), dist = len3(d0);
   const dir = mul3(d0, 1 / (dist || 1));
   const d = Math.min(dist, max);
   const wrist = add3(sh, mul3(dir, d));
   const pd = sub3(pole, mul3(dir, dot3(pole, dir)));
   const pl = len3(pd) || 1;
-  const h = Math.sqrt(Math.max(0, L * L - (d / 2) * (d / 2)));
-  const elbow = add3(add3(sh, mul3(dir, d / 2)), mul3(pd, h / pl));
+  const a = (l1 * l1 - l2 * l2 + d * d) / (2 * d || 1), h = Math.sqrt(Math.max(0, l1 * l1 - a * a));
+  const elbow = add3(add3(sh, mul3(dir, a)), mul3(pd, h / pl));
   return {wrist, elbow, dist, reach: max};
 };
 
@@ -465,7 +466,7 @@ export const reachWorldArm = (
     -0.85,
     s * right[2] * 0.45 - fwd[2] * 0.25,
   ];
-  const ik = solveArmIK3D(sh, target.to, target.pole ?? defaultPole);
+  const ik = solveArmIK3D(sh, target.to, target.pole ?? defaultPole, armBones(def));
   const W = camPoint(c, ik.wrist), E = camPoint(c, ik.elbow);
   if (!W || !E) return null;
 
@@ -601,7 +602,7 @@ const paintHunchedUpper3D = (
     const s = side === 'r' ? 1 : -1;
     const to = target?.to ?? localToWorld(p2, facing, [s * 0.10, -0.26, 0.14]);
     const pole: V3 = target?.pole ?? [s * right[0] * 0.5 - fwd[0] * 0.2, -0.8, s * right[2] * 0.5 - fwd[2] * 0.2];
-    const ik = solveArmIK3D(sh, to, pole);
+    const ik = solveArmIK3D(sh, to, pole, armBones(def));
     return {side, sh, el: ik.elbow, wr: ik.wrist, d: camDist(c, sh)};
   };
 

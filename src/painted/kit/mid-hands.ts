@@ -3,7 +3,7 @@
 // character's own body frame (x = their right, y = up, z = their forward), solves the elbows, draws the rig arm to that wrist with
 // `noHand`, and paints the macro hand on it. The same action works facing the camera and back to it, so the right arm lands on the screen
 // side the view gives and the thumb follows the 3D hand. Rules: .claude/skills/hand-drawing/SKILL.md. No Remotion import.
-import {BONE, type Arm, type CastDef} from './cast';
+import {armBones, type Arm, type CastDef} from './cast';
 import {paintFigureAt} from './figure-at';
 import {type ExpressionId} from './expressions';
 import {type GestureId, type HandSide} from './hand-gestures';
@@ -132,8 +132,14 @@ export const placeMidHand = (b: Body, side: HandSide, m: MidHand, base: number, 
   const S = bodyShoulder(b, side), k = b.def.height / 1.75, tone = toneFromSkin(b.def.head.skin);
   const o = m.thumb ? forwardFor(side, bodyDir(b, v(m.thumb)), bodyDir(b, v(m.b ?? [1, 0, 0]))) : {forward: bodyDir(b, v(m.f ?? [0, -1, 0])), back: bodyDir(b, v(m.b ?? [1, 0, 0]))};
   const spec: HandSpec = {gesture: m.gesture, side, ...o, base, tone, size: size * (b.def.armScale ?? 1) * (m.scale ?? 1), ...(m.put ? {put: m.put} : {wrist: add3(S, sub3(bodyAt(b, scale3(v(m.w ?? [0, -0.5, 0]), k)), b.at))})};
-  const hand = specHand(spec), l = BONE * (b.def.armScale ?? 1);
-  const E = elbowIK(S, hand.wrist, bodyDir(b, v(m.pole ?? MID_POLE)), l * 1.08, l * 1.05);
+  // The cast's own bones (`armBones`, user 30 Nov 2026; was BONE x 1.08 / 1.05 for every adult). A wrist past 0.97 of the arm is pulled in
+  // along the shoulder line with the whole hand, so the arm never stretches (AN04): the shared hang (`HANG`, keyed on a 1.75 m adult) then
+  // ends at the crotch on a shorter cast instead of below it.
+  const [l1, l2] = armBones(b.def), reach = 0.97 * (l1 + l2);
+  let hand = specHand(spec);
+  const d = dist3(S, hand.wrist);
+  if (d > reach) hand = specHand({...spec, put: undefined, wrist: add3(S, scale3(sub3(hand.wrist, S), reach / d))});
+  const E = elbowIK(S, hand.wrist, bodyDir(b, v(m.pole ?? MID_POLE)), l1, l2);
   return {hand, S, E, side};
 };
 

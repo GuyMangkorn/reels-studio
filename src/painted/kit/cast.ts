@@ -251,6 +251,22 @@ export {QUARTER_DEPTH};
 /** Upper-arm and forearm length, m (both bones; the pose library and its test use it). */
 export const BONE = 0.26;
 /**
+ * Upper-arm and forearm length (m) of one cast, from its own body (user, 30 Nov 2026: arm faults kept coming back because every arm used
+ * `BONE` for both bones). Shoulder-to-wrist runs from the shoulder anchor down to the crotch, so a hanging arm puts the wrist at the crotch and
+ * the fingertips at mid-thigh ([CP-L09](../../../.claude/skills/anatomy-check/references/proportions.md#cp-l-landmarks)); the upper arm takes
+ * 54 % and the forearm 46 % (the upper arm is the longer bone). A child, a tall adult and a short adult each get their own arm, so Mom's arm is
+ * no longer as long as her daughter's. First written as EDU-EP53's `armBones53` (R3-02); the close-shot hand (`placeMidHand`), the 3D reach
+ * (`reachWorldArm`, `paintDeepBend`) solve their elbows on it. The figure-scale rig (`drawFigure`, the pose sheet P01–P45) and its drink,
+ * phone and pass actions still draw `BONE` per bone: their table heights and reach checks are keyed on it. `tests/arm-bones.test.ts` holds every `PEOPLE` cast to it.
+ */
+export const armBones = (def: CastDef): [number, number] => {
+  const HD = H * (def.headScale ?? 1), chin = def.height - HD, shV = chin - 0.16 * HD, torso = (chin - 0.068) * 0.44;
+  const crotch = shV - torso + 0.034 - 0.0425, L = shV - 0.0255 - crotch;
+  return [ARM_UPPER * L, (1 - ARM_UPPER) * L];
+};
+/** Upper arm : whole arm (shoulder to wrist) of `armBones`. */
+export const ARM_UPPER = 0.54;
+/**
  * Widths (body m, not scaled by a child's height) of the unshaped capsule arm `drawFigure` paints when no `light` is set, the arm of every
  * close-shot hand (`mid-hands.ts`): sleeve at the shoulder and the elbow, forearm at the elbow and the wrist. The forearm has no belly, so its
  * widest point is `foreElbow`. Measured by `scripts/hand-size.mjs` (KIT-HAND-SIZE).
