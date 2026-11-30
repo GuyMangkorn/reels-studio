@@ -5,7 +5,9 @@
     "superpowers@inline": false
   },
   "permissions": {
-    "deny": ["mcp__Claude_Code_iOS_Simulator__*"]
+    "deny": [
+      "mcp__Claude_Code_iOS_Simulator__*"
+    ]
   },
   "hooks": {
     "PreToolUse": [
@@ -21,6 +23,16 @@
             "type": "command",
             "command": "python3 -I \"$CLAUDE_PROJECT_DIR/scripts/agent-route.py\" hook",
             "timeout": 10
+          }
+        ]
+      },
+      {
+        "matcher": "Read",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 -I \"$CLAUDE_PROJECT_DIR/scripts/hooks/read-guard.py\"",
+            "timeout": 5
           }
         ]
       }
