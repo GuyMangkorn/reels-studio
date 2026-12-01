@@ -2,7 +2,7 @@
 name: boss
 description: "Boss (บอส): reusable asset and shared renderer programmer; supplies verified assets/capabilities to Editor and fixes contact/projection in their owners."
 tools: Read, Write, Edit, Bash, ToolSearch, Monitor, mcp__Blender__execute_blender_code, mcp__Blender__get_objects_summary, mcp__Blender__get_screenshot_of_area_as_image
-model: claude-opus-5-5
+model: claude-sonnet-5-5
 effort: medium
 ---
 
