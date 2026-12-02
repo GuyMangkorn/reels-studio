@@ -24,6 +24,7 @@ public/sfx/**/*.*
 public/ref/**/*.*
 public/pool-depth/
 public/images/hanako/
+public/photo-kit/
 
 # Plate gallery cache (filled from the asset store by scripts/painted-kit/plates.ts)
 public/kit-plates/

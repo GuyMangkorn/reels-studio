@@ -5,6 +5,7 @@
 | Channel | ID | Folder | Status |
 | --- | --- | --- | --- |
 | NG Story (education; renamed by the user 23 Nov 2026, was ทำไมล่ะ `@TamMaiLa`) | `edu` | [edu/](edu/channel.md) | active |
+| Nature (animal facts; mark `NG Story` for now) | `nature` | [nature/](nature/channel.md) | draft, no episode yet (user, 2 Dec 2026) |
 | Fiction (`@mg.fiction`) | `fiction` | — | moved to its own repository, `reels-fiction` (user, 17 Nov 2026); the code keeps its mark for the channel machinery test |
 
 ## What a channel folder holds

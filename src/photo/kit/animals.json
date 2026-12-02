@@ -1,0 +1,233 @@
+{
+  "crab-red": {
+    "name": "Red rock crab",
+    "labels": {
+      "species": {
+        "en": "Red rock crab",
+        "th": "ปูหินสีแดง",
+        "sci": "Cancer productus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "standing, claws open",
+      "tags": [
+        "ocean",
+        "rocky-shore",
+        "red",
+        "crustacean"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/photo-kit-pilot/image-order.md",
+        "date": "2026-12-02",
+        "by": "codex"
+      },
+      "usedIn": [
+        "PHOTO-KIT-TEST"
+      ]
+    },
+    "views": {
+      "front": {
+        "file": "photo-kit/animals/crab-red/crab-red_front.png",
+        "w": 2048,
+        "h": 1062,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 851,
+            "y": 276,
+            "r": 34
+          },
+          {
+            "side": "screen-right",
+            "x": 1281,
+            "y": 276,
+            "r": 34
+          }
+        ],
+        "mouth": {
+          "x": 1049,
+          "y": 432,
+          "w": 95
+        },
+        "ground_y": 997
+      },
+      "3q-R": {
+        "file": "photo-kit/animals/crab-red/crab-red_3q-R.png",
+        "w": 2048,
+        "h": 1133,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 1215,
+            "y": 278,
+            "r": 36
+          },
+          {
+            "side": "screen-right",
+            "x": 1541,
+            "y": 221,
+            "r": 30
+          }
+        ],
+        "mouth": {
+          "x": 1382,
+          "y": 454,
+          "w": 66
+        },
+        "ground_y": 1068
+      },
+      "side-L": {
+        "file": "photo-kit/animals/crab-red/crab-red_side-L.png",
+        "w": 2048,
+        "h": 1127,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 513,
+            "y": 192,
+            "r": 34
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1062
+      },
+      "side-R": {
+        "file": "photo-kit/animals/crab-red/crab-red_side-R.png",
+        "w": 2048,
+        "h": 1109,
+        "eyes": [
+          {
+            "side": "screen-right",
+            "x": 1529,
+            "y": 192,
+            "r": 33
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1044
+      }
+    }
+  },
+  "goldfish": {
+    "name": "Common goldfish",
+    "labels": {
+      "species": {
+        "en": "Goldfish",
+        "th": "ปลาทอง",
+        "sci": "Carassius auratus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "swimming",
+      "tags": [
+        "freshwater",
+        "pond",
+        "aquarium",
+        "orange",
+        "fish"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/photo-kit-pilot/image-order.md",
+        "date": "2026-12-02",
+        "by": "codex"
+      },
+      "usedIn": []
+    },
+    "views": {
+      "side-L": {
+        "file": "photo-kit/animals/goldfish/goldfish_side-L.png",
+        "w": 2048,
+        "h": 1417,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 253,
+            "y": 705,
+            "r": 58
+          }
+        ],
+        "mouth": {
+          "x": 85,
+          "y": 766,
+          "w": 38
+        },
+        "ground_y": 1352
+      },
+      "side-R": {
+        "file": "photo-kit/animals/goldfish/goldfish_side-R.png",
+        "w": 2048,
+        "h": 1418,
+        "eyes": [
+          {
+            "side": "screen-right",
+            "x": 1805,
+            "y": 704,
+            "r": 58
+          }
+        ],
+        "mouth": {
+          "x": 1965,
+          "y": 765,
+          "w": 38
+        },
+        "ground_y": 1353
+      },
+      "3q-R": {
+        "file": "photo-kit/animals/goldfish/goldfish_3q-R.png",
+        "w": 2048,
+        "h": 1844,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 1498,
+            "y": 946,
+            "r": 73
+          },
+          {
+            "side": "screen-right",
+            "x": 1864,
+            "y": 932,
+            "r": 28
+          }
+        ],
+        "mouth": {
+          "x": 1757,
+          "y": 1042,
+          "w": 111
+        },
+        "ground_y": 1779
+      },
+      "front": {
+        "file": "photo-kit/animals/goldfish/goldfish_front.png",
+        "w": 1717,
+        "h": 2048,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 657,
+            "y": 1018,
+            "r": 60
+          },
+          {
+            "side": "screen-right",
+            "x": 1093,
+            "y": 1018,
+            "r": 60
+          }
+        ],
+        "mouth": {
+          "x": 875,
+          "y": 1120,
+          "w": 128
+        },
+        "ground_y": 1983
+      }
+    }
+  }
+}
