@@ -1,0 +1,786 @@
+{
+  "public/audio/bed/bed_descent-hadal-wonder_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-hadal-wonder_01.wav",
+    "sha256": "a8eae129ff762247dd31a4f212d68f9e3888982f341613d8599bdf957016738c"
+  },
+  "public/audio/bed/bed_descent-lonely-music-box_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-lonely-music-box_01.wav",
+    "sha256": "d1be9074776b8f361b949622d64ecead00c1b2740d6a7e09e528aee069eec43c"
+  },
+  "public/audio/bed/bed_descent-midnight-wobbly-waltz_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-midnight-wobbly-waltz_01.wav",
+    "sha256": "b410b140703af50fb518ed6d202a0132e4591e8f6cb1dd1be5ccd9a7778ce99d"
+  },
+  "public/audio/bed/bed_descent-spine-drone_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-spine-drone_01.wav",
+    "sha256": "03b3f5faf1257e888434b2c34d22ec8dac7753ad975e338d71d25a8f2cf38fac"
+  },
+  "public/audio/bed/bed_descent-surface-pizz-marimba_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-surface-pizz-marimba_01.wav",
+    "sha256": "306f30fc9ff8bbbac94c9f44e19761ea0d51b6288596973ee1fb9f7015a8e524"
+  },
+  "public/audio/bed/bed_descent-tension-slow-build_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-tension-slow-build_01.wav",
+    "sha256": "41a78755a175d7e1a111de9633c284ede7ab93bebaf9629fa01ffafcd67ded76"
+  },
+  "public/audio/bed/bed_descent-twilight-glass-bass_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-twilight-glass-bass_01.wav",
+    "sha256": "443992de55651b52b35c1eb23cdd3db50f6e917005db12625da24c748064eeaf"
+  },
+  "public/audio/bed/bed_descent-whalefall-market_01.wav": {
+    "store": "library/sound/music/bed/bed_descent-whalefall-market_01.wav",
+    "sha256": "c3b2fa89d99337b75dd75665e5e2949d8103cb8620f5ec6b9740c278536008ff"
+  },
+  "public/audio/bed/bed_low-market-rhythm_01.wav": {
+    "store": "library/sound/music/bed/bed_low-market-rhythm_01.wav",
+    "sha256": "6f6e122da087a5153f7dc2f85af8fd416666fbf2ddd6cc334e650f7210a9660a"
+  },
+  "public/audio/bed/bed_wobbly-comic-waltz_01.wav": {
+    "store": "library/sound/music/bed/bed_wobbly-comic-waltz_01.wav",
+    "sha256": "9faa96db62e21721c7495a8aafc1ff4b082116c0f468ac4764e1d731de2407f5"
+  },
+  "public/audio/edu/EDU-EP56-LONG-draft-stem-v2.wav": {
+    "store": "projects/edu/EDU/audio/ep56/EDU-EP56-LONG-draft-stem-v2.wav",
+    "sha256": "bc9dec03aa5e59351c3a4eb85078f173839625ac96dd2564274262f4fdebe4c0"
+  },
+  "public/audio/electric/electric_lamp-faint-hum_01.wav": {
+    "store": "library/sound/ambience/electric/electric_lamp-faint-hum_01.wav",
+    "sha256": "b855b8d8ee1c7fefa38e51fe765e8dc73578cb4da345150e3a888d7c86335297"
+  },
+  "public/audio/nature/nature_open-sea-boat-deck_01.wav": {
+    "store": "library/sound/ambience/nature/nature_open-sea-boat-deck_01.wav",
+    "sha256": "8fcab284e35f0767a87a2dd50d16fed349c8c044032b27927357a67c8b619ddb"
+  },
+  "public/audio/water/water_deep-near-silence-hum_01.wav": {
+    "store": "library/sound/ambience/water/water_deep-near-silence-hum_01.wav",
+    "sha256": "85967c657e2986ef73b0e409bdc41b8762d462e091787c001ea1312eb73e7055"
+  },
+  "public/audio/water/water_hadal-wide-deep-hum_01.wav": {
+    "store": "library/sound/ambience/water/water_hadal-wide-deep-hum_01.wav",
+    "sha256": "52e24140c8492a03bb23e710aa275ae83941e3d1d778719bc0c2fb0f93ab6275"
+  },
+  "public/audio/water/water_underwater-bright-bubbly_01.wav": {
+    "store": "library/sound/ambience/water/water_underwater-bright-bubbly_01.wav",
+    "sha256": "1394db9697647667e82c25ff0c09e27eacedf1b7f1d571480b730a8c44594337"
+  },
+  "public/audio/water/water_underwater-cool-pressure-hum_01.wav": {
+    "store": "library/sound/ambience/water/water_underwater-cool-pressure-hum_01.wav",
+    "sha256": "5b48c9ee83baf2310aaa10c9d1b77a5a56e210edf9403c3ca8618567e58105bc"
+  },
+  "public/audio/water/water_whalefall-slope-nibble-hum_01.wav": {
+    "store": "library/sound/ambience/water/water_whalefall-slope-nibble-hum_01.wav",
+    "sha256": "0169e8d46f0404a38705627c446e414341bc3701d1c7f2fd04d12d9ba37be6ba"
+  },
+  "public/narration/EDU-EP56-LONG-narration-v2.wav": {
+    "store": "projects/edu/EDU/voice/ep56/r2/ep56-voice-track-x1.00-VOICE-R2.wav",
+    "sha256": "39a44caa614d8af4514b19dc1978d51e7ea3230b36f715a10911b34f4e9fbc85"
+  },
+  "public/ref/edu56/P03a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P03a_card.jpg",
+    "sha256": "ad1301d547009971a63bc99c481b023ba9975c9d2810afabcb1661d18c50b50b"
+  },
+  "public/ref/edu56/P05a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P05a_card.jpg",
+    "sha256": "46ebfe393b89688956d36958261536fca96b1e3b2984ec819e2cb5067fe27d74"
+  },
+  "public/ref/edu56/P07a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P07a_card.jpg",
+    "sha256": "ca6357685d54450e45b1c679416656022544d19b6292056e3a69f0dfc99ed771"
+  },
+  "public/ref/edu56/P08a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P08a_card.jpg",
+    "sha256": "ee8462291f982bbbd7acbbe7dd4103e88ad991c1db0bd77bf5bb101ed8c82e62"
+  },
+  "public/ref/edu56/P09a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P09a_card.jpg",
+    "sha256": "3c67fd7c12622256d805370636099fb2cb98caed818a6bfa7a63d9294479e63f"
+  },
+  "public/ref/edu56/P11a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P11a_card.jpg",
+    "sha256": "7011737a8ccbd21407001f23f2dbecafcbbaa964f4666e606aabaf68f5a9b5e6"
+  },
+  "public/ref/edu56/P12a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P12a_card.jpg",
+    "sha256": "76ac90e2aca720215683137b375354e2b05633b2b94e54ffbedd26fbf75001f5"
+  },
+  "public/ref/edu56/P13a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P13a_card.jpg",
+    "sha256": "e0f5ceb7882acf9673be5b45ac98c5aceb13d6c01310649b5e15d27d350bcb3d"
+  },
+  "public/ref/edu56/P14a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P14a_card.jpg",
+    "sha256": "2a75bed15441845d83080ce31d75a691aa37222b2e3cb2eeb5bb8efeb4db81c6"
+  },
+  "public/ref/edu56/P15a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P15a_card.jpg",
+    "sha256": "e000cdc507057a13181770a5a4d39f736f050780f33382007fd85bb7d99505a1"
+  },
+  "public/ref/edu56/P17a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P17a_card.jpg",
+    "sha256": "69fd51da1f0c37913f635bb2eca11ad3ac162d562354c6936e16afdf59a5fe8d"
+  },
+  "public/ref/edu56/P18a.jpg": {
+    "store": "projects/edu/EDU/references/ref-photos/EP56_P18a_card.jpg",
+    "sha256": "c33f468e8a22f23e3c70b85fe4d94481b4247d9826bfed1289b1cb0efc4be0f9"
+  },
+  "public/sfx/comedy/comedy_breathy-rising-ooh-whistle_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_breathy-rising-ooh-whistle_01.wav",
+    "sha256": "dcc41271bee89ad02e92239e6829564e7fcb90dbfd3386db5aff836cb1b31741"
+  },
+  "public/sfx/comedy/comedy_chattering-teeth_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_chattering-teeth_01.wav",
+    "sha256": "fbec84a81ef33a4d4ed77046d9ca972eff1059a18192db489d9db9b2a4daae1c"
+  },
+  "public/sfx/comedy/comedy_cheek-on-glass-squeak_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_cheek-on-glass-squeak_01.wav",
+    "sha256": "6c9f957fc1fa5aa3379f89341fd73a6d98a266c863370ed215d96c90a85a793d"
+  },
+  "public/sfx/comedy/comedy_deflating-low-brass-slide_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_deflating-low-brass-slide_01.wav",
+    "sha256": "03b75255899fd9d491982b6b072b0d68eeab065378067ae5ce9efe56ae937693"
+  },
+  "public/sfx/comedy/comedy_drooping-low-brass-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_drooping-low-brass-note_01.wav",
+    "sha256": "d8b58cde5af6cdfa67b1045edaca621426d464bfa8ae1a7607595afc20f88809"
+  },
+  "public/sfx/comedy/comedy_dry-cartoon-gulp_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_dry-cartoon-gulp_01.wav",
+    "sha256": "efd9f6cadbf717900cbd3bf8d9eedb91058d73f91afc4704b9b85530899f444e"
+  },
+  "public/sfx/comedy/comedy_glass-sphere-hop-boing_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_glass-sphere-hop-boing_01.wav",
+    "sha256": "8f248a9c8a54180c6339885ee052f807166e0ef0f9184e7dae62f87bd3648dce"
+  },
+  "public/sfx/comedy/comedy_polite-two-note-pluck_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_polite-two-note-pluck_01.wav",
+    "sha256": "17d731efe33df76c6e3ffa11514bf6b4bfcc60913b58f4cfebe1aed7d977294f"
+  },
+  "public/sfx/comedy/comedy_record-scratch-short_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_record-scratch-short_01.wav",
+    "sha256": "58b9a5eaef5576f7fd73e49d449aa3409f25e678aac7ce1cc76f03b82ee274a5"
+  },
+  "public/sfx/comedy/comedy_rubbery-eye-roll-reversed_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_rubbery-eye-roll-reversed_01.wav",
+    "sha256": "557853bfdee8fe08a646de2aacf0aaefee3af6aa3305a35dc728a7dddced341b"
+  },
+  "public/sfx/comedy/comedy_rubbery-eye-roll-squeaks_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_rubbery-eye-roll-squeaks_01.wav",
+    "sha256": "29ca074726568f629f2d3ebfb9fd0981540ef70534aa7eb2a03c3d9461b3d817"
+  },
+  "public/sfx/comedy/comedy_sad-muted-trombone-bend_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_sad-muted-trombone-bend_01.wav",
+    "sha256": "92cb5dc2d39e68667c9152f1302b7b94c074d9a52721b3c9108352ecb46cb94d"
+  },
+  "public/sfx/comedy/comedy_seven-pops-rising_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_seven-pops-rising_01.wav",
+    "sha256": "5a586a3e039aa08dba3abfc1f455cfa49f990b379ddbb5bf319efdb2a74d50d1"
+  },
+  "public/sfx/comedy/comedy_tiny-toy-spring-boing_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_tiny-toy-spring-boing_01.wav",
+    "sha256": "6e771a6946802901a295dcaaa934b85a1d485b102643e0f9350dbc5dd4dab900"
+  },
+  "public/sfx/comedy/comedy_underwater-kiss-pop-bubble_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_underwater-kiss-pop-bubble_01.wav",
+    "sha256": "74e346995f11469a2753653d1260f2ebfb7cd1f5bf950a2db9263bc2affd3eb4"
+  },
+  "public/sfx/comedy/comedy_xylophone-cheery-wave-off_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_xylophone-cheery-wave-off_01.wav",
+    "sha256": "7fd2573eb2e8a454b2a388834dc6dcbc0f71def1921a8a3ff0811d3a4ee45328"
+  },
+  "public/sfx/creature/creature_deep-close-clicks-short_01.wav": {
+    "store": "library/sound/sfx/creature/creature_deep-close-clicks-short_01.wav",
+    "sha256": "16854ce459e5ff096d5b5dc7474165d41f5346b49217881245e6161d7e5c6d6e"
+  },
+  "public/sfx/creature/creature_designed-baleen-moan_01.wav": {
+    "store": "library/sound/sfx/creature/creature_designed-baleen-moan_01.wav",
+    "sha256": "1db9815d56a964f68cfb272b32e7d9c2cbea15cb9993424bd48f6cb87c683544"
+  },
+  "public/sfx/creature/creature_echo-clicks-approaching_01.wav": {
+    "store": "library/sound/sfx/creature/creature_echo-clicks-approaching_01.wav",
+    "sha256": "57dc3b1241f77937c3c92d129615e7f7f21cf08d1e5dca8d59782dd5e4ad44cf"
+  },
+  "public/sfx/creature/creature_echo-clicks-quickening_01.wav": {
+    "store": "library/sound/sfx/creature/creature_echo-clicks-quickening_01.wav",
+    "sha256": "e38a10bb9df1a61722e7db82fbf65c1e269b4f97048ae5431a892335b0d0b779"
+  },
+  "public/sfx/creature/creature_jaw-hinge-creak-string-stab_01.wav": {
+    "store": "library/sound/sfx/creature/creature_jaw-hinge-creak-string-stab_01.wav",
+    "sha256": "1d97706d89256f7b006e8ab8ee9c1d2f5d5e7ee4ccdb10b8acb1f37953ed26f6"
+  },
+  "public/sfx/creature/creature_many-nibblers-on-bone_01.wav": {
+    "store": "library/sound/sfx/creature/creature_many-nibblers-on-bone_01.wav",
+    "sha256": "9de602d9292c6af9cce67f4bf02b7209147526e4c7f72b55e29f2dc4893f7aa4"
+  },
+  "public/sfx/creature/creature_skitter-last-tick_01.wav": {
+    "store": "library/sound/sfx/creature/creature_skitter-last-tick_01.wav",
+    "sha256": "9d50dd5204c8139987437995115ea4af220a6a3740109e527e5c3a1a32f74e75"
+  },
+  "public/sfx/creature/creature_swarm-leaving-far-above_01.wav": {
+    "store": "library/sound/sfx/creature/creature_swarm-leaving-far-above_01.wav",
+    "sha256": "d4c9f8100be3a7565599a51f72afb0f63e947c559f47591188b8c8ca2c60c962"
+  },
+  "public/sfx/creature/creature_swarm-passing-glass-muffled_01.wav": {
+    "store": "library/sound/sfx/creature/creature_swarm-passing-glass-muffled_01.wav",
+    "sha256": "ad9d79082cec68eb786bf62cbbc618651f9fcfcc352a94bdfd2f001b75b9960f"
+  },
+  "public/sfx/creature/creature_tiny-legs-on-glass-skitter_01.wav": {
+    "store": "library/sound/sfx/creature/creature_tiny-legs-on-glass-skitter_01.wav",
+    "sha256": "d91f9fb076b2404f1393ec3ff1ba5e1495d3c47223cf9471359cad8b32307ec0"
+  },
+  "public/sfx/creature/creature_tiny-roots-boring-crackle_01.wav": {
+    "store": "library/sound/sfx/creature/creature_tiny-roots-boring-crackle_01.wav",
+    "sha256": "1cae9394e36a85330eadc3be65df6edd789d6323f056300299a0690a1226470b"
+  },
+  "public/sfx/creature/creature_tiny-swarm-rush-up_01.wav": {
+    "store": "library/sound/sfx/creature/creature_tiny-swarm-rush-up_01.wav",
+    "sha256": "04d7a18a904032dc963b996a40b2220abebfe4d03f3a3de35428636af446481f"
+  },
+  "public/sfx/creature/creature_tiny-wood-crunch-bites_01.wav": {
+    "store": "library/sound/sfx/creature/creature_tiny-wood-crunch-bites_01.wav",
+    "sha256": "300db70b3a6e5b197cb381cf52e3923499ad8c315df1c75d3621a1215a82dd12"
+  },
+  "public/sfx/electric/electric_distant-lure-thin-hum_01.wav": {
+    "store": "library/sound/sfx/electric/electric_distant-lure-thin-hum_01.wav",
+    "sha256": "6afe5eb83e8b07d1aae044156be16a0cb5d9ad1abc48ce17217836d6d09093f2"
+  },
+  "public/sfx/electric/electric_lamp-warm-hum-rise_01.wav": {
+    "store": "library/sound/sfx/electric/electric_lamp-warm-hum-rise_01.wav",
+    "sha256": "8b85957311a0bb47e281638e566480ece1b0e7237e672e00826f8e85ddcef0ae"
+  },
+  "public/sfx/electric/electric_phone-shutter-crisp_01.wav": {
+    "store": "library/sound/sfx/electric/electric_phone-shutter-crisp_01.wav",
+    "sha256": "d8ffaf890d25ce44650b52feed7828bb91ca0bd03c4b6a7b4b9eb396875ed79a"
+  },
+  "public/sfx/electric/electric_phone-shutter-double-click_01.wav": {
+    "store": "library/sound/sfx/electric/electric_phone-shutter-double-click_01.wav",
+    "sha256": "3a4f0b2a0ec1898cf7548d5e0eeb4321dc9486cf3dd39a01dafe55159080cb1c"
+  },
+  "public/sfx/electric/electric_pull-chain-lamp-switch_01.wav": {
+    "store": "library/sound/sfx/electric/electric_pull-chain-lamp-switch_01.wav",
+    "sha256": "034fa04d6ec4a47a2da79ad131331bfaf0ed32429a715e4f1986753a03a4e119"
+  },
+  "public/sfx/electric/electric_slow-sad-shutter-muffled_01.wav": {
+    "store": "library/sound/sfx/electric/electric_slow-sad-shutter-muffled_01.wav",
+    "sha256": "4289eb11327d7bd61b227f2d26b5df7498dbb0565e7afffa8d3f0c9272bccb53"
+  },
+  "public/sfx/foley/foley_cotton-knot-tighten_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cotton-knot-tighten_01.wav",
+    "sha256": "47b14777ea3af5e2bc0fcfac234773b366bca426bcfd12d394a66748856b5659"
+  },
+  "public/sfx/foley/foley_cotton-tee-yank-flap_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cotton-tee-yank-flap_01.wav",
+    "sha256": "4de31a12d1c607a47774d11d5dec7554dc46b61123bab28f8f2287e5312ad003"
+  },
+  "public/sfx/foley/foley_cup-foam-creak-muffled_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cup-foam-creak-muffled_01.wav",
+    "sha256": "97cb45c2fb549ad1a34fec2631266a82825127e7f3022b2886f28e92815eea4b"
+  },
+  "public/sfx/foley/foley_dry-bone-knocks-far_01.wav": {
+    "store": "library/sound/sfx/foley/foley_dry-bone-knocks-far_01.wav",
+    "sha256": "02445068cf22ce810b2120f18341cb7013fd4861045f02793e301ba2bdd0d1f5"
+  },
+  "public/sfx/foley/foley_empty-pocket-two-pats_01.wav": {
+    "store": "library/sound/sfx/foley/foley_empty-pocket-two-pats_01.wav",
+    "sha256": "4579d123fb6d2ee3a104e2fc43ac0b70b6c433acf26ccf62b30f0a31adcb0787"
+  },
+  "public/sfx/foley/foley_foam-crush-crackle_01.wav": {
+    "store": "library/sound/sfx/foley/foley_foam-crush-crackle_01.wav",
+    "sha256": "9549c5c5ed3e99e66db54de1099510b698ae620ddff73abbdb4370f7b6451dca"
+  },
+  "public/sfx/foley/foley_foam-cup-squeak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_foam-cup-squeak_01.wav",
+    "sha256": "4d6711deb74d7631002275a6457643d083eb539cbfac2e9f0c27a090ebcb84f7"
+  },
+  "public/sfx/foley/foley_frosty-breath-puff_01.wav": {
+    "store": "library/sound/sfx/foley/foley_frosty-breath-puff_01.wav",
+    "sha256": "7ef1283d2238b4ae2a5b97f130ff752b38b482d87dade53af9a75dd0ad991f33"
+  },
+  "public/sfx/foley/foley_glass-floor-scuffle-thud_01.wav": {
+    "store": "library/sound/sfx/foley/foley_glass-floor-scuffle-thud_01.wav",
+    "sha256": "4c131a9643e0f63e9041604548ed5b62900be576a9fd2339b9657b0f083d2f41"
+  },
+  "public/sfx/foley/foley_photo-print-laydown-tap_01.wav": {
+    "store": "library/sound/sfx/foley/foley_photo-print-laydown-tap_01.wav",
+    "sha256": "9ac402bdc433592819707cef524bb57026b3d6a989b59104eb46fd9d654d0f9b"
+  },
+  "public/sfx/foley/foley_quiet-single-plastic-rustle_01.wav": {
+    "store": "library/sound/sfx/foley/foley_quiet-single-plastic-rustle_01.wav",
+    "sha256": "0d115251588e4c2075b5f876977aa8f0dc5c759ae152ecbc987d5ab719823b1e"
+  },
+  "public/sfx/foley/foley_shaky-nose-breath_01.wav": {
+    "store": "library/sound/sfx/foley/foley_shaky-nose-breath_01.wav",
+    "sha256": "6f0c7b6df583efec220dd0467bc317dc14e5414936616fe50a2f681d2def6c9a"
+  },
+  "public/sfx/foley/foley_sniff-close-dry_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sniff-close-dry_01.wav",
+    "sha256": "0190ac60a1ecd2522432834b36c8978b905f19d8bb84fabf5f9af032d0a4a7c6"
+  },
+  "public/sfx/foley/foley_soda-ring-pull_01.wav": {
+    "store": "library/sound/sfx/foley/foley_soda-ring-pull_01.wav",
+    "sha256": "9bcc10a23e8519603023213f96265dbc3f49deae736fd6b5a254bc17b6ce8ef2"
+  },
+  "public/sfx/foley/foley_sponge-crumble-tick_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sponge-crumble-tick_01.wav",
+    "sha256": "7698dc1c9d6f9fa075d0b47f0b6c2c9f4dfe32746cd59a30b4b2d480916bcd71"
+  },
+  "public/sfx/foley/foley_steel-rail-grip-creak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_steel-rail-grip-creak_01.wav",
+    "sha256": "b399112155c3d79f5ed75811cfff6d6e223f20d264ef956049ab5308f4e8974d"
+  },
+  "public/sfx/foley/foley_suction-cup-pop_01.wav": {
+    "store": "library/sound/sfx/foley/foley_suction-cup-pop_01.wav",
+    "sha256": "6189747804dd5127503f3fdfe6847b915df179c5c007cc22bdb409491bef66c0"
+  },
+  "public/sfx/foley/foley_taut-string-swing-creak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_taut-string-swing-creak_01.wav",
+    "sha256": "b69123350a3a1ffc37dc9319a899ff35255afe6ab70f5349e9136ad9b439cef2"
+  },
+  "public/sfx/foley/foley_thick-glass-lean-creak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_thick-glass-lean-creak_01.wav",
+    "sha256": "ccf34ecd36913ce54c35e25f3ffc786465500a37f3f148c5a06101ac627421f2"
+  },
+  "public/sfx/foley/foley_thin-plastic-rustle-underwater_01.wav": {
+    "store": "library/sound/sfx/foley/foley_thin-plastic-rustle-underwater_01.wav",
+    "sha256": "ffeee1f99fb414c019acaab23189b8e20722c4d155a4baf94adefbd0d84851dd"
+  },
+  "public/sfx/foley/foley_wet-finger-slip-squeak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_wet-finger-slip-squeak_01.wav",
+    "sha256": "dfbd1dcd1182e553da363c2535197774dfebd485980318dc21587545e34fa461"
+  },
+  "public/sfx/impact/impact_boat-rail-body-clank_01.wav": {
+    "store": "library/sound/sfx/impact/impact_boat-rail-body-clank_01.wav",
+    "sha256": "b1d32a919b01bc8881b6b3c62fcc537e6df5ea93473c85fb953ead603a54ab6a"
+  },
+  "public/sfx/impact/impact_fish-face-bonk-glass_01.wav": {
+    "store": "library/sound/sfx/impact/impact_fish-face-bonk-glass_01.wav",
+    "sha256": "6a53673e7a01fde3ce9bc7d7b6f79254746e4bde39f17c4d9dfe45587ea64b28"
+  },
+  "public/sfx/impact/impact_glass-pad-tock-inside_01.wav": {
+    "store": "library/sound/sfx/impact/impact_glass-pad-tock-inside_01.wav",
+    "sha256": "fdff27073d4da7c94c1208dc33440f5724c739d35878d6c77c5711aaf42ff906"
+  },
+  "public/sfx/impact/impact_knees-on-glass-floor_01.wav": {
+    "store": "library/sound/sfx/impact/impact_knees-on-glass-floor_01.wav",
+    "sha256": "1b9e5fbc32d4431bbc0c5ad29dae3aba635d46be8266ea521f98c00ffb4ad2f8"
+  },
+  "public/sfx/impact/impact_padded-thunk-biggest-strain_01.wav": {
+    "store": "library/sound/sfx/impact/impact_padded-thunk-biggest-strain_01.wav",
+    "sha256": "9a7590f0278e6ee73cb2303ce9753b1fdd8c0b0e4b24e8e80f8ad8f02870ef60"
+  },
+  "public/sfx/impact/impact_padded-thunk-step-1_01.wav": {
+    "store": "library/sound/sfx/impact/impact_padded-thunk-step-1_01.wav",
+    "sha256": "229c30cda562564ad3589294c3dea6124c16311a53db0187994a8383395a7251"
+  },
+  "public/sfx/impact/impact_padded-thunk-step-2_01.wav": {
+    "store": "library/sound/sfx/impact/impact_padded-thunk-step-2_01.wav",
+    "sha256": "d9bb48592019eac27252c093f7dba9f65e65d24c847468efb95bc1621e61da16"
+  },
+  "public/sfx/impact/impact_padded-thunk-step-3_01.wav": {
+    "store": "library/sound/sfx/impact/impact_padded-thunk-step-3_01.wav",
+    "sha256": "225e6227e039e6dcb50c8650756b91f9d8c0b1ad1d882b2b879dc5ac6c3ae53e"
+  },
+  "public/sfx/impact/impact_palms-on-glass-sphere_01.wav": {
+    "store": "library/sound/sfx/impact/impact_palms-on-glass-sphere_01.wav",
+    "sha256": "3a97df229c32a524ba6756a96d353828ff64bfe71556322d306eff1ccf5b5daf"
+  },
+  "public/sfx/impact/impact_seabed-landing-silt_01.wav": {
+    "store": "library/sound/sfx/impact/impact_seabed-landing-silt_01.wav",
+    "sha256": "bee3fa53f8794e8dfde3c2cb8b6665cc42c9fe19dbd7d1b02f69c3a8c990b135"
+  },
+  "public/sfx/impact/impact_sphere-landing-ooze_01.wav": {
+    "store": "library/sound/sfx/impact/impact_sphere-landing-ooze_01.wav",
+    "sha256": "db138f454985c77f953aeb63fc07ccac10e2912ba3943f3054e18a5fffc72259"
+  },
+  "public/sfx/mechanical/mechanical_clockwork-fast-forward-whirr_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_clockwork-fast-forward-whirr_01.wav",
+    "sha256": "e424b84b443cfb365f47d2d5467e7899308e407d1ed09c07ce830fe8195c8846"
+  },
+  "public/sfx/mechanical/mechanical_glass-hatch-screw-seal_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_glass-hatch-screw-seal_01.wav",
+    "sha256": "ff9204fb29f617b8ace790127577c1aa9143ba65b781d9798489832b2bd4fbf5"
+  },
+  "public/sfx/mechanical/mechanical_swell-tape-stop-cut_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_swell-tape-stop-cut_01.wav",
+    "sha256": "b2b7f9f4349c62be71352c0661963936f01e906b5873b3e5eefd2627f24e9ac3"
+  },
+  "public/sfx/nature/nature_quake-rumble-roll-underwater_01.wav": {
+    "store": "library/sound/sfx/nature/nature_quake-rumble-roll-underwater_01.wav",
+    "sha256": "131d7f6a0fedf1223a59ea7f01a952380f132c7a15e7ec048d7eec69db7b6933"
+  },
+  "public/sfx/nature/nature_seagull-far-two-note_01.wav": {
+    "store": "library/sound/sfx/nature/nature_seagull-far-two-note_01.wav",
+    "sha256": "3ddd479b1822a2e10acc3bb5a78e946b846195c2ac9555e367549602114d85b2"
+  },
+  "public/sfx/reveal/reveal_celesta-wonder-notes_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_celesta-wonder-notes_01.wav",
+    "sha256": "ae89fd93f35a9a00223b7e38ec6b9774ef6a90698d4ccaf53c0406f925dac5ea"
+  },
+  "public/sfx/reveal/reveal_clear-glass-tink_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_clear-glass-tink_01.wav",
+    "sha256": "37c6587d91eb0b4db887c6946ed6d8a63395cce13f30c3ce907326a05d470866"
+  },
+  "public/sfx/reveal/reveal_deep-whoa-bass-swell_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_deep-whoa-bass-swell_01.wav",
+    "sha256": "ec1dbbf33d3bf8aefdfa290cf083467c63b5d5a926005ab58579f44b80c49e8a"
+  },
+  "public/sfx/reveal/reveal_giant-bubble-inflate-ring_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_giant-bubble-inflate-ring_01.wav",
+    "sha256": "8c11812bc70f4d3dd4f4f2bdcd715241a72a52b7d1b6090b1ec76b6ca29b1df5"
+  },
+  "public/sfx/reveal/reveal_glass-chime-ripple_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_glass-chime-ripple_01.wav",
+    "sha256": "ce9831784938b8b9535b99665d388b24e42bb989ed7ca092854879cf57bb8680"
+  },
+  "public/sfx/reveal/reveal_glow-chimes-answer-high_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_glow-chimes-answer-high_01.wav",
+    "sha256": "4d88c7f477d5ec148f8ff754c2ce86b4ae1b3bcd58c1199922ac232d69b976a7"
+  },
+  "public/sfx/reveal/reveal_glow-chimes-cluster_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_glow-chimes-cluster_01.wav",
+    "sha256": "a07265eaad8cfaed0b765eba458645e793ec24e38c9fba11e28fa1f3aad869ca"
+  },
+  "public/sfx/reveal/reveal_hatch-plop-slowed-echo_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_hatch-plop-slowed-echo_01.wav",
+    "sha256": "205bf66bd74c0b06f4e276520c7a45b3ae19870fdef417bc68f65260a13105bf"
+  },
+  "public/sfx/reveal/reveal_hollow-bones-wind-resonance_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_hollow-bones-wind-resonance_01.wav",
+    "sha256": "f509ed749e60827d169187908f35e92e96f1b62cea7f0ebff3dcc2d6939cb59a"
+  },
+  "public/sfx/reveal/reveal_hopeful-twinkle-fuller_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_hopeful-twinkle-fuller_01.wav",
+    "sha256": "5580c8cb1c66c66a3c84b45aa64b02b66830f8a05fba47b81117970e326f8a43"
+  },
+  "public/sfx/reveal/reveal_hopeful-twinkle-three-bells_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_hopeful-twinkle-three-bells_01.wav",
+    "sha256": "f2cae76c62670554e1ccc426c4ada13c210aabec845a832455027a60ba6deffc"
+  },
+  "public/sfx/reveal/reveal_lamp-dim-bell-slide_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_lamp-dim-bell-slide_01.wav",
+    "sha256": "737d107a9adbde06bf3c158a20afdb73c6fee7f5ec83bd3d0c4c9d2e28d7267c"
+  },
+  "public/sfx/reveal/reveal_long-falling-low-tone_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_long-falling-low-tone_01.wav",
+    "sha256": "f362250477046001be1bc797302d301b4ee2c36700977b0b8e58dd972f35ca93"
+  },
+  "public/sfx/reveal/reveal_magic-glass-shimmer-swirl_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_magic-glass-shimmer-swirl_01.wav",
+    "sha256": "bd060760e520e66b95ee15e2596cda2a6cbcfd1a8c5ca29893d8018a9ee5e001"
+  },
+  "public/sfx/reveal/reveal_magic-shimmer-quote-underwater_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_magic-shimmer-quote-underwater_01.wav",
+    "sha256": "30f8c824cf0f96a5e479cd0d364c28b500250698a6e507da5b3c3338ef8fb778"
+  },
+  "public/sfx/reveal/reveal_magic-two-bell-glint_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_magic-two-bell-glint_01.wav",
+    "sha256": "cd8d3dc81b32156892bf1e6bb3690a26ed77abdca01493561dbc4f261fa095b6"
+  },
+  "public/sfx/reveal/reveal_round-synth-depth-tone_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_round-synth-depth-tone_01.wav",
+    "sha256": "d418cf1fee9a0bed25ac407da9936507ce95fa5672226d31d612be75ec459c62"
+  },
+  "public/sfx/reveal/reveal_soft-low-bell-point_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_soft-low-bell-point_01.wav",
+    "sha256": "47e163899cab7e6e32ca8954ec8f836d77052c5579838f547485f05b04c60ed1"
+  },
+  "public/sfx/reveal/reveal_tiny-underwater-tink-low-right_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_tiny-underwater-tink-low-right_01.wav",
+    "sha256": "aff3538c4487ff8a71fbc4a1bf4428edaa440afb8742de03cfac3342e1dfa3ed"
+  },
+  "public/sfx/reveal/reveal_tiny-underwater-tink_01.wav": {
+    "store": "library/sound/sfx/reveal/reveal_tiny-underwater-tink_01.wav",
+    "sha256": "49b716b4ca1bb610f4447867d01a25b292ec0ab03f5dba8f42602e470f45ec29"
+  },
+  "public/sfx/room/room_quiet-deep-room-tone_01.wav": {
+    "store": "library/sound/sfx/room/room_quiet-deep-room-tone_01.wav",
+    "sha256": "d20515412875ad2c8c5a40a9127cfd60fc139819beffb2f399354a27cddd090d"
+  },
+  "public/sfx/stinger/stinger_cocky-pizz-pluck_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_cocky-pizz-pluck_01.wav",
+    "sha256": "208f4dc61cf439d183362c9ab0dca2b70f37d1bbc280fb107a0f8b2767cfe389"
+  },
+  "public/sfx/stinger/stinger_cymbal-swell-cut_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_cymbal-swell-cut_01.wav",
+    "sha256": "3402114facc5024549e099865cac2df3a6c036361df3229578b2e57711d438a2"
+  },
+  "public/sfx/stinger/stinger_doublebass-doubt-note_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_doublebass-doubt-note_01.wav",
+    "sha256": "eb7f47a211bcfd7808a81794fbe66f6d8ef7a4f597db9169250678b316daeb80"
+  },
+  "public/sfx/stinger/stinger_dry-pizz-question-pluck_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_dry-pizz-question-pluck_01.wav",
+    "sha256": "22989776f60e5e64f0c80601f820d9b74f5cbaab780ba81de44d803c554eff44"
+  },
+  "public/sfx/stinger/stinger_faint-marimba-memory_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_faint-marimba-memory_01.wav",
+    "sha256": "d253d136735009b974d27506b0023336e9e39a9dde21149b15907640c0617555"
+  },
+  "public/sfx/stinger/stinger_grand-orchestral-swell-arrival_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_grand-orchestral-swell-arrival_01.wav",
+    "sha256": "0bf72c978c638c20b87b64a767e519f6f951ffe7f6873c016ac4f6c134317238"
+  },
+  "public/sfx/stinger/stinger_jubilant-swell-restart_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_jubilant-swell-restart_01.wav",
+    "sha256": "0d35ff98065161e20637d09c268f9855dc5245c837ccb5170ed9feae4cc7e29c"
+  },
+  "public/sfx/stinger/stinger_low-strings-creeping-minor_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_low-strings-creeping-minor_01.wav",
+    "sha256": "4dec381291aa3a6ecb80d135130102b80d4b133bbe31fae34eb5730440c51471"
+  },
+  "public/sfx/stinger/stinger_music-box-detune-sag_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_music-box-detune-sag_01.wav",
+    "sha256": "4e05973fabe6be9ef621b93498d5d5b6585a2aec8d1f341395cdd66fd93fc65c"
+  },
+  "public/sfx/stinger/stinger_music-box-three-notes_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_music-box-three-notes_01.wav",
+    "sha256": "d57b49a288906ffeea3dcb345e62f8aef63b0ffdbf5d568cf29597e3e0b9da4f"
+  },
+  "public/sfx/stinger/stinger_pizz-pluck-deflate_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_pizz-pluck-deflate_01.wav",
+    "sha256": "34bca2d04f1ef2de0244c363b99f85da923fa3884a0e7272351a2d7e66f222a2"
+  },
+  "public/sfx/stinger/stinger_pizz-run-up-six_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_pizz-run-up-six_01.wav",
+    "sha256": "926b8c200fe19400681c214567035adaf1ca2fd6e9c9222186490535197b7b6d"
+  },
+  "public/sfx/stinger/stinger_pizz-tiptoe-down-three_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_pizz-tiptoe-down-three_01.wav",
+    "sha256": "ec8d9cdffdcb9105ef18ce59bc97cd084645db497f82dcc4543365b6f516ea3c"
+  },
+  "public/sfx/stinger/stinger_waltz-two-note-quote_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_waltz-two-note-quote_01.wav",
+    "sha256": "d075633e402c3fd0ca3978c7870b92343341b06f23dcbd92f4ee70aa13ccf069"
+  },
+  "public/sfx/stinger/stinger_warm-tada-brass-bells_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_warm-tada-brass-bells_01.wav",
+    "sha256": "24eca08ab9f019ceda248024c152d09cfba972f3172a254b70b08855eaed26a5"
+  },
+  "public/sfx/stinger/stinger_wooden-closing-plunk_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_wooden-closing-plunk_01.wav",
+    "sha256": "6c2c66fe5ac9137e0047046db2cd9b042008a9e374c8db23cf40005baad5ced0"
+  },
+  "public/sfx/tension/tension_collage-tails-fade-out_01.wav": {
+    "store": "library/sound/sfx/tension/tension_collage-tails-fade-out_01.wav",
+    "sha256": "e871ff3c5f1ce191d5aad8b2eeca91fe2e3c8c34178e24c97c5b38e71c21acb9"
+  },
+  "public/sfx/tension/tension_deep-water-hum-swell_01.wav": {
+    "store": "library/sound/sfx/tension/tension_deep-water-hum-swell_01.wav",
+    "sha256": "e347e16f6484ea810789b1b9d0c30b36ee72f38875b178723ac93c0750d557e3"
+  },
+  "public/sfx/tension/tension_heartbeat-slow_01.wav": {
+    "store": "library/sound/sfx/tension/tension_heartbeat-slow_01.wav",
+    "sha256": "dad502623f206eab84c180797075271248642712255d081ddeda8e531435513a"
+  },
+  "public/sfx/tension/tension_lonely-hollow-drone-musicbox_01.wav": {
+    "store": "library/sound/sfx/tension/tension_lonely-hollow-drone-musicbox_01.wav",
+    "sha256": "7f468d202860d174b83b0b9e62b9b8cf0fbe6a741b91e1cc8797aa969535644d"
+  },
+  "public/sfx/tension/tension_open-empty-sub-drone_01.wav": {
+    "store": "library/sound/sfx/tension/tension_open-empty-sub-drone_01.wav",
+    "sha256": "65bdf5e8e17da6cecd6883715bfd5e3da36f83587b635a4ee51db6fdfa5057fa"
+  },
+  "public/sfx/tension/tension_slow-low-strings-pressure-build_01.wav": {
+    "store": "library/sound/sfx/tension/tension_slow-low-strings-pressure-build_01.wav",
+    "sha256": "79dc4dc2ecf27ce9b282f6bf5532a80ebca9e91f57a925f3dda1a526847a8ed3"
+  },
+  "public/sfx/tension/tension_soft-airy-riser_01.wav": {
+    "store": "library/sound/sfx/tension/tension_soft-airy-riser_01.wav",
+    "sha256": "cc094d74be485e7d3c6c2b71d9da17911b6e6de133cf837a37774f7a65e0eead"
+  },
+  "public/sfx/tension/tension_soft-falling-release-pad_01.wav": {
+    "store": "library/sound/sfx/tension/tension_soft-falling-release-pad_01.wav",
+    "sha256": "8afef855b2d7b7c7298b33abc7771647aeb54f297b845a89031a5ee429a3e3c7"
+  },
+  "public/sfx/tension/tension_sub-drone-dip-darkness_01.wav": {
+    "store": "library/sound/sfx/tension/tension_sub-drone-dip-darkness_01.wav",
+    "sha256": "0c9bfb1432e572bfdb20b12d3d5a45496f607d52a6997be1863b4fd85a2707ef"
+  },
+  "public/sfx/tension/tension_thick-glass-pressure-creak_01.wav": {
+    "store": "library/sound/sfx/tension/tension_thick-glass-pressure-creak_01.wav",
+    "sha256": "46c3a01438d409f1f6370a65a3b17997d05077e1ec3ad9418396d2b4908ec730"
+  },
+  "public/sfx/ui/ui_day-night-ticks-eight_01.wav": {
+    "store": "library/sound/sfx/ui/ui_day-night-ticks-eight_01.wav",
+    "sha256": "2885c53b11555eff1f86cbd04860067c27849e1c97a614fafbf5bc60ef38bc8c"
+  },
+  "public/sfx/ui/ui_day-to-night-chime-tick_01.wav": {
+    "store": "library/sound/sfx/ui/ui_day-to-night-chime-tick_01.wav",
+    "sha256": "81494a0bb55851a36c756947f74ff55e526e4b434838152e16ddf8d9f312a9d8"
+  },
+  "public/sfx/ui/ui_game-show-two-note-blip_01.wav": {
+    "store": "library/sound/sfx/ui/ui_game-show-two-note-blip_01.wav",
+    "sha256": "a568b380be33ee5784ee4e9bd0e96d1059c63e171b561e5535190122ad70d44e"
+  },
+  "public/sfx/ui/ui_glass-key-ticks-three_01.wav": {
+    "store": "library/sound/sfx/ui/ui_glass-key-ticks-three_01.wav",
+    "sha256": "fa36356a14b42975483245f8342c1e41ff2c235f0f2dd220ea8a669ed9e38eb4"
+  },
+  "public/sfx/ui/ui_glow-blink-tink_01.wav": {
+    "store": "library/sound/sfx/ui/ui_glow-blink-tink_01.wav",
+    "sha256": "ddb142315eb7fd28ad565a6e04429569c13581aeceb1211ecb656e3949ee38bf"
+  },
+  "public/sfx/ui/ui_muted-dim-tick-step-1_01.wav": {
+    "store": "library/sound/sfx/ui/ui_muted-dim-tick-step-1_01.wav",
+    "sha256": "406ebd279e830eac2df9124309bbcd2561b1bbb774ae465597bcb82e45a080ab"
+  },
+  "public/sfx/ui/ui_muted-dim-tick-step-2_01.wav": {
+    "store": "library/sound/sfx/ui/ui_muted-dim-tick-step-2_01.wav",
+    "sha256": "34f4f99fd61b1a30f2df048c494aaee228753ab852d63dc0c927edafab1aeebe"
+  },
+  "public/sfx/ui/ui_muted-dim-tick-step-3_01.wav": {
+    "store": "library/sound/sfx/ui/ui_muted-dim-tick-step-3_01.wav",
+    "sha256": "f97f4aa64a9d5372e9405f961595cddf89eba719bca43fbcb9f9c9eda23ce4dc"
+  },
+  "public/sfx/ui/ui_phone-error-two-note-flat_01.wav": {
+    "store": "library/sound/sfx/ui/ui_phone-error-two-note-flat_01.wav",
+    "sha256": "4c07b7a28c3df4fc078745a7a94c63d3d11d657312355242d8f58b643e72f5be"
+  },
+  "public/sfx/ui/ui_posting-tick-progress-rise_01.wav": {
+    "store": "library/sound/sfx/ui/ui_posting-tick-progress-rise_01.wav",
+    "sha256": "034631476be27d5f1469798cdd36e8093de88cdcf220ee73224894b03c7e0761"
+  },
+  "public/sfx/ui/ui_soft-closing-tick_01.wav": {
+    "store": "library/sound/sfx/ui/ui_soft-closing-tick_01.wav",
+    "sha256": "8b85cd0a7279078069d40e5749ee8662a8e42a54bc9e831bd7fb72275425f6ec"
+  },
+  "public/sfx/ui/ui_sonar-chapter-ping-cold_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-chapter-ping-cold_01.wav",
+    "sha256": "b4bd2bfc16b69d9562b98023807cee33a2c38139580e3c9f8d3a919d79889948"
+  },
+  "public/sfx/ui/ui_sonar-chapter-ping-dark_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-chapter-ping-dark_01.wav",
+    "sha256": "0f5b0bd9406573498ca4a8af20302f8dcc112a6f8e78ed46d9387ee0a718507d"
+  },
+  "public/sfx/ui/ui_sonar-chapter-ping-deeper_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-chapter-ping-deeper_01.wav",
+    "sha256": "972f6ef67e0f9da1fb75abbb1a83ac81d36019fe6239883b79f73365027f0c13"
+  },
+  "public/sfx/ui/ui_sonar-chapter-ping-trench_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-chapter-ping-trench_01.wav",
+    "sha256": "537dc37cfd431cfc11706b6e1560cd7e29cf4f61b931588e22691036c44176e0"
+  },
+  "public/sfx/ui/ui_sonar-chapter-ping_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-chapter-ping_01.wav",
+    "sha256": "38c938c50dfe95f1c3b8ee48d0d90c2e89d77c35e78a8bbd742ac35d82cdb9ef"
+  },
+  "public/sfx/ui/ui_sonar-ping-no-echo_01.wav": {
+    "store": "library/sound/sfx/ui/ui_sonar-ping-no-echo_01.wav",
+    "sha256": "e79f96414711cfb7254109614a78689e682c910e2c5795be44064c1bb70ee4bf"
+  },
+  "public/sfx/ui/ui_warm-tick-tock_01.wav": {
+    "store": "library/sound/sfx/ui/ui_warm-tick-tock_01.wav",
+    "sha256": "7fd596beec7cc3982e2a1299619b33285b5d2c4876cdb8f1e5f7acb13df441b5"
+  },
+  "public/sfx/vehicle/vehicle_ship-engine-through-water_01.wav": {
+    "store": "library/sound/sfx/vehicle/vehicle_ship-engine-through-water_01.wav",
+    "sha256": "9102f6c7f140c3d4b490d76b53cf0415a0695566a6fc00f0c33af32b72d120ce"
+  },
+  "public/sfx/water/water_bubbles-sinking-away_01.wav": {
+    "store": "library/sound/sfx/water/water_bubbles-sinking-away_01.wav",
+    "sha256": "ceb3633bec39ff32be7d421377853390583c47f5f415fcbe62d555d32338daf7"
+  },
+  "public/sfx/water/water_colossal-body-pass-overhead_01.wav": {
+    "store": "library/sound/sfx/water/water_colossal-body-pass-overhead_01.wav",
+    "sha256": "41f5ca242fd9f52fab81d9cfb32211dd87beabd37710f9473e3dc12a64bd8ec5"
+  },
+  "public/sfx/water/water_cup-drop-plink_01.wav": {
+    "store": "library/sound/sfx/water/water_cup-drop-plink_01.wav",
+    "sha256": "669de207e2094bb9e724af59acd5ffd4972fb18f730c3270b45409a863713435"
+  },
+  "public/sfx/water/water_endless-silk-pass_01.wav": {
+    "store": "library/sound/sfx/water/water_endless-silk-pass_01.wav",
+    "sha256": "a09a14937ac02cdbf4c055d116230091d139d398765e10d84231e1aa2b025e2c"
+  },
+  "public/sfx/water/water_fish-school-flick_01.wav": {
+    "store": "library/sound/sfx/water/water_fish-school-flick_01.wav",
+    "sha256": "ab0ca1f1da513cb60e32746da799ec180097d83098d28572fa4a569a777d9907"
+  },
+  "public/sfx/water/water_hull-splash-big-bubbles_01.wav": {
+    "store": "library/sound/sfx/water/water_hull-splash-big-bubbles_01.wav",
+    "sha256": "22b63c3adbf8659f9cba3766ea58777855bf1290a67bab1647f7c2937966b24b"
+  },
+  "public/sfx/water/water_mountain-sink-descent_01.wav": {
+    "store": "library/sound/sfx/water/water_mountain-sink-descent_01.wav",
+    "sha256": "99ff6d749421c3b82b3a450cb6464c5406037cfdfe5f8f3996763037b8ba18a2"
+  },
+  "public/sfx/water/water_phone-through-glass-plop_01.wav": {
+    "store": "library/sound/sfx/water/water_phone-through-glass-plop_01.wav",
+    "sha256": "3e432b7ea478f27a5902820a933dd37f3eb6b809373966396e5690dcd8ef87c8"
+  },
+  "public/sfx/water/water_phone-whip-pass-underwater_01.wav": {
+    "store": "library/sound/sfx/water/water_phone-whip-pass-underwater_01.wav",
+    "sha256": "49400abd31c59ca669fb29b0ba3e99b3c2a22b03fab326dabe674dbff7ab0727"
+  },
+  "public/sfx/water/water_round-gloop-swallow_01.wav": {
+    "store": "library/sound/sfx/water/water_round-gloop-swallow_01.wav",
+    "sha256": "f265508f26a5af25afb051616450b43c9a467a3f2713a1e2bc5e0b0c53205509"
+  },
+  "public/sfx/water/water_sea-spray-on-glass_01.wav": {
+    "store": "library/sound/sfx/water/water_sea-spray-on-glass_01.wav",
+    "sha256": "670619a981a466d02e541e0441883e72d64b4c9c5cc012a3caa8fdbd123e3985"
+  },
+  "public/sfx/water/water_small-fish-tail-swish_01.wav": {
+    "store": "library/sound/sfx/water/water_small-fish-tail-swish_01.wav",
+    "sha256": "5b346c04af1b0ae83dd0629d13e1bcef6b1190f50626fa4304481121677c903a"
+  },
+  "public/sfx/water/water_soft-sucking-pops-three_01.wav": {
+    "store": "library/sound/sfx/water/water_soft-sucking-pops-three_01.wav",
+    "sha256": "68440fe16afd4f9f1068bb2b6a2a3f7d2dbd5be8e2260a39d33cfba590256e98"
+  },
+  "public/sfx/water/water_splash-heard-from-below_01.wav": {
+    "store": "library/sound/sfx/water/water_splash-heard-from-below_01.wav",
+    "sha256": "20fe4ed41d61fa470f3b41da304373d6ba0e617d172795a109e6f15da395f6c1"
+  },
+  "public/sfx/water/water_surface-wash-fading-above_01.wav": {
+    "store": "library/sound/sfx/water/water_surface-wash-fading-above_01.wav",
+    "sha256": "6bae638ff4324278011f99e7baf3f28d452300403e01258bb2f501bf7d4f8a6c"
+  },
+  "public/sfx/water/water_tiny-effervescent-fizz_01.wav": {
+    "store": "library/sound/sfx/water/water_tiny-effervescent-fizz_01.wav",
+    "sha256": "7ff1b90bcb0d29f2e3330f9b59adbb774acbd00ba6cdd7ef4f12ae12b53a88ca"
+  },
+  "public/sfx/water/water_tiny-quick-swish_01.wav": {
+    "store": "library/sound/sfx/water/water_tiny-quick-swish_01.wav",
+    "sha256": "6284a77227da5e4626e3741356295dbd84916a398cff08a5ae2784ac1c15edcd"
+  },
+  "public/sfx/water/water_tiny-splash-far_01.wav": {
+    "store": "library/sound/sfx/water/water_tiny-splash-far_01.wav",
+    "sha256": "423a1c6d7fca2c132f64356e902530576457a333826a833be1c82bde16096c24"
+  },
+  "public/sfx/water/water_tiny-swish-leaving-right_01.wav": {
+    "store": "library/sound/sfx/water/water_tiny-swish-leaving-right_01.wav",
+    "sha256": "46b6e98ab41a1eb44b056b6628ba12c5dd459fb9cf30643e76925562d4ea6260"
+  },
+  "public/sfx/water/water_underwater-bellows-three-beats_01.wav": {
+    "store": "library/sound/sfx/water/water_underwater-bellows-three-beats_01.wav",
+    "sha256": "4c6038cb765fc5a50acb563cb2d02494c0de45356c325c578bc1bbcd870216e3"
+  },
+  "public/sfx/water/water_wake-swash-over-sphere_01.wav": {
+    "store": "library/sound/sfx/water/water_wake-swash-over-sphere_01.wav",
+    "sha256": "ce97094fe96b0eae61d0ac855ff7bbc5cdafb364dbfe8ca09d75eb6d8ba7225e"
+  },
+  "public/sfx/water/water_wobble-descending-water-tone_01.wav": {
+    "store": "library/sound/sfx/water/water_wobble-descending-water-tone_01.wav",
+    "sha256": "1555925c6cda7ba088e2475b364b202ab3c2fe3a499a046a83db774a23210cfd"
+  },
+  "public/sfx/weather/weather_storm-above-through-water_01.wav": {
+    "store": "library/sound/sfx/weather/weather_storm-above-through-water_01.wav",
+    "sha256": "9f5cfa4cba5662cab77798efb44689e30b395d234558097c7f24b1d210b0acf9"
+  },
+  "public/sfx/whoosh/whoosh_airy-flute-delight-rise_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_airy-flute-delight-rise_01.wav",
+    "sha256": "765f84f8f00c1925b0f15482aea0ee13648dcf29b35c72e9a4248d65d00a1e9c"
+  },
+  "public/sfx/whoosh/whoosh_comic-light-spin_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_comic-light-spin_01.wav",
+    "sha256": "4aef55c387ce26dd11b82acde672bf7307c350421484ca48b6447eb0dcf3cc0b"
+  },
+  "public/sfx/whoosh/whoosh_deep-air-opening_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_deep-air-opening_01.wav",
+    "sha256": "00f1ef66595e760c3d4492e83cc4c2e33f3749b1f53a19d8f8d92c3ea01821b2"
+  },
+  "public/sfx/whoosh/whoosh_paper-falling-dot_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_paper-falling-dot_01.wav",
+    "sha256": "a5911ae251f8155ebac4dd49613ca103d1ac3e23396df77b5c687a1c49754a23"
+  }
+}

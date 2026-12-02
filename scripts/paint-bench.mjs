@@ -2,7 +2,7 @@
 // Painted-frame benchmark: renders chosen frames as stills through one browser (--gl=angle, concurrency 1) with the
 // BrushCanvas `paintProfile` input prop, and writes per-frame stage timings plus the PNGs for before/after comparison.
 //
-//   node scripts/paint-bench.mjs <CompositionId> <outDir> [--frames=0,30,60 | --every=30] [--runs=1] [--no-profile] [--props='{"paintSeedEager":true}']
+//   node scripts/paint-bench.mjs <CompositionId> <outDir> [--frames=0,30,60 | --every=30] [--runs=1] [--no-profile] [--props='{"paintSeedEager":true}'] [--entry=src/painted/edu56/look-index.ts]
 //
 // Stages per frame (ms): sceneJs (shot geometry and colours), brushCalls (inside p5.brush), render (brush.render()),
 // gpuWait (1-pixel readPixels after render: GPU completion), still (wall time of the whole still incl. screenshot and
@@ -23,7 +23,7 @@ const runs = Number(opt.runs ?? 1);
 const inputProps = {...(opt['no-profile'] ? {} : {paintProfile: true}), ...JSON.parse(opt.props ?? '{}')};
 
 fs.mkdirSync(outDir, {recursive: true});
-const serveUrl = await bundle({entryPoint: path.resolve('src/index.ts')});
+const serveUrl = await bundle({entryPoint: path.resolve(opt.entry ?? 'src/index.ts')}); // --entry=<entry.ts>: a standalone look/spike entry (EDU-EP56 SP56-2)
 const browser = await openBrowser('chrome', {chromiumOptions: {gl: 'angle'}});
 const composition = await selectComposition({serveUrl, id, inputProps, puppeteerInstance: browser});
 const frames = opt.frames

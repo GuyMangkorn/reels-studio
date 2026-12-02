@@ -9,6 +9,8 @@
 - [Narrator audition paces](narrator-audition-paces.md) — edu narrator auditions at atempo 0.95, 1.00, heard before the full read (fast lane RV); no "speaking rapidly" (user, 23 Nov 2026)
 - [Trim narration pauses](narration-trim-pauses.md) — shorter silence between sentences in generated narration, every channel (user, 3 Nov 2026)
 - [Gemini style pace word](gemini-style-pace-word.md) — one pace word in the style; Kore sounds angry when flat and fast (11 Nov 2026)
+- [Long narrator one voice](long-narrator-one-voice.md) — Long: check pitch of each chapter's narrator take before the lock; EP56 chapters drifted ~3 semitones (user, 1 Dec 2026)
+- [Long script fewer gags](long-script-fewer-gags.md) — Long scripts need not pack jokes like Shorts (user, 1 Dec 2026)
 - [Caption size EP26](caption-size-ep26-default.md) — new edu Shorts: 71.4 px (scale 1.4), shorter cards; user, 21 Nov 2026
 
 ## Project decisions and approvals
