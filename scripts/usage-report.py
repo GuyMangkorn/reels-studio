@@ -6,7 +6,7 @@ Reads ~/.claude*/projects/<this checkout and its worktrees, T3 Code worktrees in
 API price ratios (cache read 0.1, 5 min cache write 1.25, 1 h cache write 2, output 5); compare runs, not invoices.
 Context attribution estimates 3.5 characters per token and 1,600 tokens per image.
 
---by-model: role agent runs per role, model and effort, in API dollars (PRICE, per call, Haiku long-context rate
+--by-model: role agent runs per role, model and effort, in API dollars (PRICE with per-model cache-read rates, per call, Haiku long-context rate
 above 100K). Effort comes from the Agent call's override, else from out/logs/agent-runs.jsonl written by the
 PreToolUse hook (scripts/hooks/agent-run-log.py), else '?'.
 --rework: repeat runs of the same role on the same branch, and runs whose description reads as a fix or redo.
@@ -19,10 +19,13 @@ import argparse, collections, glob, json, os, re, subprocess
 
 W = dict(inp=1.0, cw5=1.25, cw1h=2.0, cr=0.1, out=5.0)
 IMG_TOK, CHARS_PER_TOK = 1600, 3.5
-# $ per 1M tokens (input, output), first-party API rates checked 30 Oct 2026; cache rates follow the W ratios.
-PRICE = {'claude-fable-5-1': (10, 50), 'claude-opus-5-5': (4, 20), 'claude-opus-5': (5, 25),
-         'claude-sonnet-5-5': (2, 10), 'claude-sonnet-5': (2, 10), 'claude-haiku-5-5': (0.10, 0.50)}
-HAIKU_LONG = (0.50, 2.50)  # Haiku 5.5 prompts above 100K tokens
+# $ per 1M tokens (input, output, cache read), first-party API rates from the claude-api skill (cached 3 Nov 2026).
+# Cache writes follow the W ratios (1.25x / 2x input); cache reads differ by model (0.05x on Opus 5.5 and
+# Sonnet 5.5, 0.025x on Fable 5.2 / 5.1), so dollars use the third value, not W['cr'].
+PRICE = {'claude-fable-5-2': (8, 40, 0.20), 'claude-fable-5-1': (10, 50, 0.25), 'claude-opus-5-5': (4, 20, 0.20),
+         'claude-opus-5': (5, 25, 0.50), 'claude-sonnet-5-5': (2, 10, 0.10), 'claude-sonnet-5': (2, 10, 0.20),
+         'claude-haiku-5-5': (0.10, 0.50, 0.01)}
+HAIKU_LONG = (0.50, 2.50, 0.05)  # Haiku 5.5 prompts above 100K tokens
 EPISODE = re.compile(r'scripts/([a-z0-9-]+/ep\d+)\b')
 EP_MIN, FULL_M = 20, 15e6  # mentions to claim a session; weighted tokens of a full production
 REWORK = re.compile(r'\b(fix|redo|re-?run|retry|rework|revis\w*|again|r\d+)\b', re.I)
@@ -114,9 +117,9 @@ def cost(u):
 def dollars(model, c):
     """API dollars for one call's usage dict; 0 for unpriced models (e.g. <synthetic>)."""
     if model not in PRICE: return 0.0
-    pin, pout = PRICE[model]
-    if model == 'claude-haiku-5-5' and c['inp'] + c['cw5'] + c['cw1h'] + c['cr'] > 100_000: pin, pout = HAIKU_LONG
-    return (sum(c[k] * w for k, w in W.items() if k != 'out') * pin + c['out'] * pout) / 1e6
+    pin, pout, pcr = PRICE[model]
+    if model == 'claude-haiku-5-5' and c['inp'] + c['cw5'] + c['cw1h'] + c['cr'] > 100_000: pin, pout, pcr = HAIKU_LONG
+    return (sum(c[k] * W[k] for k in ('inp', 'cw5', 'cw1h')) * pin + c['cr'] * pcr + c['out'] * pout) / 1e6
 
 
 def run_log():
