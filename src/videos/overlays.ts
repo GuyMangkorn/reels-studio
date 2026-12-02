@@ -3,6 +3,7 @@ import {CardsBaseline} from '../kit/cards/kit/baseline-sheet';
 import {CardsCatalog} from '../kit/cards/kit/catalog';
 import {ShipCatSheet} from '../kit/cards/kit/ship-cat-sheet';
 import {CrimeCatalog} from '../kit/cards/sets/crime/sheet';
+import {PhotoKitTest} from '../photo/kit/PhotoKitTest';
 import {WendigoChrome} from './wendigo/chrome';
 import {CoverOverlay} from './cover-overlay';
 import {Edu17Chrome} from './edu-ep17/chrome';
@@ -34,4 +35,4 @@ import {Ep46Episode, Ep46News} from './ep46-sets/news';
  * serialised between the bundle and the renderer and a function does not survive that. One entry per episode that
  * draws SVG chrome above its scenes on the composition clock.
  */
-export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, wendigo: WendigoChrome, covers: CoverOverlay, edu41: Edu41Chrome, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome, edu47: Edu47Chrome, edu48: Edu48Chrome, edu50: Edu50Chrome, edu51: Edu51Chrome, edu49: Edu49Chrome, edu52: Edu52Episode, edu53: Edu53Episode, edu54: Edu54Episode, edu55: Edu55Episode, edu56: Edu56Episode};
+export const overlays: Readonly<Record<string, ComponentType<any>>> = {'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, 'kit-photo': PhotoKitTest, wendigo: WendigoChrome, covers: CoverOverlay, edu41: Edu41Chrome, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome, edu47: Edu47Chrome, edu48: Edu48Chrome, edu50: Edu50Chrome, edu51: Edu51Chrome, edu49: Edu49Chrome, edu52: Edu52Episode, edu53: Edu53Episode, edu54: Edu54Episode, edu55: Edu55Episode, edu56: Edu56Episode};

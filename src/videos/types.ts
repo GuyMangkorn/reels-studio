@@ -11,7 +11,7 @@ export const FORMATS = {
 export type VideoFormat = keyof typeof FORMATS;
 
 /** Channel marks, one per channel in `channels/<id>/channel.md`. `edu` equals `defaultChrome.channelLabel` (tests/videos.test.ts). */
-export const CHANNEL_MARKS = {edu: 'NG Story', fiction: '@mg.fiction'} as const;
+export const CHANNEL_MARKS = {edu: 'NG Story', fiction: '@mg.fiction', nature: 'NG Story'} as const;
 export type ChannelId = keyof typeof CHANNEL_MARKS;
 
 /** One registered composition. Each episode owns its list in `src/videos/<episode>/index.ts`. */
