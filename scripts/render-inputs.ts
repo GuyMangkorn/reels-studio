@@ -233,14 +233,29 @@ async function digest({root: requestedRoot, id, props}: Request) {
           const argument = node.arguments[0];
           const literal = staticMediaPath(argument);
           if (literal !== undefined) addMedia(literal, true);
-          else if (!((file === path.join(root, 'src/scenes/SceneRenderer.tsx') && argument?.getText(source) === 'narration.src') ||
+          else if (file === path.join(root, 'src/videos/ref-photo-card.tsx') && argument?.getText(source) === 'card.src') {
+            // Real-photo cards: `card.src` is a `ref/<episode>/<ID>.jpg` path built in the episode's card list, not a literal.
+            // Hash every file under public/ref, so a changed photo repaints the scenes that reach this component.
+            const walkRef = (dir: string): void => {
+              if (!existsSync(dir)) return;
+              for (const entry of readdirSync(dir, {withFileTypes: true}).sort((a, b) => a.name.localeCompare(b.name))) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) walkRef(full);
+                else if (media.test(entry.name)) { add(full); bag.media.add(realpathSync(full)); }
+              }
+            };
+            walkRef(path.join(root, 'public/ref'));
+          } else if (!((file === path.join(root, 'src/scenes/SceneRenderer.tsx') && argument?.getText(source) === 'narration.src') ||
             (file === path.join(root, 'src/scenes/media.ts') && argument?.getText(source) === 'src') ||
             // textureUrl(t) of the cards Stage: `data:` cards are drawn from hashed kit source; a public path is a string
             // literal in set/kit source (picked up by the string-literal scan) or a media string in the effective props.
             (file === path.join(root, 'src/kit/cards/stage/scene.tsx') && argument?.getText(source) === 't') ||
             // ep46 news insert: `pic` is a prop whose default is the string literal 'ep46-looks/l1.png' (scanned and hashed like any
             // literal); overlayProps carry no pic, and a media string there would be picked up from the effective props.
-            (file === path.join(root, 'src/videos/ep46-sets/news.tsx') && argument?.getText(source) === 'pic'))) {
+            (file === path.join(root, 'src/videos/ep46-sets/news.tsx') && argument?.getText(source) === 'pic') ||
+            // cover-overlay `cover.image`: a public path written as a string literal in the cover lists (src/videos/covers/*.ts),
+            // which the string-literal scan hashes when those modules are reached through the imports.
+            (file === path.join(root, 'src/videos/cover-overlay.tsx') && argument?.getText(source) === 'cover.image'))) {
             fail(`Computed staticFile path in ${path.relative(root, file)}`);
           }
         }

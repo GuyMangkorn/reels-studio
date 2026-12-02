@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C202**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C208**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -162,5 +162,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C199 | ทำไมเวลาเป่าลมใส่ซุปร้อนเราถึงทำปากจู๋ แต่เวลาเป่ามือให้อุ่นเราถึงอ้าปากกว้าง (wild card) (CAT01) | picked | - | R34 | [C199.md](C199.md) |
 | C200 | ทำไมเวลาส่องกระจกถึงรู้สึกว่าตัวเองดูดี แต่พอคนอื่นถ่ายรูปด้วยกล้องหลังกลับเหมือนคนละคน (CAT04) | picked | - | R34 | [C200.md](C200.md) |
 | C201 | ทำไมหลอดดูดน้ำถึงงอได้เหมือนข้อศอก ทั้งที่สมัยก่อนมันเป็นหลอดตรงทื่อ ๆ (CAT02) | picked | - | R34 | [C201.md](C201.md) |
+| C202 | หมอที่ผูกเนื้อกับเชือก หย่อนลงไปในรูบนท้องคนไข้ (LONG) (CAT02) | pitched | - | R35 | [C202.md](C202.md) |
+| C203 | ออกเดินทางไปข้ามทวีปแอนตาร์กติกา แต่ไม่ได้เหยียบทวีปนั้นสักก้าว (LONG) (CAT02) | pitched | - | R35 | [C203.md](C203.md) |
+| C204 | ถ้าคุณจมลงไปถึงก้นทะเลที่ลึกที่สุดในโลก เพื่อตามหามือถือ (LONG) (what-if trial) | picked | EDU-EP56-LONG | R35 | [C204.md](C204.md) |
+| C205 | กองทัพผี: ทหารที่ไปรบด้วยรถถังเป่าลม (LONG) (CAT02) | pitched | - | R35 | [C205.md](C205.md) |
+| C206 | คนขายเนื้อร้อยกว่ากิโล อ้างว่าเป็นลูกขุนนางผอมที่จมทะเล แล้วแม่ก็บอกว่า "ใช่" (LONG) (wild card) (CAT08) | pitched | - | R35 | [C206.md](C206.md) |
+| C207 | นักวิทยาศาสตร์จับเด็กมาเข้าค่าย เพื่อดูว่าสงครามเริ่มยังไง (LONG) (CAT04) | pitched | - | R35 | [C207.md](C207.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).

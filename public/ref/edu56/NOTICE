@@ -1,0 +1,28 @@
+EDU-EP56-LONG documentary insert photos (src/videos/edu-ep56/ref-cards56.ts). Card-sized JPEG copies of originals in the asset store
+(projects/edu/EDU/references/ref-photos/EP56_*), restored by `python3 -I scripts/store.py fetch edu-ep56`. Download approved by the user,
+2026-12-01. Page and direct-file URLs: scripts/edu-series/ep56/long/ref-photos.md. The credit lines also belong in the publish copy.
+All copies are resized to a long side of at most 1000 px; no colour change. CC BY-SA files are not cropped.
+
+P03a.jpg  HulloThere. CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
+          https://commons.wikimedia.org/wiki/File:Hatchetfish_bioluminescence.jpg
+P05a.jpg  NOAA Ocean Exploration, 2025 Beyond the Blue. Public domain.
+          https://oceanexplorer.noaa.gov/multimedia/lacey-siphonophore/
+P07a.jpg  Jamie Hall / NOAA. Public domain. https://commons.wikimedia.org/wiki/File:Krill_swarm.jpg
+P08a.jpg  Gabriel Barathieu. CC BY-SA 2.0 https://creativecommons.org/licenses/by-sa/2.0/
+          https://commons.wikimedia.org/wiki/File:Mother_and_baby_sperm_whale.jpg
+P09a.jpg  Andrew Butko. CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/
+          https://commons.wikimedia.org/wiki/File:%D0%A1%D0%B5%D0%B2%D0%B5%D1%80%D0%BD%D0%B0%D1%8F_%D1%86%D0%B5%D1%80%D0%B0%D0%BF%D0%B8%D1%8F_(cropped).jpg
+P11a.jpg  Ifremer (00401-51200). CC BY 4.0 https://creativecommons.org/licenses/by/4.0/  Changed: cropped to open water.
+          https://commons.wikimedia.org/wiki/File:Chemin%C3%A9e_hydrothermale_sous_une_pluie_de_neige_marine_(Ifremer_00401-51200).jpg
+P12a.jpg  NOAA National Marine Sanctuaries / OET. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/  Changed: sides cropped on screen.
+          https://commons.wikimedia.org/wiki/File:MBNMS_Whale_Fall_at_Davidson_Seamount_(49639154888).jpg
+P13a.jpg  Rouse et al. 2018, Zootaxa. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/  Changed: cropped from panel A.
+          https://commons.wikimedia.org/wiki/File:Osedax_packardorum_(10.11646-zootaxa.4377.4.1)_Figure_16.png
+P14a.jpg  Gerringer et al. 2017, Zootaxa. CC BY 3.0 https://creativecommons.org/licenses/by/3.0/  Whole figure; PNG converted to JPEG.
+          https://commons.wikimedia.org/wiki/File:Pseudoliparis_swirei.png
+P17a.jpg  Mountains in the Sea 2004, NOAA OE. CC BY 2.0 https://creativecommons.org/licenses/by/2.0/  Changed: black frame edge and sides cropped; rings added on screen.
+          https://commons.wikimedia.org/wiki/File:Strange_spoon_worm,_an_elegant_sea_pen,_a_stalked_crinoid,_and_two_xenophyophores_with_brittle_stars._New_England_Seamount_Chain._May_2004.jpg
+P18a.jpg  U.S. Navy photo NH 96797. Public domain.
+          https://commons.wikimedia.org/wiki/File:Bathyscaphe_Trieste_with_USS_Lewis_(DE-535)_over_the_Marianas_Trench,_23_January_1960_(NH_96797).jpg
+P15a.jpg  Daiju Azuma. CC BY-SA 2.5 https://creativecommons.org/licenses/by-sa/2.5/
+          https://commons.wikimedia.org/wiki/File:Hirondellea_gigas.jpg

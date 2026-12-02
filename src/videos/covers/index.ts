@@ -1,5 +1,6 @@
 import {coversVideo} from '../cover-overlay';
 import type {EpisodeVideos} from '../types';
+import {EDU56_COVER_STYLE, EDU56_COVERS} from './edu-ep56';
 import {EDU1_COVER_STYLE, EDU1_COVERS, EDU1_COVERS_V2} from './edu-ep01';
 import {EDU2_COVER_STYLE, EDU2_COVERS, EDU2_COVERS_V2} from './edu-ep02';
 import {EDU4_COVER_STYLE, EDU4_COVERS, EDU4_COVERS_V2} from './edu-ep04';
@@ -46,6 +47,7 @@ import {ZC2_COVER_STYLE, ZC2_COVERS} from './zombie-condo2';
 const covers: EpisodeVideos = {
   episode: 'covers',
   videos: [
+    coversVideo('EDU-EP56-LONG', EDU56_COVERS, EDU56_COVER_STYLE, 'long'),
     coversVideo('WDG-EP01-SHORT', WDG_COVERS, WDG_COVER_STYLE),
     coversVideo('EG-EP01-SHORT', EG_COVERS, EG_COVER_STYLE),
     coversVideo('ZCONDO2-SHORT-TH', ZC2_COVERS, ZC2_COVER_STYLE),

@@ -1,0 +1,30 @@
+{
+ "LF56-01": {
+  "hash": "efdf237a8b7b47df",
+  "result": "pass"
+ },
+ "LF56-02": {
+  "hash": "7a10e2c9d220a32f",
+  "result": "fail"
+ },
+ "LF56-03": {
+  "hash": "4d6923231f43368a",
+  "result": "pass"
+ },
+ "LF56-04": {
+  "hash": "3ab4bf342e5f2555",
+  "result": "fail"
+ },
+ "LF56-05": {
+  "hash": "b134b35238af9c2f",
+  "result": "pass"
+ },
+ "LF56-06": {
+  "hash": "176155edd51fe528",
+  "result": "pass"
+ },
+ "LF56-07": {
+  "hash": "99d2d8811747d9c9",
+  "result": "pass"
+ }
+}

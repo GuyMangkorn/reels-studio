@@ -121,6 +121,35 @@ test('computed staticFile paths bypass reuse when their inputs cannot be proven'
   } finally {f.dispose();}
 });
 
+test('ref photo cards keep reuse and a changed card photo changes the hash', () => {
+  const f = fixture();
+  try {
+    f.put('src/videos/ref-photo-card.tsx', "declare function staticFile(s:string):string; declare const Img: any; export const Card = ({card}: {card: {src: string}}) => <Img src={staticFile(card.src)} />;");
+    f.put('src/shared.ts', "import './videos/ref-photo-card';");
+    f.put('public/ref/ep/P01a.jpg', 'photo one');
+    const before = f.hash();
+    assert.notEqual(before, null, 'the scan accepts card.src in ref-photo-card.tsx');
+    f.put('public/ref/ep/P01a.jpg', 'photo two');
+    assert.notEqual(f.hash(), before, 'a changed card photo repaints');
+    f.put('src/shared.ts', "declare function staticFile(s:string):string; export const x = (card: {src: string}) => staticFile(card.src);");
+    assert.equal(f.hash(), null, 'the same call elsewhere still bypasses');
+  } finally {f.dispose();}
+});
+
+test('cover-overlay cover.image keeps reuse, the picture literal in the cover list is hashed', () => {
+  const f = fixture();
+  try {
+    f.put('src/videos/cover-overlay.tsx', "declare function staticFile(s:string):string; export const C = ({cover}: {cover: {image: string}}) => staticFile(cover.image);");
+    f.put('src/videos/covers/x.ts', "export const P2 = 'covers/p2.png';");
+    f.put('src/shared.ts', "import './videos/cover-overlay'; import './videos/covers/x';");
+    f.put('public/covers/p2.png', 'one');
+    const before = f.hash();
+    assert.notEqual(before, null);
+    f.put('public/covers/p2.png', 'two');
+    assert.notEqual(f.hash(), before);
+  } finally {f.dispose();}
+});
+
 test('cards kit pictures computed by cardTexture and animalTexture keep reuse; elsewhere they bypass it', () => {
   const body = "declare const Img: any; declare const cardTexture: any, animalTexture: any; export const a = <Img src={cardTexture({})}/>; export const b = <Img src={animalTexture({kind: 'cat'})}/>;";
   const f = fixture();

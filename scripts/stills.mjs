@@ -64,7 +64,9 @@ if (isMain) {
       for (const out of outputs.values()) fs.mkdirSync(path.dirname(out), {recursive: true});
       const composition = await selectComposition({serveUrl, id, inputProps, puppeteerInstance: browser, chromiumOptions});
       await renderStills({serveUrl, composition, inputProps, puppeteerInstance: browser, chromiumOptions, timeoutInMilliseconds: 180000,
-        frames: [...outputs.keys()], outputFor: (f) => outputs.get(f), onStill: (f) => console.log(outputs.get(f))});
+        frames: [...outputs.keys()], outputFor: (f) => outputs.get(f), onStill: (f) => console.log(outputs.get(f)),
+        // measured anchors that look and shot modules log as `LOOK<nn> <id> {...}` (grep them from the stills log)
+        onBrowserLog: (l) => { if (/^(LOOK|SHOT)\d/.test(l.text)) console.log(l.text); }});
     }
   } finally {
     await browser.close({silent: true});

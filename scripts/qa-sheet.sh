@@ -1,6 +1,6 @@
 #!/bin/sh
 # Agent-view sheet: downscale frames and tile them into one PNG, so an agent reads one small image instead of many full-size frames.
-# Usage: scripts/qa-sheet.sh OUT.png [--cols N] [--width PX] FRAME.png...   (defaults: 4 columns, 270 px per 9:16 tile; one frame = plain downscale)
+# Usage: scripts/qa-sheet.sh OUT.png [--cols N] [--width PX] [--landscape] FRAME.png...   (defaults: 4 columns, 270 px per 9:16 tile; one frame = plain downscale)
 # Not a replacement for Boss's labelled review contact sheets (docs/boss-asset-workflow.md#visual-and-runtime-qa-before-push).
 set -e
 out=$1; shift
@@ -9,6 +9,7 @@ while [ $# -gt 0 ]; do
   case $1 in
     --cols) cols=$2; shift 2 ;;
     --width) width=$2; shift 2 ;;
+    --landscape) landscape=1; shift ;;
     *) break ;;
   esac
 done
@@ -17,6 +18,7 @@ n=$#
 [ "$n" -lt "$cols" ] && cols=$n
 rows=$(( (n + cols - 1) / cols ))
 height=$(( width * 16 / 9 / 2 * 2 ))
+[ "${landscape:-0}" = 1 ] && height=$(( width * 9 / 16 / 2 * 2 ))   # 16:9 frames (Long): landscape tiles
 tmp=$(mktemp -d)
 trap 'rm -rf "$tmp"' EXIT
 i=0

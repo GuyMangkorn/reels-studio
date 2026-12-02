@@ -1,0 +1,242 @@
+{
+ "C01-S01@draft": {
+  "clip": "85392800436e8796+21af7965833762ec+ac620412c43319ba+a03f9affd6b7f843+8a447e15fea724f1+bf553b562ff00d62+69c386ca8c182369",
+  "hash": "85392800436e8796+21af7965833762ec+ac620412c43319ba+a03f9affd6b7f843+8a447e15fea724f1+bf553b562ff00d62+69c386ca8c182369",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C01-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C01-S02@draft": {
+  "clip": "69c386ca8c182369+d53008bbeeabedf7+c5a62a2a5eb01c97+68f864bd6f95a791+7f365df8a3c8f579+c40b082a206c9fd3+4dde2af96c3bc3b5+050cbf77095c005b+b105be6ae73e6e99",
+  "hash": "69c386ca8c182369+d53008bbeeabedf7+c5a62a2a5eb01c97+68f864bd6f95a791+7f365df8a3c8f579+c40b082a206c9fd3+4dde2af96c3bc3b5+050cbf77095c005b+b105be6ae73e6e99",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C01-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C01-S03@draft": {
+  "clip": "b105be6ae73e6e99+181bf58d9539d1e8+f0b15ad0ee7b4448+2133077aada63538+bf18a3945fcd69a3",
+  "hash": "b105be6ae73e6e99+181bf58d9539d1e8+f0b15ad0ee7b4448+2133077aada63538+bf18a3945fcd69a3",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C01-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C01-S04@draft": {
+  "clip": "bf18a3945fcd69a3+27362dbd12af51e8+b2e1bdccdb16e3c1+495c8b65824a4e24+06955831b3e4f2f9",
+  "hash": "bf18a3945fcd69a3+27362dbd12af51e8+b2e1bdccdb16e3c1+495c8b65824a4e24+06955831b3e4f2f9",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C01-S04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C02-S01@draft": {
+  "clip": "06955831b3e4f2f9+55dd701d7c09fa49+24e6d682a38d8ef7+a836a2280b3e1aac+f518ff747a376aa9",
+  "hash": "06955831b3e4f2f9+55dd701d7c09fa49+24e6d682a38d8ef7+a836a2280b3e1aac+f518ff747a376aa9",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C02-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C02-S02@draft": {
+  "clip": "f518ff747a376aa9+fdcca09afbee2edd+f46916ff8edcaa17+783d36ac839c63f1+65011dbe2feb19ca+d7f296edb3f2caa4+12abe676cc405f05+80828652333d9de5",
+  "hash": "f518ff747a376aa9+fdcca09afbee2edd+f46916ff8edcaa17+783d36ac839c63f1+65011dbe2feb19ca+d7f296edb3f2caa4+12abe676cc405f05+80828652333d9de5",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C02-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C02-S03@draft": {
+  "clip": "80828652333d9de5+1764cfd041fea656+9153e93fe72cec1c+0c9b26f34460ecd1+11339c0a7746c4c4",
+  "hash": "80828652333d9de5+1764cfd041fea656+9153e93fe72cec1c+0c9b26f34460ecd1+11339c0a7746c4c4",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C02-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C03-S01@draft": {
+  "clip": "11339c0a7746c4c4+b01f1189b806abf3+b2d6d6e2191cc43b+073d4d6d9ebdecba+dbfadbac5e9d7411+1f52d2565bb2ebb8",
+  "hash": "11339c0a7746c4c4+b01f1189b806abf3+b2d6d6e2191cc43b+073d4d6d9ebdecba+dbfadbac5e9d7411+1f52d2565bb2ebb8",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C03-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C03-S02@draft": {
+  "clip": "1f52d2565bb2ebb8+ec04ea04a0ba0a76+65dd7c905fcf7bc0+29588cac7eb9adaf+2a6632c2f9da4148+31120dfac96c4a08+cd78049a65aee409+43eaf35febcd9969",
+  "hash": "1f52d2565bb2ebb8+ec04ea04a0ba0a76+65dd7c905fcf7bc0+29588cac7eb9adaf+2a6632c2f9da4148+31120dfac96c4a08+cd78049a65aee409+43eaf35febcd9969",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C03-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C03-S03@draft": {
+  "clip": "43eaf35febcd9969+009b76da4aa1224b+93ccb54869e05832+4258198fbd9e683a+c2b12cf0b08e8218+cfd819bb21d5f74c",
+  "hash": "43eaf35febcd9969+009b76da4aa1224b+93ccb54869e05832+4258198fbd9e683a+c2b12cf0b08e8218+cfd819bb21d5f74c",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C03-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C04-S01@draft": {
+  "clip": "cfd819bb21d5f74c+3fd6afdfcac2e103+1d99be5aa0f4bd19+4defa3360b51a328+6da41cb64933579c+defc506ff74e3b56",
+  "hash": "cfd819bb21d5f74c+3fd6afdfcac2e103+1d99be5aa0f4bd19+4defa3360b51a328+6da41cb64933579c+defc506ff74e3b56",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C04-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C04-S02@draft": {
+  "clip": "defc506ff74e3b56+10ad8100dedf8e13+c4fdd48b59bbf2b3+e99f7594d4177f65+699b52f206235d6f",
+  "hash": "defc506ff74e3b56+10ad8100dedf8e13+c4fdd48b59bbf2b3+e99f7594d4177f65+699b52f206235d6f",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C04-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C04-S03@draft": {
+  "clip": "699b52f206235d6f+f21c34b2b2c16430+a1f33540685467af+9501f253636d6f8a",
+  "hash": "699b52f206235d6f+f21c34b2b2c16430+a1f33540685467af+9501f253636d6f8a",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C04-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C04-S04@draft": {
+  "clip": "9501f253636d6f8a+504bc0f406a44970+212454d99a5472a0+268c35f26149b9b9+67dbd4d242a3029e+0e7ed2a974ed6189",
+  "hash": "9501f253636d6f8a+504bc0f406a44970+212454d99a5472a0+268c35f26149b9b9+67dbd4d242a3029e+0e7ed2a974ed6189",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C04-S04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C04-S05@draft": {
+  "clip": "0e7ed2a974ed6189+2e54b283708430f4+75d7df772ed87432+1efee3f4be4196f1+45edf3b1de0dfd8c+6dbdacb4b34200ae+91ff8a42f3b99e10+13b2e47462fc696c",
+  "hash": "0e7ed2a974ed6189+2e54b283708430f4+75d7df772ed87432+1efee3f4be4196f1+45edf3b1de0dfd8c+6dbdacb4b34200ae+91ff8a42f3b99e10+13b2e47462fc696c",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C04-S05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C05-S01@draft": {
+  "clip": "13b2e47462fc696c+76ad1ad0b14334fa+eb665cfb02379a0f+0bb2ebd74a36df9e+7b0d889e6ed2d24d+3acbc98d48fbe6f0+29846766ec637d88+9035543c256d150e",
+  "hash": "13b2e47462fc696c+76ad1ad0b14334fa+eb665cfb02379a0f+0bb2ebd74a36df9e+7b0d889e6ed2d24d+3acbc98d48fbe6f0+29846766ec637d88+9035543c256d150e",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C05-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C05-S02@draft": {
+  "clip": "9035543c256d150e+8d91d7e7c3dc852d+8017120250384c6d+e2aad2d75fe1f0f1+d16e6e979b0aef44+66ec7ddc48afd2ec",
+  "hash": "9035543c256d150e+8d91d7e7c3dc852d+8017120250384c6d+e2aad2d75fe1f0f1+d16e6e979b0aef44+66ec7ddc48afd2ec",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C05-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C05-S03@draft": {
+  "clip": "66ec7ddc48afd2ec+7db9ba60f6f01210+00767ca4cfea010c+ff5a3d2ff5adfbe3+c538ebf1cddca997+0cf4bae31a418a27+eb1152f01b024ef5+7c1354f7f5574593+76f99f90fa5c94cd",
+  "hash": "66ec7ddc48afd2ec+7db9ba60f6f01210+00767ca4cfea010c+ff5a3d2ff5adfbe3+c538ebf1cddca997+0cf4bae31a418a27+eb1152f01b024ef5+7c1354f7f5574593+76f99f90fa5c94cd",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C05-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S01@draft": {
+  "clip": "76f99f90fa5c94cd+eeda61e9655cf154+8d668ee4fd3ee41a+604dc0052da40ff1+02af2942dac99490+2ef082bceee5c808+4d4ebd433fe4b5d1+52f5b32612f69a66",
+  "hash": "76f99f90fa5c94cd+eeda61e9655cf154+8d668ee4fd3ee41a+604dc0052da40ff1+02af2942dac99490+2ef082bceee5c808+4d4ebd433fe4b5d1+52f5b32612f69a66",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S01",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S02@draft": {
+  "clip": "52f5b32612f69a66+5bf5099805c02b10+ca3d86c07d41fa39+541007dd38450609+321ddc0b640fdc1e+1b7f3e4c445f1c40+18ff04fc93268a60+808bd4ea8446c852",
+  "hash": "52f5b32612f69a66+5bf5099805c02b10+ca3d86c07d41fa39+541007dd38450609+321ddc0b640fdc1e+1b7f3e4c445f1c40+18ff04fc93268a60+808bd4ea8446c852",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S02",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S03@draft": {
+  "clip": "808bd4ea8446c852+69bbe4f351c290ee+288b13ab3793b026+53bb891afaec20ac",
+  "hash": "808bd4ea8446c852+69bbe4f351c290ee+288b13ab3793b026+53bb891afaec20ac",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S03",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S04@draft": {
+  "clip": "53bb891afaec20ac+69a34cb707fcd59c+31151ba530ddb1cc+96b5b6f00167c6ed+e9c178a1e821f75b",
+  "hash": "53bb891afaec20ac+69a34cb707fcd59c+31151ba530ddb1cc+96b5b6f00167c6ed+e9c178a1e821f75b",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S04",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S05@draft": {
+  "clip": "e9c178a1e821f75b+7163250f7bc6a025+3624e93b9e7e9126+f1b4063a56ed7b7f+99dc3f29b8b7fe4a+4742810cd5b8eec1+2acd1c83481e79ff",
+  "hash": "e9c178a1e821f75b+7163250f7bc6a025+3624e93b9e7e9126+f1b4063a56ed7b7f+99dc3f29b8b7fe4a+4742810cd5b8eec1+2acd1c83481e79ff",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S05",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ },
+ "C06-S06@draft": {
+  "clip": "2acd1c83481e79ff+3ecd939d6f0825fa+c108ad393db5f4e6+9f44b5a33dae9c4c+7157be9aebb4f15b+61d0581a58d820f6+d1a03685c933134f+5eafa9536fde680a",
+  "hash": "2acd1c83481e79ff+3ecd939d6f0825fa+c108ad393db5f4e6+9f44b5a33dae9c4c+7157be9aebb4f15b+61d0581a58d820f6+d1a03685c933134f+5eafa9536fde680a",
+  "note": "default (round 2026-12-02)",
+  "rev": "EDU-EP56-ROWS-R5",
+  "shot": "C06-S06",
+  "stage": "draft",
+  "status": "ok",
+  "updatedAt": "2026-12-02T01:30:23Z"
+ }
+}
