@@ -6,7 +6,8 @@ import {blinkAmount, motionPose, pupilOffset, type MotionSpec} from '../src/phot
 
 test('photo kit manifest: every anchor lies inside its PNG', () => {
   for (const [id, a] of Object.entries(PHOTO_ANIMALS)) for (const [view, v] of Object.entries(a.views)) {
-    assert.ok(v && v.eyes.length > 0, `${id} ${view} has eyes`);
+    const allowsNoEyes = a.labels.tags.some(tag => tag === 'anatomical-model' || tag === 'prop');
+    assert.ok(v && (v.eyes.length > 0 || allowsNoEyes), `${id} ${view} has eyes or is a prop or anatomical model`);
     for (const e of v!.eyes) assert.ok(e.x - e.r >= 0 && e.x + e.r <= v!.w && e.y - e.r >= 0 && e.y + e.r <= v!.h && e.r > 0, `${id} ${view} eye`);
     if (v!.mouth) assert.ok(v!.mouth.x > 0 && v!.mouth.x < v!.w && v!.mouth.y > 0 && v!.mouth.y < v!.h, `${id} ${view} mouth`);
     assert.ok(v!.ground_y > 0 && v!.ground_y <= v!.h, `${id} ${view} ground`);

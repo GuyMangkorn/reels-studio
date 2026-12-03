@@ -23,6 +23,8 @@
 - [EP44 pineapple lessons](ep44-pineapple-lessons.md) — why the 76k top clip worked: own-tongue topic, frame-0 claim, no setup, opposites in one contest; two characters alone is not it (user, 2 Dec 2026)
 - [Edu free topic](edu-free-topic.md) — edu ideation: no category pick, ER08 not a gate at the pitch, hook judged at the script (user, 23 Nov 2026)
 - [What If trial slot](what-if-trial-slot.md) — edu ideation: at most one science-based What If concept in six, Boat sources each consequence; review after three posted (user, 23 Nov 2026)
+- [Nature channel direction](nature-channel-direction.md) — NAT-EP01 is a demo, not posted; true little-known animal facts, fun tone, hook with big cute eyes (user, 3 Dec 2026)
+- [Nature front view and talking mouth](nature-front-view-talking.md) — animals can face the viewer and talk (TalkingMouth kit demo); NAT-EP01 stays narrator-only (user, 3 Dec 2026)
 - [Plate-tickets trial ended](plate-tickets-trial-ended.md) — one Sonnet Boss pass per ticket cost ~3x on EDU-EP30; Boss builds in beat batches (user, 20 Nov 2026); boss pinned to Sonnet 5.5 (user, 1 Dec 2026)
 
 ## Dormant

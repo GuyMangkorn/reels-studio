@@ -63,9 +63,9 @@ ALIASES = {'ZCPAINT': 'ZCONDO'}  # composition ID prefix -> project folder, only
 # Channel folders under projects/ and publish/ (channels/README.md): edu and fiction are the two channels (fiction is written by the
 # reels-fiction repository, which shares this store), legacy holds
 # series made before the channels were split, shared holds material both channels use.
-CHANNELS = ('edu', 'fiction', 'legacy', 'shared')
+CHANNELS = ('edu', 'fiction', 'legacy', 'nature', 'shared')
 # Series (project folder) -> channel folder. A new series is added here before its first file is stored.
-SERIES = {'EDU': 'edu', 'KIT': 'shared', '_shared': 'shared',
+SERIES = {'EDU': 'edu', 'NAT': 'nature', 'KIT': 'shared', '_shared': 'shared',
           **{name: 'legacy' for name in ('ALVARENGA', 'BLOOP', 'CATBOX', 'EG', 'HANAKO', 'KSO', 'LAKENYOS', 'POOLDEPTH', 'SHIPWRECK',
                                          'WDG', 'WFOG', 'ZCONDO', 'ZCONDO2', '_legacy', '_unsorted')}}
 

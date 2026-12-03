@@ -1,0 +1,850 @@
+{
+ "deliverable": "NAT-EP01-SHORT",
+ "sceneSheets": "NAT-EP01-SHEETS-R1",
+ "video": "src/videos/nat-ep01",
+ "sources": [
+  "src/videos/nat-ep01",
+  "scripts/nature-series/ep01/short/sound-mix.py"
+ ],
+ "voice": {
+  "file": "out/nat-ep01/kore_full_r1.1.wav",
+  "speechLufs": -15.9,
+  "note": "unmixed, narration-first"
+ },
+ "cues": [
+  {
+   "cue": "A01-savanna",
+   "shot": "B00-SH01",
+   "frame": 0,
+   "brief": "Savanna: light warm wind in dry grass, a very far bird; low under the bed. Loops (12.5 s file, 1.5 s crossfade).",
+   "id": "nature_savanna-wind-grass_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M01-ostrich-bed",
+   "shot": "B00-SH01",
+   "frame": 0,
+   "brief": "Playful acoustic-cartoon bed starts at frame 0, mid energy, pizzicato + marimba + woodblock ~112 BPM; ducks under narration.",
+   "id": "bed_nat-ostrich-play-112_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S01-boing",
+   "shot": "B00-SH01",
+   "frame": 0,
+   "brief": "Rubbery boing (0.3 s) as the crying googly eyes pop on, close and dry: comic pity.",
+   "id": "comedy_googly-boing-ostrich_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S02-pop-a",
+   "shot": "B00-SH02",
+   "frame": 22,
+   "brief": "Tiny cork-like pop as trio band A forms (stack on \"สัตว์ 3 ตัว\").",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library file `comedy_cork-pok_01` (0.10 s, \"small round friendly cork pok\", SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry) matches the description (tiny soft round cork-like pop, instant attack, 0.15 s) as well as my own generation (`comedy_cork-pop-tiny_01`, 0.125 s, measured peak at 0 s, same decay): both start at the file head, end clean within 0.1 s, and the spectral shape is the same cork pop. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S03-pop-b",
+   "shot": "B00-SH02",
+   "frame": 32,
+   "brief": "Second tiny pop (band pop, l10).",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library file `comedy_cork-pok_01` (0.10 s, \"small round friendly cork pok\", SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry) matches the description (tiny soft round cork-like pop, instant attack, 0.15 s) as well as my own generation (`comedy_cork-pop-tiny_01`, 0.125 s, measured peak at 0 s, same decay): both start at the file head, end clean within 0.1 s, and the spectral shape is the same cork pop. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S04-pop-c",
+   "shot": "B00-SH02",
+   "frame": 42,
+   "brief": "Third tiny pop (band pop, l20).",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library file `comedy_cork-pok_01` (0.10 s, \"small round friendly cork pok\", SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry) matches the description (tiny soft round cork-like pop, instant attack, 0.15 s) as well as my own generation (`comedy_cork-pop-tiny_01`, 0.125 s, measured peak at 0 s, same decay): both start at the file head, end clean within 0.1 s, and the spectral shape is the same cork pop. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S05-deflate",
+   "shot": "B00-SH02",
+   "frame": 79,
+   "brief": "Soft deflate, a rubber toy losing air, on \"เสียของ\": the promise of a letdown.",
+   "id": "comedy_toy-deflate-soft_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S06-sparkle",
+   "shot": "B01-SH02",
+   "frame": 182,
+   "brief": "Gentle glassy sparkle-shimmer on the real eye (\"ตาคู่นี้\"): it is beautiful.",
+   "id": "reveal_glass-sparkle-eye_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S07-boing-2",
+   "shot": "B01-SH02",
+   "frame": 239,
+   "brief": "Boing as the googly eyes pop on \"ตาการ์ตูน\": the joke turns on.",
+   "id": "comedy_googly-boing-ostrich_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M02-ostrich-lift",
+   "shot": "B02-SH01",
+   "frame": 265,
+   "brief": "Bed begins to lift into a small proud swell for the biggest-land-eye gift (B02), strings rise under the pizzicato.",
+   "id": "bed_nat-ostrich-lift-112_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S08-fanfare",
+   "shot": "B02-SH02",
+   "frame": 316,
+   "brief": "Short proud fanfare, muted trumpet + marimba, 3 notes on \"ใหญ่ที่สุด\": pride.",
+   "id": "comedy_fanfare-proud-short_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S09-pingpong",
+   "shot": "B02-SH03",
+   "frame": 383,
+   "brief": "Glassy shimmer + three decreasing ping-pong bounces as the ball lands by the eyeball (l14, l20, l24 inside the file): playful, same size.",
+   "id": "foley_pingpong-land-bounces_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M03-pad-hold",
+   "shot": "B03-SH01",
+   "frame": 419,
+   "brief": "Near silence after the scratch: one very low sustained pad note only, under L06-L07 (\"the brain did not keep up\").",
+   "id": "bed_nat-low-pad-hold_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S10-scratch",
+   "shot": "B03-SH01",
+   "frame": 419,
+   "brief": "Record scratch on \"แต่…\": the turn; music cuts to the low pad at the same frame.",
+   "id": "comedy_record-scratch-short_01",
+   "origin": "library",
+   "fit": "Library file `comedy_record-scratch-short_01` (0.26 s, EDU-EP33, \"abrupt short record scratch as the record is stopped dead\") matches the description (short hand-stopped scratch, 0.35 s, ends in silence) as well as my generation (`comedy_record-scratch-short_02`, 0.29 s): attack inside 0.1 s of file start and ends at -30 dB by 0.25 s in both. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S11-set-down",
+   "shot": "B03-SH01",
+   "frame": 458,
+   "brief": "Small soft pop as the brain model drops in: modest.",
+   "id": "foley_foam-set-on-cloth_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S12-slide",
+   "shot": "B03-SH02",
+   "frame": 495,
+   "brief": "Tiny slide whoosh of the second eye.",
+   "id": "whoosh_slide-tiny-cloth_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S13-trombone",
+   "shot": "B03-SH02",
+   "frame": 531,
+   "brief": "Short muted sad-trombone deflate on \"ใหญ่กว่าสมอง\": the catch lands, sad-funny.",
+   "id": "comedy_sad-trombone-droop_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M04-ostrich-sad",
+   "shot": "B04-SH01",
+   "frame": 583,
+   "brief": "Bed returns quieter, sad-funny, slow minor pizzicato under the deadpan blink.",
+   "id": "bed_nat-ostrich-sad-112_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S14-plip",
+   "shot": "B04-SH01",
+   "frame": 657,
+   "brief": "Dry flat \"plip\" on the slow blink at \"มากกว่าสมอง\": deadpan.",
+   "id": "comedy_blink-plip-flat_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S15-whip-1",
+   "shot": "B04-SH01",
+   "frame": 672,
+   "brief": "Whip whoosh into the icy water (file peak 0.25 s in = whip centre g679).",
+   "id": "whoosh_whip-air-cut_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "A02-arctic-water",
+   "shot": "B05-SH01",
+   "frame": 679,
+   "brief": "Arctic water: soft muffled underwater rumble with slow bubbles; comes in on the whip centre.",
+   "id": "water_arctic-underwater-rumble_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M05-shark-cold",
+   "shot": "B05-SH01",
+   "frame": 683,
+   "brief": "Bed re-orchestrated cold and slow for the shark: low airy pad, slow plucks, the same motif at half speed (56 BPM).",
+   "id": "bed_nat-shark-cold-56_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S16-swim",
+   "shot": "B05-SH01",
+   "frame": 699,
+   "brief": "Low, slow swim swish as the shark drifts through: huge and slow.",
+   "id": "water_shark-swim-swish_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S17-boing-shark",
+   "shot": "B05-SH02",
+   "frame": 815,
+   "brief": "Lower, softer, muffled boing as the shark googly eyes pop on \"อยากได้\".",
+   "id": "comedy_googly-boing-shark_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M06-shark-swell",
+   "shot": "B06-SH01",
+   "frame": 850,
+   "brief": "Slow proud swell on \"oldest-living\" (strings rise to a held major chord); HARD STOP at g1052 (end of L12 speech), silence into the cut.",
+   "id": "bed_nat-shark-swell-56_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S18-tick",
+   "shot": "B06-SH02",
+   "frame": 1020,
+   "brief": "Soft warm tick as the \"~400\" sticker lands: an old, old age.",
+   "id": "ui_wood-tick-warm_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M07-shark-sad",
+   "shot": "B07-SH01",
+   "frame": 1073,
+   "brief": "Bed returns sadder after the planned silence: minor, slower pluck, cello sigh (84 BPM).",
+   "id": "bed_nat-shark-sad-84_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S19-pop-sticker",
+   "shot": "B07-SH02",
+   "frame": 1135,
+   "brief": "Tiny pop as the counter sticker lands.",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library file `comedy_cork-pok_01` (0.10 s, \"small round friendly cork pok\", SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry) matches the description (tiny soft round cork-like pop, instant attack, 0.15 s) as well as my own generation (`comedy_cork-pop-tiny_01`, 0.125 s, measured peak at 0 s, same decay): both start at the file head, end clean within 0.1 s, and the spectral shape is the same cork pop. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S20-kazoo",
+   "shot": "B07-SH02",
+   "frame": 1146,
+   "brief": "Long tired kazoo-like droop while the counter rolls to \"~150\": waiting forever (ends about g1189, counter lands g1182).",
+   "id": "comedy_kazoo-tired-droop_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S21-squish",
+   "shot": "B08-SH01",
+   "frame": 1265,
+   "brief": "Small wet squish as the copepod appears on the eye: ick, but small, no gore.",
+   "id": "foley_gummy-squish-small_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S22-blur",
+   "shot": "B08-SH02",
+   "frame": 1350,
+   "brief": "Soft blur whoosh on \"ไม่ค่อยชัด\": sight going soft.",
+   "id": "whoosh_blur-breath-swish_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S23-whip-2",
+   "shot": "B08-SH02",
+   "frame": 1374,
+   "brief": "Whip whoosh into the night (peak = whip centre g1381).",
+   "id": "whoosh_whip-air-cut_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "A03a-night",
+   "shot": "B09-SH01",
+   "frame": 1381,
+   "brief": "Night sand: still air, a few faint distant crickets, kept very low; nothing that implies the beetle hears stars.",
+   "id": "nature_night-sand-faint-crickets_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M08-beetle-space",
+   "shot": "B09-SH01",
+   "frame": 1385,
+   "brief": "Wide spacey bed for the beetle: airy pad, glassy bells, soft harp (56 BPM), same motif slow.",
+   "id": "bed_nat-beetle-space-56_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S24-pop-beetle",
+   "shot": "B09-SH01",
+   "frame": 1409,
+   "brief": "Tiny pop for the beetle googly eyes.",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library file `comedy_cork-pok_01` (0.10 s, \"small round friendly cork pok\", SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry) matches the description (tiny soft round cork-like pop, instant attack, 0.15 s) as well as my own generation (`comedy_cork-pop-tiny_01`, 0.125 s, measured peak at 0 s, same decay): both start at the file head, end clean within 0.1 s, and the spectral shape is the same cork pop. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S25-sweep",
+   "shot": "B09-SH02",
+   "frame": 1498,
+   "brief": "Rising airy sweep as the camera tilts up to the band, landing on its peak at g1520 (file peak about 0.75 s in): wonder.",
+   "id": "reveal_airy-sweep-galaxy_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M09-beetle-grow",
+   "shot": "B10-SH01",
+   "frame": 1552,
+   "brief": "Pad grows airy and grand under the beetle and the planetarium; biggest at the \"whole galaxy\" line (B11-SH01); CUT dead at g1872 on the record scratch.",
+   "id": "bed_nat-beetle-grow-56_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S26-twinkle",
+   "shot": "B10-SH02",
+   "frame": 1659,
+   "brief": "Faint distant glassy twinkle on \"ทางช้างเผือก\"; no cue that suggests hearing stars.",
+   "id": "reveal_twinkle-faint-glass_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "A04-dome",
+   "shot": "B10-SH03",
+   "frame": 1718,
+   "brief": "Small dry planetarium dome room tone with a slight echo replaces the night ambience (L20).",
+   "id": "room_planetarium-dome-tone_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S27-dome-hum",
+   "shot": "B10-SH03",
+   "frame": 1788,
+   "brief": "Soft low dome \"hum-on\", a projector warming up, as the projected band appears.",
+   "id": "electric_dome-hum-on_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "A03b-night",
+   "shot": "B11-SH01",
+   "frame": 1824,
+   "brief": "Night ambience returns very low and runs to the last frame; becomes the quiet room tone of the 1.2 s hold.",
+   "id": "nature_night-sand-faint-crickets_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S28-scratch-2",
+   "shot": "B11-SH02",
+   "frame": 1872,
+   "brief": "Record scratch as the music stops dead (g1872).",
+   "id": "comedy_record-scratch-short_01",
+   "origin": "library",
+   "fit": "Library file `comedy_record-scratch-short_01` (0.26 s, EDU-EP33, \"abrupt short record scratch as the record is stopped dead\") matches the description (short hand-stopped scratch, 0.35 s, ends in silence) as well as my generation (`comedy_record-scratch-short_02`, 0.29 s): attack inside 0.1 s of file start and ends at -30 dB by 0.25 s in both. Reused; mine stays filed as a spare."
+  },
+  {
+   "cue": "S29-roll",
+   "shot": "B11-SH02",
+   "frame": 1875,
+   "brief": "Rolling scrape loop of a dry fibrous ball on fine sand, small steady effort, very serious (4.3 s loop).",
+   "id": "foley_dung-ball-roll-sand_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S31-scuttle",
+   "shot": "B12-SH01",
+   "frame": 1963,
+   "brief": "Tiny six-legged scuttle on \"คู่แข่ง\": a rival.",
+   "id": "foley_beetle-scuttle-sand_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S30-roll-fast",
+   "shot": "B12-SH01",
+   "frame": 1968,
+   "brief": "Same scrape, faster from l20 as the rival nears (2.55 s loop).",
+   "id": "foley_dung-ball-roll-sand-fast_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "M10-pad-tail",
+   "shot": "B12-SH02",
+   "frame": 2024,
+   "brief": "Only a low pad tail under L23; dies by g2113 (0.5 s after the plop at g2098), no sting.",
+   "id": "bed_nat-pad-tail-end_01",
+   "origin": "generated"
+  },
+  {
+   "cue": "S32-plop",
+   "shot": "B12-SH02",
+   "frame": 2098,
+   "brief": "One soft wet plop on \"ก้อนเดียว\": the punchline; then the quiet hold, no sting.",
+   "id": "comedy_wet-plop-soft_01",
+   "origin": "generated"
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/nat-ep01/NAT-EP01-SHORT-draft-stem-v1.wav",
+   "reason": "stem baked by short/sound-mix.py from this sheet (Editor, W5.3)"
+  }
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/stems/voice.wav",
+   "bed": "out/stems/bed.wav",
+   "ambience": "out/stems/ambience.wav",
+   "texture": "out/stems/texture.wav",
+   "accent": "out/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B00",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.0,
+    "toSec": 3.67
+   },
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 3.67,
+    "toSec": 8.83
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 8.83,
+    "toSec": 13.87
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 13.87,
+    "toSec": 19.43
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 19.43,
+    "toSec": 22.63
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 22.63,
+    "toSec": 28.03
+   },
+   {
+    "beat": "B06",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 28.03,
+    "toSec": 35.47
+   },
+   {
+    "beat": "B07",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 35.47,
+    "toSec": 40.8
+   },
+   {
+    "beat": "B08",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 40.8,
+    "toSec": 46.03
+   },
+   {
+    "beat": "B09",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 46.03,
+    "toSec": 51.73
+   },
+   {
+    "beat": "B10",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 51.73,
+    "toSec": 60.8
+   },
+   {
+    "beat": "B11",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 60.8,
+    "toSec": 64.93
+   },
+   {
+    "beat": "B12",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 64.93,
+    "toSec": 70.63
+   },
+   {
+    "beat": "B00",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.0,
+    "toSec": 3.67
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 3.67,
+    "toSec": 8.83
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 8.83,
+    "toSec": 13.87
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 19.43,
+    "toSec": 22.53
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 22.77,
+    "toSec": 28.03
+   },
+   {
+    "beat": "B06",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 28.03,
+    "toSec": 35.07
+   },
+   {
+    "beat": "B07",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 35.77,
+    "toSec": 40.8
+   },
+   {
+    "beat": "B08",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 40.8,
+    "toSec": 46.03
+   },
+   {
+    "beat": "B09",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 46.17,
+    "toSec": 51.73
+   },
+   {
+    "beat": "B10",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 51.73,
+    "toSec": 60.8
+   },
+   {
+    "beat": "B11",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 60.8,
+    "toSec": 62.4
+   },
+   {
+    "beat": "B12",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 67.47,
+    "toSec": 70.63
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "peak",
+    "min": 30,
+    "fromSec": 13.97,
+    "toSec": 19.43,
+    "note": "EP08a drop: low pad only, silent or >= 30 under the voice"
+   },
+   {
+    "beat": "B00",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 0.0,
+    "toSec": 3.67
+   },
+   {
+    "beat": "B01",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 3.67,
+    "toSec": 8.83
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 8.83,
+    "toSec": 13.87
+   },
+   {
+    "beat": "B03",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 13.87,
+    "toSec": 19.43
+   },
+   {
+    "beat": "B04",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 19.43,
+    "toSec": 22.63
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 22.63,
+    "toSec": 28.03
+   },
+   {
+    "beat": "B06",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 28.03,
+    "toSec": 35.47
+   },
+   {
+    "beat": "B07",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 35.47,
+    "toSec": 40.8
+   },
+   {
+    "beat": "B08",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 40.8,
+    "toSec": 46.03
+   },
+   {
+    "beat": "B09",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 46.03,
+    "toSec": 51.73
+   },
+   {
+    "beat": "B10",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 51.73,
+    "toSec": 60.8
+   },
+   {
+    "beat": "B11",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 60.8,
+    "toSec": 64.93
+   },
+   {
+    "beat": "B12",
+    "layer": "ambience",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 64.93,
+    "toSec": 70.63
+   },
+   {
+    "beat": "B11",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 62.5,
+    "toSec": 64.93
+   },
+   {
+    "beat": "B12",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 64.93,
+    "toSec": 67.37
+   },
+   {
+    "beat": "B00",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 0,
+    "toSec": 3.7,
+    "min": 12
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 5.97,
+    "toSec": 8.47,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 10.43,
+    "toSec": 13.83,
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 13.87,
+    "toSec": 18.97,
+    "min": 12
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 21.8,
+    "toSec": 23.1,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 23.2,
+    "toSec": 27.97,
+    "min": 12
+   },
+   {
+    "beat": "B06",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 33.9,
+    "toSec": 34.17,
+    "min": 12
+   },
+   {
+    "beat": "B07",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 37.73,
+    "toSec": 39.77,
+    "min": 12
+   },
+   {
+    "beat": "B08",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 42.07,
+    "toSec": 46.5,
+    "min": 12
+   },
+   {
+    "beat": "B09",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 46.87,
+    "toSec": 51.6,
+    "min": 12
+   },
+   {
+    "beat": "B10",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 55.2,
+    "toSec": 61.1,
+    "min": 12
+   },
+   {
+    "beat": "B11",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 62.3,
+    "toSec": 62.77,
+    "min": 12
+   },
+   {
+    "beat": "B12",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 65.33,
+    "toSec": 70.3,
+    "min": 12
+   }
+  ]
+ }
+}

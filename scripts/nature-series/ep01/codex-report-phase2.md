@@ -1,0 +1,17 @@
+# NAT-EP01-SHORT Phase 2 image report
+
+Completed 2026-12-03 against the [Phase 2 image order](image-order.md). Each of the seven new views came from its own sheet and was cropped to a PNG with real alpha and a 2048 px long edge. The new animal views used both filed Phase 1 PNGs of the corresponding animal, with the role of each reference named in the generation prompt. Store paths are relative to `$REELS_STORE`. Check sheets show red eye rings and blue ground lines on mid-grey.
+
+| ID | Phase 2 store path | Check sheet | Observations |
+| --- | --- | --- | --- |
+| `ostrich` | `kits/photo/animals/ostrich/ostrich_front.png` | `out/photo-kit-check/ostrich.png` | Head, pink neck and grey-brown plumage match the Phase 1 female. Both eyes are visible, the beak is closed, and two toes per foot are visible. |
+| `shark-greenland` | `kits/photo/animals/shark-greenland/shark-greenland_side-R.png` | `out/photo-kit-check/shark-greenland.png` | The right flank retains the heavy silhouette, blunt muzzle and grey-brown mottling. Fine flank marks differ across sides. One small dark eye is visible, with no attached copepod. |
+| `beetle-dung` | `kits/photo/animals/beetle-dung/beetle-dung_side-R.png` | `out/photo-kit-check/beetle-dung.png` | The toothed shield, ridged black shell and clubbed antennae carry through. Three near-side legs read distinctly on grey and the far-side legs are hidden by the profile. Both eyes are marked, including the sliver of the far eye. The far eye and dark legs have less separation at small scale. |
+| `beetle-dung-roll` | `kits/photo/animals/beetle-dung-roll/beetle-dung-roll_side-R.png` | `out/photo-kit-check/beetle-dung-roll.png` | Six distinct legs with no merged silhouettes. Two serrated forelegs contact the ground line and four legs are raised to the rear. The nearer forefoot has a stylized claw fork. The far leg root is partly hidden by the shell. Both visible eye areas are marked. The cutout depicts the beetle alone. |
+| `ping-pong-ball` | `kits/photo/animals/ping-pong-ball/ping-pong-ball_front.png` | `out/photo-kit-check/ping-pong-ball.png` | Matte white, unmarked, with a subtle surface grain. |
+| `copepod-ommatokoita` | `kits/photo/animals/copepod-ommatokoita/copepod-ommatokoita_front.png` | `out/photo-kit-check/copepod-ommatokoita.png` | Pale hanging silhouette with two separate egg sacs and the attachment end at the top. Sensitivity is `mild`. The shot sets its scale relative to the shark's eye. |
+| `dung-ball` | `kits/photo/animals/dung-ball/dung-ball_front.png` | `out/photo-kit-check/dung-ball.png` | Rounded, dry and slightly irregular with embedded straw fibres. The shot sets scale relative to the beetle. |
+
+The first rolling attempt had five leg silhouettes and the first standing attempt had an extra apparent leg. Both were discarded before filing. The filed variants preserve the source animals' main visible features. Fine shell grain and lighting vary slightly across angles.
+
+Verified all seven store copies against `store.py use` cache copies generated with a temporary episode lock. Existing Phase 1 PNGs and manifest view measurements passed before-and-after comparisons. All seven check sheets were inspected. The [manifest](../../../src/photo/kit/animals.json) records the measured anchors. [The existing eye-anchor test](../../../tests/photo-kit.test.ts) now allows empty eyes on the `prop` tag alongside `anatomical-model`. All six photo-kit tests passed.
