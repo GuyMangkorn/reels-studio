@@ -1,0 +1,1235 @@
+{
+ "deliverable": "EDU-EP57-SHORT",
+ "sceneSheets": "EDU-EP57-BOARD-R2",
+ "voiceLock": "EDU-EP57-VOICE-R1",
+ "video": "src/videos/edu-ep57",
+ "sources": [
+  "src/videos/edu-ep57",
+  "scripts/edu-series/ep57/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1980,
+ "frameClock": "frame = composition frame; shotFrame = shot-local; src relative to public/. gainDb are starting values from each master with the voice at unity: one-shots by momentary maximum against a -15.0 LUFS speech momentary voice (voice track integrated -16.5, momentary max -11.3), beds, music and textures by integrated -16.5; targetDv = wanted LU under the voice; gainRamps = [composition frame, dB re gainDb], linear; endFrame = last frame the sound plays (music stops are hard cuts, no fade); one-shot heads are trimmed to the attack. Music and murmur are kept under the narration (narration first; character lines are dialogue).",
+ "listened": "no (measured picks only; nobody has heard any sound)",
+ "lockScript": "scripts/edu-series/ep57/lock-sounds.sh (not run: needs src/videos/edu-ep57)",
+ "cueCount": {
+  "cueEntries": 51,
+  "uniqueSounds": 45,
+  "generatedSounds": 43,
+  "librarySounds": 2
+ },
+ "cues": [
+  {
+   "cue": "B01-SH01-ice",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "A few ice cubes clinking and settling against the inside of a large metal bucket of water, bright and close, tiny metal ring, 1.0 s; the viewer feels the cold.",
+   "id": "water_ice-bucket-cubes-settle_01",
+   "origin": "generated",
+   "src": "sfx/water/water_ice-bucket-cubes-settle_01.wav",
+   "store": "library/sound/sfx/water/water_ice-bucket-cubes-settle_01.wav",
+   "listened": "no",
+   "gainDb": -14.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 32
+  },
+  {
+   "cue": "B01-SH01-drip",
+   "shot": "B01-SH01",
+   "frame": 18,
+   "shotFrame": 18,
+   "brief": "One condensation drop landing on the cloth, soft tick, 0.2 s.",
+   "id": "water_drip-cold-bucket-cloth_01",
+   "origin": "generated",
+   "src": "sfx/water/water_drip-cold-bucket-cloth_01.wav",
+   "store": "library/sound/sfx/water/water_drip-cold-bucket-cloth_01.wav",
+   "listened": "no",
+   "gainDb": -4.1,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 6
+  },
+  {
+   "cue": "B01-amb",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "Temple fair at dusk, outdoor and open: crowd murmur, far muffled bleed of another stage, generator hum, faint cicadas, now and then a far vendor call. Loops from f 0 to f 1415 (crossfade seam 1.5 s); up 3 dB over B01-SH03; 3 dB up over B04-SH01 (no music); out into BED-SIP at f 1415.",
+   "id": "city_temple-fair-dusk-murmur_01",
+   "origin": "generated",
+   "src": "audio/city/city_temple-fair-dusk-murmur_01.wav",
+   "store": "library/sound/ambience/city/city_temple-fair-dusk-murmur_01.wav",
+   "listened": "no",
+   "gainDb": -27.5,
+   "targetDv": 25,
+   "layer": "bed",
+   "durationFrames": 435,
+   "loop": true,
+   "gainRamps": [
+    [
+     0,
+     0
+    ],
+    [
+     90,
+     0
+    ],
+    [
+     98,
+     3
+    ],
+    [
+     230,
+     3
+    ],
+    [
+     240,
+     0
+    ],
+    [
+     1274,
+     0
+    ],
+    [
+     1284,
+     3
+    ],
+    [
+     1407,
+     3
+    ],
+    [
+     1415,
+     -40
+    ]
+   ],
+   "endFrame": 1415
+  },
+  {
+   "cue": "B01-SH03-pa",
+   "shot": "B01-SH03",
+   "frame": 94,
+   "shotFrame": 0,
+   "brief": "Cheap horn loudspeaker clicking on, crackle under the MC first words, short feedback squeal fading by local 9, outdoor, 1.0 s.",
+   "id": "electric_pa-horn-speaker-crackle_01",
+   "origin": "generated",
+   "src": "sfx/electric/electric_pa-horn-speaker-crackle_01.wav",
+   "store": "library/sound/sfx/electric/electric_pa-horn-speaker-crackle_01.wav",
+   "listened": "no",
+   "gainDb": -20.1,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 33
+  },
+  {
+   "cue": "B01-SH03-drum",
+   "shot": "B01-SH03",
+   "frame": 199,
+   "shotFrame": 105,
+   "brief": "Big glong yao and kick hit on \"เริ่ม!\" (DRUM-start), with PHIN-RACE entering on the same frame.",
+   "id": "impact_glong-kick-start-hit_01",
+   "origin": "generated",
+   "src": "sfx/impact/impact_glong-kick-start-hit_01.wav",
+   "store": "library/sound/sfx/impact/impact_glong-kick-start-hit_01.wav",
+   "listened": "no",
+   "gainDb": -12.3,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 27
+  },
+  {
+   "cue": "B01-SH03-cheer",
+   "shot": "B01-SH03",
+   "frame": 199,
+   "shotFrame": 105,
+   "brief": "Warm fair crowd cheering on \"เริ่ม!\", outdoor, 1.5 s.",
+   "id": "crowd_fair-cheer-warm_01",
+   "origin": "library",
+   "fit": "Small outdoor crowd warm wordless cheer, 1.7 s, tent, medium distance (EDU-EP44): the same event, wordless, warm, about the same length; a new generation would not differ on the description. Trim at 45 f.",
+   "src": "sfx/crowd/crowd_fair-cheer-warm_01.wav",
+   "store": "library/sound/sfx/crowd/crowd_fair-cheer-warm_01.wav",
+   "listened": "no",
+   "gainDb": -18.7,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 51
+  },
+  {
+   "cue": "B01-music-race1",
+   "shot": "B01-SH03",
+   "frame": 199,
+   "shotFrame": 105,
+   "brief": "PHIN-RACE (150 BPM) enters on the downbeat at \"เริ่ม!\" (f 199, clip start 0), plays to f 835; half level (-6 dB) from f 672 under the fact line L06 and the mouth insert.",
+   "id": "bed_mor-lam-phin-race-150_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_mor-lam-phin-race-150_01.wav",
+   "store": "library/sound/music/bed/bed_mor-lam-phin-race-150_01.wav",
+   "listened": "no",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 768,
+   "gainRamps": [
+    [
+     199,
+     0
+    ],
+    [
+     668,
+     0
+    ],
+    [
+     676,
+     -6
+    ],
+    [
+     835,
+     -6
+    ]
+   ],
+   "endFrame": 835,
+   "segment": "clip 0.0 s onward, 636 f of the 768 f clip"
+  },
+  {
+   "cue": "B01-SH04-bell",
+   "shot": "B01-SH04",
+   "frame": 234,
+   "shotFrame": 4,
+   "brief": "One strike of a brass boxing ring bell on \"ฝั่งซ้าย\", bright, short metallic ring with outdoor air, 1.2 s.",
+   "id": "impact_ring-bell-single_01",
+   "origin": "generated",
+   "src": "sfx/impact/impact_ring-bell-single_01.wav",
+   "store": "library/sound/sfx/impact/impact_ring-bell-single_01.wav",
+   "listened": "no",
+   "gainDb": -18.2,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 39
+  },
+  {
+   "cue": "B01-SH06-slosh",
+   "shot": "B01-SH06",
+   "frame": 438,
+   "shotFrame": 12,
+   "brief": "Water sloshing in a plastic dipper as it is raised, a few drops back into the bucket, 0.5 s (the file is 0.88 s; its tail stays under the laugh).",
+   "id": "water_dipper-slosh-raise_01",
+   "origin": "generated",
+   "src": "sfx/water/water_dipper-slosh-raise_01.wav",
+   "store": "library/sound/sfx/water/water_dipper-slosh-raise_01.wav",
+   "listened": "no",
+   "gainDb": -12.9,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 27
+  },
+  {
+   "cue": "B02-SH01-glug-a",
+   "shot": "B02-SH01",
+   "frame": 557,
+   "shotFrame": 17,
+   "brief": "Big wet cartoon-sized gulp of water, close, 0.3 s.",
+   "id": "water_gulp-big-cartoon_01",
+   "origin": "generated",
+   "src": "sfx/water/water_gulp-big-cartoon_01.wav",
+   "store": "library/sound/sfx/water/water_gulp-big-cartoon_01.wav",
+   "listened": "no",
+   "gainDb": -15.6,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 15
+  },
+  {
+   "cue": "B02-SH01-glug-b",
+   "shot": "B02-SH01",
+   "frame": 569,
+   "shotFrame": 29,
+   "brief": "Second big wet gulp, 0.3 s.",
+   "id": "water_gulp-big-cartoon_02",
+   "origin": "generated",
+   "src": "sfx/water/water_gulp-big-cartoon_02.wav",
+   "store": "library/sound/sfx/water/water_gulp-big-cartoon_02.wav",
+   "listened": "no",
+   "gainDb": -15.1,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 15
+  },
+  {
+   "cue": "B02-SH01-ahh",
+   "shot": "B02-SH01",
+   "frame": 584,
+   "shotFrame": 44,
+   "brief": "A cool airy breath of relief with a faint icy shimmer, 0.7 s.",
+   "id": "comedy_cool-breath-icy-shimmer_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_cool-breath-icy-shimmer_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cool-breath-icy-shimmer_01.wav",
+   "listened": "no",
+   "gainDb": -13.9,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 26
+  },
+  {
+   "cue": "B02-SH01-sizzle1",
+   "shot": "B02-SH01",
+   "frame": 631,
+   "shotFrame": 91,
+   "brief": "Grill sizzle creeping back in, low; loops (0.8 s seam) from f 631 to f 835 and fades into the mouth bed.",
+   "id": "room_grill-sizzle-low_01",
+   "origin": "generated",
+   "src": "audio/room/room_grill-sizzle-low_01.wav",
+   "store": "library/sound/ambience/room/room_grill-sizzle-low_01.wav",
+   "listened": "no",
+   "gainDb": -29.5,
+   "targetDv": 28,
+   "layer": "sfx",
+   "durationFrames": 156,
+   "loop": true,
+   "gainRamps": [
+    [
+     631,
+     -12
+    ],
+    [
+     660,
+     0
+    ],
+    [
+     835,
+     0
+    ]
+   ],
+   "endFrame": 835
+  },
+  {
+   "cue": "B02-SH02-whoosh",
+   "shot": "B02-SH02",
+   "frame": 691,
+   "shotFrame": 19,
+   "brief": "Soft warm air whoosh rushing inward, 0.5 s, ending on the cut (f 706).",
+   "id": "whoosh_warm-air-inward_01",
+   "origin": "generated",
+   "src": "sfx/whoosh/whoosh_warm-air-inward_01.wav",
+   "store": "library/sound/sfx/whoosh/whoosh_warm-air-inward_01.wav",
+   "listened": "no",
+   "gainDb": -14.7,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 17
+  },
+  {
+   "cue": "B02-SH03-mouth",
+   "shot": "B02-SH03",
+   "frame": 706,
+   "shotFrame": 0,
+   "brief": "BED-MOUTH: soft close wet room tone with a faint oily crackle, f 706 to f 835 (loop not needed; 7.2 s file).",
+   "id": "room_mouth-inside-wet-hush_01",
+   "origin": "generated",
+   "src": "audio/room/room_mouth-inside-wet-hush_01.wav",
+   "store": "library/sound/ambience/room/room_mouth-inside-wet-hush_01.wav",
+   "listened": "no",
+   "gainDb": -24.1,
+   "targetDv": 24,
+   "layer": "bed",
+   "durationFrames": 216,
+   "loop": true,
+   "gainRamps": [
+    [
+     706,
+     -30
+    ],
+    [
+     712,
+     0
+    ],
+    [
+     829,
+     0
+    ],
+    [
+     835,
+     -30
+    ]
+   ],
+   "endFrame": 835
+  },
+  {
+   "cue": "B02-SH03-bead",
+   "shot": "B02-SH03",
+   "frame": 706,
+   "shotFrame": 0,
+   "brief": "Tiny oily sizzle crackle like oil in a warm pan, very close, steady and low, 4.3 s (129 f) from f 706; keeps going under the wave (clip 150 f, Editor trims at f 835).",
+   "id": "foley_oil-beads-sizzle-close_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_oil-beads-sizzle-close_01.wav",
+   "store": "library/sound/sfx/foley/foley_oil-beads-sizzle-close_01.wav",
+   "listened": "no",
+   "gainDb": -16.0,
+   "targetDv": 24,
+   "layer": "sfx",
+   "durationFrames": 150,
+   "endFrame": 835
+  },
+  {
+   "cue": "B02-SH03-wave",
+   "shot": "B02-SH03",
+   "frame": 746,
+   "shotFrame": 40,
+   "brief": "Bright clean rush of water sweeping left to right across a small space, 1.3 s (to local 79), plain not comic.",
+   "id": "water_rush-sweep-mouth_01",
+   "origin": "generated",
+   "src": "sfx/water/water_rush-sweep-mouth_01.wav",
+   "store": "library/sound/sfx/water/water_rush-sweep-mouth_01.wav",
+   "listened": "no",
+   "gainDb": -14.3,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 44
+  },
+  {
+   "cue": "B03-music-hot",
+   "shot": "B03-SH01",
+   "frame": 835,
+   "shotFrame": 0,
+   "brief": "PHIN-HOT (158 BPM, higher phin octave, claps) from f 835; ducks 10 dB at f 1013 under the music box; hard stop at f 1157 where PHIN-RACE re-enters.",
+   "id": "bed_mor-lam-phin-hot-158_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_mor-lam-phin-hot-158_01.wav",
+   "store": "library/sound/music/bed/bed_mor-lam-phin-hot-158_01.wav",
+   "listened": "no",
+   "gainDb": -21.5,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 330,
+   "gainRamps": [
+    [
+     835,
+     0
+    ],
+    [
+     1009,
+     0
+    ],
+    [
+     1017,
+     -10
+    ],
+    [
+     1157,
+     -10
+    ]
+   ],
+   "endFrame": 1157,
+   "segment": "clip 0.0 s onward, 322 f of the 330 f clip"
+  },
+  {
+   "cue": "B03-SH01-dunk1",
+   "shot": "B03-SH01",
+   "frame": 895,
+   "shotFrame": 60,
+   "brief": "Plastic dipper plunging into ice water: hollow clunk, slosh, ice knocking the metal, 0.3 s (one file per cue).",
+   "id": "water_dipper-dunk-ice_01",
+   "origin": "generated",
+   "src": "sfx/water/water_dipper-dunk-ice_01.wav",
+   "store": "library/sound/sfx/water/water_dipper-dunk-ice_01.wav",
+   "listened": "no",
+   "gainDb": -4.6,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 12
+  },
+  {
+   "cue": "B03-SH01-gulp1",
+   "shot": "B03-SH01",
+   "frame": 901,
+   "shotFrame": 66,
+   "brief": "A quick gulp, 0.25 s (one file per cue).",
+   "id": "water_gulp-quick_01",
+   "origin": "generated",
+   "src": "sfx/water/water_gulp-quick_01.wav",
+   "store": "library/sound/sfx/water/water_gulp-quick_01.wav",
+   "listened": "no",
+   "gainDb": -9.6,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 8
+  },
+  {
+   "cue": "B03-SH01-dunk2",
+   "shot": "B03-SH01",
+   "frame": 910,
+   "shotFrame": 75,
+   "brief": "Plastic dipper plunging into ice water: hollow clunk, slosh, ice knocking the metal, 0.3 s (one file per cue).",
+   "id": "water_dipper-dunk-ice_02",
+   "origin": "generated",
+   "src": "sfx/water/water_dipper-dunk-ice_02.wav",
+   "store": "library/sound/sfx/water/water_dipper-dunk-ice_02.wav",
+   "listened": "no",
+   "gainDb": -4.2,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 11
+  },
+  {
+   "cue": "B03-SH01-gulp2",
+   "shot": "B03-SH01",
+   "frame": 916,
+   "shotFrame": 81,
+   "brief": "A quick gulp, 0.25 s (one file per cue).",
+   "id": "water_gulp-quick_02",
+   "origin": "generated",
+   "src": "sfx/water/water_gulp-quick_02.wav",
+   "store": "library/sound/sfx/water/water_gulp-quick_02.wav",
+   "listened": "no",
+   "gainDb": -11.5,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 8
+  },
+  {
+   "cue": "B03-SH01-dunk3",
+   "shot": "B03-SH01",
+   "frame": 925,
+   "shotFrame": 90,
+   "brief": "Plastic dipper plunging into ice water: hollow clunk, slosh, ice knocking the metal, 0.3 s (one file per cue).",
+   "id": "water_dipper-dunk-ice_03",
+   "origin": "generated",
+   "src": "sfx/water/water_dipper-dunk-ice_03.wav",
+   "store": "library/sound/sfx/water/water_dipper-dunk-ice_03.wav",
+   "listened": "no",
+   "gainDb": -4.3,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9
+  },
+  {
+   "cue": "B03-SH01-gulp3",
+   "shot": "B03-SH01",
+   "frame": 931,
+   "shotFrame": 96,
+   "brief": "A quick gulp, 0.25 s (one file per cue).",
+   "id": "water_gulp-quick_03",
+   "origin": "generated",
+   "src": "sfx/water/water_gulp-quick_03.wav",
+   "store": "library/sound/sfx/water/water_gulp-quick_03.wav",
+   "listened": "no",
+   "gainDb": -10.8,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 7
+  },
+  {
+   "cue": "B03-SH01-sizzle2",
+   "shot": "B03-SH01",
+   "frame": 835,
+   "shotFrame": 0,
+   "brief": "Grill sizzle one step louder than SIZZLE-1, f 835 to f 1013, low (-6 dB) under B03-SH02 and out by f 1157.",
+   "id": "room_grill-sizzle-busy_01",
+   "origin": "generated",
+   "src": "audio/room/room_grill-sizzle-busy_01.wav",
+   "store": "library/sound/ambience/room/room_grill-sizzle-busy_01.wav",
+   "listened": "no",
+   "gainDb": -25.3,
+   "targetDv": 24,
+   "layer": "sfx",
+   "durationFrames": 360,
+   "gainRamps": [
+    [
+     835,
+     0
+    ],
+    [
+     941,
+     0
+    ],
+    [
+     945,
+     -6
+    ],
+    [
+     1150,
+     -6
+    ],
+    [
+     1157,
+     -30
+    ]
+   ],
+   "endFrame": 1157
+  },
+  {
+   "cue": "B03-SH02-kettle",
+   "shot": "B03-SH02",
+   "frame": 972,
+   "shotFrame": 31,
+   "brief": "Stovetop kettle whistle rising to a shrill peak and cut short, 0.8 s = 24 f.",
+   "id": "comedy_kettle-whistle-shrill_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_kettle-whistle-shrill_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_kettle-whistle-shrill_01.wav",
+   "listened": "no",
+   "gainDb": -16.1,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 24
+  },
+  {
+   "cue": "B03-SH02-steam-a",
+   "shot": "B03-SH02",
+   "frame": 972,
+   "shotFrame": 31,
+   "brief": "Short hissy steam puff, 0.3 s.",
+   "id": "comedy_steam-puff-short_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_steam-puff-short_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_steam-puff-short_01.wav",
+   "listened": "no",
+   "gainDb": -14.8,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 11
+  },
+  {
+   "cue": "B03-SH02-steam-b",
+   "shot": "B03-SH02",
+   "frame": 984,
+   "shotFrame": 43,
+   "brief": "Second short steam puff, 0.3 s.",
+   "id": "comedy_steam-puff-short_02",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_steam-puff-short_02.wav",
+   "store": "library/sound/sfx/comedy/comedy_steam-puff-short_02.wav",
+   "listened": "no",
+   "gainDb": -13.4,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 10
+  },
+  {
+   "cue": "B03-SH02-fan",
+   "shot": "B03-SH02",
+   "frame": 941,
+   "shotFrame": 0,
+   "brief": "Soft air flaps of the fan, about 3 per second, f 941 to f 1013 (72 f of the 90 f clip).",
+   "id": "foley_fan-flaps-steady_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_fan-flaps-steady_01.wav",
+   "store": "library/sound/sfx/foley/foley_fan-flaps-steady_01.wav",
+   "listened": "no",
+   "gainDb": -14.3,
+   "targetDv": 24,
+   "layer": "sfx",
+   "durationFrames": 90,
+   "endFrame": 1013
+  },
+  {
+   "cue": "B03-SH03-musicbox",
+   "shot": "B03-SH03",
+   "frame": 1013,
+   "shotFrame": 0,
+   "brief": "MUSICBOX-YAI: light cosy music-box lilt in a lazy waltz, 4.8 s (144 f), warm; PHIN-HOT ducks under it.",
+   "id": "bed_music-box-waltz-soap_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_music-box-waltz-soap_01.wav",
+   "store": "library/sound/music/bed/bed_music-box-waltz-soap_01.wav",
+   "listened": "no",
+   "gainDb": -21.5,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 144
+  },
+  {
+   "cue": "B03-SH03-rice",
+   "shot": "B03-SH03",
+   "frame": 1051,
+   "shotFrame": 38,
+   "brief": "Soft sticky rice pressed in fingers, very close, 0.4 s.",
+   "id": "foley_rice-squish-soft_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_rice-squish-soft_01.wav",
+   "store": "library/sound/sfx/foley/foley_rice-squish-soft_01.wav",
+   "listened": "no",
+   "gainDb": -11.9,
+   "targetDv": 17,
+   "layer": "accent",
+   "durationFrames": 15
+  },
+  {
+   "cue": "B03-SH03-sip",
+   "shot": "B03-SH03",
+   "frame": 1083,
+   "shotFrame": 70,
+   "brief": "A small polite sip through a straw, 0.5 s (file 0.33 s).",
+   "id": "foley_straw-sip-polite_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_straw-sip-polite_01.wav",
+   "store": "library/sound/sfx/foley/foley_straw-sip-polite_01.wav",
+   "listened": "no",
+   "gainDb": -17.2,
+   "targetDv": 17,
+   "layer": "accent",
+   "durationFrames": 10
+  },
+  {
+   "cue": "B03-SH03-steam",
+   "shot": "B03-SH03",
+   "frame": 1113,
+   "shotFrame": 100,
+   "brief": "Faint steam puff from the left side, local 100 (Editor pans left).",
+   "id": "comedy_steam-puff-short_02",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_steam-puff-short_02.wav",
+   "store": "library/sound/sfx/comedy/comedy_steam-puff-short_02.wav",
+   "listened": "no",
+   "gainDb": -22.4,
+   "targetDv": 24,
+   "layer": "accent",
+   "durationFrames": 10,
+   "pan": "left"
+  },
+  {
+   "cue": "B03-music-race2",
+   "shot": "B03-SH04",
+   "frame": 1157,
+   "shotFrame": 0,
+   "brief": "PHIN-RACE back from clip 0.0 s at f 1157 (as B02, base level); DEAD STOP (no tail, no fade): the cut f 1284 as Film wrote. Suggestion for Editor: stop at local 117 = f 1274 (about 0.36 s of music plays after L10 ends at local 116); the choice is Editors and by ear.",
+   "id": "bed_mor-lam-phin-race-150_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_mor-lam-phin-race-150_01.wav",
+   "store": "library/sound/music/bed/bed_mor-lam-phin-race-150_01.wav",
+   "listened": "no",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 768,
+   "gainRamps": [
+    [
+     1157,
+     0
+    ],
+    [
+     1284,
+     0
+    ]
+   ],
+   "endFrame": 1284,
+   "suggestedEndFrame": 1274
+  },
+  {
+   "cue": "B03-SH04-slosh",
+   "shot": "B03-SH04",
+   "frame": 1197,
+   "shotFrame": 40,
+   "brief": "Water slopping in the held-out dipper, a few drops into the bucket (the same file as B01-SH06-slosh).",
+   "id": "water_dipper-slosh-raise_01",
+   "origin": "generated",
+   "src": "sfx/water/water_dipper-slosh-raise_01.wav",
+   "store": "library/sound/sfx/water/water_dipper-slosh-raise_01.wav",
+   "listened": "no",
+   "gainDb": -11.9,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 27
+  },
+  {
+   "cue": "B04-SH01-chew",
+   "shot": "B04-SH01",
+   "frame": 1284,
+   "shotFrame": 0,
+   "brief": "Slow soft chewing of sticky rice, very close, dry and calm, from f 1284 to f 1415 (131 f of the 150 f clip).",
+   "id": "foley_chew-rice-slow_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_chew-rice-slow_01.wav",
+   "store": "library/sound/sfx/foley/foley_chew-rice-slow_01.wav",
+   "listened": "no",
+   "gainDb": -14.0,
+   "targetDv": 22,
+   "layer": "sfx",
+   "durationFrames": 150,
+   "endFrame": 1415
+  },
+  {
+   "cue": "B04-SH01-drips",
+   "shot": "B04-SH01",
+   "frame": 1287,
+   "shotFrame": 3,
+   "brief": "Single water drops falling from the dipper into the bucket, small hollow plink, one every 12 frames: local 3, 15, 27 ... 123 (11 hits).",
+   "id": "water_drip-dipper-bucket_01",
+   "origin": "generated",
+   "src": "sfx/water/water_drip-dipper-bucket_01.wav",
+   "store": "library/sound/sfx/water/water_drip-dipper-bucket_01.wav",
+   "listened": "no",
+   "gainDb": -8.2,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 11,
+   "repeatEveryFrames": 12,
+   "repeatCount": 11,
+   "frames": [
+    1287,
+    1299,
+    1311,
+    1323,
+    1335,
+    1347,
+    1359,
+    1371,
+    1383,
+    1395,
+    1407
+   ]
+  },
+  {
+   "cue": "B04-SH02-bedsip",
+   "shot": "B04-SH02",
+   "frame": 1415,
+   "shotFrame": 0,
+   "brief": "BED-SIP: near quiet, the fair murmur far and low, f 1415 to f 1554 (loops, 0.6 s seam).",
+   "id": "city_fair-far-murmur-quiet_01",
+   "origin": "generated",
+   "src": "audio/city/city_fair-far-murmur-quiet_01.wav",
+   "store": "library/sound/ambience/city/city_fair-far-murmur-quiet_01.wav",
+   "listened": "no",
+   "gainDb": -28.4,
+   "targetDv": 26,
+   "layer": "bed",
+   "durationFrames": 162,
+   "loop": true,
+   "gainRamps": [
+    [
+     1415,
+     -30
+    ],
+    [
+     1423,
+     0
+    ],
+    [
+     1546,
+     0
+    ],
+    [
+     1554,
+     -30
+    ]
+   ],
+   "endFrame": 1554
+  },
+  {
+   "cue": "B04-SH02-pad",
+   "shot": "B04-SH02",
+   "frame": 1415,
+   "shotFrame": 0,
+   "brief": "PAD-FACT: warm clean synth pad, one soft chord, slow attack, 4.6 s (139 f) across B04-SH02 and B04-SH03; resolves at f 1548 (end of L12).",
+   "id": "bed_warm-pad-fact-chord_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_warm-pad-fact-chord_01.wav",
+   "store": "library/sound/music/bed/bed_warm-pad-fact-chord_01.wav",
+   "listened": "no",
+   "gainDb": -21.3,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 138,
+   "endFrame": 1554
+  },
+  {
+   "cue": "B04-SH04-whoosh",
+   "shot": "B04-SH04",
+   "frame": 1560,
+   "shotFrame": 6,
+   "brief": "Quick air whoosh as Mike lunges, 0.4 s.",
+   "id": "whoosh_whip-pan-swish_01",
+   "origin": "library",
+   "fit": "Quick airy whip-pan swish, soft attack, clean end, 0.35 s: the same length, attack and character as the lunge whoosh described (0.4 s quick air whoosh), nothing to differ on.",
+   "src": "sfx/whoosh/whoosh_whip-pan-swish_01.wav",
+   "store": "library/sound/sfx/whoosh/whoosh_whip-pan-swish_01.wav",
+   "listened": "no",
+   "gainDb": -20.0,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 11
+  },
+  {
+   "cue": "B04-SH04-clatter",
+   "shot": "B04-SH04",
+   "frame": 1564,
+   "shotFrame": 10,
+   "brief": "A plastic dipper bouncing twice on a cloth-covered table, light and hollow, 0.4 s (file 0.6 s).",
+   "id": "foley_plastic-dipper-clatter-cloth_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_plastic-dipper-clatter-cloth_01.wav",
+   "store": "library/sound/sfx/foley/foley_plastic-dipper-clatter-cloth_01.wav",
+   "listened": "no",
+   "gainDb": -8.5,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 18
+  },
+  {
+   "cue": "B04-SH05-slurp",
+   "shot": "B04-SH05",
+   "frame": 1691,
+   "shotFrame": 60,
+   "brief": "A long loud slurp through a straw from a small carton ending in an empty-box gurgle, close; Film: 18 f, the last 13 f run over the cut under L15. The file is 0.81 s (24 f): Editor fades it by f 1708 if it clashes with \"พริกสามเม็ด\" (onset f 1700).",
+   "id": "foley_straw-slurp-long-carton_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_straw-slurp-long-carton_01.wav",
+   "store": "library/sound/sfx/foley/foley_straw-slurp-long-carton_01.wav",
+   "listened": "no",
+   "gainDb": -15.6,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 25
+  },
+  {
+   "cue": "B05-music-race3",
+   "shot": "B05-SH01",
+   "frame": 1696,
+   "shotFrame": 0,
+   "brief": "PHIN-RACE back from clip 0.0 s at f 1696 (fast), under L15 and L16; stops dead (hard cut, no fade) at f 1872 on the cut into B05-SH03 (music drops out at local 0).",
+   "id": "bed_mor-lam-phin-race-150_01",
+   "origin": "generated",
+   "src": "audio/bed/bed_mor-lam-phin-race-150_01.wav",
+   "store": "library/sound/music/bed/bed_mor-lam-phin-race-150_01.wav",
+   "listened": "no",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 768,
+   "gainRamps": [
+    [
+     1696,
+     0
+    ],
+    [
+     1872,
+     0
+    ]
+   ],
+   "endFrame": 1872
+  },
+  {
+   "cue": "B05-SH01-ice",
+   "shot": "B05-SH01",
+   "frame": 1740,
+   "shotFrame": 44,
+   "brief": "A single ice cube sliding and clattering round the bottom of a big empty metal bucket, hollow and ringing, 1.3 s = 39 f.",
+   "id": "water_ice-rattle-empty-bucket_01",
+   "origin": "generated",
+   "src": "sfx/water/water_ice-rattle-empty-bucket_01.wav",
+   "store": "library/sound/sfx/water/water_ice-rattle-empty-bucket_01.wav",
+   "listened": "no",
+   "gainDb": -17.2,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 39
+  },
+  {
+   "cue": "B05-SH02-pa",
+   "shot": "B05-SH02",
+   "frame": 1780,
+   "shotFrame": 0,
+   "brief": "Short PA crackle (first 0.4 s of the file, 12 f, Editor fades at local 12).",
+   "id": "electric_pa-horn-speaker-crackle_01",
+   "origin": "generated",
+   "src": "sfx/electric/electric_pa-horn-speaker-crackle_01.wav",
+   "store": "library/sound/sfx/electric/electric_pa-horn-speaker-crackle_01.wav",
+   "listened": "no",
+   "gainDb": -22.1,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 12
+  },
+  {
+   "cue": "B05-SH02-bell",
+   "shot": "B05-SH02",
+   "frame": 1832,
+   "shotFrame": 52,
+   "brief": "The brass ring bell struck three times fast, ding-ding-ding, outdoor, 1.5 s (45 f; the tail runs 5 f past the cut).",
+   "id": "impact_ring-bell-triple_01",
+   "origin": "generated",
+   "src": "sfx/impact/impact_ring-bell-triple_01.wav",
+   "store": "library/sound/sfx/impact/impact_ring-bell-triple_01.wav",
+   "listened": "no",
+   "gainDb": -16.3,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 47
+  },
+  {
+   "cue": "B05-SH02-cheer",
+   "shot": "B05-SH02",
+   "frame": 1841,
+   "shotFrame": 61,
+   "brief": "Warm fair crowd cheer on \"ชนะ!\", outdoor.",
+   "id": "crowd_fair-cheer-warm_01",
+   "origin": "library",
+   "fit": "Same file as the start cheer: small outdoor crowd warm wordless cheer 1.7 s; a win cheer from the same fair crowd needs the same sound, and a repeat of one crowd matches the story. Runs to the cut and past it by about 1 s (into B05-SH03, under \"ทองเป็นของยายทอง\"; Editor fades it by f 1890 for the voice).",
+   "src": "sfx/crowd/crowd_fair-cheer-warm_01.wav",
+   "store": "library/sound/sfx/crowd/crowd_fair-cheer-warm_01.wav",
+   "listened": "no",
+   "gainDb": -18.7,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 51
+  },
+  {
+   "cue": "B05-SH03-chain",
+   "shot": "B05-SH03",
+   "frame": 1884,
+   "shotFrame": 12,
+   "brief": "A fine gold chain settling with a tiny bright jingle, 0.4 s.",
+   "id": "foley_gold-chain-settle_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_gold-chain-settle_01.wav",
+   "store": "library/sound/sfx/foley/foley_gold-chain-settle_01.wav",
+   "listened": "no",
+   "gainDb": -17.0,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 16
+  },
+  {
+   "cue": "B05-SH03-swish",
+   "shot": "B05-SH03",
+   "frame": 1908,
+   "shotFrame": 36,
+   "brief": "Soft cardboard swish as the box leaves her hand, 0.25 s.",
+   "id": "foley_carton-lob-swish_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_carton-lob-swish_01.wav",
+   "store": "library/sound/sfx/foley/foley_carton-lob-swish_01.wav",
+   "listened": "no",
+   "gainDb": -10.1,
+   "targetDv": 17,
+   "layer": "accent",
+   "durationFrames": 8
+  },
+  {
+   "cue": "B05-SH04-catch",
+   "shot": "B05-SH04",
+   "frame": 1918,
+   "shotFrame": 8,
+   "brief": "A small cardboard carton caught in two hands, soft papery tap, 0.2 s.",
+   "id": "foley_carton-catch-tap_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_carton-catch-tap_01.wav",
+   "store": "library/sound/sfx/foley/foley_carton-catch-tap_01.wav",
+   "listened": "no",
+   "gainDb": -5.8,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 9
+  },
+  {
+   "cue": "B05-SH04-sting",
+   "shot": "B05-SH04",
+   "frame": 1966,
+   "shotFrame": 56,
+   "brief": "Tiny sad straw slurp (two pulls) on \"กล่อง\", close and dry, ending exactly on the last frame f 1979: starts at f 1966 (local 56) and is 14 f long; nothing after the cut (UT15).",
+   "id": "foley_straw-slurp-sad-sting_02",
+   "origin": "generated",
+   "src": "sfx/foley/foley_straw-slurp-sad-sting_02.wav",
+   "store": "library/sound/sfx/foley/foley_straw-slurp-sad-sting_02.wav",
+   "listened": "no",
+   "gainDb": -3.9,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 14
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/edu/EDU-EP57-SHORT-draft-stem-v1.wav",
+   "reason": "Editor mix output: the cue sheet's sounds baked to one stem (scripts/edu-series/ep57/short/sound-mix.py)"
+  }
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/stems/voice.wav",
+   "bed": "out/stems/bed.wav",
+   "accent": "out/stems/accent.wav",
+   "sfx": "out/stems/sfx.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 0,
+    "toSec": 18.0,
+    "min": 15
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 0,
+    "toSec": 18.0,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 0,
+    "toSec": 18.0,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 18.0,
+    "toSec": 27.83,
+    "min": 15
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 18.0,
+    "toSec": 27.83,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B02",
+    "layer": "sfx",
+    "when": "speech",
+    "fromSec": 18.0,
+    "toSec": 27.83,
+    "min": 18
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 18.0,
+    "toSec": 27.83,
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 27.83,
+    "toSec": 42.8,
+    "min": 15
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 27.83,
+    "toSec": 42.8,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B03",
+    "layer": "sfx",
+    "when": "speech",
+    "fromSec": 27.83,
+    "toSec": 42.8,
+    "min": 18
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 27.83,
+    "toSec": 42.8,
+    "min": 12
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 42.8,
+    "toSec": 56.53,
+    "min": 15
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 47.17,
+    "toSec": 51.8,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B04",
+    "layer": "sfx",
+    "when": "speech",
+    "fromSec": 42.8,
+    "toSec": 56.53,
+    "min": 18
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 42.8,
+    "toSec": 56.53,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "fromSec": 56.53,
+    "toSec": 66.01,
+    "min": 15
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 56.53,
+    "toSec": 62.4,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 56.53,
+    "toSec": 66.01,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 65.5,
+    "toSec": 66.01,
+    "min": -6,
+    "max": 3,
+    "cue": "B05-SH04-sting"
+   }
+  ]
+ },
+ "estimatedLevels": {
+  "note": "Clips under 0.4 s are too short for a 400 ms meter: their gainDb come from clip RMS (+2.3 dB stereo, window-corrected), an estimate; Editor/mix-levels.py corrects them.",
+  "ids": [
+   "comedy_steam-puff-short_01",
+   "comedy_steam-puff-short_02",
+   "foley_carton-catch-tap_01",
+   "foley_carton-lob-swish_01",
+   "foley_straw-sip-polite_01",
+   "water_dipper-dunk-ice_01",
+   "water_dipper-dunk-ice_02",
+   "water_dipper-dunk-ice_03",
+   "water_drip-cold-bucket-cloth_01",
+   "water_drip-dipper-bucket_01",
+   "water_gulp-quick_01",
+   "water_gulp-quick_02",
+   "water_gulp-quick_03",
+   "whoosh_whip-pan-swish_01"
+  ]
+ },
+ "selection": "Candidates measured (duration, onset, peak time, tail, event count, end level) from 3-4 variations per cue; picks recorded in the library sidecars (prompt, seed). No candidate offered to the user yet: the prominent cue is the start (B01-SH03 drum + PHIN-RACE v1-v3 in library/sound/_raw/ep57-phin-race_v?.wav) and the ending sting (ep57-slurp-sting_v1-v4)."
+}

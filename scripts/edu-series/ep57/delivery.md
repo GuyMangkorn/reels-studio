@@ -15,7 +15,7 @@ Review: fast lane
 
 | Deliverable | Stage / Next owner |
 | --- | --- |
-| EDU-EP57-SHORT | W3.1 look frames / Film+Boss |
+| EDU-EP57-SHORT | W5.1 done (BOARD-R2 ready-for-dev, ROWS-R2 timed, page pending) / W5.2 Boss; W5.2s done (Ton, [sound-cues.json](sound-cues.json) on BOARD-R2, 51 cue entries) / Editor |
 
 ## Taken for the user
 
@@ -25,3 +25,6 @@ Review: fast lane
 - Script approved at R2 (user, structured question, 2026-12-03): `EDU-EP57-SCRIPT-R1` as written, new title above (Boat R01: the pitch title "ถึงยิ่งเผ็ด" is unsupported and is not posted); L11 kept as written (Boat O04 optional, not taken). Fact-check `EDU-EP57-FACTCHECK-R1`: ready-for-storyboard.
 - Storyboard page (W2.3, 2026-12-03): https://claude.ai/artifact/TCxmiAP5diFbDP2V2mSwW2 (slug `d4392819-a51c-47ed-9236-f1f183699df3`, version `1796267174-cd19`, scene sheet `EDU-EP57-BOARD-R1`, rows `EDU-EP57-ROWS-R1`, 22 shots, 5 questions). Capabilities `{"db": {}}`; verdicts live in its db under `reviews/<shot ID>@<stage>`; read with `scripts/storyboard-page/verdicts.py --pull`. Not shared; private to the owner.
 - Storyboard R2 (user, chat, 2026-12-03): "ผ่านหมด". The page db holds 22/22 shots `ok` on the board tab (rev `EDU-EP57-ROWS-R1`, all written 03:07:31 UTC, the accept-all button); no per-question answers are stored. Taken for the user, as Film recommended: Q1 Mike's size judged at the look frame (no new rig field yet), Q2 boxing-ring set, Q3 ending toss and sip on "กล่อง", Q4 same kit Yai with new outfit, Q5 two equal glasses then the milk box as a trophy. Say so if any of these was meant differently.
+- Look lock and RV (user, structured question, 2026-12-03): pace **1.00**; look frames v7 (`projects/edu/EDU/looks/ep57/v7/`) passed; Mike seated read slim (shoulder 0.52 and 0.72 both fail), so he **stands at the start of B01-SH03** next to the 1.95 m cooler, no new rig field. Boss measured: bucket 0.73 m (rim 1.45 m), B01-SH05 camera line must read pos y 1.45; seated head tops Mike 1.60 m, Yai 1.45 m. Open for Film: caption-band luma fails on RING and MOUTH (outline caption reads; Editor CaptionShade or accept), cooler colour, crowd z.
+- Voice lock (user, structured question, 2026-12-03): `EDU-EP57-VOICE-R1`, Kore narrator + Puck (MC), Fenrir (Mike), Gacrux (Yai), x1.00, **66.01 s** (projection limit 63.0 s exceeded by 3.0 s; user chose to accept 66 s; Shorts may run 60–120 s). Dialogue 46.7 % of speech time (ER16 trial range 30–40 %, noted). Open by ear: L13 'ยาย' and L05 gulps flagged by Whisper. Audio `projects/edu/EDU/voice/ep57/`.
+- Draft page (W5.3, 2026-12-03): same artifact https://claude.ai/artifact/TCxmiAP5diFbDP2V2mSwW2, version `1796274900-9262`, rows `EDU-EP57-ROWS-R2` with draft cut `out/EDU-EP57-SHORT/draft/EDU-EP57-SHORT_A_fade.mp4` (540x960, 66.00 s). Viewer check: 21/22 pass, B05-SH03 (FX02) fixed after. Open M flags FX03–FX08 in short/fixlist.md go to the R3 round. FX01 sting closed (2.8 dV; unlistened).

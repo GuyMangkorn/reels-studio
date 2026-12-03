@@ -1,0 +1,49 @@
+#!/bin/sh
+# Lock every EDU-EP57-SHORT sound for the episode. Run from the repo root once src/videos/edu-ep57 exists.
+set -e
+[ -d src/videos/edu-ep57 ] || { echo "create src/videos/edu-ep57 first"; exit 1; }
+python3 -I scripts/store.py use library/sound/sfx/water/water_ice-bucket-cubes-settle_01.wav public/sfx/water/water_ice-bucket-cubes-settle_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_drip-cold-bucket-cloth_01.wav public/sfx/water/water_drip-cold-bucket-cloth_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/ambience/city/city_temple-fair-dusk-murmur_01.wav public/audio/city/city_temple-fair-dusk-murmur_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/electric/electric_pa-horn-speaker-crackle_01.wav public/sfx/electric/electric_pa-horn-speaker-crackle_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/impact/impact_glong-kick-start-hit_01.wav public/sfx/impact/impact_glong-kick-start-hit_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/crowd/crowd_fair-cheer-warm_01.wav public/sfx/crowd/crowd_fair-cheer-warm_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/music/bed/bed_mor-lam-phin-race-150_01.wav public/audio/bed/bed_mor-lam-phin-race-150_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/impact/impact_ring-bell-single_01.wav public/sfx/impact/impact_ring-bell-single_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_dipper-slosh-raise_01.wav public/sfx/water/water_dipper-slosh-raise_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_gulp-big-cartoon_01.wav public/sfx/water/water_gulp-big-cartoon_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_gulp-big-cartoon_02.wav public/sfx/water/water_gulp-big-cartoon_02.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_cool-breath-icy-shimmer_01.wav public/sfx/comedy/comedy_cool-breath-icy-shimmer_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/ambience/room/room_grill-sizzle-low_01.wav public/audio/room/room_grill-sizzle-low_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/whoosh/whoosh_warm-air-inward_01.wav public/sfx/whoosh/whoosh_warm-air-inward_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/ambience/room/room_mouth-inside-wet-hush_01.wav public/audio/room/room_mouth-inside-wet-hush_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_oil-beads-sizzle-close_01.wav public/sfx/foley/foley_oil-beads-sizzle-close_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_rush-sweep-mouth_01.wav public/sfx/water/water_rush-sweep-mouth_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/music/bed/bed_mor-lam-phin-hot-158_01.wav public/audio/bed/bed_mor-lam-phin-hot-158_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_dipper-dunk-ice_01.wav public/sfx/water/water_dipper-dunk-ice_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_gulp-quick_01.wav public/sfx/water/water_gulp-quick_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_dipper-dunk-ice_02.wav public/sfx/water/water_dipper-dunk-ice_02.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_gulp-quick_02.wav public/sfx/water/water_gulp-quick_02.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_dipper-dunk-ice_03.wav public/sfx/water/water_dipper-dunk-ice_03.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_gulp-quick_03.wav public/sfx/water/water_gulp-quick_03.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/ambience/room/room_grill-sizzle-busy_01.wav public/audio/room/room_grill-sizzle-busy_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_kettle-whistle-shrill_01.wav public/sfx/comedy/comedy_kettle-whistle-shrill_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_steam-puff-short_01.wav public/sfx/comedy/comedy_steam-puff-short_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/comedy/comedy_steam-puff-short_02.wav public/sfx/comedy/comedy_steam-puff-short_02.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_fan-flaps-steady_01.wav public/sfx/foley/foley_fan-flaps-steady_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/music/bed/bed_music-box-waltz-soap_01.wav public/audio/bed/bed_music-box-waltz-soap_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_rice-squish-soft_01.wav public/sfx/foley/foley_rice-squish-soft_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_straw-sip-polite_01.wav public/sfx/foley/foley_straw-sip-polite_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_chew-rice-slow_01.wav public/sfx/foley/foley_chew-rice-slow_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_drip-dipper-bucket_01.wav public/sfx/water/water_drip-dipper-bucket_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/ambience/city/city_fair-far-murmur-quiet_01.wav public/audio/city/city_fair-far-murmur-quiet_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/music/bed/bed_warm-pad-fact-chord_01.wav public/audio/bed/bed_warm-pad-fact-chord_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/whoosh/whoosh_whip-pan-swish_01.wav public/sfx/whoosh/whoosh_whip-pan-swish_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_plastic-dipper-clatter-cloth_01.wav public/sfx/foley/foley_plastic-dipper-clatter-cloth_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_straw-slurp-long-carton_01.wav public/sfx/foley/foley_straw-slurp-long-carton_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/water/water_ice-rattle-empty-bucket_01.wav public/sfx/water/water_ice-rattle-empty-bucket_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/impact/impact_ring-bell-triple_01.wav public/sfx/impact/impact_ring-bell-triple_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_gold-chain-settle_01.wav public/sfx/foley/foley_gold-chain-settle_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_carton-lob-swish_01.wav public/sfx/foley/foley_carton-lob-swish_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_carton-catch-tap_01.wav public/sfx/foley/foley_carton-catch-tap_01.wav --episode edu-ep57
+python3 -I scripts/store.py use library/sound/sfx/foley/foley_straw-slurp-sad-sting_02.wav public/sfx/foley/foley_straw-slurp-sad-sting_02.wav --episode edu-ep57
