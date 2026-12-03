@@ -715,3 +715,11 @@ Painted plate and sheet IDs (`S02-SH01`, `KSO-LF01`, `ZCPAINT-R26-A`, …) are l
 - Real-photo insert candidates (2026-12-01, Boat, `EDU-EP56-REFPHOTOS-R1`): [ref-photos.md](../scripts/edu-series/ep56/long/ref-photos.md) (licensed photo candidates by subject and line, NOT FOUND list, licence questions; nothing downloaded, awaits user approval).
 - Real-photo cards (B2-08, Boss, 2026-12-01): card data [ref-cards56.ts](../src/videos/edu-ep56/ref-cards56.ts) (RC01–RC15, anchored by narration line), shared card [ref-photo-card.tsx](../src/videos/ref-photo-card.tsx), photos under `public/ref/edu56/` ([NOTICE](../public/ref/edu56/NOTICE), [lock](../src/videos/edu-ep56/assets.lock.json)), notes [boss-ref-card.md](../scripts/edu-series/ep56/build-notes/boss-ref-card.md)
 
+
+## EDU EP57 — plain water loses to one box of milk (chilli contest)
+
+- Concept [C208](../scripts/edu-series/concepts/C208.md) (round R36, with C209–C213); records: [delivery.md](../scripts/edu-series/ep57/delivery.md), [task.md](../scripts/edu-series/ep57/task.md).
+- Research (W1.1, Boat, `EDU-EP57-RESEARCH-R1`): [research.md](../scripts/edu-series/ep57/research.md) (capsaicin, milk vs water lab study; the pitched "water makes it hotter" premise is unsupported).
+- Short (Preaw, 2026-12-03): [hook-options.md](../scripts/edu-series/ep57/short/hook-options.md) (`EDU-EP57-HOOKS-R1`, H1), [script.md](../scripts/edu-series/ep57/short/script.md) (`EDU-EP57-SCRIPT-R1`), [script-notes.md](../scripts/edu-series/ep57/short/script-notes.md).
+- Fact-check (W1.3, Boat): [fact-check.md](../scripts/edu-series/ep57/short/fact-check.md) (`EDU-EP57-FACTCHECK-R1`, `ready-for-storyboard`).
+- Film (W2.1, 2026-12-03): [film-brief.md](../scripts/edu-series/ep57/short/film-brief.md) (`EDU-EP57-BRIEF-R1`), [storyboard.md](../scripts/edu-series/ep57/short/storyboard.md) (`EDU-EP57-BOARD-R1`, 22 shots in [shots/](../scripts/edu-series/ep57/short/shots/B01-SH01.md)), rows [review-rows.json](../scripts/edu-series/ep57/short/review-rows.json) (`EDU-EP57-ROWS-R1`).
