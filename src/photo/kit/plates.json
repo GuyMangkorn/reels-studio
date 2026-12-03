@@ -1,1 +1,151 @@
-{}
+{
+  "savanna-day": {
+    "file": "photo-kit/plates/savanna-day.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Sunlit African savanna with a distant acacia",
+      "th": "ทุ่งสะวันนาแอฟริกายามแดดจัด มีต้นอะคาเซียอยู่ไกล ๆ"
+    },
+    "habitat": "grassland",
+    "time": "day",
+    "weather": "clear",
+    "camera": "eye-level",
+    "mood": "bright",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "savanna",
+      "acacia",
+      "gold-grass"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep01/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP01-SHORT"
+    ]
+  },
+  "arctic-deep-blue": {
+    "file": "photo-kit/plates/arctic-deep-blue.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Cold Arctic water column with light shafts and a dim rocky slope",
+      "th": "มวลน้ำเย็นในอาร์กติก มีลำแสงส่องลงมาและลาดหินสลัว"
+    },
+    "habitat": "deep-sea",
+    "time": "n/a",
+    "weather": "n/a",
+    "camera": "underwater",
+    "mood": "calm",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "ocean",
+      "arctic",
+      "teal",
+      "light-shafts"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep01/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP01-SHORT"
+    ]
+  },
+  "night-sky-sand": {
+    "file": "photo-kit/plates/night-sky-sand.png",
+    "w": 1440,
+    "h": 3200,
+    "description": {
+      "en": "Milky Way above pale sand and low dry grass at night",
+      "th": "ทางช้างเผือกเหนือพื้นทรายสีอ่อนและหญ้าแห้งเตี้ยยามค่ำคืน"
+    },
+    "habitat": "grassland",
+    "time": "night",
+    "weather": "clear",
+    "camera": "macro-ground",
+    "mood": "calm",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "savanna",
+      "sand",
+      "milky-way",
+      "tall"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep01/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP01-SHORT"
+    ]
+  },
+  "night-sky-sand-arch": {
+    "file": "photo-kit/plates/night-sky-sand-arch.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Milky Way arch rising from the right horizon above pale sand and sparse dry grass",
+      "th": "ทางช้างเผือกโค้งขึ้นจากขอบฟ้าด้านขวาเหนือพื้นทรายสีอ่อนและหญ้าแห้งประปราย"
+    },
+    "habitat": "grassland",
+    "time": "night",
+    "weather": "clear",
+    "camera": "macro-ground",
+    "mood": "calm",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "savanna",
+      "sand",
+      "milky-way",
+      "arch"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep01/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP01-SHORT"
+    ]
+  },
+  "planetarium-dome": {
+    "file": "photo-kit/plates/planetarium-dome.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Planetarium dome with a projected Milky Way and a circular sand arena",
+      "th": "โดมท้องฟ้าจำลองฉายทางช้างเผือก มีลานทรายวงกลม"
+    },
+    "habitat": "lab",
+    "time": "night",
+    "weather": "n/a",
+    "camera": "eye-level",
+    "mood": "calm",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "planetarium",
+      "indoor",
+      "milky-way",
+      "arena"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep01/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP01-SHORT"
+    ]
+  }
+}

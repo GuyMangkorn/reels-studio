@@ -5,7 +5,7 @@ Concept index for the `nature` channel ([channel](../../../channels/nature/chann
 | ID | Theme | Animals | Status |
 | --- | --- | --- | --- |
 | [NAT-C01](NAT-C01_cruelest-fates.md) | Cruelest fates — สัตว์ 3 ตัวที่ธรรมชาติใจร้ายที่สุด | octopus mother, periodical cicada, male deep-sea anglerfish | pitched (R1, 2 Dec 2026) |
-| [NAT-C02](NAT-C02_wasted-superpowers.md) | Wasted superpowers — สัตว์ 3 ตัวที่ได้พลังเทพ แต่ใช้แบบเสียของ | ostrich, Greenland shark, dung beetle | pitched (R1, 2 Dec 2026) |
+| [NAT-C02](NAT-C02_wasted-superpowers.md) | Wasted superpowers — สัตว์ 3 ตัวที่ได้พลังเทพ แต่ใช้แบบเสียของ | ostrich, Greenland shark, dung beetle | **picked** for NAT-EP01 (user, 2 Dec 2026) |
 | [NAT-C03](NAT-C03_cute-animals-poop.md) | Cute animals, uncute poop — สัตว์น่ารัก 3 ตัว กับเรื่องอึที่ไม่น่ารักเลย | koala, three-toed sloth, Adélie penguin | pitched (R1, 2 Dec 2026) |
 | [NAT-C04](NAT-C04_hardest-parenthood.md) | Hardest way to have a baby — สัตว์ 3 ตัวที่มีลูกยากที่สุดในโลก | giraffe, kiwi, reed warbler raising a cuckoo | pitched (R1, 2 Dec 2026) |
 | [NAT-C05](NAT-C05_natures-liars.md) | Nature's best liars — สัตว์ 3 ตัวที่ขี้โกงที่สุดในธรรมชาติ | orchid mantis, *Photuris* firefly, eastern hognose snake | pitched (R1, 2 Dec 2026) |

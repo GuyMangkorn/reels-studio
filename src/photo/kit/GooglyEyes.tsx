@@ -11,8 +11,10 @@ export type GooglyEyesProps = {
   eyes: PhotoEye[];
   /** Pupil direction, x/y in -1..1 (+x screen right, +y down); a function of the frame to animate it. */
   look?: Look | ((frame: number) => Look);
-  /** Frames at which a blink starts (about 6 frames each). */
+  /** Frames at which a blink starts (6 frames each unless `blinkFrames` is set). */
   blink?: readonly number[];
+  /** Blink length in frames (default 6; a slow blink is 12): closes over a third, shut 1 frame, then opens. */
+  blinkFrames?: number;
   mood?: EyeMood;
   /** Multiplies the eye diameter (default 2.4 × the real eye radius). */
   scale?: number;
@@ -60,15 +62,16 @@ const Tears = ({R, sw, outer, frame, phase}: {R: number; sw: number; outer: numb
  * Cartoon googly eyes over a photo animal's real eyes, in that view's PNG pixel space: render inside an SVG whose
  * viewBox is the PNG (PhotoAnimal does this), so the eyes follow every move and scale of the animal.
  */
-export const GooglyEyes = ({eyes, look = {x: 0, y: 0}, blink = [], mood = 'normal', scale = 1, frame: frameProp}: GooglyEyesProps) => {
+export const GooglyEyes = ({eyes, look = {x: 0, y: 0}, blink = [], blinkFrames = 6, mood = 'normal', scale = 1, frame: frameProp}: GooglyEyesProps) => {
   const current = useCurrentFrame();
   const uid = useId().replace(/[^a-zA-Z0-9_-]/g, '');
   const frame = frameProp ?? current;
   const m = MOOD[mood];
   const lk = typeof look === 'function' ? look(frame) : look;
   const off = pupilOffset({x: lk.x, y: Math.min(1, lk.y + m.drop)});
-  const shut = blinkAmount(blink, frame);
+  const shut = blinkAmount(blink, frame, blinkFrames);
   const tearsOn = mood === 'crying';
+  if (scale <= 0.001) return null;
   const cx0 = eyes.reduce((s, e) => s + e.x, 0) / Math.max(1, eyes.length);
   return <g>
     {eyes.map((e, i) => {

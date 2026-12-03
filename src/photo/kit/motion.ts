@@ -5,6 +5,8 @@
 
 export type MotionSpec =
   | 'idle' | 'push-in' | 'hop' | 'shake'
+  /** Pendulum sway: `deg` either side at `hz` (about the PhotoAnimal pivot). */
+  | {type: 'sway'; deg?: number; hz?: number; phase?: number}
   | {type: 'idle'; period?: number; amount?: number}
   /** Slow camera zoom from 1 to `to` between frames `from` and `until` (eased), about the face. */
   | {type: 'push-in'; from?: number; until?: number; to?: number}
@@ -32,6 +34,8 @@ export const motionPose = (motions: MotionSpec[], frame: number, size: number, f
       const b = Math.sin((2 * Math.PI * frame) / period);
       p.sy *= 1 + a * b;
       p.sx *= 1 - a * 0.4 * b;
+    } else if (m.type === 'sway') {
+      p.rot += (m.deg ?? 3) * Math.sin(2 * Math.PI * (m.hz ?? 0.5) * (frame / fps) + (m.phase ?? 0));
     } else if (m.type === 'push-in') {
       const from = m.from ?? 0, until = m.until ?? from + 3 * fps, to = m.to ?? 1.18;
       p.zoom *= 1 + (to - 1) * easeInOut(clamp01((frame - from) / Math.max(1, until - from)));
@@ -68,7 +72,8 @@ export const blinkAmount = (at: readonly number[], frame: number, frames = 6): n
   for (const s of at) {
     const t = frame - s;
     if (t < 0 || t > frames) continue;
-    const close = frames / 3;
+    // 6-frame blink: 2 closing, 1 shut, 3 opening; a slow blink (more frames) is symmetric, fully shut at its middle.
+    const close = frames <= 6 ? frames / 3 : (frames - 1) / 2;
     c = Math.max(c, t <= close ? t / close : t <= close + 1 ? 1 : Math.max(0, 1 - (t - close - 1) / (frames - close - 1)));
   }
   return c;

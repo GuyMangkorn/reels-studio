@@ -1,0 +1,9 @@
+# Codex brief: NAT-EP01 phase 2 images
+
+You are the image agent for this repo. Read docs/photo-kit-spec.md (spec, "Codex prompt (paste this)" and "Check before handing back"), scripts/nature-series/ep01/image-order.md (do **Phase 2 only**; phase 1 is done) and scripts/nature-series/ep01/codex-report.md (how phase 1 went and its observations).
+
+- Follow the spec's 7-step prompt: real transparent backgrounds (stop and report if you cannot), one sheet per ID, split to one PNG per view, file with `scripts/store.py put` and `use` (temporary episode lock directory, as in phase 1), update `src/photo/kit/animals.json` (add views to the existing `ostrich`, `shark-greenland`, `beetle-dung` entries without changing their phase 1 measurements; new entries `beetle-dung-roll`, `ping-pong-ball`, `copepod-ommatokoita`, `dung-ball`) with measured eyes, mouth, ground_y and labels (`source.order` = scripts/nature-series/ep01/image-order.md), and make check sheets in `out/photo-kit-check/<id>.png` (re-make for the three IDs that gained a view).
+- Extra views of existing IDs must show the **same individual**: pass the filed phase 1 PNGs of that ID as reference images (`-i`) and say in your prompt which image shows what. Do not re-generate or overwrite any phase 1 file.
+- Do not draw cartoon eyes, text, stickers or motion. Edit only `src/photo/kit/animals.json` under src/. Do not commit. Do not install tools.
+- If `tests/photo-kit.test.ts` needs a tag allowance for eyeless props (the phase 1 `anatomical-model` change), reuse that mechanism for the ball, copepod and dung ball instead of adding a new one; report what you changed.
+- Report to scripts/nature-series/ep01/codex-report-phase2.md: per ID its store paths, check sheet path and problems (same-individual consistency, beetle readability, rolling-pose anatomy: six legs, none merged).

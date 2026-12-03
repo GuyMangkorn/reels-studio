@@ -229,5 +229,563 @@
         "ground_y": 1983
       }
     }
+  },
+  "ostrich": {
+    "name": "Common ostrich",
+    "labels": {
+      "species": {
+        "en": "Common ostrich",
+        "th": "นกกระจอกเทศ",
+        "sci": "Struthio camelus"
+      },
+      "stage": "adult",
+      "sex": "female",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "standing",
+      "tags": [
+        "savanna",
+        "bird",
+        "eye"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "face": {
+        "file": "photo-kit/animals/ostrich/ostrich_face.png",
+        "w": 1455,
+        "h": 2048,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 920,
+            "y": 440,
+            "r": 98
+          }
+        ],
+        "mouth": {
+          "x": 501,
+          "y": 611,
+          "w": 807
+        },
+        "ground_y": 1973,
+        "note": "Head and upper neck. Near eye only."
+      },
+      "side-L": {
+        "file": "photo-kit/animals/ostrich/ostrich_side-L.png",
+        "w": 1425,
+        "h": 2048,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 255,
+            "y": 133,
+            "r": 20
+          }
+        ],
+        "mouth": {
+          "x": 156,
+          "y": 176,
+          "w": 161
+        },
+        "ground_y": 1973,
+        "note": "Ground marks the lowest toe."
+      },
+      "front": {
+        "file": "photo-kit/animals/ostrich/ostrich_front.png",
+        "w": 934,
+        "h": 2048,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 386,
+            "y": 168,
+            "r": 17
+          },
+          {
+            "side": "screen-right",
+            "x": 535,
+            "y": 166,
+            "r": 17
+          }
+        ],
+        "mouth": {
+          "x": 462,
+          "y": 214,
+          "w": 150
+        },
+        "ground_y": 1980,
+        "note": "Both real eyes visible. Ground marks the lowest toe."
+      }
+    }
+  },
+  "shark-greenland": {
+    "name": "Greenland shark",
+    "labels": {
+      "species": {
+        "en": "Greenland shark",
+        "th": "ฉลามกรีนแลนด์",
+        "sci": "Somniosus microcephalus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "swimming",
+      "tags": [
+        "ocean",
+        "arctic",
+        "deep-sea",
+        "old"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "face": {
+        "file": "photo-kit/animals/shark-greenland/shark-greenland_face.png",
+        "w": 2048,
+        "h": 1862,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 1278,
+            "y": 807,
+            "r": 62
+          }
+        ],
+        "mouth": {
+          "x": 889,
+          "y": 1337,
+          "w": 824
+        },
+        "ground_y": 1780,
+        "note": "Near eye only. Ground marks the lower head silhouette."
+      },
+      "side-L": {
+        "file": "photo-kit/animals/shark-greenland/shark-greenland_side-L.png",
+        "w": 2048,
+        "h": 719,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 214,
+            "y": 318,
+            "r": 11
+          }
+        ],
+        "mouth": {
+          "x": 206,
+          "y": 404,
+          "w": 108
+        },
+        "ground_y": 649,
+        "note": "Ground marks the lowest pectoral fin tip."
+      },
+      "side-R": {
+        "file": "photo-kit/animals/shark-greenland/shark-greenland_side-R.png",
+        "w": 2048,
+        "h": 735,
+        "eyes": [
+          {
+            "side": "screen-right",
+            "x": 1843,
+            "y": 324,
+            "r": 14
+          }
+        ],
+        "mouth": {
+          "x": 1849,
+          "y": 407,
+          "w": 112
+        },
+        "ground_y": 670,
+        "note": "Near eye only. The exposed right flank has matching mottling. Ground marks the lowest pectoral fin tip."
+      }
+    }
+  },
+  "beetle-dung": {
+    "name": "Dung beetle",
+    "labels": {
+      "species": {
+        "en": "Dung beetle",
+        "th": "ด้วงมูลสัตว์",
+        "sci": "Scarabaeus satyrus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "standing",
+      "tags": [
+        "insect",
+        "night",
+        "savanna",
+        "dung"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "face": {
+        "file": "photo-kit/animals/beetle-dung/beetle-dung_face.png",
+        "w": 2048,
+        "h": 1702,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 399,
+            "y": 795,
+            "r": 81
+          },
+          {
+            "side": "screen-right",
+            "x": 1631,
+            "y": 800,
+            "r": 81
+          }
+        ],
+        "mouth": {
+          "x": 1008,
+          "y": 1431,
+          "w": 356
+        },
+        "ground_y": 1622,
+        "note": "Mouth anchor is centred between the visible mandible bases."
+      },
+      "3q-L": {
+        "file": "photo-kit/animals/beetle-dung/beetle-dung_3q-L.png",
+        "w": 2048,
+        "h": 1508,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 476,
+            "y": 473,
+            "r": 23
+          },
+          {
+            "side": "screen-right",
+            "x": 719,
+            "y": 589,
+            "r": 43
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1435,
+        "note": "Far eye is partly hidden by the head shield. Mouth is occluded."
+      },
+      "side-R": {
+        "file": "photo-kit/animals/beetle-dung/beetle-dung_side-R.png",
+        "w": 2048,
+        "h": 1218,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 1474,
+            "y": 530,
+            "r": 49
+          },
+          {
+            "side": "screen-right",
+            "x": 1618,
+            "y": 363,
+            "r": 18
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1150,
+        "note": "Near compound eye and exposed portion of the far eye. Mouth lies under the head shield. The three near legs are visible in profile."
+      }
+    }
+  },
+  "ostrich-eyeball-model": {
+    "name": "Ostrich eyeball museum model",
+    "labels": {
+      "species": {
+        "en": "Common ostrich",
+        "th": "นกกระจอกเทศ",
+        "sci": "Struthio camelus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "front three-quarter resin model",
+      "tags": [
+        "prop",
+        "anatomical-model",
+        "museum",
+        "bird",
+        "eye"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "3q-L": {
+        "file": "photo-kit/animals/ostrich-eyeball-model/ostrich-eyeball-model_3q-L.png",
+        "w": 2048,
+        "h": 1847,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 603,
+            "y": 960,
+            "r": 485
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1768,
+        "note": "Iris anchor on a museum model. Rendered size has no anatomical scale."
+      }
+    }
+  },
+  "ostrich-brain-model": {
+    "name": "Ostrich brain museum model",
+    "labels": {
+      "species": {
+        "en": "Common ostrich",
+        "th": "นกกระจอกเทศ",
+        "sci": "Struthio camelus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "side three-quarter resin model",
+      "tags": [
+        "prop",
+        "anatomical-model",
+        "museum",
+        "bird",
+        "brain"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "3q-L": {
+        "file": "photo-kit/animals/ostrich-brain-model/ostrich-brain-model_3q-L.png",
+        "w": 2048,
+        "h": 1621,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1545,
+        "note": "Museum model. Ground marks the base of the stem. Rendered size has no anatomical scale."
+      }
+    }
+  },
+  "beetle-dung-roll": {
+    "name": "Dung beetle, rolling backward",
+    "labels": {
+      "species": {
+        "en": "Dung beetle",
+        "th": "ด้วงมูลสัตว์",
+        "sci": "Scarabaeus satyrus"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "rolling-backward",
+      "tags": [
+        "insect",
+        "night",
+        "savanna",
+        "dung",
+        "rolling-backward"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "side-R": {
+        "file": "photo-kit/animals/beetle-dung-roll/beetle-dung-roll_side-R.png",
+        "w": 2048,
+        "h": 1379,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 1434,
+            "y": 783,
+            "r": 44
+          },
+          {
+            "side": "screen-right",
+            "x": 1685,
+            "y": 733,
+            "r": 15
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1311,
+        "note": "Near compound eye and exposed portion of the far eye. Mouth is hidden under the head shield. Ground marks the lowest forefoot. Four raised legs and two planted forelegs."
+      }
+    }
+  },
+  "ping-pong-ball": {
+    "name": "Table-tennis ball",
+    "labels": {
+      "species": {
+        "en": "Table-tennis ball",
+        "th": "ลูกปิงปอง",
+        "sci": "N/A"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "stationary",
+      "tags": [
+        "prop",
+        "comparison",
+        "white"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "front": {
+        "file": "photo-kit/animals/ping-pong-ball/ping-pong-ball_front.png",
+        "w": 2008,
+        "h": 2048,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1972,
+        "note": "Unmarked matte ball. Ground marks the bottom of the ball."
+      }
+    }
+  },
+  "copepod-ommatokoita": {
+    "name": "Greenland shark eye copepod",
+    "labels": {
+      "species": {
+        "en": "Greenland shark eye copepod",
+        "th": "โคพีพอดปรสิตตาฉลามกรีนแลนด์",
+        "sci": "Ommatokoita elongata"
+      },
+      "stage": "adult",
+      "sex": "female",
+      "condition": "healthy",
+      "sensitivity": "mild",
+      "pose": "hanging",
+      "tags": [
+        "prop",
+        "parasite",
+        "crustacean",
+        "arctic"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "front": {
+        "file": "photo-kit/animals/copepod-ommatokoita/copepod-ommatokoita_front.png",
+        "w": 441,
+        "h": 2048,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1980,
+        "note": "The top attachment end faces upward. Ground marks the lower egg-sac tip."
+      }
+    }
+  },
+  "dung-ball": {
+    "name": "Dung ball",
+    "labels": {
+      "species": {
+        "en": "Dung ball",
+        "th": "ก้อนมูลสัตว์",
+        "sci": "N/A"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "stationary",
+      "tags": [
+        "prop",
+        "dung",
+        "savanna"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep01/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP01-SHORT"
+      ]
+    },
+    "views": {
+      "front": {
+        "file": "photo-kit/animals/dung-ball/dung-ball_front.png",
+        "w": 2000,
+        "h": 2048,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1973,
+        "note": "The lowest compacted edge sets ground contact."
+      }
+    }
   }
 }
