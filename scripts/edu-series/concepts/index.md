@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C208**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C214**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -168,5 +168,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C205 | กองทัพผี: ทหารที่ไปรบด้วยรถถังเป่าลม (LONG) (CAT02) | pitched | - | R35 | [C205.md](C205.md) |
 | C206 | คนขายเนื้อร้อยกว่ากิโล อ้างว่าเป็นลูกขุนนางผอมที่จมทะเล แล้วแม่ก็บอกว่า "ใช่" (LONG) (wild card) (CAT08) | pitched | - | R35 | [C206.md](C206.md) |
 | C207 | นักวิทยาศาสตร์จับเด็กมาเข้าค่าย เพื่อดูว่าสงครามเริ่มยังไง (LONG) (CAT04) | pitched | - | R35 | [C207.md](C207.md) |
+| C208 | ทำไมกินเผ็ดแล้วซดน้ำเปล่า ถึงยิ่งเผ็ด: แข่งส้มตำ ไมค์ปะทะยาย (CAT01) | picked | EDU-EP57-SHORT | R36 | [C208.md](C208.md) |
+| C209 | ทำไมส้วมนั่งยอง ถึงเสร็จไวกว่าชักโครก: รถทัวร์จอดปั๊มห้านาที (CAT01) | picked | EDU-EP58-SHORT | R36 | [C209.md](C209.md) |
+| C210 | ทำไมโดนน้ำแข็งราดหลังวันสงกรานต์ ถึงร้อง "เฮือก" ห้ามไม่ได้ (CAT01) | picked | EDU-EP59-SHORT | R36 | [C210.md](C210.md) |
+| C211 | ทำไมแอร์ออฟฟิศหนาวจนต้องห่มผ้า: สงครามแย่งรีโมท (CAT01) | picked | EDU-EP60-SHORT | R36 | [C211.md](C211.md) |
+| C212 | ทำไมหมุนรอบไม้กวาดสิบรอบ แล้ววิ่งไม่ตรง: กีฬาสี ครูพละปะทะเด็กบัลเลต์ (CAT01) | picked | EDU-EP61-SHORT | R36 | [C212.md](C212.md) |
+| C213 | ทำไมยุงกัดแต่ลุง: "เลือดหวาน" ไม่มีจริง (wild card) (CAT01) | pitched | - | R36 | [C213.md](C213.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).

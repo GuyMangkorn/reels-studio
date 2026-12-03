@@ -326,3 +326,7 @@
 ## EDU-EP56-LONG (ก้นทะเลลึกสุด, C204)
 
 - Round R35 pick, 2026-11-30: "C204 ก้นทะเล (แนะนำ)". Record: [ep56/delivery.md](ep56/delivery.md).
+
+## EDU-EP57…EP61-SHORT (R36, C208–C212)
+
+- Round R36 pick, 2026-12-03 (user, structured question): picked C208 เผ็ด+น้ำเปล่า, C209 ส้วมนั่งยอง, C210 เฮือกน้ำแข็ง, C211 แอร์ออฟฟิศ, C212 หมุนไม้กวาด → EDU-EP57, EP58, EP59, EP60, EP61-SHORT. C213 ยุง (L, wild card) not picked, stays `pitched`. Ending hold: "ข้ามได้หมด" — R36 scripts cut on the last word and skip the ER03 ~2 s hold; the reason is [EP44 lesson 6](../../docs/memory/ep44-pineapple-lessons.md); ER03 itself is unchanged. Concepts: [index](concepts/index.md).
