@@ -1,0 +1,220 @@
+{
+ "deliverable": "NAT-EP01-SHORT",
+ "script_revision": "R1.1",
+ "voice": "Kore",
+ "style": "warm, friendly, smiling storyteller, speaking at a natural, lively pace",
+ "atempo": 1.0,
+ "model": "gemini-3.8-flash-tts",
+ "file": "kore_full_r1.1.wav",
+ "duration_s": 70.96,
+ "speech_end_s": 70.63,
+ "lines": [
+  {
+   "id": "L01",
+   "syl": 12,
+   "on": 0.05,
+   "end": 3.42,
+   "dur": 3.37,
+   "src": "start/gap",
+   "match": 0.96
+  },
+  {
+   "id": "L02",
+   "syl": 6,
+   "on": 3.76,
+   "end": 5.43,
+   "dur": 1.67,
+   "src": "gap/gap",
+   "match": 0.94
+  },
+  {
+   "id": "L03",
+   "syl": 11,
+   "on": 5.9,
+   "end": 8.73,
+   "dur": 2.83,
+   "src": "gap/gap",
+   "match": 0.9
+  },
+  {
+   "id": "L04",
+   "syl": 16,
+   "on": 8.94,
+   "end": 12.09,
+   "dur": 3.15,
+   "src": "gap/gap",
+   "match": 0.94
+  },
+  {
+   "id": "L05",
+   "syl": 6,
+   "on": 12.41,
+   "end": 13.55,
+   "dur": 1.14,
+   "src": "gap/gap",
+   "match": 0.88
+  },
+  {
+   "id": "L06",
+   "syl": 9,
+   "on": 13.98,
+   "end": 16.27,
+   "dur": 2.28,
+   "src": "gap/gap",
+   "match": 1.0
+  },
+  {
+   "id": "L07",
+   "syl": 12,
+   "on": 16.49,
+   "end": 19.14,
+   "dur": 2.65,
+   "src": "gap/whisper",
+   "match": 0.97
+  },
+  {
+   "id": "L08",
+   "syl": 12,
+   "on": 19.52,
+   "end": 22.42,
+   "dur": 2.9,
+   "src": "whisper/whisper",
+   "match": 1.0
+  },
+  {
+   "id": "L09",
+   "syl": 7,
+   "on": 22.78,
+   "end": 24.82,
+   "dur": 2.04,
+   "src": "whisper/whisper (no gap before L10)",
+   "match": 0.53
+  },
+  {
+   "id": "L10",
+   "syl": 10,
+   "on": 24.9,
+   "end": 27.56,
+   "dur": 2.66,
+   "src": "whisper/whisper",
+   "match": 1.0
+  },
+  {
+   "id": "L11",
+   "syl": 16,
+   "on": 28.12,
+   "end": 31.41,
+   "dur": 3.29,
+   "src": "whisper/gap",
+   "match": 0.94
+  },
+  {
+   "id": "L12",
+   "syl": 12,
+   "on": 31.86,
+   "end": 35.06,
+   "dur": 3.2,
+   "src": "gap/gap",
+   "match": 1.0
+  },
+  {
+   "id": "L13",
+   "syl": 9,
+   "on": 35.58,
+   "end": 37.42,
+   "dur": 1.84,
+   "src": "gap/whisper",
+   "match": 0.86
+  },
+  {
+   "id": "L14",
+   "syl": 11,
+   "on": 37.82,
+   "end": 40.26,
+   "dur": 2.44,
+   "src": "whisper/whisper",
+   "match": 1.0
+  },
+  {
+   "id": "L15",
+   "syl": 14,
+   "on": 40.9,
+   "end": 44.0,
+   "dur": 3.1,
+   "src": "whisper/gap",
+   "match": 0.93
+  },
+  {
+   "id": "L16",
+   "syl": 7,
+   "on": 44.33,
+   "end": 45.78,
+   "dur": 1.45,
+   "src": "gap/gap",
+   "match": 0.94
+  },
+  {
+   "id": "L17",
+   "syl": 6,
+   "on": 46.16,
+   "end": 48.33,
+   "dur": 2.18,
+   "src": "gap/gap",
+   "match": 0.93
+  },
+  {
+   "id": "L18",
+   "syl": 11,
+   "on": 48.61,
+   "end": 51.56,
+   "dur": 2.95,
+   "src": "gap/gap",
+   "match": 0.85
+  },
+  {
+   "id": "L19",
+   "syl": 20,
+   "on": 51.82,
+   "end": 57.07,
+   "dur": 5.25,
+   "src": "gap/gap",
+   "match": 0.84
+  },
+  {
+   "id": "L20",
+   "syl": 17,
+   "on": 57.37,
+   "end": 60.52,
+   "dur": 3.15,
+   "src": "gap/gap",
+   "match": 0.82
+  },
+  {
+   "id": "L21",
+   "syl": 15,
+   "on": 60.9,
+   "end": 64.68,
+   "dur": 3.78,
+   "src": "gap/gap",
+   "match": 0.71
+  },
+  {
+   "id": "L22",
+   "syl": 8,
+   "on": 65.02,
+   "end": 66.95,
+   "dur": 1.92,
+   "src": "gap/gap",
+   "match": 1.0
+  },
+  {
+   "id": "L23",
+   "syl": 9,
+   "on": 67.47,
+   "end": 70.63,
+   "dur": 3.16,
+   "src": "gap/gap",
+   "match": 0.96
+  }
+ ]
+}
