@@ -9,6 +9,12 @@ import {NatEp01Spike} from './nat-ep01/spike';
 import {NatEp01Shots} from './nat-ep01/shots-all';
 import {NatEp01Short} from './nat-ep01/short';
 import {NatEp01MouthDemo, NatEp01MouthSheet} from './nat-ep01/mouth-demo';
+import {NatEp02CoverDemos} from './nat-ep02/cover-demos';
+import {NatEp02CoverPics} from './nat-ep02/cover-pics';
+import {NatEp02Covers} from './nat-ep02/covers';
+import {NatEp02Looks} from './nat-ep02/looks';
+import {NatEp02Shots} from './nat-ep02/shots-all';
+import {NatEp02Short} from './nat-ep02/short';
 import {WendigoChrome} from './wendigo/chrome';
 import {CoverOverlay} from './cover-overlay';
 import {Edu17Chrome} from './edu-ep17/chrome';
@@ -41,4 +47,4 @@ import {Ep46Episode, Ep46News} from './ep46-sets/news';
  * serialised between the bundle and the renderer and a function does not survive that. One entry per episode that
  * draws SVG chrome above its scenes on the composition clock.
  */
-export const overlays: Readonly<Record<string, ComponentType<any>>> = {'edu57': Edu57Chrome, 'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, 'kit-photo': PhotoKitTest, 'nat01-looks': NatEp01Looks, 'nat01-mouth-demo': NatEp01MouthDemo, 'nat01-mouth-sheet': NatEp01MouthSheet, 'nat01-spike': NatEp01Spike, 'nat01-shots': NatEp01Shots, 'nat01-short': NatEp01Short, wendigo: WendigoChrome, covers: CoverOverlay, edu41: Edu41Chrome, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome, edu47: Edu47Chrome, edu48: Edu48Chrome, edu50: Edu50Chrome, edu51: Edu51Chrome, edu49: Edu49Chrome, edu52: Edu52Episode, edu53: Edu53Episode, edu54: Edu54Episode, edu55: Edu55Episode, edu56: Edu56Episode};
+export const overlays: Readonly<Record<string, ComponentType<any>>> = {'edu57': Edu57Chrome, 'kit-cards': CardsCatalog, 'kit-cards-base': CardsBaseline, 'kit-ship-cat': ShipCatSheet, 'ep46-news': Ep46News, 'ep46-episode': Ep46Episode, 'kit-crime': CrimeCatalog, 'kit-photo': PhotoKitTest, 'nat01-looks': NatEp01Looks, 'nat02-cover-demos': NatEp02CoverDemos, 'nat02-cover-pics': NatEp02CoverPics, 'nat02-covers': NatEp02Covers, 'nat02-looks': NatEp02Looks, 'nat02-shots': NatEp02Shots, 'nat02-short': NatEp02Short, 'nat01-mouth-demo': NatEp01MouthDemo, 'nat01-mouth-sheet': NatEp01MouthSheet, 'nat01-spike': NatEp01Spike, 'nat01-shots': NatEp01Shots, 'nat01-short': NatEp01Short, wendigo: WendigoChrome, covers: CoverOverlay, edu41: Edu41Chrome, edu17: Edu17Chrome, edu20: Edu20Chrome, edu26: Edu26Chrome, edu31: Edu31Chrome, edu32: Edu32Chrome, edu33: Edu33Chrome, edu38: Edu38Chrome, edu42: Edu42Chrome, edu44: Edu44Chrome, edu35: Edu35Chrome, edu45: Edu45Chrome, edu47: Edu47Chrome, edu48: Edu48Chrome, edu50: Edu50Chrome, edu51: Edu51Chrome, edu49: Edu49Chrome, edu52: Edu52Episode, edu53: Edu53Episode, edu54: Edu54Episode, edu55: Edu55Episode, edu56: Edu56Episode};

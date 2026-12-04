@@ -65,6 +65,8 @@ Each picture: one subject, the highest-contrast region on a low-detail ground (C
 
 Check at 270 px and 120 px (section 6), score the picture rows, hand back (section 7). The coordinator asks the user to pick one picture. Done when the user has picked. Under the [fast lane](../../../docs/delivery-workflow.md#fast-lane) the highest-scoring picture is taken without the question, and pick 2 is asked with the Final verdict (R4), showing the sheet of the other four pictures.
 
+**Nature channel (user, 4 Dec 2026):** photo-kit covers use one of three tested art-and-lettering styles, D1 sticker, D2 comic, D3 ink on paper; see [nature-cover-styles](references/nature-cover-styles.md). Offer them in pick 1.
+
 ## 3. Pick 2: five texts on the picked picture
 
 Five candidates on the **same picture**: register them as `<ID>-COVERS` for a new deliverable, `<ID>-V<n>-COVERS` for a redo (so the earlier pick stays untouched). Each uses a different **text angle**:

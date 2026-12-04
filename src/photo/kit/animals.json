@@ -787,5 +787,304 @@
         "note": "The lowest compacted edge sets ground contact."
       }
     }
+  },
+  "wombat": {
+    "name": "Common wombat",
+    "labels": {
+      "species": {
+        "en": "Common wombat",
+        "th": "วอมแบต",
+        "sci": "Vombatus ursinus"
+      },
+      "stage": "adult",
+      "sex": "female",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "standing",
+      "tags": [
+        "australia",
+        "bush",
+        "burrow",
+        "marsupial",
+        "nocturnal"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep02/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP02-SHORT"
+      ]
+    },
+    "views": {
+      "face": {
+        "file": "photo-kit/animals/wombat/wombat_face.png",
+        "w": 2048,
+        "h": 2007,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 591,
+            "y": 919,
+            "r": 41
+          },
+          {
+            "side": "screen-right",
+            "x": 1532,
+            "y": 915,
+            "r": 41
+          }
+        ],
+        "mouth": {
+          "x": 1073,
+          "y": 1653,
+          "w": 389
+        },
+        "ground_y": 1927,
+        "note": "Head crop. The chin edge is the lowest point for the required ground_y field."
+      },
+      "front": {
+        "file": "photo-kit/animals/wombat/wombat_front.png",
+        "w": 1708,
+        "h": 2048,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 659,
+            "y": 506,
+            "r": 24
+          },
+          {
+            "side": "screen-right",
+            "x": 1193,
+            "y": 506,
+            "r": 24
+          }
+        ],
+        "mouth": {
+          "x": 917,
+          "y": 900,
+          "w": 238
+        },
+        "ground_y": 1982,
+        "note": "Ground marks the lowest planted paw."
+      },
+      "3q-L": {
+        "file": "photo-kit/animals/wombat/wombat_3q-L.png",
+        "w": 2048,
+        "h": 2002,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 202,
+            "y": 484,
+            "r": 14
+          },
+          {
+            "side": "screen-right",
+            "x": 610,
+            "y": 501,
+            "r": 28
+          }
+        ],
+        "mouth": {
+          "x": 286,
+          "y": 854,
+          "w": 218
+        },
+        "ground_y": 1937,
+        "note": "The partly occluded far eye is on screen left. Ground marks the lowest planted paw."
+      },
+      "side-L": {
+        "file": "photo-kit/animals/wombat/wombat_side-L.png",
+        "w": 2048,
+        "h": 1311,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 304,
+            "y": 420,
+            "r": 19
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1244,
+        "note": "Near forepaw is advanced. Ground marks the lowest supporting paw."
+      }
+    }
+  },
+  "wombat-dig": {
+    "name": "Common wombat digging",
+    "labels": {
+      "species": {
+        "en": "Common wombat",
+        "th": "วอมแบต",
+        "sci": "Vombatus ursinus"
+      },
+      "stage": "adult",
+      "sex": "female",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "digging",
+      "tags": [
+        "australia",
+        "bush",
+        "burrow",
+        "marsupial",
+        "nocturnal"
+      ],
+      "baseId": "wombat",
+      "source": {
+        "order": "scripts/nature-series/ep02/image-order.md",
+        "date": "2026-12-04",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP02-SHORT"
+      ]
+    },
+    "views": {
+      "side-L": {
+        "file": "photo-kit/animals/wombat-dig/wombat-dig_side-L.png",
+        "w": 2048,
+        "h": 1208,
+        "eyes": [
+          {
+            "side": "screen-left",
+            "x": 300,
+            "y": 712,
+            "r": 20
+          }
+        ],
+        "mouth": null,
+        "ground_y": 1139,
+        "note": "Near eye only. Ground marks the lowest planted forepaw."
+      }
+    }
+  },
+  "scat-cube-a": {
+    "name": "Wombat scat cube A",
+    "labels": {
+      "species": {
+        "en": "Wombat scat cube A",
+        "th": "มูลวอมแบตทรงลูกบาศก์",
+        "sci": "N/A"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "cube",
+      "tags": [
+        "prop",
+        "australia",
+        "wombat",
+        "scat"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep02/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP02-SHORT"
+      ]
+    },
+    "views": {
+      "3q-L": {
+        "file": "photo-kit/animals/scat-cube-a/scat-cube-a_3q-L.png",
+        "w": 1946,
+        "h": 2048,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1982,
+        "note": "Medium tan. Drawn size is not to scale. Ground anchor marks its lowest edge."
+      }
+    }
+  },
+  "scat-cube-b": {
+    "name": "Wombat scat cube B",
+    "labels": {
+      "species": {
+        "en": "Wombat scat cube B",
+        "th": "มูลวอมแบตทรงลูกบาศก์",
+        "sci": "N/A"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "cube",
+      "tags": [
+        "prop",
+        "australia",
+        "wombat",
+        "scat"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep02/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP02-SHORT"
+      ]
+    },
+    "views": {
+      "3q-L": {
+        "file": "photo-kit/animals/scat-cube-b/scat-cube-b_3q-L.png",
+        "w": 2048,
+        "h": 1813,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1747,
+        "note": "Slightly flatter and lighter. Drawn size is not to scale. Ground anchor marks its lowest edge."
+      }
+    }
+  },
+  "scat-cube-c": {
+    "name": "Wombat scat cube C",
+    "labels": {
+      "species": {
+        "en": "Wombat scat cube C",
+        "th": "มูลวอมแบตทรงลูกบาศก์",
+        "sci": "N/A"
+      },
+      "stage": "adult",
+      "sex": "unknown",
+      "condition": "healthy",
+      "sensitivity": "none",
+      "pose": "cube",
+      "tags": [
+        "prop",
+        "australia",
+        "wombat",
+        "scat"
+      ],
+      "baseId": null,
+      "source": {
+        "order": "scripts/nature-series/ep02/image-order.md",
+        "date": "2026-12-03",
+        "by": "codex"
+      },
+      "usedIn": [
+        "NAT-EP02-SHORT"
+      ]
+    },
+    "views": {
+      "3q-L": {
+        "file": "photo-kit/animals/scat-cube-c/scat-cube-c_3q-L.png",
+        "w": 2040,
+        "h": 2048,
+        "eyes": [],
+        "mouth": null,
+        "ground_y": 1980,
+        "note": "Slightly darker with a rounder corner. Drawn size is not to scale. Ground anchor marks its lowest edge."
+      }
+    }
   }
 }

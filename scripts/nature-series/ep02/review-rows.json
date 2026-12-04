@@ -1,0 +1,477 @@
+{
+ "deliverable": "NAT-EP02-SHORT",
+ "revision": "NAT-EP02-ROWS-R3",
+ "eyebrow": "NAT-EP02-SHORT · Final NAT-EP02-ROWS-R3 · brief NAT-EP02-BRIEF-R1.2 · script R1.3 · เสียง Kore + Leda",
+ "title": "วอมแบต สัตว์ที่อึเป็นลูกเต๋า — สตอรีบอร์ด",
+ "pageTitle": "NAT EP02 Short สตอรีบอร์ด",
+ "lede": "รอบ Final: คลิปเต็มความยาวพร้อมเสียง ดนตรี และซับ (ผ่าน draft r5 แล้ว) ความยาวสุดท้าย 72.7 วินาที ช็อตสุดท้ายเปลี่ยนคำพูดเป็น “ก็อึของพวกเธอ” และสั้นลงเล็กน้อยตามเสียงใหม่ ช็อตอื่นเหมือนรอบที่ผ่านแล้ว ไฟล์ในหน้านี้เป็นสำเนาย่อขนาดไฟล์ของไฟล์ส่งมอบ (ภาพ 1080×1920 เท่าเดิม) ไว้ดูในหน้ารีวิว",
+ "fps": 30,
+ "timingEstimated": false,
+ "facts": [
+  [
+   "เฟรม",
+   "1080×1920 · 30 fps"
+  ],
+  [
+   "ภาพ",
+   "ภาพถ่ายวอมแบตตัดพื้น + ตาการ์ตูน + ปากพูด + สติกเกอร์"
+  ],
+  [
+   "ความยาว",
+   "72.7 วินาที (2182 เฟรม: เสียง Kore + Leda 71.7 วินาที รวมค้างภาพท้าย 1.0 วินาที)"
+  ],
+  [
+   "ช่อง",
+   "nature · NG Story"
+  ],
+  [
+   "ช็อต",
+   "23 ช็อต"
+  ]
+ ],
+ "source": "scripts/nature-series/ep02/",
+ "questions": [],
+ "beats": [
+  {
+   "id": "B00",
+   "name": "เปิด · ลูกเต๋าที่เป็นอึ",
+   "look": "LF-BURROW"
+  },
+  {
+   "id": "B01",
+   "name": "วอมแบต · อึเหลี่ยม มุมมน วันละร้อยก้อน",
+   "look": "LF-BURROW"
+  },
+  {
+   "id": "B02",
+   "name": "วิทยาศาสตร์ · ลำไส้ปั้นจากข้างใน",
+   "look": "LF-GUT"
+  },
+  {
+   "id": "B03",
+   "name": "ตัวเมตรเดียว ลำไส้ 9 เมตร",
+   "look": "LF-BURROW"
+  },
+  {
+   "id": "B04",
+   "name": "วางบนหิน · ป้ายและไม่กลิ้ง",
+   "look": "LF-ROCK"
+  },
+  {
+   "id": "B05",
+   "name": "รางวัล · ที่จริงนักวิทยาศาสตร์ได้",
+   "look": "LF-BURROW"
+  },
+  {
+   "id": "B06",
+   "name": "กระเป๋าหันหลัง · มุกปิด",
+   "look": "LF-BURROW"
+  }
+ ],
+ "shots": [
+  {
+   "id": "B00-SH01",
+   "beat": "B00",
+   "title": "ลูกเต๋า… ที่ไม่ใช่ลูกเต๋า",
+   "vo": [
+    [
+     "วอมแบต",
+     "นี่ไม่ใช่ ลูกเต๋านะ… อึฉันเอง"
+    ]
+   ],
+   "seen": "ภาพใกล้มากหน้าตรง (เฟรมแรก) กล้องดันเข้าช้า ๆ หน้าวอมแบตเต็มจอ ตาการ์ตูนโตเหล่ลงมองก้อนสี่เหลี่ยมสีน้ำตาลที่ลอยอยู่ใต้คาง ตอน “อึฉันเอง” ตาดีดขึ้นมองกล้อง หรี่ตาภูมิใจช้า ๆ ปากการ์ตูนขยับตามเสียง",
+   "sound": "ดนตรีพิซซิคาโต้กับทูบาเริ่มทันที เสียงลูกเต๋าไม้กระทบตอนก้อนโผล่ เสียงดึ๋งตอนตาดีดขึ้น",
+   "flag": "ก้อนอึต้องดูแห้ง สะอาด มุมมน ไม่มีจุดแบบลูกเต๋า",
+   "build": "hard: new animal face + TalkingMouth fit + cross-eye (two GooglyEyes instances); start from src/photo/kit/{PhotoShot,GooglyEyes,TalkingMouth,PropOnAnchor}.tsx, src/videos/nat-ep01/ pattern; cast: wombat face (new), idle, eyes cross-down → lens, bored half-lid (smug), TalkingMouth; scat-cube-a (new) floating ×2.5; plate bush-burrow-dusk (new) blur 10",
+   "start": 0,
+   "end": 84
+  },
+  {
+   "id": "B01-SH01",
+   "beat": "B01",
+   "title": "นี่คือวอมแบต",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "นี่คือวอมแบต…"
+    ]
+   ],
+   "seen": "ภาพกลางหน้าตรง กล้องดันเข้าช้า ๆ วอมแบตยืนสี่ขาหน้าปากโพรงในป่ายูคาลิปตัสตอนแดดเย็น ก้อนสี่เหลี่ยมวางบนดินหน้าเท้า ตาการ์ตูนหรี่ภูมิใจ",
+   "sound": "ดนตรีเบาลง เสียงลมผ่านใบยูคาลิปตัสเบา ๆ",
+   "build": "easy: kit placement of a cutout on a plate; start from src/photo/kit/PhotoShot.tsx, src/videos/nat-ep01/ shots pattern; cast: wombat front (new), idle, eyes bored half-lid; scat-cube-b (new) on ground ×1.2; plate bush-burrow-dusk",
+   "start": 84,
+   "end": 121
+  },
+  {
+   "id": "B01-SH02",
+   "beat": "B01",
+   "title": "เหลี่ยมจริง ๆ",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "และใช่ อึของมัน เหลี่ยมจริงๆ"
+    ]
+   ],
+   "seen": "ภาพใกล้มากระดับพื้น กล้องต่ำ ก้อนสี่เหลี่ยมวางบนดินเต็มเฟรมกลาง วอมแบตเบลออยู่ข้างหลัง ซูมกระตุกตอน “เหลี่ยมจริงๆ”",
+   "sound": "เสียงตึกไม้เล็ก ๆ ตอนซูมกระตุก",
+   "build": "easy: prop insert on a plate (subject layer blur 8 px is a small new style prop); start from src/photo/kit/PhotoShot.tsx; cast: scat-cube-a (new) ≈30% W; wombat front (new) blurred behind; plate bush-burrow-dusk",
+   "start": 121,
+   "end": 209
+  },
+  {
+   "id": "B01-SH03",
+   "beat": "B01",
+   "title": "เหลี่ยมแต่มุมมน",
+   "vo": [
+    [
+     "วอมแบต",
+     "เหลี่ยมแต่ มุมมนนะ… ไม่บาดใคร"
+    ]
+   ],
+   "seen": "ภาพใกล้หน้าตรง วอมแบตพูดกับกล้อง ก้อนลอยอยู่มุมล่างขวา มีประกายเล็ก ๆ กะพริบที่มุมมนของก้อนตอน “มุมมน” ซูมกระตุกตอน “ไม่บาดใคร”",
+   "sound": "เสียง “ติ๊ง” ใส ๆ ตอนประกายที่มุม",
+   "build": "hard: TalkingMouth on the new face; start from src/photo/kit/{TalkingMouth,GooglyEyes,Stickers}.tsx; cast: wombat face (new), idle, eyes normal → bored half-lid, TalkingMouth; scat-cube-c (new) floating; new: sparkle sticker icon",
+   "start": 209,
+   "end": 302
+  },
+  {
+   "id": "B01-SH04",
+   "beat": "B01",
+   "title": "วันละ 80 ถึง 100 ก้อน",
+   "vo": [
+    [
+     "วอมแบต",
+     "แล้ววันนึง ฉันอึ… ราว 80 ถึง 100 ก้อน"
+    ]
+   ],
+   "seen": "ภาพกลางหน้าตรง กล้องดันเข้าช้า ๆ วอมแบตพูด ก้อนสี่เหลี่ยมเด้งโผล่บนพื้นรอบเท้าทีละก้อนจนเป็นกอง ตาการ์ตูนกระโดดตามจังหวะนับ ก้อนสุดท้ายเด้งพร้อมซูมกระตุกตอน “100 ก้อน”",
+   "sound": "เสียงนับติ๊ก ๆ เร่งขึ้นเรื่อย ๆ จบด้วยเสียงป๊อปตอน “100 ก้อน”",
+   "flag": "กองก้อนเป็นภาพประกอบ ไม่ได้นับครบ 100 ไม่มีตัวเลขบนจอนอกจากคำบรรยาย",
+   "build": "hard: TalkingMouth on the front view + pile pop of 18–24 cube duplicates (new code); start from src/photo/kit/{PhotoShot,TalkingMouth,GooglyEyes}.tsx; cast: wombat front (new), idle, eyes normal with count-rhythm pupil jumps, TalkingMouth; scat-cube-a/b/c (new) duplicated on ground; plate bush-burrow-dusk",
+   "start": 302,
+   "end": 426
+  },
+  {
+   "id": "B02-SH01",
+   "beat": "B02",
+   "title": "ไม่ใช่ก้นที่ปั้น",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "ที่แปลกกว่านั้น… ก้นมัน ไม่ใช่คนปั้นนะ"
+    ]
+   ],
+   "seen": "ฉากหมุนเหวี่ยงเข้า ภาพกลางด้านข้าง วอมแบตหันซ้าย สติกเกอร์รูปท่อลำไส้การ์ตูนเด้งแปะกลางท้อง ตาการ์ตูนก้มมองสติกเกอร์",
+   "sound": "ดนตรีลดเป็นเสียงดีดต่ำ ๆ สงสัย เสียงวืดตอนฉากหมุน เสียงดึ๋งตอนสติกเกอร์แปะ",
+   "flag": "ภาพลำไส้เป็นภาพการ์ตูนอธิบาย ไม่ใช่กายวิภาคจริง ไม่มีภาพทางออก",
+   "build": "hard: new animated gut-card illustration (code) glued to the side view + whip; start from src/photo/kit/{PhotoShot,Stickers}.tsx, camera.ts whip; cast: wombat side-L (new), idle, eyes look down; new: gut card sticker; plate bush-burrow-dusk",
+   "start": 426,
+   "end": 519
+  },
+  {
+   "id": "B02-SH02",
+   "beat": "B02",
+   "title": "ลำไส้ปั้นตั้งแต่ข้างใน",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "ลำไส้ช่วงท้าย… ปั้นให้เป็นเหลี่ยม ตั้งแต่ ยังอยู่ข้างใน"
+    ]
+   ],
+   "seen": "ภาพการ์ดเต็มจอบนฉากป่าเบลอ ท่อลำไส้การ์ตูนขดไปมา ก้อนกลมนิ่ม ๆ ไหลไปตามท่อ แล้วกลายเป็นก้อนเหลี่ยมมุมมนตรงช่วงท้ายของท่อ ก้อนหยุดนิ่งอยู่ข้างในตอน “ข้างใน” หน้าวอมแบตโผล่มุมล่างขวามองตาโต",
+   "sound": "เสียงหยุ่นนุ่มแล้วตามด้วยเสียงตึกตอน “ปั้นให้เป็นเหลี่ยม”",
+   "flag": "การเปลี่ยนรูปเกิดข้างในท่อเท่านั้น ปลายท่อถูกขอบการ์ดตัด ไม่มีทางออก",
+   "build": "hard: new animated gut card (lump → cube morph inside the banded end); start from src/photo/kit/{PhotoShot,Stickers,GooglyEyes}.tsx; cast: wombat face (new) peek ≈35% W, eyes wide; new: gut card full frame; plate bush-burrow-dusk blur 14 dim 0.25",
+   "start": 519,
+   "end": 644
+  },
+  {
+   "id": "B02-SH03",
+   "beat": "B02",
+   "title": "ผนังแข็งบ้าง นิ่มบ้าง",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "นักวิจัยคิดว่า… ผนังลำไส้ แข็งบ้าง นิ่มบ้าง…"
+    ]
+   ],
+   "seen": "ภาพใกล้เข้าไปที่ช่วงท้ายของท่อบนการ์ด แถบผนังสลับสี แถบแข็งเข้มขึ้นตอน “แข็งบ้าง” แถบนิ่มสว่างขึ้นตอน “นิ่มบ้าง”",
+   "sound": "ดนตรีดีดต่ำต่อเนื่อง ไม่มีเสียงบรรยากาศ",
+   "flag": "ไม่มีตัวเลขเปอร์เซ็นต์ คำว่า “นักวิจัยคิดว่า” อยู่ในคำบรรยาย",
+   "build": "hard: same new gut card, band animation; start from the B02-SH02 card component; cast: none (card only); new: banded wall states",
+   "start": 644,
+   "end": 768
+  },
+  {
+   "id": "B02-SH04",
+   "beat": "B02",
+   "title": "บีบตัวแล้วเกิดมุม",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "พอบีบตัว ก็เกิดมุม"
+    ]
+   ],
+   "seen": "ภาพเดิมบนการ์ด แถบผนังบีบเข้าทีละช่วงสามจังหวะ มุมของก้อนชัดขึ้นพร้อมซูมกระตุกตอน “เกิดมุม” หน้าวอมแบตโผล่มุมล่างขวา ตาโตแล้วพยักหน้า",
+   "sound": "เสียงบีบยาง ๆ ตอน “พอบีบตัว” เสียงตึกไม้เล็ก ๆ ตอน “เกิดมุม”",
+   "build": "hard: gut card squeeze + corner firm-up; start from the B02-SH02 card component, src/photo/kit/GooglyEyes.tsx; cast: wombat face (new) peek, eyes wide → nod; new: squeeze pulses",
+   "start": 768,
+   "end": 829
+  },
+  {
+   "id": "B03-SH01",
+   "beat": "B03",
+   "title": "ตัวยาวแค่เมตรเดียว",
+   "vo": [
+    [
+     "วอมแบต",
+     "แถมตัวฉัน ยาวแค่เมตรเดียว…"
+    ]
+   ],
+   "seen": "ภาพกลางมุมเฉียงหน้า วอมแบตหันไปทางซ้าย พูดกับกล้อง สายวัดสีเหลืองวิ่งจากจมูกถึงก้นตามลำตัว ปลายสายขึ้นเลข 1 ตอน “เมตรเดียว”",
+   "sound": "ดนตรีกลับมาคึกภูมิใจ เสียงสายวัดดึงออกสั้น ๆ",
+   "flag": "ตัวเลขบนสายวัดมีเฉพาะที่พูด (1) หน่วยอยู่ในคำบรรยาย",
+   "build": "hard: TalkingMouth on the 3q view + new tape drawn along the body; start from src/photo/kit/{PhotoShot,TalkingMouth,GooglyEyes}.tsx; cast: wombat 3q-L (new), idle, eyes normal, TalkingMouth; new: yellow body tape; plate bush-burrow-dusk",
+   "start": 829,
+   "end": 909
+  },
+  {
+   "id": "B03-SH02",
+   "beat": "B03",
+   "title": "แต่ลำไส้ยาว 6 ถึง 9 เมตร",
+   "vo": [
+    [
+     "วอมแบต",
+     "แต่ลำไส้ฉัน ยาวราว 6 ถึง 9 เมตร"
+    ]
+   ],
+   "seen": "ภาพกว้างขึ้นจากมุมเดิม สายวัดสีชมพูพุ่งออกจากท้องวอมแบตไปทางขวาแล้วพับกลับไปมาเต็มจอ เลข 6 และ 9 เด้งขึ้นตามที่พูด สายหยุดที่ 9 พร้อมเสียงดีด ตาการ์ตูนโต ปากพูด",
+   "sound": "ทูบาลากโน้ตยาวภูมิใจ เสียงสายวัดรูดยาวเกินไปนิดหนึ่ง แล้วดีดดังแป๊ะตอน “9 เมตร”",
+   "flag": "สายวัดเป็นภาพประกอบ ความยาวถึงเลข 9 เท่ากับ 9 เท่าของสายวัดตัว สายหยุดที่ 9 ไม่เลยไป",
+   "build": "hard: switchback gut tape with ratio rule (6.0× / 9.0× the 1 m tape) + TalkingMouth; start from src/photo/kit/{PhotoShot,TalkingMouth}.tsx; cast: wombat 3q-L (new), idle, eyes wide, TalkingMouth; new: pink gut tape; plate bush-burrow-dusk",
+   "start": 909,
+   "end": 1000
+  },
+  {
+   "id": "B03-SH03",
+   "beat": "B03",
+   "title": "อึเลยแห้งแข็ง",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "ลำไส้เลย ดูดน้ำออกไปเยอะ… อึเลย แห้งแข็ง"
+    ]
+   ],
+   "seen": "กลับมาที่การ์ดลำไส้ หยดน้ำสีฟ้าซึมออกจากผนังท่อตลอดทาง ก้อนเหลี่ยมที่ปลายท่อสีอ่อนลงเป็นผิวแห้ง ซูมกระตุกตอน “แห้งแข็ง” หน้าวอมแบตโผล่มุมล่างขวาหรี่ตาพอใจ",
+   "sound": "ดนตรีดีดต่ำ เสียงหยดน้ำเล็ก ๆ เสียงกรอบแห้ง “ตึก” ตอน “แห้งแข็ง”",
+   "flag": "ก้อนเป็นทรงเหลี่ยมอยู่แล้วก่อนแห้ง ความแห้งไม่ได้ทำให้เกิดทรง ไม่มีปฏิทินหรือจำนวนวัน",
+   "build": "hard: gut card droplets + dry state; start from the B02-SH02 card component; cast: wombat face (new) peek, eyes bored half-lid (satisfied); new: droplets, dry texture",
+   "start": 1000,
+   "end": 1117
+  },
+  {
+   "id": "B04-SH01",
+   "beat": "B04",
+   "title": "ไม่ได้อึทิ้งขว้าง",
+   "vo": [
+    [
+     "วอมแบต",
+     "ฉันไม่ได้ อึทิ้งขว้างนะ…"
+    ]
+   ],
+   "seen": "ภาพกว้างด้านข้าง วอมแบตเดินจากขวาไปซ้ายผ่านโคนก้อนหินแกรนิตในแดดบ่าย ตาการ์ตูนเหลือบมองกล้องตอน “อึทิ้งขว้างนะ” (เสียงพากย์ ไม่ขยับปาก)",
+   "sound": "ดนตรีกลับมาจังหวะกลาง ลมแห้งเบา ๆ นกไกล ๆ",
+   "build": "hard: walk (slide + stepBob) on a new plate; start from src/photo/kit/{PhotoShot,GooglyEyes}.tsx, roll.ts stepBob; cast: wombat side-L (new), walk slide 60 px/s + step bob, eyes side-eye to lens; plate rock-ledge-day (new)",
+   "start": 1117,
+   "end": 1201
+  },
+  {
+   "id": "B04-SH02",
+   "beat": "B04",
+   "title": "วางบนหิน บนท่อนไม้",
+   "vo": [
+    [
+     "วอมแบต",
+     "ฉันวางไว้ บนหิน บนท่อนไม้"
+    ]
+   ],
+   "seen": "ภาพกลาง ก้อนหินอยู่ขวา ท่อนไม้ล้มอยู่ซ้ายด้านหน้า ก้อนเหลี่ยมสองก้อนเด้งขึ้นบนหินตอน “บนหิน” กล้องเลื่อนไปที่ท่อนไม้ อีกสองก้อนเด้งขึ้นตอน “บนท่อนไม้”",
+   "sound": "เสียง “ต๊อก” หินเล็ก ๆ ตอนก้อนลงหิน เสียงไม้ทุ้มกว่าตอนลงท่อนไม้",
+   "build": "easy: props placed on a plate + camera re-frame; start from src/photo/kit/PhotoShot.tsx, Stickers.tsx stickerLand pop; cast: scat-cube-a/b/c (new) ×2 on rock, ×2 on log; plate rock-ledge-day",
+   "start": 1201,
+   "end": 1280
+  },
+  {
+   "id": "B04-SH03",
+   "beat": "B04",
+   "title": "ป้าย “ฉันอยู่ตรงนี้”",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "เชื่อกันว่า… นี่คือป้าย บอกว่า \"ฉันอยู่ตรงนี้\""
+    ]
+   ],
+   "seen": "ภาพใกล้มากที่ก้อนบนหิน ป้ายจิ๋วบนไม้เสียบเด้งขึ้นบนก้อนบนสุด มีรูปรอยเท้าและลูกศรชี้ลง ไม่มีตัวหนังสือ",
+   "sound": "เสียงป๊อปเล็ก ๆ ตอนป้ายเด้ง",
+   "flag": "ป้ายเป็นเครื่องหมาย ไม่มีข้อความ (ให้โบ็ตยืนยัน) คำว่า “เชื่อกันว่า” อยู่ในคำบรรยาย",
+   "build": "easy: prop insert + sticker icon; start from src/photo/kit/{PhotoShot,Stickers}.tsx; cast: scat-cube-a/b (new) on rock ≈25% W; new: paw-print sign sticker; plate rock-ledge-day",
+   "start": 1280,
+   "end": 1397
+  },
+  {
+   "id": "B04-SH04",
+   "beat": "B04",
+   "title": "ทรงเหลี่ยมไม่กลิ้งหาย",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "และเชื่อกันว่า ทรงเหลี่ยม… ช่วยให้ ไม่กลิ้งหาย"
+    ]
+   ],
+   "seen": "ภาพใกล้ ก้อนเหลี่ยมหนึ่งก้อนบนขอบหินที่ลาดเอียง กล้องเอียงเล็กน้อย ตอน “ไม่กลิ้งหาย” ก้อนเอียงจะตกแล้วกลับมาวางนิ่ง ซูมกระตุก",
+   "sound": "เสียงตุบเล็ก ๆ ตอนก้อนเอียงแล้วหยุดอยู่",
+   "flag": "เป็นความเชื่อ ไม่ใช่การทดลอง ไม่มีกราฟิกวัดผล",
+   "build": "easy: prop tip-and-settle on a plate; start from src/photo/kit/PhotoShot.tsx; cast: scat-cube-c (new) on the rock edge; plate rock-ledge-day",
+   "start": 1397,
+   "end": 1505
+  },
+  {
+   "id": "B05-SH01",
+   "beat": "B05",
+   "title": "อึฉันได้รางวัล",
+   "vo": [
+    [
+     "วอมแบต",
+     "อึฉัน เคยได้รางวัลนะ… อิกโนเบล สาขาฟิสิกส์"
+    ]
+   ],
+   "seen": "ภาพกลางหน้าตรงหน้าโพรงเหมือนช็อตแนะนำตัว วอมแบตพูด ถ้วยรางวัลสีทองเด้งลงข้างก้อนอึบนพื้นตอน “รางวัล” ตาหรี่ภูมิใจและซูมกระตุกตอน “อิกโนเบล”",
+   "sound": "แตรฉลองสั้น ๆ ตอน “รางวัล” ลมป่าเบา ๆ",
+   "flag": "ถ้วยรางวัลทั่วไป ไม่ใช่รางวัลจริงของอิกโนเบลหรือเหรียญโนเบล",
+   "build": "hard: TalkingMouth on the front view; start from src/photo/kit/{PhotoShot,TalkingMouth,GooglyEyes,Stickers}.tsx; cast: wombat front (new), idle, eyes bored half-lid (smug), TalkingMouth; scat-cube-a (new) on ground; new: gold trophy sticker; plate bush-burrow-dusk",
+   "start": 1505,
+   "end": 1646
+  },
+  {
+   "id": "B05-SH02",
+   "beat": "B05",
+   "title": "ที่ได้รางวัลคือนักวิทยาศาสตร์",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "ที่ได้รางวัลคือ… นักวิทยาศาสตร์"
+    ]
+   ],
+   "seen": "ภาพกว้างขึ้นเล็กน้อยจากมุมเดิม เงาคนใส่เสื้อกาวน์ถือคลิปบอร์ดสองคนเลื่อนเข้ามาจากขวา คนหนึ่งก้มดูก้อนอึ แล้วยกถ้วยรางวัลออกไปตอน “นักวิทยาศาสตร์” วอมแบตหงอยลง ตาเศร้ามองก้อนอึ ค้างภาพในช่วงเงียบครึ่งวินาที",
+   "sound": "เสียงแผ่นเสียงสะดุด/ลมรั่วตอน “นักวิทยาศาสตร์” แล้วดนตรีเงียบครึ่งวินาที",
+   "flag": "เงาคนไม่มีหน้า ไม่ใช่คนจริง",
+   "build": "easy: sticker silhouettes slide + kit eye mood and squash; start from src/photo/kit/{PhotoShot,GooglyEyes,Stickers}.tsx, motion.ts; cast: wombat front (new), squash sy 0.97, eyes sad look down; scat-cube-a (new); new: scientist silhouette stickers; plate bush-burrow-dusk",
+   "start": 1646,
+   "end": 1773
+  },
+  {
+   "id": "B06-SH01",
+   "beat": "B06",
+   "title": "อ้อ…",
+   "vo": [
+    [
+     "วอมแบต",
+     "อ้อ…"
+    ]
+   ],
+   "seen": "ฉากหมุนเหวี่ยงเข้า ภาพใกล้หน้าตรง วอมแบตทำตาโตใสซื่อมองกล้อง ตาการ์ตูนขยายขึ้นนิดหนึ่ง ปากพูด “อ้อ…”",
+   "sound": "หลังความเงียบ เสียงวืดตอนฉากหมุน ดนตรียังไม่กลับ",
+   "build": "hard: TalkingMouth on the face + whip; start from src/photo/kit/{TalkingMouth,GooglyEyes}.tsx, camera.ts whip; cast: wombat face (new), idle, eyes normal wide (scale +15%), TalkingMouth; plate bush-burrow-dusk",
+   "start": 1773,
+   "end": 1795
+  },
+  {
+   "id": "B06-SH02",
+   "beat": "B06",
+   "title": "กระเป๋าหน้าท้องเปิดไปข้างหลัง",
+   "vo": [
+    [
+     "วอมแบต",
+     "กระเป๋าหน้าท้องฉัน เปิดไปทาง ข้างหลัง"
+    ]
+   ],
+   "seen": "ภาพกลางมุมเฉียงหน้า วอมแบตพูด ลูกศรสติกเกอร์โค้งวาดจากท้องช่วงขาหน้าไปทางขาหลัง ลงจังหวะตอน “ข้างหลัง” พร้อมซูมกระตุก",
+   "sound": "เสียงรูดซิปพลิกตอน “ข้างหลัง”",
+   "flag": "ไม่มีลูกวอมแบตในภาพ",
+   "build": "hard: TalkingMouth on the 3q view + new curved arrow draw glued to the body; start from src/photo/kit/{PhotoShot,TalkingMouth,Stickers}.tsx; cast: wombat 3q-L (new), idle, eyes normal, TalkingMouth; new: curved arrow sticker; plate bush-burrow-dusk",
+   "start": 1795,
+   "end": 1867
+  },
+  {
+   "id": "B06-SH03",
+   "beat": "B06",
+   "title": "ขุดดิน ดินไม่เข้ากระเป๋า",
+   "vo": [
+    [
+     "ผู้บรรยาย",
+     "น่าจะเพราะ… เวลาขุดดิน ดินจะได้ ไม่เข้ากระเป๋า"
+    ]
+   ],
+   "seen": "ภาพกลางด้านข้าง วอมแบตขุดดินหน้าปากโพรง ดินกระเด็นจากขาหน้าไปทางด้านหลังใต้ท้องแล้วพ้นขาหลังไป ลูกศรเล็กยังติดที่ท้อง ประกายเล็ก ๆ ที่กระเป๋าตอน “ไม่เข้ากระเป๋า” ซูมกระตุก",
+   "sound": "เสียงดินโปรยเบา ๆ ตอน “ขุดดิน” ลมป่าเบา ๆ",
+   "flag": "ท่าขุดต้องสั่งภาพเพิ่มหนึ่งภาพ (คำถามที่ 1) ไม่มีลูกวอมแบต ไม่มีภาพลูกกินดิน",
+   "build": "hard: new digging pose (or side-L fallback) + dirt particles (new code); start from src/photo/kit/{PhotoShot,Stickers}.tsx, motion.ts shake; cast: wombat-dig side-L (new; fallback wombat side-L lean 2° + 6 Hz paw-shake), eyes normal; new: dirt particles; plate bush-burrow-dusk",
+   "start": 1867,
+   "end": 1968
+  },
+  {
+   "id": "B06-SH04",
+   "beat": "B06",
+   "title": "อึก็เหลี่ยม กระเป๋าก็หันหลัง",
+   "vo": [
+    [
+     "วอมแบต",
+     "อึก็เหลี่ยม… กระเป๋าก็หันหลัง…"
+    ]
+   ],
+   "seen": "ภาพใกล้หน้าตรง วอมแบตพูด ก้อนเหลี่ยมลอยเข้ามาด้านซ้ายตอน “อึก็เหลี่ยม” ลูกศรเล็กเด้งขึ้นด้านขวาตอน “กระเป๋าก็หันหลัง”",
+   "sound": "ดนตรีกลับมา เสียงดึ๋งเบา ๆ สองครั้งตอนก้อนและลูกศรโผล่",
+   "build": "hard: TalkingMouth on the face; start from src/photo/kit/{TalkingMouth,GooglyEyes,Stickers,PropOnAnchor}.tsx; cast: wombat face (new), idle, eyes normal, TalkingMouth; scat-cube-b (new) floating; arrow sticker (from B06-SH02); plate bush-burrow-dusk",
+   "start": 1968,
+   "end": 2054
+  },
+  {
+   "id": "B06-SH05",
+   "beat": "B06",
+   "title": "ก็อึของพวกเธอต่างหากที่ไม่มีมุม",
+   "vo": [
+    [
+     "วอมแบต",
+     "ฉันไม่ได้แปลกนะ… ก็อึของพวกเธอ ต่างหาก ที่ไม่มีมุม"
+    ]
+   ],
+   "seen": "กล้องดันเข้าจนหน้าเต็มจอ ก้อนกับลูกศรเลื่อนออกจากจอ ตาการ์ตูนมองตรงกล้อง หรี่ตาเจ้าเล่ห์ตอน “ต่างหาก” ซูมกระตุกตอน “ไม่มีมุม” แล้วค้างภาพ 1 วินาที กะพริบตาช้า ๆ",
+   "sound": "เสียงปิดท้ายสดใส “ติ๊ง” ตอน “ไม่มีมุม” แล้วเหลือแค่เสียงลมป่าช่วงค้างภาพ",
+   "build": "hard: TalkingMouth on the face, closing hold; start from src/photo/kit/{PhotoShot,TalkingMouth,GooglyEyes}.tsx; cast: wombat face (new), idle, eyes normal → bored half-lid (smug) at lens, slow blink, TalkingMouth; plate bush-burrow-dusk",
+   "start": 2054,
+   "end": 2182
+  }
+ ],
+ "previousRevision": "NAT-EP02-ROWS-R2",
+ "looks": {
+  "LF-BURROW": {
+   "src": "out/nat-ep02-looks/LF-BURROW.png",
+   "caption": "ลุคหน้าโพรงยามเย็น (ช็อต B00-SH01 ตอน “อึฉันเอง”): หน้าวอมแบตเต็มจอ ตาการ์ตูนดีดขึ้นมองกล้อง ปากการ์ตูนอ้าตามเสียงจริงของบรรทัดแรก ก้อนอึเหลี่ยมมุมมนลอยอยู่หน้าอก ฉากป่ายูคาลิปตัสแสงส้มเบลอด้านหลัง",
+   "note": "ปากการ์ตูนผ่านการทดสอบ: ตอนหุบเห็นเส้นปากชัดบนขนสีน้ำตาล ตอนอ้าไม่ทับจมูก ไม่ต้องใช้แผนสำรอง ภาพตอนตาเหล่ลงมองก้อนกับปากหุบอยู่ที่ out/nat-ep02-looks/LF-BURROW-closed.png ใช้ภาพตัวเต็มด้านหน้าแทนภาพหัวอย่างเดียว เพราะภาพหัวอย่างเดียวมีคางตัดขาดเหมือนหัวลอย ตาการ์ตูนใหญ่กว่าที่บรีฟตั้งไว้ (2.8 แทน 1.8) ใช้กับ B00 B01 B03 B05 B06"
+  },
+  "LF-GUT": {
+   "src": "out/nat-ep02-looks/LF-GUT.png",
+   "caption": "ลุคการ์ดวิทยาศาสตร์ (ช็อต B02-SH02 ตอน “ปั้นให้เป็นเหลี่ยม”): การ์ดสีครีมขอบขาว ท่อลำไส้สีชมพูขดไปมา ช่วงท้ายมีลายแถบแข็งสลับนิ่ม ก้อนเหลี่ยมมุมมนอยู่ข้างในท่อ วอมแบตโผล่มุมล่างขวามองก้อน ฉากป่าเบลอและมืดลงเล็กน้อย",
+   "note": "เป็นภาพนิ่งร่างเท่านั้น ยังไม่ใช่การ์ดเคลื่อนไหวจริง ปลายท่อทั้งสองข้างถูกขอบการ์ดตัด ไม่มีทางออก ใช้กับ B02 และ B03-SH03"
+  },
+  "LF-ROCK": {
+   "src": "out/nat-ep02-looks/LF-ROCK.png",
+   "caption": "ลุคลานหินยามบ่าย (ช็อต B04-SH02 ตอน “บนท่อนไม้”): ก้อนหินแกรนิตมีไลเคนทางขวา ท่อนไม้ล้มมีมอสด้านหน้าซ้าย ก้อนอึเหลี่ยมสองก้อนบนหิน สองก้อนบนท่อนไม้ แสงบ่ายสีทอง",
+   "note": "ก้อนอึวาดใหญ่กว่าจริงราว 2.5–3 เท่าเมื่อเทียบกับหินเพื่อให้มองเห็น ใช้กับ B04 ทั้งหมด"
+  }
+ },
+ "finalCut": {
+  "src": "out/NAT-EP02-SHORT/NAT-EP02-SHORT_final_web.mp4",
+  "label": "NAT-EP02-SHORT final (สำเนาย่อขนาดไฟล์ของไฟล์ส่งมอบ 1080×1920, H.264 + AAC, 21 MB)"
+ }
+}

@@ -1,0 +1,957 @@
+{
+  "deliverable": "NAT-EP02-SHORT",
+  "sceneSheets": "NAT-EP02-SHEETS-R1",
+  "video": "src/videos/nat-ep02",
+  "sources": [
+    "src/videos/nat-ep02",
+    "scripts/nature-series/ep02/short/sound-mix.py"
+  ],
+  "voice": {
+    "file": "out/nat-ep02/full_r1.2_kore-leda.wav",
+    "speechLufs": -15.9,
+    "note": "unmixed, narration-first (Kore narrator, Leda wombat)"
+  },
+  "cues": [
+    {
+      "cue": "M01-theme",
+      "shot": "B00-SH01",
+      "frame": 0,
+      "brief": "Warm cheeky Australian-bush theme starts at frame 0: pizzicato strings, tuba bass, woodblock, banjo, 100 BPM mid energy, instrumental; ducks under both voices.",
+      "id": "bed_nat-wombat-theme-100_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-theme-100_01.wav",
+      "layer": "bed",
+      "gainDb": -10.8,
+      "duck": 0.35,
+      "stopFrame": 426,
+      "notes": "File 14.8 s, steady to the end. HARD CUT at g426 (whip) with a 4 f fade; lighter under B01 (Editor may step it -2 dB at g84). EP08b: dips 3.5 dB from g376 to g383 and stays down to the cut (ramp, \"80 ถึง 100 ก้อน\").",
+      "ramp": [
+        [
+          376,
+          0
+        ],
+        [
+          383,
+          -3.5
+        ]
+      ]
+    },
+    {
+      "cue": "M02-pluck",
+      "shot": "B02-SH01",
+      "frame": 426,
+      "brief": "Drops to a curious low pluck bed, no tuba, no drums, sparse pizzicato and marimba (B02 science card).",
+      "id": "bed_nat-wombat-pluck-90_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-pluck-90_01.wav",
+      "layer": "bed",
+      "gainDb": -13.8,
+      "duck": 0.35,
+      "stopFrame": 829,
+      "notes": "File 14.1 s (423 f), enters on the whip centre g426 with a 6 f fade-in. Cut at g829 (4 f fade) into the proud bed. Extra -3 dB for the EP08a drop; sparse gaps of 0.1 s inside are the rhythm."
+    },
+    {
+      "cue": "M03-proud",
+      "shot": "B03-SH01",
+      "frame": 829,
+      "brief": "Music back up, proud and cheeky: tuba bass, pizzicato, woodblock, banjo, 100 BPM (3q-L boast).",
+      "id": "bed_nat-wombat-proud-100_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-proud-100_01.wav",
+      "layer": "bed",
+      "gainDb": -10.5,
+      "duck": 0.35,
+      "stopFrame": 1000,
+      "notes": "File 6.6 s, steady. Starts on the cut g829; HARD CUT g1000 (4 f fade) when the card returns. Ramp: -3 dB from g909 (M04 pair), -7.5 dB from g966 (EP08b, \"6 ถึง 9 เมตร\").",
+      "ramp": [
+        [
+          908,
+          0
+        ],
+        [
+          909,
+          -3
+        ],
+        [
+          960,
+          -3
+        ],
+        [
+          966,
+          -7.5
+        ]
+      ]
+    },
+    {
+      "cue": "M04-tuba-hold",
+      "shot": "B03-SH02",
+      "frame": 909,
+      "brief": "One long held tuba note, proud and warm, under the gut boast.",
+      "id": "bed_nat-wombat-tuba-hold_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-tuba-hold_01.wav",
+      "layer": "bed",
+      "gainDb": -12.5,
+      "duck": 0.35,
+      "stopFrame": 1000,
+      "notes": "File 3.9 s (soft attack, steady from 1.0 s, 0.1 s fade). Placed on the cut g909, over the proud bed; Editor steps the proud bed -3 dB from g909 so the pair stays >= 15 dV. Cut at g1000. Ramp: -4.5 dB from g966 to the cut (EP08b, \"6 ถึง 9 เมตร\").",
+      "ramp": [
+        [
+          960,
+          0
+        ],
+        [
+          966,
+          -4.5
+        ]
+      ]
+    },
+    {
+      "cue": "M05-pluck-return",
+      "shot": "B03-SH03",
+      "frame": 1000,
+      "brief": "Low curious pluck again under the card (water leaves the tube); same bed as M02 from its start.",
+      "id": "bed_nat-wombat-pluck-90_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-pluck-90_01.wav",
+      "layer": "bed",
+      "gainDb": -13.8,
+      "duck": 0.35,
+      "stopFrame": 1117,
+      "notes": "Same file as M02 from its head, 3.9 s used. Hard cut g1117 (4 f fade) as the mid bed returns."
+    },
+    {
+      "cue": "M06-mid",
+      "shot": "B04-SH01",
+      "frame": 1117,
+      "brief": "Music back at mid energy, steady easy waddle, tuba, pizzicato, banjo (rock ledge, then the trophy beat).",
+      "id": "bed_nat-wombat-mid-100_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-mid-100_01.wav",
+      "layer": "bed",
+      "gainDb": -10.8,
+      "duck": 0.35,
+      "stopFrame": 1702,
+      "notes": "File 21.5 s steady (645 f); 585 f used. HARD STOP at g1702 on the scratch (no fade, 2 f). The fanfare M07 plays over it at g1551."
+    },
+    {
+      "cue": "M07-fanfare",
+      "shot": "B05-SH01",
+      "frame": 1551,
+      "brief": "Short mini fanfare, cheeky brass-and-woodwind, as the trophy lands on \"รางวัล\".",
+      "id": "stinger_fanfare-mini-cheeky_01",
+      "origin": "generated",
+      "file": "public/audio/stinger/stinger_fanfare-mini-cheeky_01.wav",
+      "layer": "accent",
+      "gainDb": -16.8,
+      "notes": "File 2.0 s; the rising notes start at the file head and the held chord peaks 1.31 s in (g1590), 9 f after the \"อิกโนเบล\" punch (g1581). Plays over M06. Under the spoken \"รางวัล…\" so it sits 12 dV under the voice; Film may ask for it earlier."
+    },
+    {
+      "cue": "M08-bright",
+      "shot": "B06-SH04",
+      "frame": 1968,
+      "brief": "Music returns bright and smug under L19: pizzicato, tuba, woodblock, banjo, glockenspiel, 100 BPM.",
+      "id": "bed_nat-wombat-bright-100_01",
+      "origin": "generated",
+      "file": "public/audio/bed/bed_nat-wombat-bright-100_01.wav",
+      "layer": "bed",
+      "gainDb": -10.8,
+      "duck": 0.35,
+      "stopFrame": 2133,
+      "notes": "File 5.75 s (172 f) from the cut g1968; stops on the sting at g2133 (L19 r1.5; was g2138; 4 f fade at g2129)."
+    },
+    {
+      "cue": "M09-sting",
+      "shot": "B06-SH05",
+      "frame": 2132,
+      "syncFrame": 2133,
+      "brief": "Bright button sting: glassy glockenspiel ting with a plucked tail, rings out over the 1.0 s hold; music out after it.",
+      "id": "stinger_button-sting-glass_02",
+      "origin": "generated",
+      "file": "public/audio/stinger/stinger_button-sting-glass_02.wav",
+      "layer": "accent",
+      "gainDb": -11.7,
+      "notes": "File 1.51 s: version 2 of the sting, first 0.285 s of _01 trimmed (the initial ting sounded before \"ที่ไม่มีมุม\") with an 8 ms fade-in; the swell peaks 0.055 s (1.6 f) in, so the file is placed at g2132 and the swell lands on g2133 (L19 r1.5). Ring-out to g2178 (the film ends g2182, no fade needed). Over \"ไม่มีมุม\" speech until g2163 so peak 12 dV under; Editor may lift the ring-out in the hold (gap, voice silent from g2163)."
+    },
+    {
+      "cue": "A01-burrow",
+      "shot": "B00-SH01",
+      "frame": 0,
+      "brief": "Burrow bush dusk: soft eucalyptus breeze, faint evening insects, no bird; low under the bed. Loops (12 s file, 1.5 s crossfade).",
+      "id": "nature_wombat-burrow-dusk-breeze_01",
+      "origin": "generated",
+      "file": "public/audio/nature/nature_wombat-burrow-dusk-breeze_01.wav",
+      "layer": "ambience",
+      "gainDb": -26.0,
+      "stopFrame": 519,
+      "notes": "Loop from g0; fade out 12 f ending g519 (B02-SH01 end; the card has no ambience)."
+    },
+    {
+      "cue": "A01b-burrow",
+      "shot": "B03-SH01",
+      "frame": 829,
+      "brief": "Burrow ambience returns under the 3q-L boast (same plate as B00/B01).",
+      "id": "nature_wombat-burrow-dusk-breeze_01",
+      "origin": "generated",
+      "file": "public/audio/nature/nature_wombat-burrow-dusk-breeze_01.wav",
+      "layer": "ambience",
+      "gainDb": -26.0,
+      "stopFrame": 1000,
+      "notes": "Loop from g829 with a 12 f fade-in; fade out 12 f ending g1000 (card). Judgement call: the sheet gives no ambience line for B03-SH01/02; the brief ties the burrow to this place."
+    },
+    {
+      "cue": "A02-rock",
+      "shot": "B04-SH01",
+      "frame": 1117,
+      "brief": "Rock-ledge day: drier, slightly brighter breeze over stone and grass, one gust. Loops (12.5 s file).",
+      "id": "nature_rock-ledge-day-wind_01",
+      "origin": "generated",
+      "file": "public/audio/nature/nature_rock-ledge-day-wind_01.wav",
+      "layer": "ambience",
+      "gainDb": -27.3,
+      "stopFrame": 1505,
+      "notes": "Loop from g1117, 12 f fade-in; fade out 12 f ending g1505 into the burrow bed."
+    },
+    {
+      "cue": "A01c-burrow",
+      "shot": "B05-SH01",
+      "frame": 1505,
+      "brief": "Burrow ambience returns for the trophy, the silence and the close; stays through the planned 0.5 s silence (g1755-1769) and to the end.",
+      "id": "nature_wombat-burrow-dusk-breeze_01",
+      "origin": "generated",
+      "file": "public/audio/nature/nature_wombat-burrow-dusk-breeze_01.wav",
+      "layer": "ambience",
+      "gainDb": -26.0,
+      "stopFrame": 2182,
+      "notes": "Loop from g1505 (12 f fade-in) to g2182, no fade at the end. It is the only sound in g1755-1769 and after the sting rings out."
+    },
+    {
+      "cue": "S01-dice",
+      "shot": "B00-SH01",
+      "frame": 0,
+      "brief": "Wooden dice clack, 0.2 s, dry and close: the cube appears.",
+      "id": "foley_dice-clack-wood_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_dice-clack-wood_01.wav",
+      "layer": "accent",
+      "gainDb": -3.9,
+      "notes": "File 0.37 s, peak at 0.02 s. Voice starts g2."
+    },
+    {
+      "cue": "S02-boing-eyes",
+      "shot": "B00-SH01",
+      "frame": 54,
+      "brief": "Soft boing, 0.25 s: pupils snap to the lens.",
+      "id": "comedy_googly-boing-ostrich_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_googly-boing-ostrich_01` (0.38 s, SA3 prompt: toy googly eye on a spring, one soft rubbery boing, quick wobble, round warm tone, close, dry; measured onset 0.00 s, peak 0.02 s, ends clean) matches the description (soft rubbery boing, round, close and dry, quarter-second) as well as a new generation would; the same eye-pop boing language as NAT-EP01. Reused.",
+      "gainDb": -14.9,
+      "notes": "Peak 0.02 s in."
+    },
+    {
+      "cue": "S03-tok-cube",
+      "shot": "B01-SH02",
+      "frame": 178,
+      "brief": "Small wooden block tok, 0.2 s, dry: the cube is real.",
+      "id": "foley_wood-tok-small_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_wood-tok-small_01.wav",
+      "layer": "accent",
+      "gainDb": -5.7,
+      "notes": "File 0.06 s (the -50 dB trim removed the tail; it is a tick-length tok)."
+    },
+    {
+      "cue": "S04-ting",
+      "shot": "B01-SH03",
+      "frame": 246,
+      "brief": "Small clear glass ting, 0.4 s, high and bright, close: the corner is rounded.",
+      "id": "reveal_glass-ting-small_01",
+      "origin": "generated",
+      "file": "public/sfx/reveal/reveal_glass-ting-small_01.wav",
+      "layer": "accent",
+      "gainDb": -12.8,
+      "notes": "File 0.30 s, peak 0.02 s."
+    },
+    {
+      "cue": "S05-tick-count",
+      "shot": "B01-SH04",
+      "frame": 359,
+      "brief": "Tick counter: soft clicking riser that speeds up and rises, close and dry, from the first pop to the 100th.",
+      "id": "comedy_tick-counter-riser_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_tick-counter-riser_01.wav",
+      "layer": "accent",
+      "gainDb": -16.7,
+      "notes": "File 1.73 s (covers g359-411); its density peaks 1.48 s in (g403). EP08b: gain -5.5 dB (number-critical window, background >= 20 dV)."
+    },
+    {
+      "cue": "S06-pop-100",
+      "shot": "B01-SH04",
+      "frame": 410,
+      "brief": "Round bubble pop, 0.15 s: the 100th cube.",
+      "id": "comedy_cork-pok_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_cork-pok_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_cork-pok_01` (0.10 s, SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry; onset 0.01 s, ends -33 dB in its last window) matches the description (small round cartoon pop, dry, 0.15 s) as well as a new generation would; a bubble-pop try was not needed. Reused.",
+      "gainDb": -12.4,
+      "notes": "On the last cube pop and punch (g410). EP08b: gain -5.5 dB (number-critical window, background >= 20 dV)."
+    },
+    {
+      "cue": "S07-whoosh-whip-1",
+      "shot": "B02-SH01",
+      "frame": 418,
+      "brief": "Whoosh over the whip into the gut card (centre g426).",
+      "id": "whoosh_whip-air-cut_01",
+      "origin": "library",
+      "file": "public/sfx/whoosh/whoosh_whip-air-cut_01.wav",
+      "layer": "accent",
+      "fit": "Library `whoosh_whip-air-cut_01` (0.60 s, SA3 prompt: fast airy whoosh peaking 0.2 s in then quick decay across a camera whip; measured onset 0.10 s, peak 0.28 s, gone by 0.42 s, last window -84 dB) fits the whip into B02-SH01 as well as a new one: the peak sits 8 f after the file start, so the file is placed at g418 and its peak lands on the whip centre g426. Reused.",
+      "gainDb": -12.9,
+      "syncFrame": 426,
+      "notes": "File peak 0.28 s in = g426; audible g421-432."
+    },
+    {
+      "cue": "S08-boing-card",
+      "shot": "B02-SH01",
+      "frame": 434,
+      "brief": "Soft boing, 0.25 s: the gut sticker lands.",
+      "id": "comedy_googly-boing-ostrich_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_googly-boing-ostrich_01` (0.38 s, SA3 prompt: toy googly eye on a spring, one soft rubbery boing, quick wobble, round warm tone, close, dry; measured onset 0.00 s, peak 0.02 s, ends clean) matches the description (soft rubbery boing, round, close and dry, quarter-second) as well as a new generation would; the same eye-pop boing language as NAT-EP01. Reused.",
+      "gainDb": -14.9,
+      "notes": ""
+    },
+    {
+      "cue": "S09-squish-lump",
+      "shot": "B02-SH02",
+      "frame": 567,
+      "brief": "Soft rubbery squish, close, labelled effect (never a gut-sound claim): the lump squares up.",
+      "id": "comedy_rubber-squish-soft_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_rubber-squish-soft_01.wav",
+      "layer": "accent",
+      "gainDb": -11.0,
+      "notes": "File 0.12 s; silicone, not wet."
+    },
+    {
+      "cue": "S10-tok-cube-set",
+      "shot": "B02-SH02",
+      "frame": 577,
+      "brief": "Small wooden tok, 0.2 s: the cube sets in the banded end.",
+      "id": "foley_wood-tok-small_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_wood-tok-small_01.wav",
+      "layer": "accent",
+      "gainDb": -5.7,
+      "notes": ""
+    },
+    {
+      "cue": "S11-squeeze-1",
+      "shot": "B02-SH04",
+      "frame": 774,
+      "brief": "Rubbery squeeze, soft and close: first pulse.",
+      "id": "comedy_rubber-squeeze-soft_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_rubber-squeeze-soft_01.wav",
+      "layer": "accent",
+      "gainDb": -12.0,
+      "notes": "File 0.18 s."
+    },
+    {
+      "cue": "S12-squeeze-2",
+      "shot": "B02-SH04",
+      "frame": 783,
+      "brief": "Rubbery squeeze: second pulse.",
+      "id": "comedy_rubber-squeeze-soft_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_rubber-squeeze-soft_01.wav",
+      "layer": "accent",
+      "gainDb": -12.0,
+      "notes": ""
+    },
+    {
+      "cue": "S13-squeeze-3",
+      "shot": "B02-SH04",
+      "frame": 792,
+      "brief": "Rubbery squeeze: third pulse.",
+      "id": "comedy_rubber-squeeze-soft_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_rubber-squeeze-soft_01.wav",
+      "layer": "accent",
+      "gainDb": -12.0,
+      "notes": ""
+    },
+    {
+      "cue": "S14-tok-corners",
+      "shot": "B02-SH04",
+      "frame": 801,
+      "brief": "Small wooden tok, 0.2 s: the corners firm up on \"เกิดมุม\".",
+      "id": "foley_wood-tok-small_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_wood-tok-small_01.wav",
+      "layer": "accent",
+      "gainDb": -5.7,
+      "notes": ""
+    },
+    {
+      "cue": "S15-tape-pull",
+      "shot": "B03-SH01",
+      "frame": 871,
+      "brief": "Short measuring-tape pull, 0.4 s, close and dry, as the yellow tape draws.",
+      "id": "foley_tape-pull-short_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_tape-pull-short_01.wav",
+      "layer": "accent",
+      "gainDb": -16.9,
+      "notes": "File 0.33 s; peak 0.22 s in (g878)."
+    },
+    {
+      "cue": "S16-tape-unroll",
+      "shot": "B03-SH02",
+      "frame": 911,
+      "brief": "Tape-measure unroll: a zipping rattle that keeps going a beat too long, close and dry, under \"แต่ลำไส้ฉัน ยาวราว 6 ถึง 9 เมตร\".",
+      "id": "foley_tape-unroll-zip_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_tape-unroll-zip_01.wav",
+      "layer": "accent",
+      "gainDb": -26.4,
+      "notes": "File 2.25 s (g911-978), steady to the end, clean stop; the sheet wants it to run to g986 so the snap follows 8 f after it stops (a slightly-too-long beat is the joke). Texture-length, so 18 dV over speech (a number must be understood). EP08b: gain -7.5 dB (number-critical window, background >= 20 dV). (second step -2.0 dB)"
+    },
+    {
+      "cue": "S17-snap",
+      "shot": "B03-SH02",
+      "frame": 986,
+      "brief": "Sharp tape snap \"แป๊ะ\", 0.15 s, at the \"9\" marker.",
+      "id": "foley_tape-snap-end_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_tape-snap-end_01.wav",
+      "layer": "accent",
+      "gainDb": -11.6,
+      "notes": "Peak at 0.01 s. EP08b: gain -4.0 dB (number-critical window, background >= 20 dV). (second step -4.0 dB)"
+    },
+    {
+      "cue": "S18-drip-1",
+      "shot": "B03-SH03",
+      "frame": 1010,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S19-drip-2",
+      "shot": "B03-SH03",
+      "frame": 1021,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S20-drip-3",
+      "shot": "B03-SH03",
+      "frame": 1032,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S21-drip-4",
+      "shot": "B03-SH03",
+      "frame": 1046,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S22-drip-5",
+      "shot": "B03-SH03",
+      "frame": 1058,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S23-drip-6",
+      "shot": "B03-SH03",
+      "frame": 1070,
+      "brief": "Tiny water drip, soft and spaced, 0.1 s: water leaves the tube wall.",
+      "id": "water_drip-tiny-plink_01",
+      "origin": "generated",
+      "file": "public/sfx/water/water_drip-tiny-plink_01.wav",
+      "layer": "accent",
+      "gainDb": -9.3,
+      "notes": "File 0.15 s. Six drips from l10 to l70."
+    },
+    {
+      "cue": "S24-crackle",
+      "shot": "B03-SH03",
+      "frame": 1074,
+      "brief": "Dry crisp crackle-tok, 0.3 s: the cube dries on \"แห้งแข็ง\" (g1078).",
+      "id": "foley_clay-crackle-tok_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_clay-crackle-tok_01.wav",
+      "layer": "accent",
+      "gainDb": -6.2,
+      "syncFrame": 1078,
+      "notes": "File 0.38 s: the tok lands 0.16 s in, so the file starts 4 f early (g1074) to put the hit on g1078."
+    },
+    {
+      "cue": "S25-bird-far",
+      "shot": "B04-SH01",
+      "frame": 1137,
+      "brief": "One distant, soft bird: two whistled notes, no laughing call.",
+      "id": "nature_far-bird-soft-whistle_01",
+      "origin": "generated",
+      "file": "public/sfx/nature/nature_far-bird-soft-whistle_01.wav",
+      "layer": "accent",
+      "gainDb": -24.7,
+      "notes": "File 2.7 s; peak 1.4 s in. Far and soft: 18 dV over speech (L11 voice-over runs here)."
+    },
+    {
+      "cue": "S26-tok-stone-1",
+      "shot": "B04-SH02",
+      "frame": 1230,
+      "brief": "Small stone tok, 0.15 s, dry and bright: first cube on the rock.",
+      "id": "foley_stone-tok-bright_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_stone-tok-bright_01.wav",
+      "layer": "accent",
+      "gainDb": -1.8,
+      "notes": "File 0.25 s."
+    },
+    {
+      "cue": "S27-tok-stone-2",
+      "shot": "B04-SH02",
+      "frame": 1236,
+      "brief": "Second small stone tok.",
+      "id": "foley_stone-tok-bright_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_stone-tok-bright_01.wav",
+      "layer": "accent",
+      "gainDb": -1.8,
+      "notes": ""
+    },
+    {
+      "cue": "S28-tok-log-1",
+      "shot": "B04-SH02",
+      "frame": 1250,
+      "brief": "Duller wooden tok, 0.15 s: first cube on the log.",
+      "id": "foley_log-tok-dull_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_log-tok-dull_01.wav",
+      "layer": "accent",
+      "gainDb": -5.6,
+      "notes": "File 0.12 s."
+    },
+    {
+      "cue": "S29-tok-log-2",
+      "shot": "B04-SH02",
+      "frame": 1256,
+      "brief": "Second duller wooden tok.",
+      "id": "foley_log-tok-dull_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_log-tok-dull_01.wav",
+      "layer": "accent",
+      "gainDb": -5.6,
+      "notes": ""
+    },
+    {
+      "cue": "S30-pop-sign",
+      "shot": "B04-SH03",
+      "frame": 1330,
+      "brief": "Small cartoon pop, 0.15 s, round and dry: the sign lands in the cube.",
+      "id": "comedy_cork-pok_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_cork-pok_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_cork-pok_01` (0.10 s, SA3 prompt: cartoon cork, one small hollow pok, round and friendly, close, dry; onset 0.01 s, ends -33 dB in its last window) matches the description (small round cartoon pop, dry, 0.15 s) as well as a new generation would; a bubble-pop try was not needed. Reused.",
+      "gainDb": -6.9,
+      "notes": ""
+    },
+    {
+      "cue": "S31-thud-stuck",
+      "shot": "B04-SH04",
+      "frame": 1478,
+      "brief": "Small soft thud, 0.2 s, close: the cube tips and stays.",
+      "id": "foley_clay-thud-soft_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_clay-thud-soft_01.wav",
+      "layer": "accent",
+      "gainDb": -8.4,
+      "notes": "File 0.42 s, peak 0.04 s."
+    },
+    {
+      "cue": "S32-scratch-womp",
+      "shot": "B05-SH02",
+      "frame": 1702,
+      "brief": "Record scratch into a deflating womp, cartoon: the music stops with it on \"นักวิทยาศาสตร์\".",
+      "id": "comedy_scratch-womp-deflate_01",
+      "origin": "generated",
+      "file": "public/sfx/comedy/comedy_scratch-womp-deflate_01.wav",
+      "layer": "accent",
+      "gainDb": -11.7,
+      "notes": "File 1.02 s (sheet 0.6 s): scratch g1702-1722, womp peak 0.79 s in (g1726). M06 hard-stops at g1702. File ends g1733, 22 f before the planned silence (g1755)."
+    },
+    {
+      "cue": "S33-whoosh-whip-2",
+      "shot": "B05-SH02",
+      "frame": 1769,
+      "brief": "Whoosh over the whip into \"อ้อ…\" (centre g1773), 0.35 s; first sound after the silence.",
+      "id": "whoosh_whip-fast-late_01",
+      "origin": "generated",
+      "file": "public/sfx/whoosh/whoosh_whip-fast-late_01.wav",
+      "layer": "accent",
+      "gainDb": -10.9,
+      "syncFrame": 1773,
+      "notes": "File 0.36 s cut so the peak sits 0.16 s in (g1774); starts g1769 after the silence, continues into B06-SH01."
+    },
+    {
+      "cue": "S34-zip-flip",
+      "shot": "B06-SH02",
+      "frame": 1832,
+      "brief": "Zip-flip, a zipper pull that reverses, 0.3 s, close and dry: the arrow lands on \"ข้างหลัง\".",
+      "id": "foley_zip-flip-short_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_zip-flip-short_01.wav",
+      "layer": "accent",
+      "gainDb": -14.5,
+      "syncFrame": 1841,
+      "notes": "File 0.30 s, the flip lands at its end (0.27 s in): file starts g1832 so the flip is on g1841, the arrow head."
+    },
+    {
+      "cue": "S35-dirt",
+      "shot": "B06-SH03",
+      "frame": 1897,
+      "brief": "Light dirt sprinkle: soil falling on dry leaves, 1.5 s, soft and close.",
+      "id": "foley_dirt-sprinkle-leaves_01",
+      "origin": "generated",
+      "file": "public/sfx/foley/foley_dirt-sprinkle-leaves_01.wav",
+      "layer": "accent",
+      "gainDb": -16.3,
+      "notes": "File 1.39 s, patter in two clusters (0-0.1 s and 0.9-1.4 s). One placement; Editor may repeat it at g1930 if the dig reads longer than the file (the shot runs to g1968)."
+    },
+    {
+      "cue": "S36-boing-cube",
+      "shot": "B06-SH04",
+      "frame": 1970,
+      "brief": "Soft boing, 0.2 s: the cube flies in.",
+      "id": "comedy_googly-boing-ostrich_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_googly-boing-ostrich_01` (0.38 s, SA3 prompt: toy googly eye on a spring, one soft rubbery boing, quick wobble, round warm tone, close, dry; measured onset 0.00 s, peak 0.02 s, ends clean) matches the description (soft rubbery boing, round, close and dry, quarter-second) as well as a new generation would; the same eye-pop boing language as NAT-EP01. Reused.",
+      "gainDb": -14.9,
+      "notes": "Caption onset g1970 (draft r5; sheet g1971)."
+    },
+    {
+      "cue": "S37-boing-arrow",
+      "shot": "B06-SH04",
+      "frame": 2007,
+      "brief": "Soft boing, 0.2 s: the arrow pops.",
+      "id": "comedy_googly-boing-ostrich_01",
+      "origin": "library",
+      "file": "public/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+      "layer": "accent",
+      "fit": "Library `comedy_googly-boing-ostrich_01` (0.38 s, SA3 prompt: toy googly eye on a spring, one soft rubbery boing, quick wobble, round warm tone, close, dry; measured onset 0.00 s, peak 0.02 s, ends clean) matches the description (soft rubbery boing, round, close and dry, quarter-second) as well as a new generation would; the same eye-pop boing language as NAT-EP01. Reused.",
+      "gainDb": -14.9,
+      "notes": "Caption onset g2007 (draft r5; sheet g2009)."
+    }
+  ],
+  "swaps": [],
+  "exempt": [
+    {
+      "src": "audio/nat-ep02/NAT-EP02-SHORT-draft-stem-v1.wav",
+      "reason": "stem baked by short/sound-mix.py from this sheet (Editor, W5.3)"
+    }
+  ],
+  "levels": {
+    "stems": {
+      "voice": "out/stems/voice.wav",
+      "bed": "out/stems/bed.wav",
+      "ambience": "out/stems/ambience.wav",
+      "accent": "out/stems/accent.wav"
+    },
+    "checks": [
+      {
+        "beat": "B00",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 0,
+        "toSec": 2.8
+      },
+      {
+        "beat": "B01",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 2.8,
+        "toSec": 14.2
+      },
+      {
+        "beat": "B02",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 14.2,
+        "toSec": 27.63
+      },
+      {
+        "beat": "B03",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 27.63,
+        "toSec": 37.23
+      },
+      {
+        "beat": "B04",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 37.23,
+        "toSec": 50.17
+      },
+      {
+        "beat": "B05",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 50.17,
+        "toSec": 59.1
+      },
+      {
+        "beat": "B06",
+        "layer": "background",
+        "when": "speech",
+        "min": 15,
+        "fromSec": 59.1,
+        "toSec": 72.9
+      },
+      {
+        "beat": "B01",
+        "layer": "background",
+        "when": "speech",
+        "min": 20,
+        "fromSec": 12.77,
+        "toSec": 14.2
+      },
+      {
+        "beat": "B03",
+        "layer": "background",
+        "when": "speech",
+        "min": 20,
+        "fromSec": 32.27,
+        "toSec": 33.33
+      },
+      {
+        "beat": "B00",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 0,
+        "toSec": 2.8
+      },
+      {
+        "beat": "B01",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 2.8,
+        "toSec": 14.2
+      },
+      {
+        "beat": "B02",
+        "layer": "bed",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 14.2,
+        "toSec": 27.63
+      },
+      {
+        "beat": "B03",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 27.63,
+        "toSec": 33.33
+      },
+      {
+        "beat": "B03",
+        "layer": "bed",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 33.33,
+        "toSec": 37.23
+      },
+      {
+        "beat": "B04",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 37.23,
+        "toSec": 50.17
+      },
+      {
+        "beat": "B05",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 50.17,
+        "toSec": 56.73
+      },
+      {
+        "beat": "B06",
+        "layer": "bed",
+        "when": "speech",
+        "warnAbove": 20,
+        "fromSec": 65.6,
+        "toSec": 71.27
+      },
+      {
+        "beat": "B00",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 0,
+        "toSec": 2.8
+      },
+      {
+        "beat": "B01",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 2.8,
+        "toSec": 14.2
+      },
+      {
+        "beat": "B02",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 14.2,
+        "toSec": 17.3
+      },
+      {
+        "beat": "B03",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 27.63,
+        "toSec": 33.33
+      },
+      {
+        "beat": "B04",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 37.23,
+        "toSec": 50.17
+      },
+      {
+        "beat": "B05",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 50.17,
+        "toSec": 59.1
+      },
+      {
+        "beat": "B06",
+        "layer": "ambience",
+        "when": "speech",
+        "min": 18,
+        "fromSec": 59.1,
+        "toSec": 72.9
+      },
+      {
+        "beat": "B00",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 0,
+        "toSec": 2.8
+      },
+      {
+        "beat": "B01",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 5.9,
+        "toSec": 14.1
+      },
+      {
+        "beat": "B02",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 13.9,
+        "toSec": 27.5
+      },
+      {
+        "beat": "B03",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 28.6,
+        "toSec": 33.3
+      },
+      {
+        "beat": "B03",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 33.5,
+        "toSec": 36.1
+      },
+      {
+        "beat": "B04",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 37.9,
+        "toSec": 50.0
+      },
+      {
+        "beat": "B05",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 51.5,
+        "toSec": 59.2
+      },
+      {
+        "beat": "B06",
+        "layer": "accent",
+        "when": "peak",
+        "min": 12,
+        "fromSec": 61.0,
+        "toSec": 71.3
+      }
+    ]
+  }
+}

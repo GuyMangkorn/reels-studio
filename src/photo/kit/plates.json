@@ -147,5 +147,63 @@
     "usedIn": [
       "NAT-EP01-SHORT"
     ]
+  },
+  "bush-burrow-dusk": {
+    "file": "photo-kit/plates/bush-burrow-dusk.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Wombat burrow in a sandy bank in warm eucalyptus bush",
+      "th": "ปากโพรงวอมแบตในตลิ่งทรายกลางป่ายูคาลิปตัสยามเย็น"
+    },
+    "habitat": "forest",
+    "time": "golden",
+    "weather": "clear",
+    "camera": "eye-level",
+    "mood": "calm",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "australia",
+      "eucalyptus",
+      "burrow"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep02/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP02-SHORT"
+    ]
+  },
+  "rock-ledge-day": {
+    "file": "photo-kit/plates/rock-ledge-day.png",
+    "w": 1440,
+    "h": 2560,
+    "description": {
+      "en": "Flat granite ledge and a fallen log in late afternoon eucalyptus bush",
+      "th": "ลานหินแกรนิตและขอนไม้ล้มในป่ายูคาลิปตัสยามบ่ายแก่"
+    },
+    "habitat": "forest",
+    "time": "day",
+    "weather": "clear",
+    "camera": "eye-level",
+    "mood": "bright",
+    "condition": "pristine",
+    "sensitivity": "none",
+    "tags": [
+      "australia",
+      "granite",
+      "log"
+    ],
+    "source": {
+      "order": "scripts/nature-series/ep02/image-order.md",
+      "date": "2026-12-03",
+      "by": "codex"
+    },
+    "usedIn": [
+      "NAT-EP02-SHORT"
+    ]
   }
 }
