@@ -245,6 +245,19 @@ async function digest({root: requestedRoot, id, props}: Request) {
               }
             };
             walkRef(path.join(root, 'public/ref'));
+          } else if ((file.startsWith(path.join(root, 'src/photo/kit') + path.sep) || file.startsWith(path.join(root, 'src/videos/nat-ep01') + path.sep)) &&
+            ['v.file', 'p.file', 'file'].includes(argument?.getText(source) ?? '')) {
+            // Photo-animal kit: `v.file` (and the NAT-EP01 look plates' `p.file`) is a `photo-kit/animals/<id>/<view>.png` path from animals.json, not a literal. Hash every
+            // file under public/photo-kit, so a changed cutout repaints the scenes that reach this component.
+            const walkKit = (dir: string): void => {
+              if (!existsSync(dir)) return;
+              for (const entry of readdirSync(dir, {withFileTypes: true}).sort((a, b) => a.name.localeCompare(b.name))) {
+                const full = path.join(dir, entry.name);
+                if (entry.isDirectory()) walkKit(full);
+                else if (media.test(entry.name)) { add(full); bag.media.add(realpathSync(full)); }
+              }
+            };
+            walkKit(path.join(root, 'public/photo-kit'));
           } else if (!((file === path.join(root, 'src/scenes/SceneRenderer.tsx') && argument?.getText(source) === 'narration.src') ||
             (file === path.join(root, 'src/scenes/media.ts') && argument?.getText(source) === 'src') ||
             // textureUrl(t) of the cards Stage: `data:` cards are drawn from hashed kit source; a public path is a string

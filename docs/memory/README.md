@@ -25,6 +25,7 @@
 - [What If trial slot](what-if-trial-slot.md) — edu ideation: at most one science-based What If concept in six, Boat sources each consequence; review after three posted (user, 23 Nov 2026)
 - [Nature channel direction](nature-channel-direction.md) — NAT-EP01 is a demo, not posted; true little-known animal facts, fun tone, hook with big cute eyes (user, 3 Dec 2026)
 - [Nature front view and talking mouth](nature-front-view-talking.md) — animals can face the viewer and talk (TalkingMouth kit demo); NAT-EP01 stays narrator-only (user, 3 Dec 2026)
+- [Nature one species, talking](nature-one-species-talking.md) — one main species per Short (side animals ok), animals may talk when it tells the story better; R3 picks C12 wombat, C16 vampire bat (user, 3 Dec 2026)
 - [Plate-tickets trial ended](plate-tickets-trial-ended.md) — one Sonnet Boss pass per ticket cost ~3x on EDU-EP30; Boss builds in beat batches (user, 20 Nov 2026)
 
 ## Dormant

@@ -3,7 +3,7 @@ import {staticFile, useVideoConfig} from 'remotion';
 import {defaultCaptionStyle, outlineLook} from './media';
 import {CAPTION_FONT_LANDSCAPE, CAPTION_FONT_PORTRAIT, CAPTION_LINE_HEIGHT} from './captionLayout';
 import type {CaptionStyle} from './types';
-loadFont({family: 'Noto Sans Thai', url: staticFile('fonts/NotoSansThai.ttf'), weight: '100 900'});
+if (typeof document !== 'undefined') loadFont({family: 'Noto Sans Thai', url: staticFile('fonts/NotoSansThai.ttf'), weight: '100 900'});
 export const Subtitles = ({text, style, opacity = 1}: {text: string; style?: CaptionStyle; opacity?: number}) => {
   const {width, height} = useVideoConfig(); const portrait = height > width;
   const {preset, position, bottomEdgeY, centerY, color, scale} = {...defaultCaptionStyle, ...style};
