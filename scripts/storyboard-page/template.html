@@ -32,6 +32,11 @@ header { display: grid; gap: 10px; }
 .eplist { display: grid; gap: 10px; margin-top: 20px; }
 .eplist .ep { display: grid; gap: 4px; padding: 14px 16px; border: 1px solid var(--line); border-radius: 10px; color: inherit; text-decoration: none; background: var(--surface); }
 .eplist .ep span { font-family: var(--font-mono); font-size: 12px; color: var(--muted); }
+.eprow { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 8px; align-items: center; }
+.eprow .retire { min-height: 44px; color: var(--muted); }
+dialog.confirm { background: var(--surface); color: var(--fg); border-radius: 12px; padding: 20px; max-width: min(420px, 92vw); }
+dialog.confirm .row { display: flex; gap: 8px; justify-content: flex-end; margin-top: 12px; }
+dialog.confirm .danger { background: #b3261e; border-color: #b3261e; color: #fff; }
 .eyebrow { font-family: var(--font-mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 h1 { font-family: var(--font-display); font-size: clamp(28px, 5vw, 40px); line-height: 1.2; margin: 0; text-wrap: balance; }
 h2 { font-family: var(--font-display); font-size: 21px; margin: 0; text-wrap: balance; }
@@ -218,20 +223,45 @@ async function showEpisodes(problem) {
   document.title = "Storyboard reviews";
   const wrap = document.querySelector(".wrap");
   wrap.innerHTML = `<header><div class="eyebrow">Storyboard reviews</div><h1>รีวิวสตอรีบอร์ด</h1>
-    <p class="lede" id="eplede">${problem ? problem : "เลือกตอนที่จะรีวิว"}</p></header><div id="eplist" class="eplist"></div>`;
+    <p class="lede" id="eplede">${problem ? problem : "เลือกตอนที่จะรีวิว"}</p></header><div id="eplist" class="eplist"></div>
+    <dialog id="retireDlg" class="confirm"><form method="dialog"><p id="retireMsg"></p>
+      <p class="note">ตอนนี้จะหายจากรายการทันที วิดีโอและภาพของตอนจะถูกลบตอนเอเจนต์เผยแพร่หน้านี้ครั้งถัดไป คำตอบรีวิวยังเก็บไว้ใน Git ถ้าเผยแพร่ตอนนี้ใหม่ ตอนจะกลับมาในรายการ</p>
+      <div class="row"><button class="btn" value="cancel" type="submit">ยกเลิก</button><button class="btn danger" value="ok" type="submit">ลบออก</button></div></form></dialog>`;
   const list = document.getElementById("eplist");
   const db = await useDb();
   if (!db) { list.textContent = "เปิดหน้านี้เป็น Claude Artifact เพื่อดูรายการตอน"; return; }
-  const timer = setTimeout(() => { list.textContent = "โหลดรายการตอนไม่ได้ ลองเปิดใหม่"; }, 10000);
-  try {
-    const snap = await db.collection("eps").get();
-    clearTimeout(timer);
-    const eps = snap.docs.map(d => ({ id: d.id.split("/").pop(), ...d.data() })).filter(e => !e.retired)
-      .sort((a, b) => String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")));
-    list.innerHTML = eps.length ? eps.map(e => `<a class="ep" href="#${encodeURIComponent(e.id)}"><b>${escH(e.title || e.id)}</b>
-      <span>${escH(e.id)}${e.revision ? " · " + escH(e.revision) : ""}${e.updatedAt ? " · " + escH(String(e.updatedAt).slice(0, 10)) : ""}</span></a>`).join("")
-      : "ยังไม่มีตอนที่เปิดรีวิว";
-  } catch { clearTimeout(timer); list.textContent = "โหลดรายการตอนไม่ได้ ลองเปิดใหม่"; }
+  const dlg = document.getElementById("retireDlg");
+  // Retire = hide from the list (eps/<id>.retired); hub.py removes the files on the next publish.
+  const draw = async () => {
+    const timer = setTimeout(() => { list.textContent = "โหลดรายการตอนไม่ได้ ลองเปิดใหม่"; }, 10000);
+    try {
+      const snap = await db.collection("eps").get();
+      clearTimeout(timer);
+      const eps = snap.docs.map(d => ({ id: d.id.split("/").pop(), ...d.data() })).filter(e => !e.retired)
+        .sort((a, b) => String(b.updatedAt || "").localeCompare(String(a.updatedAt || "")));
+      list.innerHTML = eps.length ? eps.map(e => `<div class="eprow"><a class="ep" href="#${encodeURIComponent(e.id)}"><b>${escH(e.title || e.id)}</b>
+        <span>${escH(e.id)}${e.revision ? " · " + escH(e.revision) : ""}${e.updatedAt ? " · " + escH(String(e.updatedAt).slice(0, 10)) : ""}</span></a>
+        <button class="btn retire" type="button" data-id="${escH(e.id)}" data-title="${escH(e.title || e.id)}">ลบออก</button></div>`).join("")
+        : "ยังไม่มีตอนที่เปิดรีวิว";
+    } catch { clearTimeout(timer); list.textContent = "โหลดรายการตอนไม่ได้ ลองเปิดใหม่"; }
+  };
+  list.addEventListener("click", ev => {
+    const btn = ev.target.closest("button.retire");
+    if (!btn) return;
+    const { id, title } = btn.dataset;
+    document.getElementById("retireMsg").textContent = `ลบ ${title} (${id}) ออกจากหน้านี้?`;
+    dlg.returnValue = "";
+    dlg.onclose = async () => {
+      if (dlg.returnValue !== "ok") return;
+      btn.disabled = true; btn.textContent = "กำลังลบ…";
+      try {
+        await db.doc(`eps/${id}`).update({ retired: true, retiredAt: new Date().toISOString() });
+        await draw();
+      } catch { btn.disabled = false; btn.textContent = "ลบไม่สำเร็จ ลองอีกครั้ง"; }
+    };
+    dlg.showModal();
+  });
+  await draw();
 }
 async function loadEpisode() {
   if (!/^[A-Za-z0-9._-]+$/.test(EP)) { showEpisodes(); return new Promise(() => {}); }

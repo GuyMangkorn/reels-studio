@@ -161,3 +161,39 @@ test('two episodes build into the review hub side by side, and hub.py plans only
   assert.deepEqual(plan.remove, ['ep/OTHER-SHORT/pv/old.jpg']);
   assert.equal(plan.db_write.path, 'eps/OTHER-SHORT');
 });
+
+test('hub.py plan removes the files of episodes the user deleted on the page, and warns past 200 MB', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'sb-hub-retire-'));
+  const hub = path.join(dir, 'hub');
+  const json = path.join(dir, 'a.json');
+  writeFileSync(json, JSON.stringify(example));
+  const b = spawnSync('python3', ['-I', script, json, '--out', path.join(dir, 'a'), '--hub', hub], {encoding: 'utf8'});
+  assert.equal(b.status, 0, b.stderr);
+  const MB = 1024 * 1024;
+  const listing = path.join(dir, 'listing.json');
+  writeFileSync(listing, JSON.stringify({files: [
+    {path: 'index.html', size: 40000},
+    {path: 'ep/OLD-SHORT/pv/final.mp4', size: 150 * MB}, {path: 'ep/OLD-SHORT/data.json', size: 30000},
+    {path: 'ep/LIVE-SHORT/pv/final.mp4', size: 120 * MB},
+  ]}));
+  const eps = path.join(dir, 'eps.jsonl');
+  writeFileSync(eps, [
+    {id: 'OLD-SHORT', version: 2, data: {title: 'old', retired: true}},
+    {id: 'LIVE-SHORT', version: 1, data: {title: 'live', retired: false}},
+  ].map((x) => JSON.stringify(x)).join('\n'));
+  const hubPy = path.resolve('scripts/storyboard-page/hub.py');
+  const run = (...extra: string[]) => {
+    const r = spawnSync('python3', ['-I', hubPy, 'plan', example.deliverable, '--hub', hub, '--listing', listing, ...extra], {encoding: 'utf8'});
+    assert.equal(r.status, 0, r.stderr);
+    return {plan: JSON.parse(r.stdout), stderr: r.stderr};
+  };
+  const withEps = run('--eps', eps);
+  assert.deepEqual(withEps.plan.remove, ['ep/OLD-SHORT/data.json', 'ep/OLD-SHORT/pv/final.mp4']);
+  assert.deepEqual(withEps.plan.retired_cleanup, ['OLD-SHORT']);
+  assert.ok(!withEps.plan.warning, 'about 120 MB left: no warning');
+  const without = run();
+  assert.deepEqual(without.plan.remove, []);
+  assert.match(without.plan.warning, /200/);
+  assert.match(without.stderr, /WARNING/);
+  assert.equal(Object.keys(without.plan.size_by_episode_mb)[0], 'OLD-SHORT');
+});
