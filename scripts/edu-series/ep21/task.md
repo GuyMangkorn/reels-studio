@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-17, Film (SHEETS-R4 after
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — [short/film-brief.md](short/film-brief.md) EDU-EP21-BRIEF-R1, ready-for-mark
   - [x] W2.2 Film storyboard rows (review-rows.json) — [short/review-rows.json](short/review-rows.json) EDU-EP21-ROWS-R1, untimed, 13 shots, 3 questions; review page: pending
-  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd, v1794832632-02bc)
+  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd (page removed 2026-12-04), v1794832632-02bc)
 - [ ] W3 Look frames and storyboard pass
   - [ ] W3.1 Look frames on the page (3/3 painted; round 2 after the first viewer check: LF01 pass, LF02/LF03 fail → fixed; second check: LF01/LF02 pass, LF03 fail → round 3 redesign, LF03 re-check pending: LF01 exterior, LF02 interior, LF03 glow state; Q3 user 2026-11-16) — Film 2026-11-16: [rows R3](short/review-rows.json), [brief R3 look frames](short/film-brief.md#look-frames-w31), [rows R4](short/review-rows.json), [brief R4 round 3](short/film-brief.md#look-frames-w31), store `projects/edu/EDU/ep21-c83-looks-r4/` (LF03 round 3), `projects/edu/EDU/ep21-c83-looks-r3/` and `-clean/` (round 1: `ep21-c83-looks-w3/`); thumbnails step skipped (coordinator scoped W3.1 to the three frames)
   - [x] W3.2 Look frames approved (look lock) — user 2026-11-16 "Approve looks" (LF01 r3, LF02 r3, LF03 r4b with known defects; page v1794838227-54b1)

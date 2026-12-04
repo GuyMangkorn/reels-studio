@@ -20,7 +20,7 @@ Record [delivery.md](delivery.md) · Updated 2026-11-21, Editor (W5.3 fix pass 1
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief — EDU-EP32-BRIEF-R2 (hybrid look, VD32-01–26), 2026-11-21, ready-for-mark (short/film-brief.md)
   - [x] W2.2 Film storyboard rows — EDU-EP32-ROWS-R2, 18 shots, untimed (short/review-rows.json, short/storyboard.md BOARD-R2); local build passes
-  - [x] W2.3 Storyboard page published, artifact https://claude.ai/artifact/KxuejcfYit5gxACo4fiWj3 (ROWS-R1, v1795235684-27cb)
+  - [x] W2.3 Storyboard page published, artifact https://claude.ai/artifact/KxuejcfYit5gxACo4fiWj3 (page removed 2026-12-04) (ROWS-R1, v1795235684-27cb)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (4 look frames: LF02, LF-BR+LF03R, LF05, LF04), ROWS-R3
   - [ ] W3.2 Look frames approved (look lock)

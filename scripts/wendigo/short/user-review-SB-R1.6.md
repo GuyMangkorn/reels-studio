@@ -1,6 +1,6 @@
 # User storyboard review of SB-R1.6 (2026-11-02, from the review page database)
 
-Source: artifact https://claude.ai/artifact/GuTGNmJbpHQxMAcSDLEKyU, collection `reviews`. User's words, translated; the Thai original is in the page notes. These are the user's verdicts (not subagent output).
+Source: artifact https://claude.ai/artifact/GuTGNmJbpHQxMAcSDLEKyU (page removed 2026-12-04), collection `reviews`. User's words, translated; the Thai original is in the page notes. These are the user's verdicts (not subagent output).
 
 19 of 20 shots answered. Check which shot has no answer and list it as unreviewed.
 

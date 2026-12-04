@@ -58,7 +58,7 @@ This is one of two different-content Shorts. Topic, hook and audience effects re
 - Preparation complete: Preaw confirms 195 syllables; Editor generated one unchanged L01+L02 Kore read. User answered the A/B question with "1.05 ให้หน่อย"; Editor derived C/1.05 from that same base, duration **5.649229 s**. User then selected **"ใช้ 1.05 นี้"**. W1.4 records the selected-setting projection; W1.5 script approval is the next open decision before Film.
 - Preserve prediction opening, early forward payment, surrounding-air explanation, settled straight-speed interval and late braking reversal. Floating helium stays tethered below in an enclosed cabin; restrained passenger, no driving challenge. The 47 s table is an editorial budget, not a minimum or timing lock.
 
-**W5.3 Draft published, 2026-11-16:** private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (v1), EDU-EP20-SS-R3, draft cut out/EDU-EP20-SHORT/clips/_draft_cut.mp4; verdicts in its db under reviews/<shot ID>@<stage>. Replaces the earlier Codex Sites page (https://edu-ep20-helium-review.cubicnorth8.chatgpt.site) because Claude cannot update that project.
+**W5.3 Draft published, 2026-11-16:** private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (page removed 2026-12-04) (v1), EDU-EP20-SS-R3, draft cut out/EDU-EP20-SHORT/clips/_draft_cut.mp4; verdicts in its db under reviews/<shot ID>@<stage>. Replaces the earlier Codex Sites page (https://edu-ep20-helium-review.cubicnorth8.chatgpt.site) because Claude cannot update that project.
 
 **Sound cue sheet (Ton, Draft round 1, 2026-11-16):** `scripts/edu-series/ep20/short/sound-cues.json` against **EDU-EP20-SS-R4**, 7 cues (7 generated, 0 library), totalFrames 1590. New MUS20-OUTRO `stinger_marimba-outro-falling-open_01` (G1416); SFX20-END moved to G1531; AMB20 to G1590, fade G1550–1590. Key measured: MUS20 F-centred (F G Bb C Eb), END F4→F3, OUTRO ends on G4. Listened: no; user listening candidates `projects/edu/EDU/samples/MUS20-OUTRO-candidate-{A,B,C}-in-context.wav` (7.0 s each, A = filed pick).
 
@@ -66,7 +66,7 @@ This is one of two different-content Shorts. Topic, hook and audience effects re
 
 **W5.3 Draft passed, 2026-11-16:** user replied "ผ่าน" to the Draft round (EDU-EP20-SS-R5, page v3). Pass covers outro melody A and narration R2 (L13 spliced; nobody has listened to the seam). Next: Boss caption precision fix, then W6 full-size final cut.
 
-**W6 Final published, 2026-11-16:** same private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (v4), Final tab: 1080x1920 final cut out/EDU-EP20-SHORT/clips/_final_cut.full.mp4 (SHA256 3f36ef79...), 540 proxy on the page; L03c split into L03c1/L03c2. User Final verdicts pending; audio never listened to; no pins, no delivery.
+**W6 Final published, 2026-11-16:** same private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (page removed 2026-12-04) (v4), Final tab: 1080x1920 final cut out/EDU-EP20-SHORT/clips/_final_cut.full.mp4 (SHA256 3f36ef79...), 540 proxy on the page; L03c split into L03c1/L03c2. User Final verdicts pending; audio never listened to; no pins, no delivery.
 
 ## Final source checkpoint — coordinator
 

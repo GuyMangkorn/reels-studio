@@ -16,7 +16,7 @@ Short predates the W1–W8 flow (Oct 2026); steps are mapped to the nearest reco
 - [x] W2 Brief and storyboard
   - [x] W2.1 Film brief — `VB-WFOG-EP01-SHORT-R6`
   - [x] W2.2 Film storyboard rows (review-rows.json) — `SS-R6`, 26 shots
-  - [x] W2.3 Storyboard page published — [artifact v1](https://claude.ai/artifact/K9DyY4mhHH1vcwbFgQuBvZ)
+  - [x] W2.3 Storyboard page published — [artifact v1](https://claude.ai/artifact/K9DyY4mhHH1vcwbFgQuBvZ) (page removed 2026-12-04)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page — done before the 2 Nov order change
   - [x] W3.2 Look frames approved (look lock) — VD18 look pass 2026-10-30 (interior/character); fog shots r9b approved

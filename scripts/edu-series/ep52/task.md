@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-29, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — EDU-EP52-BRIEF-R2 on SCRIPT-R2, ready-for-mark (SP52-1–5 needs-feasibility; CAM-MIRROR for the driver, pigeon retired)
   - [x] W2.2 Film storyboard rows (review-rows.json) — EDU-EP52-BOARD-R2 / ROWS-R2, 24 shots untimed, on SCRIPT-R2 (review page: pending)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV (BOARD-R3 / ROWS-R3)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV (page removed 2026-12-04) (BOARD-R3 / ROWS-R3)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (3/3 locations: LF-GUT T1–T3 + look frame out/edu52/looks/v4; LF-TAXI T1–T3 + look frame out/edu52/looks/taxi-v1; LF-STREET T1–T3 + look frame out/edu52/looks/street-v9; look still LS-COUNTDOWN blank/180/147 out/edu52/looks/countdown-v2; viewer check pending on all three; optional CK-WINDOW-180 and look still LS-DRIVER-MIRROR open (next Film pass); build-notes.md)
   - [x] W3.2 **R2** Look frames approved (look lock) — R2 pass 2026-11-28: page 24/24 ok on BOARD-R3 / ROWS-R3; chat "คงไว้ 62.3"

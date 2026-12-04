@@ -17,7 +17,8 @@
 
 ## Rules of this channel
 
-- **Script:** [script.md](script.md) (the fun bar and ER01–ER16: one story with a victim, bits, gossiping narrator, escalation, punchline ending, hook, wow facts, bold true lines, pitch check).
+- **Script:** [script.md](script.md) (the fun bar and ER01–ER17: one story with a victim, bits, gossiping narrator, escalation, punchline ending, hook, wow facts, bold true lines, pitch check, the hook answered by the end with Shorts up to 90 s).
+- **Answer in picture (Film):** the storyboard shows each causal step of the hook's answer, and Film checks the board as a viewer before handoff ([ER17](script.md#er17) item 6; user, 4 Dec 2026).
 - **Opening (trial; Film, Editor):** the first shot and the first caption cards follow [ER15](script.md#er15): picture change and the odd word within 1.5 s, the odd thing large and bright in frame 0 (user, 22 Nov 2026; reviewed after three episodes).
 - **Categories:** [categories.md](categories.md) (CAT01–CAT10, the category index); topics are free since 23 Nov 2026 and Preaw labels the category after choosing ([free topic](categories.md#free-topic)); before that, and still for a round where the user names a category, the user picks categories before Preaw pitches ([category pick](categories.md#category-pick); user, 17 Nov 2026).
 - **Numbers:** [performance.md](performance.md); the coordinator adds a row per posted video ([performance record](../../docs/delivery-workflow.md#performance-record)).

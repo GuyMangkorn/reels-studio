@@ -1,6 +1,6 @@
 # EDU EP51 handoff
 
-- Review page: https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K (slug c8a22385-34ec-40d4-9ff7-07bfa0d5b4ee), `EDU-EP51-BOARD-R1`, rows `EDU-EP51-ROWS-R1`; verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
+- Review page: https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K (page removed 2026-12-04) (slug c8a22385-34ec-40d4-9ff7-07bfa0d5b4ee), `EDU-EP51-BOARD-R1`, rows `EDU-EP51-ROWS-R1`; verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
 - Record [delivery.md](delivery.md), progress [task.md](task.md).
 
 - 2026-11-28: page at version 1795879904-6dbf (ROWS-R4). R2 pending. Listen file: $REELS_STORE/projects/edu/EDU/voice/ep51/ep51-voice-track-x0.95-VOICE-R2.wav

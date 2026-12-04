@@ -20,7 +20,7 @@ Record [delivery.md](delivery.md) · Updated 2026-11-21, coordinator (created)
 - [x] W2 Brief and storyboard
   - [x] W2.1 Film brief — EDU-EP33-BRIEF-R2 (short/film-brief.md), VD33-01–24, Q1–Q2 answered
   - [x] W2.2 Film storyboard rows — EDU-EP33-BOARD-R1 / ROWS-R1, 27 shots untimed (hard 15, easy 12); local build ok, review page: pending
-  - [x] W2.3 Storyboard page published, artifact https://claude.ai/artifact/U883DwPhhYBZoKkBtxyjBi (ROWS-R2, v1795273887-644d)
+  - [x] W2.3 Storyboard page published, artifact https://claude.ai/artifact/U883DwPhhYBZoKkBtxyjBi (page removed 2026-12-04) (ROWS-R2, v1795273887-644d)
 - [x] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page
   - [x] W3.2 Look frames approved

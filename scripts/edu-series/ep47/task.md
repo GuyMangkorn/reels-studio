@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-26, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief — [EDU-EP47-BRIEF-R1](short/film-brief.md)
   - [x] W2.2 Storyboard rows — EDU-EP47-ROWS-R1, 18 shots, [storyboard](short/storyboard.md)
-  - [x] W2.3 Storyboard page: [review](https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt)
+  - [x] W2.3 Storyboard page: [review](https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt) (page removed 2026-12-04)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (6/6 locations + CK-DOCTOR, 7 frames), viewer check look r3 pass, page version 1795703817-4bc9; not user-approved (R2)
   - [x] W3.2 **R2** Look frames approved (look lock): User "ผ่าน สร้างต่อเลย" (chat, 2026-11-26)

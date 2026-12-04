@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-23, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — [EDU-EP40-BRIEF-R1](short/film-brief.md), VD40-01–VD40-15, size M
   - [x] W2.2 Film storyboard rows — [EDU-EP40-BOARD-R1](short/storyboard.md), [ROWS-R1](short/review-rows.json), 19 shots untimed, Q1–Q3 answered by user 2026-11-23
-  - [x] W2.3 Storyboard page published (coordinator) — 2026-11-23, https://claude.ai/artifact/99e71VpL48NtHb516uak2c (ROWS-R1.1, v1795432058-7325)
+  - [x] W2.3 Storyboard page published (coordinator) — 2026-11-23, https://claude.ai/artifact/99e71VpL48NtHb516uak2c (page removed 2026-12-04) (ROWS-R1.1, v1795432058-7325)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (7 frames in [ROWS-R1.1](short/review-rows.json); 1 ready, 5 need Boss build, CK-KNEEWALK split; [viewer check](short/viewer-check.md) no must-fix); store `projects/edu/EDU/previews/ep40-w31-looks/`
   - [ ] W3.2 **R2** Look frames approved (look lock)

@@ -21,7 +21,7 @@ Record: this file. Series context: [concepts](../concepts/index.md) (R2, C8) · 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) (EDU-EP06-BRIEF-R1, 2026-11-07, [film-brief.md](film-brief.md))
   - [x] W2.2 Film storyboard rows (EDU-EP06-ROWS-R1.1, 2026-11-07, [storyboard.md](storyboard.md) + [review-rows.json](review-rows.json), untimed, 19 shots; review page: pending)
-  - [x] W2.3 Storyboard page published (EDU-EP06-ROWS-R1.1, 2026-11-07, https://claude.ai/artifact/8YyRCfX93wnJeRUDXXHykQ, awaiting user verdicts)
+  - [x] W2.3 Storyboard page published (EDU-EP06-ROWS-R1.1, 2026-11-07, https://claude.ai/artifact/8YyRCfX93wnJeRUDXXHykQ (page removed 2026-12-04), awaiting user verdicts)
 - [x] W3 Look frames and storyboard pass (user passed the R1.4 review page and the cat-eye slant fix, 2026-11-07; catface.ts slant sign fixed, LF02 re-rendered at out/edu06/look-frames/v3/)
 - [x] W4 Voice lock (user closed 2026-11-07: NAR Revision E + OWN Leda takes; V01/V02 sound library)
   - [x] NAR voice locked by the user, 2026-11-07: Revision D (`2026-11-07_ep06-nar-kore-A-slow92-r13-fullread.wav`, Kore style A, one atempo 0.91675 by user decision, L13 = script R1.3 with spliced "รัก" V2; store `projects/edu/EDU/narration/ep06/`). **Revision E replaced D at the user's request (2026-11-07):** only the phrase "และให้มันเดินมาหาเอง" in L12 is a further 12 % slower (`2026-11-07_ep06-nar-kore-A-slow92-r13-e-fullread.wav`); everything else is as D. **User confirmed E by ear ("พอดี ใช้ E", 2026-11-07): NAR locked on Revision E.** (A/B clips `...-r13-L12-D.wav` / `...-r13-e-L12-E.wav`). Timing: [voice-measure.md](voice-measure.md) Revision E (NAR 46.10 s, video est. 1639 f = 54.63 s); Revision D history (NAR 45.94 s, 1634 f = 54.47 s).

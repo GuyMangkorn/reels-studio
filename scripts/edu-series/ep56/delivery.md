@@ -54,7 +54,7 @@ Editor, 2026-11-30. Status: **awaits the user's pace pick**. Not listened to by 
 
 ## Review page
 
-- https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (W2.3, 2026-11-30): rows `EDU-EP56-ROWS-R1` on `BOARD-R1`, artifact version `1796036777-15c9`, capability `db`; verdicts in db `reviews/<key>`, mirrored to `reviews.json`. No look frames yet.
+- https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) (W2.3, 2026-11-30): rows `EDU-EP56-ROWS-R1` on `BOARD-R1`, artifact version `1796036777-15c9`, capability `db`; verdicts in db `reviews/<key>`, mirrored to `reviews.json`. No look frames yet.
 
 ## Voice lock (W4.2)
 
@@ -66,7 +66,7 @@ Editor, 2026-11-30. Status: **awaits the user's pace pick**. Not listened to by 
 
 ## R2 package published (2026-11-30)
 
-- Page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP republished with `EDU-EP56-ROWS-R3` (7 look frames), artifact version `1796040015-b2d6`.
+- Page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) republished with `EDU-EP56-ROWS-R3` (7 look frames), artifact version `1796040015-b2d6`.
 - Viewer check round 2 ([critic](long/viewer-check-look-r2-critic.md)): 5 pass; LF56-02 (reads as clutching head) and LF56-04 (crossed arms read as grief, shirt mostly hidden) fail. The one fix pass is used, so the user decides at R2.
 - Waiting at R2: script `SCRIPT-R2`, storyboard, look frames, voice `VOICE-R1` (628.5 s).
 - 2026-11-30, user (chat), on the question about LF56-02 and LF56-04: "รับตามนี้". Both accepted as they are. The page db holds no verdicts yet.
@@ -92,7 +92,7 @@ Taken for the user (coordinator, W5.2, report at R3): amphipod shot closer (`AMP
 
 - Editor, 2026-11-30. `out/EDU-EP56-LONG/clips/_draft_cut.mp4` (960×540, 628.5 s), composition `EDU-EP56-LONG` on `BOARD-R2` / `VOICE-R1`; rendered -16.0 LUFS, -3.9 dBFS true peak. Not listened to. Checks, fixes and what was not checked: [editor-w5-3.md](build-notes/editor-w5-3.md). Not passed by the user.
 - Viewer check r1 (film-apply, 2026-11-30): 17 scene rows pass, 7 fail (C02-S01, C02-S02, C03-S01, C03-S03, C04-S02, C04-S03, C04-S04): [viewer-check-draft-r1.md](long/viewer-check-draft-r1.md). Not fixed ([fix-pass cap](../../../docs/boss-asset-workflow.md#fix-pass-cap)); put to the user at R3.
-- Review page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP republished with the Draft tab (2026-11-30): rows `EDU-EP56-ROWS-R3`, artifact version `1796053379-d4df`, verdicts in db `reviews/<scene>@draft`. The page video is a 640×360 proxy re-encoded by hand (ffmpeg two-pass, 170 kbps video + 80 kbps audio) because `publish_files` refuses files over 20 MiB; judge picture sharpness on `_draft_cut.mp4`.
+- Review page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) republished with the Draft tab (2026-11-30): rows `EDU-EP56-ROWS-R3`, artifact version `1796053379-d4df`, verdicts in db `reviews/<scene>@draft`. The page video is a 640×360 proxy re-encoded by hand (ffmpeg two-pass, 170 kbps video + 80 kbps audio) because `publish_files` refuses files over 20 MiB; judge picture sharpness on `_draft_cut.mp4`.
 
 ## Round 2 requests (user, 2026-12-01)
 
@@ -102,7 +102,7 @@ Taken for the user (coordinator, W5.2, report at R3): amphipod shot closer (`AMP
 ## Draft cut 2 (2026-12-02)
 
 - `out/EDU-EP56-LONG/clips/_draft_cut.mp4` (960×540, 627.23 s, 18817 f), `BOARD-R4` / `ROWS-R5` / `VOICE-R2`; rendered -16.0 LUFS, -3.7 dBFS true peak. Not listened to.
-- Review page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP republished, artifact version `1796146412-901b`; page video is a hand re-encoded 640×360 proxy.
+- Review page https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) republished, artifact version `1796146412-901b`; page video is a hand re-encoded 640×360 proxy.
 - No new viewer check: the repaint answers the user's round 2 request (fix the failed rows). Coordinator looked at one frame per scene and one per card: `out/ep56/w53r2/sheet-scenes.png`, `sheet-cards.png`. Cards on: 11; dropped RC03 (short shot), RC02/RC06/RC15 (no photo).
 - Taken for the user: retimed on voice R2 before the user's ear check; cards enlarged about 1.3×; six cards placed at custom positions.
 

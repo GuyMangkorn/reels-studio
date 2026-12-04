@@ -55,7 +55,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-03, coordinator
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (EG2-BRIEF-FILM-R1)
   - [x] W2.2 Film storyboard rows (ep02/review-rows.json, 19 shots, untimed)
-  - [x] W2.3 Storyboard page published (rows SS-R2.1 timed, https://claude.ai/artifact/Qc5e45d8SEBMhD13dTgLfF v5, 2026-11-03)
+  - [x] W2.3 Storyboard page published (rows SS-R2.1 timed, https://claude.ai/artifact/Qc5e45d8SEBMhD13dTgLfF (page removed 2026-12-04) v5, 2026-11-03)
 - [x] W3 Look frames and storyboard pass (look lock + 19/19, user 2026-11-03)
   - [x] W3.1 Look frames LF01–LF05 added to ep02/review-rows.json (Film 2026-11-03; store EG/previews/look-frames/ep02; `คุณ` = episode-local stand-in `ep02/you-hoodie.ts` until the kit back view lands; thumbnails step skipped on the coordinator's assignment; viewer check done: [ep02/viewer-check.md](ep02/viewer-check.md); fix pass v2 done 2026-11-03 with the kit back view, store EG/previews/look-frames/ep02/v2, brief R1.2; VD12 caption style open; page republish pending)
   - [x] W3.1 verdict pass v3 (Film 2026-11-03): LF01 shop/door detail, boat moored alongside (LF03/LF05), crowd collision rule VD13 + tests/eg2-crowd-collision.test.ts; store EG/previews/look-frames/ep02/v3/; review page: pending

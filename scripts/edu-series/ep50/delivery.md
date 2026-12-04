@@ -47,7 +47,7 @@ Editor, 2026-11-28. Status: **awaits the user's pace pick**. Not listened to by 
 
 ## Review page (W2.3)
 
-- 2026-11-28: https://claude.ai/artifact/RS5cm2LgJUz4vfGTzEEqSN (slug c5dbc462-a861-4a86-a776-69ccb51d56f7, version 1795841197-4a3d), rows `EDU-EP50-ROWS-R1` (untimed, 20 shots, no looks yet). Verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
+- 2026-11-28: https://claude.ai/artifact/RS5cm2LgJUz4vfGTzEEqSN (page removed 2026-12-04) (slug c5dbc462-a861-4a86-a776-69ccb51d56f7, version 1795841197-4a3d), rows `EDU-EP50-ROWS-R1` (untimed, 20 shots, no looks yet). Verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
 
 ## Voice lock (W4.2)
 

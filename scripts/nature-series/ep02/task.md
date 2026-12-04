@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-12-03, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) ([brief.md](brief.md) NAT-EP02-BRIEF-R1 from script R1.2, 3 Dec 2026; ready-for-mark; open: Q1 wombat-dig image, Q2 Boat on tape digits/sign)
   - [x] W2.2 Film storyboard rows ([review-rows.json](review-rows.json) NAT-EP02-ROWS-R1, untimed, 23 shots, script R1.2; review page: pending)
-  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF, ROWS-R1, 23 shots, artifact v1796314350-ceef, 2026-12-03)
+  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF (page removed 2026-12-04), ROWS-R1, 23 shots, artifact v1796314350-ceef, 2026-12-03)
 - [x] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page: LF-BURROW, LF-GUT (static schematic), LF-ROCK rendered in NAT-EP02-LOOKS, rows NAT-EP02-ROWS-R1.1 (Film, 4 Dec 2026); TalkingMouth spike PASS; review page: pending (not published); [build note](build-notes/02-film-w31-look-frames.md)
   - [x] W3.2 **R2** Look frames approved (user: "ผ่านทั้งหมด", 2026-12-04; LF-BURROW/GUT/ROCK, brief R1.1)

@@ -3,7 +3,7 @@
 Deliverable: `ALV-EP01-SHORT` · Revision: `ALV-SB-R2` · Status: **draft** (storyboard pass with the user's R1 verdicts applied; not a timed scene sheet) · Timing: untimed; the voice lock (W4) gives the frames, Film writes timed sheets at W5.1
 Inputs: [script.md](script.md) `ALV-SCRIPT-R1.2` · [fact-check.md](fact-check.md) `ALV-FACTCHECK-R1` + Recheck R1.1 · [visual-brief.md](visual-brief.md) `ALV-BRIEF-R1.2` (VD01–VD14) · [../delivery.md](../delivery.md)
 Target: branch `claude/sticky-progress-check-a74b34`, base `1644c6c` · 30 fps · 1080×1920
-Evidence: runtime unverified · look frames L1–L3 rendered as stills (W3.1, `ALV-LOOK`; asset store `projects/alvarenga/previews/look-frames/`), no shot renders · audio/subtitle sync not measured · user approval not given · review page: https://claude.ai/artifact/24s4A8qF2xHEpssU6t1BeA (published ALV-SB-R1, v1; R2 republish pending) (rows: [review-rows.json](review-rows.json), Thai)
+Evidence: runtime unverified · look frames L1–L3 rendered as stills (W3.1, `ALV-LOOK`; asset store `projects/alvarenga/previews/look-frames/`), no shot renders · audio/subtitle sync not measured · user approval not given · review page: https://claude.ai/artifact/24s4A8qF2xHEpssU6t1BeA (page removed 2026-12-04) (published ALV-SB-R1, v1; R2 republish pending) (rows: [review-rows.json](review-rows.json), Thai)
 
 One shot = one timeline scene. IDs `S0n-SHmm` (beat = script scene `ALV-EP01-SHORT-S0n`). The Thai VO, claims and on-screen texts are the script's, unchanged; claim IDs follow the script's claim mapping (Film adds none).
 

@@ -10,7 +10,7 @@ Evidence: runtime unverified · no plate, no blockout · audio sync: frames from
 | Item | Source and status |
 | --- | --- |
 | Brief | [film-brief.md](film-brief.md) `EDU-EP54-BRIEF-R1` (+ W5.1 change-log line: TEE-M, landing props, spike acceptance) |
-| User review rows | [review-rows.json](review-rows.json) `EDU-EP54-ROWS-R2` (on BOARD-R1). Review page: https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X. Rows for BOARD-R2: pending (`film-apply`) |
+| User review rows | [review-rows.json](review-rows.json) `EDU-EP54-ROWS-R2` (on BOARD-R1). Review page: https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X (page removed 2026-12-04). Rows for BOARD-R2: pending (`film-apply`) |
 | Look frames | LF-LIFT, LF-LOBBY, LF-CARPARK r2, user-approved at R2 (`out/edu54/looks/r2/`; archive pending, build-notes open item 2) |
 | Projection | Exact port of `src/painted/kit/ycam.ts` with the kit card model (feet projected, card height × `camUnit` at the feet, as `paintFigureAt`); validated on LF-LIFT (reflected head top 579 proj. vs 580 measured, real head top 676 vs 670) and cross-checked with `scripts/shot-projection.py` on B01-SH03 (IND, COP `9` identical). Scratch script, not committed (TL proposal in build-notes) |
 

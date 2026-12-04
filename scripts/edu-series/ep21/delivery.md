@@ -36,7 +36,7 @@
 
 **Look frames (W3.1, 2026-11-16):** viewer check LF01 pass, LF02 pass (round 2), LF03 fail twice; user chose to see LF03 round 3 (r4b, not viewer-checked, known defects: hard reflection edge, grey bands in lower third, caption band 0.426/0.527 fail) and approved the oblique front-three-quarter family for SH03/SH06/SH10 (Q4). Q1 chip wording still with Preaw/Boat.
 
-**Storyboard page (W2.3, 2026-11-16):** https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd, slug cb032a59-160a-4a74-90bb-90d9cbb5ea76, version 1794849449-1fb4 (2026-11-17, ROWS-R6 after the W5.2 plate review; earlier 1794840723-94a4 = ROWS-R5 timed, republished after W5.1; earlier 1794838227-54b1 = look frames), rows EDU-EP21-ROWS-R4 (untimed, 13 shots); verdicts live in its `db` under `reviews/<shot ID>@board` with `rev`. User answers 2026-11-16: Q2 casting approved as briefed (woman ~25, red sedan); Q3 three look frames (outside, inside, glow). Open: Q1 label wording (Preaw/Boat check).
+**Storyboard page (W2.3, 2026-11-16):** https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd (page removed 2026-12-04), slug cb032a59-160a-4a74-90bb-90d9cbb5ea76, version 1794849449-1fb4 (2026-11-17, ROWS-R6 after the W5.2 plate review; earlier 1794840723-94a4 = ROWS-R5 timed, republished after W5.1; earlier 1794838227-54b1 = look frames), rows EDU-EP21-ROWS-R4 (untimed, 13 shots); verdicts live in its `db` under `reviews/<shot ID>@board` with `rev`. User answers 2026-11-16: Q2 casting approved as briefed (woman ~25, red sedan); Q3 three look frames (outside, inside, glow). Open: Q1 label wording (Preaw/Boat check).
 
 **Update 2026-11-16 (coordinator):** user approved SCRIPT-R1 via the structured-question tool ("อนุมัติ SCRIPT-R1 แล้วเดินต่อ"), lifting the earlier deferral. W1.5 done; next owner Film (W2.1 brief, W2.2 review rows). Older lines below that say approval is deferred are historical.
 
@@ -93,11 +93,11 @@ This is one of two different-content Shorts. Topic, hook and audience effects re
 - The coordinator presents the new pair and asks only for pace choice. Script approval remains deferred while the user reads; no repeated approval request, Film invocation or full narration.
 
 
-- 2026-11-17 coordinator: Draft tab published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd, artifact version 1794882097-5cdb, rows ROWS-R6 + draft cut `EDU-EP21-SHORT-draft-v1.mp4` (SHEETS-R3, VOICE-R2, FX3 plate in). Verdicts live in its `db` under `reviews/<shot ID>@draft`. Not yet listened by anyone; user review pending.
+- 2026-11-17 coordinator: Draft tab published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd (page removed 2026-12-04), artifact version 1794882097-5cdb, rows ROWS-R6 + draft cut `EDU-EP21-SHORT-draft-v1.mp4` (SHEETS-R3, VOICE-R2, FX3 plate in). Verdicts live in its `db` under `reviews/<shot ID>@draft`. Not yet listened by anyone; user review pending.
 
-- 2026-11-17 coordinator: Draft v2 published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd, artifact version 1794885316-355d, rows ROWS-R7 (SH01 and SH13 text changed; their storyboard verdicts ask again), SHEETS-R4, cut `EDU-EP21-SHORT-draft-v2.mp4`. S9a/S9b level rows corrected to dV 12..20 (coordinator fix, wrong bound). Not listened.
+- 2026-11-17 coordinator: Draft v2 published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd (page removed 2026-12-04), artifact version 1794885316-355d, rows ROWS-R7 (SH01 and SH13 text changed; their storyboard verdicts ask again), SHEETS-R4, cut `EDU-EP21-SHORT-draft-v2.mp4`. S9a/S9b level rows corrected to dV 12..20 (coordinator fix, wrong bound). Not listened.
 
-- 2026-11-17 coordinator: Draft v3 (S1 +8.5 dB, voice dip -5 dB G12-20, S9a/S9b follow S1; user audibility override after hearing v2) published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd, artifact version after 1794885316-355d, cut `EDU-EP21-SHORT-draft-v3.mp4`. Reference file for loudness only: store `projects/edu/EDU/ep21-sound-ref/references/user/2026-11-17_thunder-sfx-yt-short.mp3` (not used in the cut, licence unknown). Not listened by agents.
+- 2026-11-17 coordinator: Draft v3 (S1 +8.5 dB, voice dip -5 dB G12-20, S9a/S9b follow S1; user audibility override after hearing v2) published to https://claude.ai/artifact/S4zZ1ZGm2KWnJAK83FGfNd (page removed 2026-12-04), artifact version after 1794885316-355d, cut `EDU-EP21-SHORT-draft-v3.mp4`. Reference file for loudness only: store `projects/edu/EDU/ep21-sound-ref/references/user/2026-11-17_thunder-sfx-yt-short.mp3` (not used in the cut, licence unknown). Not listened by agents.
 
 - 2026-11-17 coordinator: Draft v4 (user "breakrule": S1 compressed+soft-clipped, voice dip -9 dB, limiter -0.1 dBFS) published to the review page, cut `EDU-EP21-SHORT-draft-v4.mp4`. Not listened by agents.
 

@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-12-03, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) ([EDU-EP57-BRIEF-R1](short/film-brief.md); first untimed storyboard [EDU-EP57-BOARD-R1](short/storyboard.md), 22 shots, Film 2026-12-03)
   - [x] W2.2 Film storyboard rows ([EDU-EP57-ROWS-R1](short/review-rows.json), 22 untimed rows, 5 questions; built to out/review-pages/EDU-EP57-SHORT/, not published; film-apply 2026-12-03)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/TCxmiAP5diFbDP2V2mSwW2 (ROWS-R1, version 1796267174-cd19)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/TCxmiAP5diFbDP2V2mSwW2 (page removed 2026-12-04) (ROWS-R1, version 1796267174-cd19)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames LF57-RING, LF57-MOUTH, LF57-SIP rendered and viewed (Boss, v7, [build notes](short/build-notes/01-boss-look-frames.md), 2026-12-03); Mike seated fails the size read
   - [x] W3.2 **R2** Look frames approved (user, structured question, 2026-12-03); Mike stands at the start of B01-SH03

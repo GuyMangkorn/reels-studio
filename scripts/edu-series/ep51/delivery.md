@@ -59,7 +59,7 @@ Editor, 2026-11-28. Status: **awaits the user's pace pick**. Not listened to by 
 
 ## Review page (W2.3)
 
-- 2026-11-28: https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K (slug c8a22385-34ec-40d4-9ff7-07bfa0d5b4ee, version 1795874387-c1e3), `EDU-EP51-BOARD-R1`, rows `EDU-EP51-ROWS-R1` (untimed, 17 shots, no looks yet). Verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
+- 2026-11-28: https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K (page removed 2026-12-04) (slug c8a22385-34ec-40d4-9ff7-07bfa0d5b4ee, version 1795874387-c1e3), `EDU-EP51-BOARD-R1`, rows `EDU-EP51-ROWS-R1` (untimed, 17 shots, no looks yet). Verdicts in its db `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
 
 ## Voice lock (W4.2, R2)
 
@@ -133,7 +133,7 @@ Editor, 2026-11-28. Status: **awaits the user's pace pick**. Not listened to by 
 
 ## R4 published (2026-11-29)
 
-Review page https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K version 1795923281-0a64 (Final tab: final with ending sound). Awaiting the user: video, cover, title.
+Review page https://claude.ai/artifact/RmxJtZZmBKnyaJwzEMuq7K (page removed 2026-12-04) version 1795923281-0a64 (Final tab: final with ending sound). Awaiting the user: video, cover, title.
 
 ## R4 verdict (user, 2026-11-29)
 

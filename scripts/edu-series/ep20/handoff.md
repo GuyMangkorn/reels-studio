@@ -41,9 +41,9 @@ Current W3 evidence: [THUMB-R1](cabin-thumbnails-qa.md), [independent Sonnet rep
 
 No upload, scheduling, posting, merge or additional top-level session is authorized. No report goes to the originating session.
 
-**W5.3 Draft published, 2026-11-16:** private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (v1), EDU-EP20-SS-R3, draft cut out/EDU-EP20-SHORT/clips/_draft_cut.mp4; verdicts in its db under reviews/<shot ID>@<stage>. Replaces the earlier Codex Sites page (https://edu-ep20-helium-review.cubicnorth8.chatgpt.site) because Claude cannot update that project.
+**W5.3 Draft published, 2026-11-16:** private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (page removed 2026-12-04) (v1), EDU-EP20-SS-R3, draft cut out/EDU-EP20-SHORT/clips/_draft_cut.mp4; verdicts in its db under reviews/<shot ID>@<stage>. Replaces the earlier Codex Sites page (https://edu-ep20-helium-review.cubicnorth8.chatgpt.site) because Claude cannot update that project.
 
-**W6 Final published, 2026-11-16:** same private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (v4), Final tab: 1080x1920 final cut out/EDU-EP20-SHORT/clips/_final_cut.full.mp4 (SHA256 3f36ef79...), 540 proxy on the page; L03c split into L03c1/L03c2. User Final verdicts pending; audio never listened to; no pins, no delivery.
+**W6 Final published, 2026-11-16:** same private Artifact https://claude.ai/artifact/K3HpSYNFUmvqZmeCEC1S4b (page removed 2026-12-04) (v4), Final tab: 1080x1920 final cut out/EDU-EP20-SHORT/clips/_final_cut.full.mp4 (SHA256 3f36ef79...), 540 proxy on the page; L03c split into L03c1/L03c2. User Final verdicts pending; audio never listened to; no pins, no delivery.
 
 ## Final source checkpoint — coordinator
 

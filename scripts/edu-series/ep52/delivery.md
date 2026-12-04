@@ -70,7 +70,7 @@ Editor, 2026-11-28. `EDU-EP52-VOICE-R2` on `EDU-EP52-SCRIPT-R2` (supersedes R1, 
 
 ## Review page
 
-- URL: https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV (slug `06fda323-db0b-4651-a9c3-e6e48b9cd00e`), published 2026-11-28, artifact version `1795884115-4c2f`, db declared.
+- URL: https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV (page removed 2026-12-04) (slug `06fda323-db0b-4651-a9c3-e6e48b9cd00e`), published 2026-11-28, artifact version `1795884115-4c2f`, db declared.
 - Revisions: EDU-EP52-BOARD-R3 / ROWS-R3 (untimed). Verdicts live in the page db under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `short/reviews.json`.
 - Open on the cab shots (Film, before W5.1): lean lens (B02-SH03, B02-SH05, B05-SH01a), cup thrust (B04-SH04a), B02-SH01a framing, push end values, B01-SH02 cup position; viewer check of the waist-up frame not run (answers the user's own note). Settled in W5.1 (below); the viewer check is still not run.
 - W5.1 rows `EDU-EP52-ROWS-R4` (timed) built to `out/review-pages/EDU-EP52-SHORT/` 2026-11-29: review page: pending (coordinator publishes). Only B02-SH01a's description text changed, so it alone asks for a new verdict; ten shots carry a "changed" note.
@@ -130,7 +130,7 @@ EDU-EP52-BOARD-R6 / BRIEF-R6 / ROWS-R6 published, artifact version `1795890682-d
 
 ## R3 draft (coordinator, 2026-11-29)
 
-Draft cut r1 (`out/EDU-EP52-SHORT/clips/_draft_cut.mp4`, 62.3 s, 540x960; asset store holds `out/edu52/draft/`) published on the review page's Draft tab, artifact version `1795895092-f74f` (https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV). Verdicts live in its db, `reviews/<shot ID>@draft`; none yet. Nothing in the draft was heard by any agent. Known faults told to the user, to fix with their R3 notes: B02-SH01 local 62→64 leg and ground shadow vanish in one frame and the street cup looks to float; B04-SH04a `DECAF` F reads close to `r`. Ton: music bed 20.8–24.4 LU under speech in B01/B02 (may vanish).
+Draft cut r1 (`out/EDU-EP52-SHORT/clips/_draft_cut.mp4`, 62.3 s, 540x960; asset store holds `out/edu52/draft/`) published on the review page's Draft tab, artifact version `1795895092-f74f` (https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV) (page removed 2026-12-04). Verdicts live in its db, `reviews/<shot ID>@draft`; none yet. Nothing in the draft was heard by any agent. Known faults told to the user, to fix with their R3 notes: B02-SH01 local 62→64 leg and ground shadow vanish in one frame and the street cup looks to float; B04-SH04a `DECAF` F reads close to `r`. Ton: music bed 20.8–24.4 LU under speech in B01/B02 (may vanish).
 
 ## One wide shot with 3D legs (user, 2026-11-29)
 
@@ -148,7 +148,7 @@ Draft cut r2 (BOARD-R7 / ROWS-R7; B04-SH03 wide push, two draft faults fixed) pu
 
 - Fixes for R3 round 1, then Film check "R3 round 2" (`fixlist.md`, R2-01 to R2-03, closed by boss-apply). Board `EDU-EP52-BOARD-R8`, rows `EDU-EP52-ROWS-R8`.
 - Draft cut r3: `out/edu52/draft/EDU-EP52-SHORT-draft-cut-r3.mp4` (1869 f, 62.3 s, audio identical to r2); store `projects/edu/EDU/ep52-draft/`.
-- Review page https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV republished, artifact version `1795925504-549b`; verdicts in its db under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
+- Review page https://claude.ai/artifact/1s4yTuYA4xQ9wTVnUNHheV (page removed 2026-12-04) republished, artifact version `1795925504-549b`; verdicts in its db under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
 - Pixels changed in 5 shots only (B01-SH02, B02-SH01, B02-SH01a, B02-SH02, B04-SH02; other 19 at 43.5 dB PSNR or higher against r2). All 24 clip keys changed (shared art), so the page asks for all 24 again; no verdict was carried over or written by an agent.
 - Open, shown to the user: closed front door never visible while the rear door is open; caption over the cup lid at B02-SH01a local 37–45; bag not on the seat in B02-SH02; one-frame leg exit B02-SH01; long tapered shoes on the lap framing. Nothing has been heard; motion judged from sampled frames. R3 not passed.
 

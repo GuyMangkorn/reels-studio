@@ -39,7 +39,7 @@ Review: fast lane
 
 ## Review page
 
-- 2026-11-27: https://claude.ai/artifact/AvHxu2GX6jZgXPpBANCuBt (slug `50531f3d-1c04-4d19-a3bf-423ecb612c6f`, version `1795792141-c3e3`), `EDU-EP41-ROWS-R1` / BOARD-R1, untimed, no look frames yet. Verdicts live in the page db under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `short/reviews.json` by `verdicts.py --pull`.
+- 2026-11-27: https://claude.ai/artifact/AvHxu2GX6jZgXPpBANCuBt (page removed 2026-12-04) (slug `50531f3d-1c04-4d19-a3bf-423ecb612c6f`, version `1795792141-c3e3`), `EDU-EP41-ROWS-R1` / BOARD-R1, untimed, no look frames yet. Verdicts live in the page db under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `short/reviews.json` by `verdicts.py --pull`.
 - Open page questions Q1 (shop name "เย็นใจ" or icon-only sign) and Q2 (round inset or full-frame cut-ins); Film's choices stand until answered at R2.
 
 ## Voice lock (W4.2)
@@ -65,7 +65,7 @@ Review: fast lane
 
 - 2026-11-28, Editor: draft cut `out/EDU-EP41-SHORT/clips/_draft_cut.mp4` (half size, 1887 f), details in [build notes](build-notes.md). R3 open.
 - Taken for the user (fast lane, show at R3): captions use the stroke alone (no box); sound levels as mixed; the second "ไม่ทิ้ง" zing at f1110; the third slurp starts 3 f later than the board.
-- 2026-11-28, coordinator: review page republished with `EDU-EP41-ROWS-R2.1` and the draft cut (after the B04-SH01 fix, W5.5), https://claude.ai/artifact/AvHxu2GX6jZgXPpBANCuBt, artifact version `1795805235-5086`; verdicts in its db under `reviews/<shot ID>@draft`. R3 is open: the Draft tab waits for the user.
+- 2026-11-28, coordinator: review page republished with `EDU-EP41-ROWS-R2.1` and the draft cut (after the B04-SH01 fix, W5.5), https://claude.ai/artifact/AvHxu2GX6jZgXPpBANCuBt (page removed 2026-12-04), artifact version `1795805235-5086`; verdicts in its db under `reviews/<shot ID>@draft`. R3 is open: the Draft tab waits for the user.
 - 2026-11-28, user (R3, page copy-all pasted in chat): Draft 21/23 `ok`; `change` on B05-SH01 ("แก้มือยายที่ชี้หน่อย") and B05-SH03 ("แก้การงอแขนที่ถือแก้วของยายหน่อย"). Mirrored to short/reviews.json. Routed to Boss as one fix pass (W5.6).
 - 2026-11-28, coordinator: W5.6 fixes (B05-SH01, B05-SH03) passed the viewer check; page republished with the new draft, artifact version `1795830165-074c`. R3 waits for the user on those two shots (re-rendered cut, so other Draft verdicts may show as asking again; the user's 21 `ok` were on unchanged pictures).
 - 2026-11-28, user (R3 close): "ผ่าน ทำไฟนอลเลย" after the W5.6 draft. All 23 Draft shots recorded `ok` (round 2026-11-28) in short/reviews.json; not written back to the page db. Go to W6 final and W6c cover.

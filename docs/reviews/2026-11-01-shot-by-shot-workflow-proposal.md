@@ -99,7 +99,7 @@
 - Roles: coordinator, Mark
 - Append: "For painted shot-by-shot work, the preview column shows the row's draft or final clip with about 1 s of each neighbour (T4), and a stage status `blocking` / `final` beside the verdict."
 - Also change the Default "one review page per revision" to: "**one review page per deliverable**, from the first storyboard pass to the last shot final. Each new scene-sheet revision, blocking clip or final clip republishes the same URL (the artifact keeps earlier versions), and verdicts stay keyed by shot ID with `rev`. Clips on the page are 360×640 proxies; full files stay in the scene cache." (user, 1 Nov 2026: "ตอนแรกผมนึกว่าจะใช้ sheet เดียวยาวยันจบเลย")
-- Per-shot flow on that page (user, 1 Nov 2026: "เริ่มจาก accept draft => => จน accept final"): each row walks **storyboard → draft → final → pinned**. It shows a three-step marker and one pass/change pair for the current step; a pass renders the next step for that shot. The page header counts shots passed per step. Mock: https://claude.ai/artifact/6gMFm8MSjcuyMCxvNmyFb4
+- Per-shot flow on that page (user, 1 Nov 2026: "เริ่มจาก accept draft => => จน accept final"): each row walks **storyboard → draft → final → pinned**. It shows a three-step marker and one pass/change pair for the current step; a pass renders the next step for that shot. The page header counts shots passed per step. Mock: https://claude.ai/artifact/6gMFm8MSjcuyMCxvNmyFb4 (page removed 2026-12-04)
 
 ### E5 — docs/boss-asset-workflow.md, latest production rules
 

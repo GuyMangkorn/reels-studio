@@ -1,6 +1,6 @@
 # EDU-EP56-LONG — storyboard and timed scene sheets
 
-Review page: https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (`EDU-EP56-ROWS-R3`, R2 passed 2026-11-30). Rows `EDU-EP56-ROWS-R5` (voice R2 times): review page: pending.
+Review page: https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) (`EDU-EP56-ROWS-R3`, R2 passed 2026-11-30). Rows `EDU-EP56-ROWS-R5` (voice R2 times): review page: pending.
 
 Deliverable: `EDU-EP56-LONG` · Revision: **`EDU-EP56-BOARD-R4`** (re-timed to the one-narrator voice, 2026-12-01; design unchanged from R3) · Status: **ready-for-dev** · Timing: `checked-with-audio` (line spans measured on `EDU-EP56-VOICE-R2`; word anchors inside a line are Whisper estimates, about ±6 frames)
 Inputs: [script.md](script.md) `EDU-EP56-SCRIPT-R2` (L001–L133) + [fact-check.md](fact-check.md) `EDU-EP56-FACTCHECK-R2` · [film-brief.md](film-brief.md) `EDU-EP56-BRIEF-R4` ([fix R2](film-brief.md#fix-r2)) · [voice.md](voice.md) / [voice-measure-r2.json](voice-measure-r2.json) `EDU-EP56-VOICE-R2` · look frames LF56-01..07 ([rows](review-rows.json)) · [delivery.md](../delivery.md)

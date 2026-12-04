@@ -13,7 +13,7 @@
 
 ## Published pages
 
-- **Storyboard review page** (untimed, NAT-EP02-ROWS-R1, brief R1, script R1.2, 23 shots), published 2026-12-03: https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF (slug 6ffa92f0-dbca-40e1-8b26-a0dc2d035692, v1796314350-ceef, `db` declared). Verdicts live in the db under `reviews/<shot>@board` and are mirrored to `reviews.json` with `verdicts.py --pull`. Open question Q1 (wombat-dig image) is on the page.
+- **Storyboard review page** (untimed, NAT-EP02-ROWS-R1, brief R1, script R1.2, 23 shots), published 2026-12-03: https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF (page removed 2026-12-04) (slug 6ffa92f0-dbca-40e1-8b26-a0dc2d035692, v1796314350-ceef, `db` declared). Verdicts live in the db under `reviews/<shot>@board` and are mirrored to `reviews.json` with `verdicts.py --pull`. Open question Q1 (wombat-dig image) is on the page.
 
 ## Voice
 
@@ -26,7 +26,8 @@
 - **Draft cut r5** (4 Dec 2026): 2182 f, passed by the user in chat ("ผ่าน draft"); store `projects/nature/NAT-EP02-SHORT/renders/draft/NAT-EP02-SHORT_draft_w53-r5.mp4`.
 - **Final (delivery render, W6)**, 4 Dec 2026 13:16-13:19 (+07), run by the user in the Terminal panel: `node scripts/render.mjs NAT-EP02-SHORT --unreviewed="user, 4 Dec 2026, chat: 'render final เลย ข้ามหน้ารีวิว' (draft r5 passed by word: 'ผ่าน draft')"` (review page skipped by the user's choice; exit 0, 178 s, log `out/logs/render-render-2026-12-04T06-16-37-028Z-c89b2e28.jsonl`). Scene cache bypassed (`render-inputs.ts` font crash, Boss), 23 of 23 scenes painted, nothing pinned. Output `out/NAT-EP02-SHORT/NAT-EP02-SHORT_A_fade.mp4`: 1080x1920, 30 fps, 2182 f (72.73 s), -14.0 LUFS, LRA 1.9, true peak -1.5 dBTP. Inputs: narration r1.5 (`full_r1.5_kore-leda-l19t1.wav`), Ton's stem rewritten 4 Dec 11:25 (cue sheet R1.1, M09 sting `_02`, EP08b windows 20.5/20.6 dV), captions and mouth as build note 06. Store: `projects/nature/NAT-EP02-SHORT/renders/final/NAT-EP02-SHORT_final_w6.mp4` (+ the run's own archive `projects/nature/NAT/renders/NAT-EP02-SHORT/da520bf0df23-dirty-202612041319/NAT-EP02-SHORT.mp4`, byte-identical). **Not published** (demo, not posted; no `store.py publish`). W6 "Final passed" stays open: the user's verdict.
 
-- **Republished 2026-12-04 with the Final tab** (ROWS-R3, 2182 f, artifact v1796367866-647f, same URL https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF, slug 6ffa92f0-dbca-40e1-8b26-a0dc2d035692): `finalCut` = size-limited web copy (21.4 MiB) of the delivery file; the verdict key is `video@final` in the db. Demo, not posted: do not run `store.py publish` after the user's click.
+- **Republished 2026-12-04 with the Final tab** (ROWS-R3, 2182 f, artifact v1796367866-647f, same URL https://claude.ai/artifact/Eq17dYq3vuxQvnJ7wdSRwF (page removed 2026-12-04), slug 6ffa92f0-dbca-40e1-8b26-a0dc2d035692): `finalCut` = size-limited web copy (21.4 MiB) of the delivery file; the verdict key is `video@final` in the db. Demo, not posted: do not run `store.py publish` after the user's click.
+- Review page moved to the review hub (2026-12-04): https://claude.ai/artifact/EX89hj5ZNWfokTzxK8xrs2#NAT-EP02-SHORT (slug `6d7b85a4-ddad-4850-a860-1677d2642cc1`, files `ep/NAT-EP02-SHORT/`, verdicts copied to db `eps/NAT-EP02-SHORT/reviews/`; the old page above was deleted, its db backed up in [docs/archive/review-verdicts](../../../docs/archive/review-verdicts/)).
 - **Final verdict on the page (user, 4 Dec 2026 07:27 UTC):** `video@final` = ok on NAT-EP02-ROWS-R3 (hash f399092ddae3, current), mirrored to [reviews.json](reviews.json). Demo: no `store.py publish`, no pin.
 
 ## Pin record
