@@ -84,10 +84,10 @@ const marker = (d: string, sw: number, color: string): CoverElement[] => [
   {kind: 'path', d, stroke: INK, sw: sw + 14, linecap: 'round'},
   {kind: 'path', d, stroke: color, sw, linecap: 'round'},
 ];
-const D1_ARROW = 'M 930 720 C 1005 840 1000 1000 930 1160';
-const D1_HEAD = 'M 862 1100 L 930 1170 L 992 1092';
-const D1_CUBE = {x: 700, y: 1520};
-export const NAT02_DEMO_CUBE = {d1: D1_CUBE, d1w: 560, d2: {x: 770, y: 1560}, d2w: 400};
+const D1_ARROW = 'M 895 720 C 955 840 950 1000 890 1160';
+const D1_HEAD = 'M 826 1100 L 890 1170 L 944 1092';
+const D1_CUBE = {x: 665, y: 1520};
+export const NAT02_DEMO_CUBE = {d1: D1_CUBE, d1w: 510, d2: {x: 770, y: 1560}, d2w: 400};
 const demoBase = {plate: 'NAT02-DEMO', local: 15, scrim: false as const, look: {label: {color: '#ffd23f', ink: '#1b120a', pad: 0.3}}};
 /** Text C4 "ไม่ใช่ / ลูกเต๋า!" is lettered per variant by Head1-3 in nat-ep02/cover-demos.tsx (own OFL Thai font each), so the shared Noto lines are empty. */
 const demoLines: Cover['lines'] = [];
@@ -98,7 +98,7 @@ const D2_ELEMENTS: CoverElement[] = [
 ];
 export const NAT02_DEMO_COVERS: Cover[] = [
   {...demoBase, id: 'D1-sticker', lines: demoLines, layout: {elements: [
-    ...marker(loop(D1_CUBE.x, D1_CUBE.y, 290, 265, 2), 18, '#ff3b30'),
+    ...marker(loop(D1_CUBE.x, D1_CUBE.y, 245, 232, 2), 18, '#ff3b30'),
     ...marker(D1_ARROW, 16, '#ffffff'), ...marker(D1_HEAD, 16, '#ffffff'),
     ...mark,
   ]}},

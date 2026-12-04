@@ -39,7 +39,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-12-03, 
   - [x] W6c.1 Pick 1: five pictures; user picked A (4 Dec 2026, chat)
   - [x] W6c.2 Pick 2: user picked cover D1 (sticker, Mali lettering) and title T1 (4 Dec 2026, chat); final [build note 07](build-notes/07-cover-pick2.md); score 23/26
 - [x] W6d Publish copy (Cover role): [publish-copy.md](short/publish-copy.md), ⭐ T1, 4 Dec 2026
-- [ ] W7 Pinned (0/N shots)
+- [x] W7 Pinned (23/23 shots, 4 Dec 2026, `pin.mjs pin-rows` on the cache-enabled delivery render of 08:18 UTC; build note 06)
 - [ ] W8 Deliver
   - [ ] W8.1 Assembled from the cache, picture lock
   - [ ] W8.2 Delivery render, cover and publish copy published (`publish/nature/NAT/NAT-EP02-SHORT/`)
