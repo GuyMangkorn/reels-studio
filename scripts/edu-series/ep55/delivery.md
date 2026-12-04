@@ -53,7 +53,7 @@ Editor, 2026-11-30: `EDU-EP55-VOICE-R1` on `EDU-EP55-SCRIPT-R1`, timing `audio-m
 
 ## Review page (W2.3)
 
-- https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY (slug `e691b459-e18a-438e-9575-b2037206b241`), `EDU-EP55-ROWS-R1` with Q12, artifact version `1796012726-5eca`, published 2026-11-30. Verdicts in its db under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
+- https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY (page removed 2026-12-04) (slug `e691b459-e18a-438e-9575-b2037206b241`), `EDU-EP55-ROWS-R1` with Q12, artifact version `1796012726-5eca`, published 2026-11-30. Verdicts in its db under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json`.
 - Awaits **R2**: script, storyboard, look frames and voice ([voice.md](short/voice.md)) together.
 
 ## R2 passed (2026-11-30)
@@ -74,7 +74,7 @@ Editor, 2026-11-30: `EDU-EP55-VOICE-R1` on `EDU-EP55-SCRIPT-R1`, timing `audio-m
 
 ## R3 draft published
 
-- Review page https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY, version `1796022402-670f` (2026-11-30): board EDU-EP55-BOARD-R4, rows EDU-EP55-ROWS-R4, draft cut r2 on the Draft tab; verdicts in the artifact db `reviews/<shot>@draft`, mirrored to `short/reviews.json`.
+- Review page https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY (page removed 2026-12-04), version `1796022402-670f` (2026-11-30): board EDU-EP55-BOARD-R4, rows EDU-EP55-ROWS-R4, draft cut r2 on the Draft tab; verdicts in the artifact db `reviews/<shot>@draft`, mirrored to `short/reviews.json`.
 - Viewer check draft r2: 22/23 pass; B04-SH02 fails (hand on phone) after two fix passes, so the user decides. Also flagged: B04-SH03 thin torso in the turn, B06-SH02 foot slide. Mix not listened by anyone.
 
 ## R3 passed

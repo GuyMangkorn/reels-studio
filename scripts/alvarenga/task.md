@@ -14,7 +14,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-02, Film (ALV-SB-R2, W3.1
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — [short/visual-brief.md](short/visual-brief.md) `ALV-BRIEF-R1.1` on `ALV-SCRIPT-R1.2`, ready-for-storyboard; 3 look families L1–L3 for W3.1
   - [x] W2.2 Film storyboard rows — [short/review-rows.json](short/review-rows.json) + [short/index.md](short/index.md) `ALV-SB-R1`, 16 shots, untimed; revised to `ALV-SB-R2` (2026-11-02, user verdicts on R1: S04-SH01, S04-SH03, S05-SH01, S05-SH02 changed); review page: pending (R2 republish)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/24s4A8qF2xHEpssU6t1BeA (ALV-SB-R1, v1, 2026-11-02)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/24s4A8qF2xHEpssU6t1BeA (page removed 2026-12-04) (ALV-SB-R1, v1, 2026-11-02)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (3/3 painted: L1 open sea, L2 storm sky, L3 islet/shore; `looks` in review-rows.json; page republish pending)
   - [ ] W3.2 Look frames approved (look lock)

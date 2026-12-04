@@ -92,7 +92,7 @@ test('verdicts.py --pull reads the artifact db docs, and --pass-open prints db_w
   const [a, b] = d.shots;
   const pull = path.join(dir, 'db.jsonl');
   writeFileSync(pull, [
-    {id: `reviews/${a.id}@board`, version: 3, data: {shot: a.id, stage: 'board', status: 'change', note: 'n', rev: 'SS-R1', hash: a.hash}},
+    {id: `eps/${example.deliverable}/reviews/${a.id}@board`, version: 3, data: {shot: a.id, stage: 'board', status: 'change', note: 'n', rev: 'SS-R1', hash: a.hash}},
     {id: `${b.id}@board`, version: 2, data: {shot: b.id, stage: 'board', status: 'ok', note: '', rev: 'SS-R0', hash: 'old'}},
   ].map((x) => JSON.stringify(x)).join('\n'));
   const verdicts = path.resolve('scripts/storyboard-page/verdicts.py');
@@ -107,8 +107,9 @@ test('verdicts.py --pull reads the artifact db docs, and --pass-open prints db_w
   assert.equal(got[`${b.id}@board`].current, false);
   const out = run('--pass-open', 'board', '--round', '2026-11-19', '--pull', pull);
   const ops = JSON.parse(out.split('\n').find((l) => l.startsWith('db_write ops: '))!.slice(14));
-  assert.ok(!ops.some((o: {path: string}) => o.path === `reviews/${a.id}@board`));
-  const opB = ops.find((o: {path: string}) => o.path === `reviews/${b.id}@board`);
+  const col = `eps/${example.deliverable}/reviews`;
+  assert.ok(!ops.some((o: {path: string}) => o.path === `${col}/${a.id}@board`));
+  const opB = ops.find((o: {path: string}) => o.path === `${col}/${b.id}@board`);
   assert.equal(opB.ifVersion, 2);
   assert.equal(opB.data.status, 'ok');
   assert.equal(ops.length, d.shots.length - 1);
@@ -131,4 +132,68 @@ test('--drafts-passed needs a current ok on every draft, and the Final tab has o
   assert.match(d.finalCut.hash, /^[0-9a-f]{12}$/);
   assert.equal(d.finalCut.label, media);
   assert.match(run().stdout, /^final: open · public\/images/m);
+});
+
+test('two episodes build into the review hub side by side, and hub.py plans only its own files', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'sb-hub-'));
+  const hub = path.join(dir, 'hub');
+  const second = {...structuredClone(example), deliverable: 'OTHER-SHORT', title: 'อีกตอน'};
+  for (const [name, rows] of [['a', example], ['b', second]] as const) {
+    const json = path.join(dir, `${name}.json`);
+    writeFileSync(json, JSON.stringify(rows));
+    const r = spawnSync('python3', ['-I', script, json, '--out', path.join(dir, name), '--hub', hub], {encoding: 'utf8'});
+    assert.equal(r.status, 0, r.stderr);
+  }
+  assert.match(readFileSync(path.join(hub, 'index.html'), 'utf8'), /id="page-data" type="application\/json">null<\/script>/);
+  assert.equal(JSON.parse(readFileSync(path.join(hub, 'ep/OTHER-SHORT/data.json'), 'utf8')).title, 'อีกตอน');
+  const listing = path.join(dir, 'listing.json');
+  writeFileSync(listing, JSON.stringify({files: [
+    {path: 'index.html'}, {path: `ep/${example.deliverable}/pv/arad-jar-card.jpg`},
+    {path: 'ep/OTHER-SHORT/pv/old.jpg'}, {path: 'ep/OTHER-SHORT/data.json'},
+  ]}));
+  const hubPy = path.resolve('scripts/storyboard-page/hub.py');
+  const r = spawnSync('python3', ['-I', hubPy, 'plan', 'OTHER-SHORT', '--hub', hub, '--listing', listing], {encoding: 'utf8'});
+  assert.equal(r.status, 0, r.stderr);
+  const plan = JSON.parse(r.stdout);
+  const as = plan.files.map((f: {as: string}) => f.as);
+  assert.ok(as.includes('index.html') && as.includes('ep/OTHER-SHORT/data.json'));
+  assert.ok(as.every((a: string) => a === 'index.html' || a.startsWith('ep/OTHER-SHORT/')));
+  assert.deepEqual(plan.remove, ['ep/OTHER-SHORT/pv/old.jpg']);
+  assert.equal(plan.db_write.path, 'eps/OTHER-SHORT');
+});
+
+test('hub.py plan removes the files of episodes the user deleted on the page, and warns past 200 MB', () => {
+  const dir = mkdtempSync(path.join(tmpdir(), 'sb-hub-retire-'));
+  const hub = path.join(dir, 'hub');
+  const json = path.join(dir, 'a.json');
+  writeFileSync(json, JSON.stringify(example));
+  const b = spawnSync('python3', ['-I', script, json, '--out', path.join(dir, 'a'), '--hub', hub], {encoding: 'utf8'});
+  assert.equal(b.status, 0, b.stderr);
+  const MB = 1024 * 1024;
+  const listing = path.join(dir, 'listing.json');
+  writeFileSync(listing, JSON.stringify({files: [
+    {path: 'index.html', size: 40000},
+    {path: 'ep/OLD-SHORT/pv/final.mp4', size: 150 * MB}, {path: 'ep/OLD-SHORT/data.json', size: 30000},
+    {path: 'ep/LIVE-SHORT/pv/final.mp4', size: 120 * MB},
+  ]}));
+  const eps = path.join(dir, 'eps.jsonl');
+  writeFileSync(eps, [
+    {id: 'OLD-SHORT', version: 2, data: {title: 'old', retired: true}},
+    {id: 'LIVE-SHORT', version: 1, data: {title: 'live', retired: false}},
+  ].map((x) => JSON.stringify(x)).join('\n'));
+  const hubPy = path.resolve('scripts/storyboard-page/hub.py');
+  const run = (...extra: string[]) => {
+    const r = spawnSync('python3', ['-I', hubPy, 'plan', example.deliverable, '--hub', hub, '--listing', listing, ...extra], {encoding: 'utf8'});
+    assert.equal(r.status, 0, r.stderr);
+    return {plan: JSON.parse(r.stdout), stderr: r.stderr};
+  };
+  const withEps = run('--eps', eps);
+  assert.deepEqual(withEps.plan.remove, ['ep/OLD-SHORT/data.json', 'ep/OLD-SHORT/pv/final.mp4']);
+  assert.deepEqual(withEps.plan.retired_cleanup, ['OLD-SHORT']);
+  assert.ok(!withEps.plan.warning, 'about 120 MB left: no warning');
+  const without = run();
+  assert.deepEqual(without.plan.remove, []);
+  assert.match(without.plan.warning, /200/);
+  assert.match(without.stderr, /WARNING/);
+  assert.equal(Object.keys(without.plan.size_by_episode_mb)[0], 'OLD-SHORT');
 });

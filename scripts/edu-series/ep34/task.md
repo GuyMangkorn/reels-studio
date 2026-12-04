@@ -20,9 +20,9 @@ Record [delivery.md](delivery.md) · Updated 2026-11-22, coordinator (W3.2)
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief — [EDU-EP34-BRIEF-R1](short/film-brief.md), ready-for-mark, size L
   - [x] W2.2 Film storyboard rows — [EDU-EP34-BOARD-R1](short/storyboard.md), 21 shots, rows [EDU-EP34-ROWS-R1](short/review-rows.json) (untimed); review page: pending
-  - [x] W2.3 Storyboard page published — 2026-11-21, https://claude.ai/artifact/3iZen3LzeCPgiYagBiYckz (ROWS-R1, v2)
+  - [x] W2.3 Storyboard page published — 2026-11-21, https://claude.ai/artifact/3iZen3LzeCPgiYagBiYckz (page removed 2026-12-04) (ROWS-R1, v2)
 - [ ] W3 Look frames
   - [x] W3.1 Film look frames, group 1 — CK01, TT01, PR01 in [ROWS-R2](short/review-rows.json), [BRIEF-R1.1](short/film-brief.md#w3-group-1-element-stills); store `projects/edu/EDU/previews/ep34-w3-g1/`
   - [x] W3.1 Film look frames, group 2 — LF01–LF05 in [ROWS-R3](short/review-rows.json), [BRIEF-R1.2](short/film-brief.md#w3-group-2-location-looks); store `projects/edu/EDU/previews/ep34-w3-g2/`
-  - [x] W3.2 Viewer check and page publish (coordinator), 2026-11-22 — LF01–LF05 5 pass, no C; [record](short/viewer-check-look.json); page https://claude.ai/artifact/3iZen3LzeCPgiYagBiYckz
+  - [x] W3.2 Viewer check and page publish (coordinator), 2026-11-22 — LF01–LF05 5 pass, no C; [record](short/viewer-check-look.json); page https://claude.ai/artifact/3iZen3LzeCPgiYagBiYckz (page removed 2026-12-04)
   - [ ] W3.3 User look lock (R2 round)

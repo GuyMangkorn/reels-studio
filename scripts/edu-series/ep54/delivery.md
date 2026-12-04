@@ -69,9 +69,9 @@ Editor, 2026-11-29. `EDU-EP54-DRAFT-R1`, **awaits R3**; not user-approved, not l
 
 ## Review page
 
-- https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X — `EDU-EP54-BOARD-R1` / `ROWS-R2`, artifact declared `db`; verdicts under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `short/reviews.json`.
+- https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X (page removed 2026-12-04) — `EDU-EP54-BOARD-R1` / `ROWS-R2`, artifact declared `db`; verdicts under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `short/reviews.json`.
 - Rows `EDU-EP54-ROWS-R4` (`film-apply`, 29 Nov 2026): `EDU-EP54-BOARD-R3` + `EDU-EP54-DRAFT-R1` (22/22 draft clips); Q1–Q8 removed from the page as settled at R2. Built to `out/review-pages/EDU-EP54-SHORT/`; **review page: pending** (coordinator publishes to the same URL). Board verdicts: 9/22 current, 13 ask again; Draft 0/22.
-- Published 2026-11-29: https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X, version `1795948090-c7e8` (supersedes any "pending" note above). R3 is with the user.
+- Published 2026-11-29: https://claude.ai/artifact/N6bJ6qKDkLRTL8k9crEZ1X (page removed 2026-12-04), version `1795948090-c7e8` (supersedes any "pending" note above). R3 is with the user.
 - Republished 2026-11-29: rows `EDU-EP54-ROWS-R5` (`EDU-EP54-BOARD-R4` + `EDU-EP54-DRAFT-R3`, `VOICE-R4`), version `1795952251-8cbf`. Only B04-SH04 changed; with the user for R3 re-check. Taken for the user: the 21 draft passes from R3 stand although their keys changed with the length (f0–1673 matches the earlier draft, min PSNR 43 dB).
 - Republished 2026-11-29: `EDU-EP54-ROWS-R6` (`DRAFT-R4`, ending stays clutching and deflated, user decision), version `1795958553-5c9b`; supersedes the pending note. With the user for B04-SH04.
 - Rows `EDU-EP54-ROWS-R6` (`film-apply`, 29 Nov 2026): `EDU-EP54-BOARD-R4` + `EDU-EP54-DRAFT-R4`; only B04-SH04 changed. Built to `out/review-pages/EDU-EP54-SHORT/`; **review page: pending** (coordinator publishes to the same URL).

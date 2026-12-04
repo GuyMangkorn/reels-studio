@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-30, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) ([EDU-EP55-BRIEF-R1](short/film-brief.md); first untimed storyboard [EDU-EP55-BOARD-R1](short/storyboard.md), 23 shots, Film 2026-11-30)
   - [x] W2.2 Film storyboard rows ([EDU-EP55-ROWS-R1](short/review-rows.json), 23 untimed rows, 11 questions; built to out/review-pages/EDU-EP55-SHORT/, not published; film-apply 2026-11-30)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY (ROWS-R1)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/VUMg3BN7qUzNfoDd3wCXWY (page removed 2026-12-04) (ROWS-R1)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (5 locations; viewer check passed 4, traffic accepted by the user at R2 with the hand hidden)
   - [x] W3.2 **R2** Look frames approved (2026-11-30)

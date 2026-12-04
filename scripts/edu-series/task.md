@@ -23,7 +23,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-05, Film
   - [x] W1.3 Boat fact-check
   - [x] W1.4 Length check: measured read 59.53 s (Achernar, atempo 1.08, gaps tightened, incl. 3.02 s jolt gap) vs target 40-60 s (+5 % = 63 s): pass; recorded after W1.5 because the script was approved on an estimate (Editor, 2026-11-04)
   - [x] W1.5 User approves the script (R1.1, 2026-11-04)
-- [x] W2 Brief and storyboard (SS-R2 all shots passed by user, LF01 v2 and LF03 v4 passed, dog view stays third-person colour-mapped, 2026-11-05; page https://claude.ai/artifact/PrmfYtoCyNwbN8opbD6xG3)
+- [x] W2 Brief and storyboard (SS-R2 all shots passed by user, LF01 v2 and LF03 v4 passed, dog view stays third-person colour-mapped, 2026-11-05; page https://claude.ai/artifact/PrmfYtoCyNwbN8opbD6xG3) (page removed 2026-12-04)
   - [x] W2.1 Film brief (text) (EDU-BRIEF-R1)
   - [x] W2.2 Film storyboard rows (SS-R1, 23 shots)
   - [x] W2.3 Storyboard page published
@@ -136,13 +136,13 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-05, Film
 
 ## EDU-EP11-SHORT
 
-W2 done 2026-11-09: Film brief R1 (VD01–VD31), storyboard ROWS-R1.0 (25 shots, ~56.5 s est.), review page published https://claude.ai/artifact/R6h741PavXByTDZubUXLEK (awaiting user verdicts; Q-F1–Q-F3). Open: Boat B-P1/B-P2 + L10 recheck; Boss spikes before W3; Editor loudness fix; 1857 shot lead <480 px to accept at Draft.
+W2 done 2026-11-09: Film brief R1 (VD01–VD31), storyboard ROWS-R1.0 (25 shots, ~56.5 s est.), review page published https://claude.ai/artifact/R6h741PavXByTDZubUXLEK (page removed 2026-12-04) (awaiting user verdicts; Q-F1–Q-F3). Open: Boat B-P1/B-P2 + L10 recheck; Boss spikes before W3; Editor loudness fix; 1857 shot lead <480 px to accept at Draft.
 
 **Now:** W0–W8.2 and W8.4 done 2026-11-09 (Final passed by the user, cover C4, publish folder `ready`); W8.3 waits for the post date. Detail: [ep11/task.md](ep11/task.md).
 
 ## EDU-EP13-SHORT
 
-**Now:** W1 done 2026-11-09 (script R2 approved). W2 done 2026-11-10 (22 shots, review page https://claude.ai/artifact/9RScrR5cKZD2eF3CLqQprK). Waiting for the user's storyboard verdicts, then voice sample. Detail: [ep13/task.md](ep13/task.md).
+**Now:** W1 done 2026-11-09 (script R2 approved). W2 done 2026-11-10 (22 shots, review page https://claude.ai/artifact/9RScrR5cKZD2eF3CLqQprK) (page removed 2026-12-04). Waiting for the user's storyboard verdicts, then voice sample. Detail: [ep13/task.md](ep13/task.md).
 
 ## EDU-EP14-SHORT
 
@@ -150,7 +150,7 @@ W2 done 2026-11-09: Film brief R1 (VD01–VD31), storyboard ROWS-R1.0 (25 shots,
 
 ## EDU-EP15-SHORT
 
-**Now:** W0, W1 done 2026-11-10 (script R2 approved, read 49.2 s, video ≈57.5 s); W2 done 2026-11-10 (20 shots, review page https://claude.ai/artifact/Pn33VzZ1qBhBJwmjXvhAXn). Waiting for the user's storyboard verdicts, then W3. Detail: [ep15/task.md](ep15/task.md).
+**Now:** W0, W1 done 2026-11-10 (script R2 approved, read 49.2 s, video ≈57.5 s); W2 done 2026-11-10 (20 shots, review page https://claude.ai/artifact/Pn33VzZ1qBhBJwmjXvhAXn) (page removed 2026-12-04). Waiting for the user's storyboard verdicts, then W3. Detail: [ep15/task.md](ep15/task.md).
 
 
 ## EDU-EP19-SHORT
@@ -221,7 +221,7 @@ W2 done 2026-11-09: Film brief R1 (VD01–VD31), storyboard ROWS-R1.0 (25 shots,
 
 ## EDU-EP18-SHORT
 
-**Now:** Boat fact-check of R1 done (revision-required, M1); Preaw script R2 applies M1 to L17–L18 (ep18/short/script.md, 2026-11-15; est. ≈ 56.5 s at 1.08) Boat recheck of R2 done: ready-for-storyboard, no must-fix. W1.4 length check done (≈ 56.5–62 s, cap 63 s). W1.5 approved by user (R2, 2026-11-15). W2.1/W2.2 done (Film, 2026-11-15): brief EDU-EP18-BRIEF-R1 + untimed rows EDU-EP18-ROWS-R1.0 (24 shots, 4 questions), review page: pending. **Next:** coordinator publishes the storyboard page (W2.3 published 2026-11-15 https://claude.ai/artifact/6N87bZ4ad7yffD1nj4wYVw (ROWS-R1.0, 24 shots, db declared; verdicts under reviews/<shot>@board; Q1-Q4 answered, see delivery.md)) and asks Q1–Q4; then W3 look frames (Film/Boss) and W4 voice lock (Editor)
+**Now:** Boat fact-check of R1 done (revision-required, M1); Preaw script R2 applies M1 to L17–L18 (ep18/short/script.md, 2026-11-15; est. ≈ 56.5 s at 1.08) Boat recheck of R2 done: ready-for-storyboard, no must-fix. W1.4 length check done (≈ 56.5–62 s, cap 63 s). W1.5 approved by user (R2, 2026-11-15). W2.1/W2.2 done (Film, 2026-11-15): brief EDU-EP18-BRIEF-R1 + untimed rows EDU-EP18-ROWS-R1.0 (24 shots, 4 questions), review page: pending. **Next:** coordinator publishes the storyboard page (W2.3 published 2026-11-15 https://claude.ai/artifact/6N87bZ4ad7yffD1nj4wYVw (page removed 2026-12-04) (ROWS-R1.0, 24 shots, db declared; verdicts under reviews/<shot>@board; Q1-Q4 answered, see delivery.md)) and asks Q1–Q4; then W3 look frames (Film/Boss) and W4 voice lock (Editor)
 
 - [x] W0 Ideation — C69, R13, user pick 2026-11-15 (twist: the ~500 a year was never counted; user override of ER07/ER10 recorded in delivery.md)
   - [x] W0.1 Preaw concepts (concepts/C69.md)
@@ -291,7 +291,7 @@ W2 done 2026-11-09: Film brief R1 (VD01–VD31), storyboard ROWS-R1.0 (25 shots,
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — EDU-EP16-BRIEF-R2 on script R3 (ep16/film-brief.md)
   - [x] W2.2 Film storyboard rows (review-rows.json) — EDU-EP16-ROWS-R1, untimed, 24 shots, on script R3 / brief R2 (ep16/review-rows.json); review page: pending
-  - [x] W2.3 Storyboard page published 2026-11-14 (EDU-EP16-ROWS-R1, 24 shots): https://claude.ai/artifact/WwB5F4QF4tiudg1SVhVQyP
+  - [x] W2.3 Storyboard page published 2026-11-14 (EDU-EP16-ROWS-R1, 24 shots): https://claude.ai/artifact/WwB5F4QF4tiudg1SVhVQyP (page removed 2026-12-04)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (3/3 locations: LF-THOUGHT, LF-FOREST painted v12 by Film group 1; LF-ROOF painted v7 by Film group 2 2026-11-14; plus monster A stills SH13/SH13-KIND/SH15-END, the SH15S strike strip, aged-woman SH07-A21/A50/A81 and roof shots SH03/SH21/SH22/SH23; viewer check pending; store projects/edu/EDU/previews/look-frames/ep16/g1-v12 and projects/edu/EDU/ep16-roof-looks-w3; review page: pending)
   - [x] W3.2 Look frames approved (look lock)

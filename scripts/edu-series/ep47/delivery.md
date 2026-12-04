@@ -41,7 +41,7 @@ Review: fast lane
 
 ## Review page
 
-- 2026-11-26 coordinator: [EDU-EP47-SHORT review](https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt) (slug `1c7f630b-aa01-4bc4-8627-f28c53132459`, version `1795697580-91dd`, rows `EDU-EP47-ROWS-R1`, storyboard text only; verdicts in its db under `reviews/<key>`, mirror `short/reviews.json`).
+- 2026-11-26 coordinator: [EDU-EP47-SHORT review](https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt) (page removed 2026-12-04) (slug `1c7f630b-aa01-4bc4-8627-f28c53132459`, version `1795697580-91dd`, rows `EDU-EP47-ROWS-R1`, storyboard text only; verdicts in its db under `reviews/<key>`, mirror `short/reviews.json`).
 
 - 2026-11-26 coordinator, W3.1 order: Boss paints the look frames directly from the brief and each location's first shot (the brief's handoff), in two groups. **Look thumbnails are skipped** (override of the sequence-workflow Default; reason: the brief fixes set plans and hands the frames to Boss). The user sees the frames at R2.
 
@@ -73,7 +73,7 @@ Review: fast lane
 
 ## R3 sent (2026-11-27)
 
-- Draft **EDU-EP47-DRAFT-R4** (BOARD-R6 / ROWS-R6) on the review page, version `1795713656-7723`: <https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt>. Not user-approved.
+- Draft **EDU-EP47-DRAFT-R4** (BOARD-R6 / ROWS-R6) on the review page, version `1795713656-7723`: <https://claude.ai/artifact/4X6wFfg4VzqufdKomWraAt> (page removed 2026-12-04). Not user-approved.
 - Viewer check R4: 18/18 pass, minor notes only ([viewer-check-draft-r4.md](short/viewer-check-draft-r4.md)).
 - Changed since the R2 pass, to show the user: B02-SH02 kneels facing the lens, no horse; B03-SH02 trips on the cape and falls to the floor, holds the purse up; caption shade washes removed (also changes the lower frame of the approved looks); one caption box (K11b).
 - Open: nobody has listened to the draft or the cues (L07, L12, floor thud, purse shake).

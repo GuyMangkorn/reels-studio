@@ -17,9 +17,12 @@ shot says what changed. The storyboard hash leaves out id, beat, timing, media, 
 after the voice lock keeps the answers.
 Look frames (Film, W3, added after the first storyboard pass): top-level "looks": {"<lookId>": {"src", "caption"}} and "look": "<lookId>" on each beat that
 uses it; the storyboard tab is text only and shows each location's look frame in its beat header.
-DIR/index.html is published as a Claude Artifact (index.html plus every pv/ file, db capability); the page saves verdicts
-to the artifact's db under reviews/<key>. Without the artifact tools, serve.py serves the same page and saves to
-reviews.json beside the rows. Image and video paths in the JSON are repository-relative. Exits 1 on schema errors;
+Hub (user, 4 Dec 2026): build.py also writes the deliverable into the review hub, HUB/ep/<deliverable>/data.json and
+HUB/ep/<deliverable>/pv/, beside HUB/index.html (the same template with no inline rows). HUB defaults to
+out/review-pages/hub/ (--hub DIR; beside --out's folder when --out is given). The hub is one Claude Artifact for every
+episode (scripts/storyboard-page/hub.json); hub.py plans its publish. The hub page opens an episode at #<deliverable> and
+saves verdicts to the db under eps/<deliverable>/reviews/<key>. Without the artifact tools, serve.py serves the
+deliverable's own page (DIR/index.html, rows inline) and saves to reviews.json beside the rows. Image and video paths in the JSON are repository-relative. Exits 1 on schema errors;
 prints the publish files and the serve fallback.
 """
 import hashlib, json, os, shutil, subprocess, sys
@@ -118,6 +121,17 @@ def stamp(d):
         d['finalCut']['hash'] = d['finalCut'].get('key') or file_digest(d['finalCut']['src'])
 
 
+def write_hub(hub, d, pv, template):
+    """Copy this deliverable's rows and media into the hub folder; write the hub page (template without inline rows)."""
+    ep = os.path.join(hub, 'ep', d['deliverable'])
+    shutil.rmtree(ep, ignore_errors=True)
+    shutil.copytree(pv, os.path.join(ep, 'pv'))
+    with open(os.path.join(ep, 'data.json'), 'w', encoding='utf-8') as f:
+        json.dump(d, f, ensure_ascii=False)
+    with open(os.path.join(hub, 'index.html'), 'w', encoding='utf-8') as f:
+        f.write(template.replace('__TITLE__', 'Storyboard reviews').replace('__DATA__', 'null'))
+
+
 def main():
     args = sys.argv[1:]
     if not args or args[0].startswith('-'):
@@ -154,19 +168,21 @@ def main():
         e['src'] = copy_media(e['src'], pv, used)
 
     with open(TEMPLATE, encoding='utf-8') as f:
-        html = f.read()
+        html = html_template = f.read()
     data = json.dumps(d, ensure_ascii=False).replace('</', '<\\/')
     html = html.replace('__TITLE__', d.get('pageTitle', d['deliverable'] + ' Storyboard')).replace('__DATA__', data)
     with open(os.path.join(out, 'index.html'), 'w', encoding='utf-8') as f:
         f.write(html)
+    hub = args[args.index('--hub') + 1] if '--hub' in args else os.path.join(os.path.dirname(os.path.abspath(out)), 'hub')
+    write_hub(hub, d, pv, html_template)
     stale = os.path.join(out, 'preview.html')
     if os.path.exists(stale):
         os.remove(stale)
 
     files = sorted(used.values())
     print(f'wrote {os.path.relpath(out, ROOT)}/index.html · {len(d["shots"])} shots · {len(files)} media files')
-    print('publish: Claude Artifact, files index.html + ' + ' '.join(files) + f' from {os.path.relpath(out, ROOT)}/'
-          + '; declare capabilities {"db": {}} after the first publish; republish to the same artifact for every revision')
+    print(f'hub: {os.path.relpath(os.path.abspath(hub), ROOT)}/ep/{d["deliverable"]}/ · publish plan: '
+          f'python3 -I scripts/storyboard-page/hub.py plan {d["deliverable"]} [--listing FILE]')
     serve = f'python3 -I scripts/storyboard-page/serve.py {os.path.relpath(os.path.abspath(rows_path), ROOT)}'
     print(f'fallback (no artifact tools): {serve}' + (f' --out {out}' if '--out' in args else '') + ' [--lan]  (an open page reloads itself)')
 

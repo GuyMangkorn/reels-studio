@@ -23,7 +23,7 @@ Record [delivery.md](delivery.md) · Updated 2026-11-22, Film (W4.9 re-time to V
 - [ ] W2 Brief and storyboard (reopened for R2, 2026-11-22)
   - [x] W2.1 Film brief ([EDU-EP35-BRIEF-R1](short/film-brief.md), 2026-11-22; `ready-for-mark`, size L, Q1 engine and Q2 label open)
   - [x] W2.2 Storyboard rows ([EDU-EP35-BOARD-R1](short/storyboard.md), [EDU-EP35-ROWS-R1](short/review-rows.json), 19 shots untimed, 2026-11-22; page built locally, not published)
-  - [x] W2.3 Review page publish (coordinator) — published 2026-11-22, https://claude.ai/artifact/UhiZN9Xkh3NgrSWGEeXaD1 (ROWS-R1, v2)
+  - [x] W2.3 Review page publish (coordinator) — published 2026-11-22, https://claude.ai/artifact/UhiZN9Xkh3NgrSWGEeXaD1 (page removed 2026-12-04) (ROWS-R1, v2)
   - [x] W2.4 R2 medium revision (user, 2026-11-22: "ผนังเปิด แล้วเข้าหมู่บ้าน") — [EDU-EP35-BRIEF-R2](short/film-brief.md#r2-wall-opens-into-the-village), [EDU-EP35-BOARD-R2](short/storyboard.md), [EDU-EP35-ROWS-R3](short/review-rows.json): 5 shots kept (B01-SH01–B02-SH02), 1 new (B02-SH03), 14 changed (B03-SH01–B07-SH03); page built locally (Film, 2026-11-22)
   - [x] W2.5 Review page republish (coordinator) — ROWS-R3, artifact v4
   - [x] W2.6 User verdicts — 20/20 `ok` (ROWS-R3), Q4 crack and fall, Q5 chapel mural (user, 2026-11-22)

@@ -5,7 +5,7 @@
 - Selection [C154, round R27](../concepts/C154.md), CAT01 Science. User pick (chat, 2026-11-23): "เลือก C154 มาทำก่อน C155 เก็บไว้ก่อน" as EDU-EP44-SHORT. Round R27 was the user's request "แพรว pitch เรื่องมาให้หน่อย" (free topic, no category pick). No Film annotation was run before the pick. C155 is held (stays `pitched`).
 - Style profile: edu defaults, Kore narration, painted 3D camera (project defaults).
 - Task file [task.md](task.md).
-- Storyboard page: https://claude.ai/artifact/CeNGuL4EgaaYG91KJXG4DL (slug `5e4c27ca-0c3a-4d72-970b-88990a27bc8f`), rows `EDU-EP44-ROWS-R1`, `db` declared (contract 0.2.98), published 2026-11-23, version `1795450285-e5dd`. Verdicts live in its db under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `reviews.json` by `verdicts.py --pull`.
+- Storyboard page: https://claude.ai/artifact/CeNGuL4EgaaYG91KJXG4DL (page removed 2026-12-04) (slug `5e4c27ca-0c3a-4d72-970b-88990a27bc8f`), rows `EDU-EP44-ROWS-R1`, `db` declared (contract 0.2.98), published 2026-11-23, version `1795450285-e5dd`. Verdicts live in its db under `reviews/<shot ID>@<stage>` with `rev`, mirrored to `reviews.json` by `verdicts.py --pull`.
 
 | Deliverable ID | Stage / Next owner | Editorial and timing | Production |
 | --- | --- | --- | --- |

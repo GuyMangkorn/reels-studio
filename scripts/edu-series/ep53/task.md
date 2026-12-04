@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-29, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text): [EDU-EP53-BRIEF-R1](short/film-brief.md) `ready-for-mark` and first storyboard [EDU-EP53-BOARD-R1](short/storyboard.md), 21 shots, untimed (fast lane: label from L02 confirmed; picks in delivery.md)
   - [x] W2.2 Film storyboard rows ([review-rows.json](short/review-rows.json) `EDU-EP53-ROWS-R1`, 21 shots, untimed; page builds; review page: pending)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/VCgbBBKMmxwimfJxQ5fBeH (BOARD-R1 / ROWS-R1)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/VCgbBBKMmxwimfJxQ5fBeH (page removed 2026-12-04) (BOARD-R1 / ROWS-R1)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames painted and fixed (round 0 done 2026-11-29, Film: look frames out/edu53/looks/v4, sheet v4/sheet-looks.png, all seven critical findings fixed, see build-notes.md; page rows done: `EDU-EP53-ROWS-R2`, built; republish pending). Earlier: thumbnails LF-LIVE T1–T3, LF-KITCHEN T1–T2, LF-THEATRE T1–T2 and look frames out/edu53/looks/v3, Film's fast-lane picks LIVE T1 / KITCHEN T1 / THEATRE T2; viewer check and rows pending; look stills LS-* not painted yet, see build-notes.md)
   - [x] W3.2 **R2** Look frames approved (look lock) — R2 pass 2026-11-29: page 21/21 ok on ROWS-R2; chat "ผ่านทั้งหมด"

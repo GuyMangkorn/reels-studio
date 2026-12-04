@@ -14,7 +14,7 @@
 
 ## Review page
 
-- Artifact https://claude.ai/artifact/99e71VpL48NtHb516uak2c (slug `41fdece3-4d89-46c9-bbd8-6b5ef2b9d7f1`), rows `EDU-EP40-ROWS-R1.1`, `db` declared (contract 0.2.98), published 2026-11-23, version `1795432058-7325`. Verdicts live in its db under `reviews/<shot ID>@<stage>`; mirror them with `verdicts.py --pull`.
+- Artifact https://claude.ai/artifact/99e71VpL48NtHb516uak2c (page removed 2026-12-04) (slug `41fdece3-4d89-46c9-bbd8-6b5ef2b9d7f1`), rows `EDU-EP40-ROWS-R1.1`, `db` declared (contract 0.2.98), published 2026-11-23, version `1795432058-7325`. Verdicts live in its db under `reviews/<shot ID>@<stage>`; mirror them with `verdicts.py --pull`.
 
 ## Change log
 

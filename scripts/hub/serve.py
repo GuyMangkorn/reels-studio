@@ -22,7 +22,7 @@ CHANNELS = os.environ.get('REELS_HUB_CHANNELS') or os.path.join(HERE, 'channels.
 LINE = re.compile(r'^\s*(?:\|\s*`?([LV]\d{2,3}[a-z]?)`?\s*\||[-*]\s+\*\*([LV]\d{2,3}[a-z]?)\*\*)(.*)$')
 VOICED = re.compile(r'^\s*`([A-Z][A-Za-z0-9 ()-]*)`\s+([LV]\d{2,3}[a-z]?):\s*(.+)$')  # `NAR` L01: ...
 THAI = re.compile(r'[฀-๿]')
-ARTIFACT = re.compile(r'https://claude\.ai/artifact/[A-Za-z0-9_-]+')
+ARTIFACT = re.compile(r'https://claude\.ai/artifact/[A-Za-z0-9_-]+(?:#[A-Za-z0-9._-]+)?')
 REVISION = re.compile(r'[A-Z0-9-]*SCRIPT-R\d+(?:\.\d+)*')
 NOW = re.compile(r'^\*\*Now:\*\*\s*(.+)$', re.M)
 

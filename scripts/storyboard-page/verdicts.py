@@ -12,7 +12,8 @@ storyboard and draft tabs; the Final tab has one answer for the whole delivery f
 --pass-open records "ok" with the note "default (round <date>)" for every shot on that tab that has no current answer
 (the review-round rule, after the user confirms). serve.py may keep running; it re-reads the file on every save.
 With --pull, --pass-open also prints the db_write ops (with ifVersion for docs that exist) that record the same passes
-in the artifact db.
+in the artifact db, in the review hub's collection eps/<deliverable>/reviews (db_list that collection for --pull);
+--collection reviews for a deliverable still on its own pre-hub artifact.
 """
 import importlib.util, json, os, sys
 from datetime import datetime, timezone
@@ -81,6 +82,7 @@ def main():
         print(f'drafts passed: {len(d["shots"])} of {len(d["shots"])}')
         return
 
+    collection = args[args.index('--collection') + 1] if '--collection' in args else f'eps/{d["deliverable"]}/reviews'
     if '--pass-open' in args:
         stage = args[args.index('--pass-open') + 1]
         day = args[args.index('--round') + 1] if '--round' in args else sys.exit('--pass-open needs --round YYYY-MM-DD')
@@ -102,7 +104,7 @@ def main():
             ops = []
             for sid in added:
                 key = f'{sid}@{stage}'
-                op = {'op': 'set', 'path': 'reviews/' + key, 'data': reviews[key]}
+                op = {'op': 'set', 'path': f'{collection}/{key}', 'data': reviews[key]}
                 if pulled.get(key, (None, None))[1]:
                     op['ifVersion'] = pulled[key][1]
                 ops.append(op)

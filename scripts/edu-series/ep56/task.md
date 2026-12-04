@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-30, 
 - [x] W2 Brief and storyboard
   - [x] W2.1 Film brief (text): [film-brief.md](long/film-brief.md) `EDU-EP56-BRIEF-R1` (5 sets, 8 hero shots, spike SP56 before look frames) + untimed board [storyboard.md](long/storyboard.md) `EDU-EP56-BOARD-R1` (24 scenes, 133 shots)
   - [x] W2.2 Film storyboard rows ([review-rows.json](long/review-rows.json) `EDU-EP56-ROWS-R1`: 24 scene rows, 5 questions, no thumbnails yet; review page: pending)
-  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (ROWS-R1, 2026-11-30)
+  - [x] W2.3 Storyboard page published — https://claude.ai/artifact/Y2W1DwDmTcwS256JktxikP (page removed 2026-12-04) (ROWS-R1, 2026-11-30)
 - [x] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (7/7 looks LF56-01..07 in [review-rows.json](long/review-rows.json) `EDU-EP56-ROWS-R2`, page built `out/review-pages/EDU-EP56-LONG/`, not yet published; viewer check: bundle `out/EDU-EP56-LONG/viewer-check/look/bundle.md`, critic pending; spike [notes](build-notes/film-w3-1-looks.md); r1 failed 4 looks, [fixed](build-notes/film-w3-1-looks-fix-r1.md) as `EDU-EP56-ROWS-R3`, independent r2 pending)
   - [x] W3.2 **R2** Look frames approved (2026-11-30, user: "ผ่านทั้งหมด"; voice "ผ่าน คงความยาว"; LF56-02/04 "รับตามนี้")

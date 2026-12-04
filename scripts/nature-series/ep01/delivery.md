@@ -18,7 +18,7 @@
 
 ## Published pages
 
-- **Storyboard review page** (untimed, NAT-EP01-ROWS-R1, brief R1.1, 27 shots), published 2026-12-02: https://claude.ai/artifact/NX87sum5SZcJJFPNpuuQzi (artifact slug ae449ca8-3720-48db-8d8d-af1b9ca8b94f, v1796230773-cd79, `db` declared). Verdicts live in the db under `reviews/<shot ID>@board`, mirrored to `reviews.json` by `verdicts.py --pull`. Rows: [review-rows.json](review-rows.json). No look frames or clips yet.
+- **Storyboard review page** (untimed, NAT-EP01-ROWS-R1, brief R1.1, 27 shots), published 2026-12-02: https://claude.ai/artifact/NX87sum5SZcJJFPNpuuQzi (page removed 2026-12-04) (artifact slug ae449ca8-3720-48db-8d8d-af1b9ca8b94f, v1796230773-cd79, `db` declared). Verdicts live in the db under `reviews/<shot ID>@board`, mirrored to `reviews.json` by `verdicts.py --pull`. Rows: [review-rows.json](review-rows.json). No look frames or clips yet.
 - **Republished 2026-12-03** with look frames (ROWS-R1.1, brief R1.2, artifact v1796231921-8d75, same URL): beat headers carry LF-SAV, LF-CMP, LF-SEA, LF-NIGHT, LF-DOME; thumbnail pick LF-SEA. The fast-lane viewer check was the coordinator's own viewed sheet (`out/qa/nat-ep01-looks-view.png`), not a fresh `film-apply` run.
 - **Republished 2026-12-03 with the draft cut** (retimed ROWS/SHEETS-R2, brief R1.5, artifact v1796263958-53c5, same URL): Draft tab carries `_draft_cut.mp4` (540x960, 71.83 s, -14.0 LUFS); verdicts stay in the db under `reviews/<shot>@board|draft`; `reviews.json` mirror not yet pulled. R3 is the user's round (open).
 - **Status note (user, 2026-12-03):** NAT-EP01-SHORT is a demo; the user has not posted it. Do not run W6d/W7/W8 publish steps without the user's go. See [memory](../../../docs/memory/nature-channel-direction.md).

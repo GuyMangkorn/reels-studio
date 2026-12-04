@@ -34,7 +34,7 @@ Review: fast lane
 
 ## Review page
 
-- 2026-11-27 coordinator, W2.3: [EDU-EP48-SHORT review](https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B) (slug `704b4b6f-26f1-44f2-81b6-9c02e447a6f2`, version `1795792990-4e92`, rows `EDU-EP48-ROWS-R1`, board `EDU-EP48-BOARD-R1`, storyboard text only; verdicts in its db under `reviews/<shot ID>@<stage>`, mirror `short/reviews.json`). Not yet reviewed.
+- 2026-11-27 coordinator, W2.3: [EDU-EP48-SHORT review](https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B) (page removed 2026-12-04) (slug `704b4b6f-26f1-44f2-81b6-9c02e447a6f2`, version `1795792990-4e92`, rows `EDU-EP48-ROWS-R1`, board `EDU-EP48-BOARD-R1`, storyboard text only; verdicts in its db under `reviews/<shot ID>@<stage>`, mirror `short/reviews.json`). Not yet reviewed.
 
 ## Voice lock (W4.2)
 
@@ -53,7 +53,7 @@ Review: fast lane
 
 - Taken for the user (27 Nov 2026, shown at R2): cap prop drawn about 2.8x real size in the forceps and 3.8x in Beam's teeth so it reads (Film R3); frame 0 dollies in while zooming out, judged on the draft cut (Film R3); caption box stays at 0.6 although CK-PROCTOR, LF-CORRIDOR and LF-BAY fail caption-zone (0.70-0.77 would pass); L07 recast to a female voice (Gemini Gacrux, EDU-EP48-VOICE-R2).
 
-- Review page republished (28 Nov 2026): https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B, rows EDU-EP48-ROWS-R3 (board BOARD-R3, voice EDU-EP48-VOICE-R2), artifact version 1795799136-002c; verdicts in db `reviews/<key>`, mirrored to short/reviews.json. The db held `ok` on all 19 storyboard shots given on ROWS-R1 (27 Nov 15:43Z); shots whose text changed since ask again. Look frames r5 (out/edu48/looks/r5/, store projects/edu/EDU/previews/EP48-*-r5.png). Viewer check: two rounds, then the r5 maker check; remaining minor notes are in the rows. R2 lock: pending.
+- Review page republished (28 Nov 2026): https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B (page removed 2026-12-04), rows EDU-EP48-ROWS-R3 (board BOARD-R3, voice EDU-EP48-VOICE-R2), artifact version 1795799136-002c; verdicts in db `reviews/<key>`, mirrored to short/reviews.json. The db held `ok` on all 19 storyboard shots given on ROWS-R1 (27 Nov 15:43Z); shots whose text changed since ask again. Look frames r5 (out/edu48/looks/r5/, store projects/edu/EDU/previews/EP48-*-r5.png). Viewer check: two rounds, then the r5 maker check; remaining minor notes are in the rows. R2 lock: pending.
 
 - **R2 passed (user, 28 Nov 2026, chat: "ผ่าน R2"):** user approval of EDU-EP48-SCRIPT-R2, BOARD-R3 / ROWS-R3, look frames r5 and voice EDU-EP48-VOICE-R2. The choices under "Taken for the user" stand, including the barrel hole at the centre of the blue plug's end face. Open storyboard shots recorded `ok` as `default (round 2026-11-28)`.
 
@@ -65,7 +65,7 @@ Review: fast lane
 
 - Taken for the user (28 Nov 2026, fast lane, shown at R3): the five prominent sounds (cap click, pizzicato bed, kettle whistle, gasp, ending pluck) are judged in the draft cut, not auditioned beforehand (Ton cue sheet, 65 generated cues, unheard).
 
-- Review page Draft tab (28 Nov 2026): https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B, rows EDU-EP48-ROWS-R4 (board BOARD-R4), draft cut out/EDU-EP48-SHORT/clips/_draft_cut.mp4 (half size, f0-1699). Viewer check draft: 19/19 pass, 38 M noted, no C. Verdicts in db `reviews/<shot>@draft`, mirrored to short/reviews.json. R3: pending.
+- Review page Draft tab (28 Nov 2026): https://claude.ai/artifact/EsG6bpnhaqK4rCNRqXT55B (page removed 2026-12-04), rows EDU-EP48-ROWS-R4 (board BOARD-R4), draft cut out/EDU-EP48-SHORT/clips/_draft_cut.mp4 (half size, f0-1699). Viewer check draft: 19/19 pass, 38 M noted, no C. Verdicts in db `reviews/<shot>@draft`, mirrored to short/reviews.json. R3: pending.
 - **R3 round 1 (user, 28 Nov 2026, page verdicts pasted in chat and in db):** Draft 16/19 `ok`; `change` on B02-SH04, B05-SH02, B05-SH03: the pen cap looks too big ("แก้ขนาดฝาปากกาให้สมส่วน"). Fix: cap held by Beam drawn at k 2.4 instead of 3.8 in every shot where he holds it (also B02-SH01/SH02, approved at the old size); bag and forceps cap stay 2.8.
 - 2026-11-28 R3 fix cut: page artifact version 1795829838-f61b, draft cut re-rendered (ROWS-R4). Pictures changed in B02-SH01, B02-SH02, B02-SH04, B05-SH02, B05-SH03 (B05-SH02 pinch also moved to the clip tail so the cap shows; B05-SH03 mouth point moved into the teeth). Frame compare with the previous cut: the other 14 shots show no visible change, though six of them ask for a Draft verdict again (re-encoded). R3 round 2 open.
 - **R3 round 2 (user, 28 Nov 2026, chat):** "ฝา track กับฟันเด็กเลยได้ไหมนะ ตอนนี้แปะฟันใหม่ทับไป". Fix: pasted teeth patches removed; the cap is held by the face rig's own teeth (new opt-in `FaceState.bite` in src/painted/kit/head.ts) and follows the mouth. Draft cut re-rendered and republished; R3 open.

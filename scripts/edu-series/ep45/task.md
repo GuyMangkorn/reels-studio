@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-24, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief — [EDU-EP45-BRIEF-R1.1](short/film-brief.md), `ready-for-look-frames`
   - [x] W2.2 Film storyboard rows — [EDU-EP45-ROWS-R1.2](short/review-rows.json), 30 shots, untimed
-  - [x] W2.3 Storyboard page published — [ROWS-R1.2](https://claude.ai/artifact/5Y9n182v12Ad9q9He2Mpw2), no look frames yet
+  - [x] W2.3 Storyboard page published — [ROWS-R1.2](https://claude.ai/artifact/5Y9n182v12Ad9q9He2Mpw2) (page removed 2026-12-04), no look frames yet
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page: L1–L6 in ROWS-R1.4 (artifact version 1795532286-4c67); findings L5 basket gap, L4 EX-C/D/E for the user
   - [x] W3.2 **R2** Look frames approved by the user (24 Nov 2026, chat answer: ผ่าน ลุยต่อ); findings L5 basket gap, L4 EX-C/D/E go to W5 staging

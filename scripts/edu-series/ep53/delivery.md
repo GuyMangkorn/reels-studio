@@ -64,7 +64,7 @@ Editor, 2026-11-29. Status: **awaits the user's pace pick** (W4.1 unticked). Not
 
 ## Review page
 
-- https://claude.ai/artifact/VCgbBBKMmxwimfJxQ5fBeH (slug `e4617630-ba9a-4288-8b71-cf75262c3faa`), published 2026-11-29 by the coordinator: `EDU-EP53-BOARD-R1` / `EDU-EP53-ROWS-R1`, storyboard tab, 21 untimed shots, no look frames yet. Republished 2026-11-29 with `EDU-EP53-ROWS-R2` (look frames v4, Q3 on hands), artifact version `1795936746-a8c2`. Verdicts live in its `db` under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json` with `verdicts.py --pull`.
+- https://claude.ai/artifact/VCgbBBKMmxwimfJxQ5fBeH (page removed 2026-12-04) (slug `e4617630-ba9a-4288-8b71-cf75262c3faa`), published 2026-11-29 by the coordinator: `EDU-EP53-BOARD-R1` / `EDU-EP53-ROWS-R1`, storyboard tab, 21 untimed shots, no look frames yet. Republished 2026-11-29 with `EDU-EP53-ROWS-R2` (look frames v4, Q3 on hands), artifact version `1795936746-a8c2`. Verdicts live in its `db` under `reviews/<shot ID>@<stage>`, mirrored to `short/reviews.json` with `verdicts.py --pull`.
 - Republished 2026-11-29 with `EDU-EP53-ROWS-R3` (timed, `EDU-EP53-BOARD-R2`), artifact version `1795937519-47f0`.
 - Republished 2026-11-29 with the Draft tab (R3 sent): `EDU-EP53-BOARD-R3` / `EDU-EP53-ROWS-R4`, draft cut 62.40 s, artifact version `1795945790-14cb`; verdicts in the db `reviews/<shot ID>@draft`, mirrored to `short/reviews.json`. Viewer check: 21/21 pass after round 2 (`short/viewer-check-draft.json`).
 - Republished 2026-11-29 after the R3 chat notes (R3-01 new opening lines, R3-02 arms): `EDU-EP53-SCRIPT-R3` / `EDU-EP53-VOICE-R2`, artifact version `1795947911-d9e5`. VOICE-R2 and the new cut are not yet approved.

@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-11-25, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief — [film-brief.md](short/film-brief.md) `EDU-EP46-BRIEF-R1` (Film, 2026-11-25; ready-for-storyboard, spikes SP1–SP6 open, size L)
   - [x] W2.2 [review-rows.json](short/review-rows.json) EDU-EP46-ROWS-R1.0 (Film, untimed, 24 shots; looks pending)
-  - [x] W2.3 Storyboard page published — ROWS-R1.1, https://claude.ai/artifact/RAG4hbDB93PXXWswHTUq4E (artifact version 1795625521-6d86)
+  - [x] W2.3 Storyboard page published — ROWS-R1.1, https://claude.ai/artifact/RAG4hbDB93PXXWswHTUq4E (page removed 2026-12-04) (artifact version 1795625521-6d86)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames L1–L7 on stand-in sets (ROWS-R1.1, BRIEF-R1.1): L1, L2, L6, L7 pass, L3, L4 pass with a note, L5 fails on contact (fix B46-07 running); not on the page yet
   - [x] W3.2 **R2** Look frames approved by the user

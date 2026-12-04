@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane + RV listen · Updated: 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — [EDU-EP44-BRIEF-R1](short/film-brief.md) + untimed [storyboard EDU-EP44-BOARD-R1](short/storyboard.md), 21 shots, size M
   - [x] W2.2 Film storyboard rows (review-rows.json)
-  - [x] W2.3 Storyboard page published: https://claude.ai/artifact/CeNGuL4EgaaYG91KJXG4DL (rows EDU-EP44-ROWS-R1)
+  - [x] W2.3 Storyboard page published: https://claude.ai/artifact/CeNGuL4EgaaYG91KJXG4DL (page removed 2026-12-04) (rows EDU-EP44-ROWS-R1)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (0/L locations; viewer check picks the thumbnails)
   - [x] W3.2 **R2** Look frames approved (look lock)

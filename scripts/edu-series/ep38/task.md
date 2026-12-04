@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Updated: 2026-11-22, Film (W5.1 timed scen
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) — [EDU-EP38-BRIEF-R1](short/film-brief.md), VD38-01–VD38-21, size L
   - [x] W2.2 Film storyboard rows (review-rows.json) — [EDU-EP38-BOARD-R1](short/storyboard.md), [EDU-EP38-ROWS-R1](short/review-rows.json), 17 shots untimed, Q1–Q3
-  - [x] W2.3 Review page publish (coordinator) — published 2026-11-22, https://claude.ai/artifact/MY3d8C938QGU9cwU7g81qC (ROWS-R1, v2)
+  - [x] W2.3 Review page publish (coordinator) — published 2026-11-22, https://claude.ai/artifact/MY3d8C938QGU9cwU7g81qC (page removed 2026-12-04) (ROWS-R1, v2)
 - [ ] W3 Look frames and storyboard pass
   - [x] W3.1 Look frames on the page (7/7 locations + CK-INSPECTOR, CK-RAT in [ROWS-R3.1](short/review-rows.json), store `projects/edu/EDU/previews/EDU-EP38-SHORT/w31r-looks/` (fix pass after [viewer check](short/viewer-check-w31.md); R3 stills in `w31-looks/`); page republish pending)
   - [x] W3.2 Look frames approved (look lock)

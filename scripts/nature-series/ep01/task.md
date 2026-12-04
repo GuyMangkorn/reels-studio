@@ -20,7 +20,7 @@ Record: [delivery.md](delivery.md) · Review: fast lane · Updated: 2026-12-03, 
 - [ ] W2 Brief and storyboard
   - [x] W2.1 Film brief (text) ([brief.md](brief.md) NAT-EP01-BRIEF-R1; L20: new planetarium-dome plate)
   - [x] W2.2 Film storyboard rows ([review-rows.json](review-rows.json) NAT-EP01-ROWS-R1, untimed, 27 shots; brief NAT-EP01-BRIEF-R1.1)
-  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/NX87sum5SZcJJFPNpuuQzi, ROWS-R1, artifact v1796230773-cd79, 2026-12-02)
+  - [x] W2.3 Storyboard page published (https://claude.ai/artifact/NX87sum5SZcJJFPNpuuQzi (page removed 2026-12-04), ROWS-R1, artifact v1796230773-cd79, 2026-12-02)
 - [x] W3 Look frames and storyboard pass (R2, 2026-12-03)
   - [x] W3.1 Look frames on the page (Film, 5 looks LF-SAV/CMP/SEA/NIGHT/DOME in review-rows ROWS-R1.1, brief R1.2; page rebuilt, not yet republished)
   - [x] W3.2 **R2** Look frames approved (user: "ผ่านทั้งหมด", 2026-12-03; LF-SAV/CMP/SEA/NIGHT/DOME, brief R1.3)
