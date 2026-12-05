@@ -81,30 +81,54 @@ Before `ready-for-mark`, review the table continuously: every section needs a vi
 | --- | --- | --- | --- | ---: | --- |
 
 <a id="long-2-5d"></a>
-**Long 2.5D camera — Default for Long deliverables (user, 30 Nov 2026).** A Long's shots use the flat end of the [painted 3D camera](#painted-3d-camera), to cut checking and fix passes on a long timeline:
-1. **Camera:** truck, dolly or push only, with yaw held within ±25° of the setup's yaw and the eye at standing or seated height. No orbit, no high or low camera. The `cam:` line stays mandatory.
-2. **Characters:** body view `front`, `back`, `left` or `right` (`squareToCam`), poses from the [pose sheet](../.claude/skills/anatomy-check/references/proportions.md#cp-p-pose-sheet). The eight-view `facing` cues stay off.
-3. **Interaction:** sitting, stepping or reaching for an object uses pattern 2 (flat card + depth sandwich, front/medium/close-up, 0–25°) or pattern 3 (side profile, 80–90°) of [3D interaction](#painted-3d-interaction). Pattern 1 (`interact-3d.ts`) is not used.
-4. **Hero shots:** at most **3 hero shots per chapter** may use the full painted 3D camera (orbit, high/low, pattern 1). Each one records its story reason in the scene sheet row (what the flat camera cannot show), the same way a sixth set is justified.
+<a id="painted-2-5d"></a>
+**Painted 2.5D camera (D25-01, Default).** For every deliverable using the project painted default, Short or Long, stage painted planes on the kit yaw camera in world metres. Use one baseline and projection contract. Hold or truck/dolly/push on straight paths at standing or seated eye height; keep yaw within ±25° of the named setup's yaw, not within ±25° of the set axis. A side profile is a separate setup. No orbit or high/low camera outside a hero shot. Keep the required `cam:` line. Explicit style-profile overrides and older deliverables keep their recorded approach.
 
-Shorts keep the full painted 3D camera.
+**Status:** Default from the next deliverable (user, 5 Dec 2026).
+
+<a id="hero-budget"></a>
+**Hero budget (D25-02, Default).** A Short budgets zero or one hero shot; a 60–90 s Short may use a second only for a separate qualifying turn, with a maximum of two and ≤15% of runtime in total. Below 60 s keep at most one and the same runtime cap. Aim for 3–6 s per hero shot, not a reason to stretch the cut. A Long budgets ≤3 hero shots and ≤10% of runtime per chapter (treat an unchaptered Long as one chapter). Count every cut using a hero-only technique, including reused shots; duration is the full cut's frame range. Any exception needs a recorded user decision before motion build. Zero is valid.
+
+**Status:** Approved for Shorts and Longs (user, 5 Dec 2026).
+
+<a id="hero-test"></a>
+**Hero test (D25-03, Requirement).** Full painted 3D must present a specific story turn (reveal, danger, transformation, explanation or payoff) AND require at least one of: meaningful travel through or around space; an indispensable change of viewpoint on a rigid object whose volume must hold; geography that must read in one continuous shot. A short insert, still, generic coverage or decorative orbit does not qualify merely by looking impressive. In the shot block write `Hero: <beat/turn ID and viewer takeaway> · <spatial test and what the viewer must see> · <why a layered move or cut loses it> · <proof and fallback>`. A fallback preserves the beat and reveal, even if it uses more cuts. Match hero brushes, palette and light to the surrounding sequence.
+
+**Status:** Approved for full painted 3D shots (user, 5 Dec 2026).
+
+<a id="painted-2-5d-depth"></a>
+**2.5D depth (D25-05, Default).** In the brief's set plan name far/sky, background, midground, subject and near foreground (soft-edged occluder where it serves the beat). For each list its depth or fixed-screen status, paint order, source, value band and the edges it may cover. Merge or omit a plane for an insert or sparse setup with a reason; do not paint five new assets just to count layers. Put lived-in detail below the subject in value/contrast; use painted marks or stable grain, not flickering fill textures. Give depth a motivated light, haze, value separation or selective softening; do not assume a runtime focus control. Keep a value/colour key per look family and major story shift. On a move sold as parallax, compare start/mid/end: a near marker clearly travels farther than a far marker or visibly uncovers it, at viewing size; no accidental clue, face, hand or caption occlusion. Do not prescribe a pixel threshold until calibrated.
+
+**Status:** Approved for the 2.5D default (user, 5 Dec 2026).
+
+<a id="painted-2-5d-moves"></a>
+**2.5D moves (D25-06, Default).** For a place, truck or pull out to reveal geography; for one subject, push/pull to change emphasis or hold for the performance; for two focal points, truck attention between them with light or a tested focus change, or cut. Name what changes and the local start/end frames; no obligatory arc or zoom. Use wide for geography, medium for action, and close or insert for the clue or reaction, reusing the set's planes when possible. Cut to another setup instead of orbiting; keep screen direction, eyelines and reveal timing. See [retention camera](cinematography-principles.md#retention-camera) for Shorts openings.
+
+**Status:** Approved for the 2.5D default (user, 5 Dec 2026).
+
+<a id="painted-2-5d-acting"></a>
+**2.5D acting (D25-07, Default).** Stage a strong held body pose in `front`, `back`, `left` or `right`, with `squareToCam`. Use head, eyes, mouth, hands or secondary cloth/prop motion to communicate the beat; reuse flat pose-to-pose moves and cycles when the beat requires travel. Cut on a body turn; use a fixed front three-quarter only for a close-up that needs it and name why. Keep contact checks and close-hand rules. Do not drive an eight-view body sweep as routine acting.
+
+**Status:** Approved for the 2.5D default (user, 5 Dec 2026).
 
 <a id="technical-ba-ต้องตอบอะไรเมื่อผสม-2d-กับ-threejs"></a>
+<a id="painted-3d-camera--requirements-user-5-nov-2026"></a>
 <a id="painted-3d-camera"></a>
-## Painted 3D camera — requirements (user, 5 Nov 2026)
+## Painted camera contract and full 3D hero tools
 
-The [project default](delivery-workflow.md#project-defaults) look for every project: painted p5.brush sets built in world metres, seen through the kit yaw camera, with the depth carried by the set and the camera move rather than by character angles.
+Both modes use painted p5.brush sets in world metres and the kit yaw projection. [Painted 2.5D](#painted-2-5d) is the base; only shots passing the [hero test](#hero-test) use the full painted 3D tools below. This does not select the cards-in-3D engine.
 
 - **Set layout in metres (Requirement).** The brief gives each set a plan: origin, +x right, +y up, the main walls, kerbs, props and lights with sizes and positions in metres, and where each character stands and faces.
-- **A camera line per shot (Requirement).** Every scene sheet row names the camera as yaw to the set, move and lens, e.g. `cam: yaw 45, arc 35→55, r 3.0→2.0 m, eye 1.4, f 900`, or `cam: dolly z 6.0→4.0, truck x 0→-0.5, eye 1.5`. A shot without a camera move records why.
-- **Characters square to the lens (Default).** Name the body view (`front`, `back`, `left`, `right`) per character per shot; it is held with `squareToCam` from the mid-shot camera, so an arc up to about ±40° keeps it. The front three-quarter (15–45°) only for a close-up that needs it; head acting by `headCock` or a head turned aside. A view change inside a shot is a cut-on-turn, written in the sheet.
-- <a id="view-cues"></a>**Orbits and high or low cameras (Default, user 13 Nov 2026).** When the camera circles a character past that ±40°, give the character a world `facing` in place of the view (`paintFigureAt`): the figure turns through eight views, the three-quarters follow the camera angle (15–75°, the cut to the profile at 82.5°) and the back three-quarters show. A camera looking down or up gives the head its perspective size, squashes the card from above and shifts the face. These view cues (`pitchCue`, `quarterFollow`, `backQuarter`) are on by default; turning one off is written in the sheet with its reason. Episodes made before 13 Nov 2026 keep them off (`VIEW_CUES_OFF` in `kit/figure-at.ts`).
-- <a id="painted-3d-interaction"></a>**Character interaction with 3D objects (Default, user 29 Nov 2026).** Because `paintFigureAt` draws a figure as a single flat 2D card at one world depth, placing it directly onto a 3D sofa, chair, car seat, counter or step at an oblique angle (`35–65°`) makes armrests clip wrong and leaves legs floating over the cushion like a paper sticker (and four-head seated cards sit low in real-metre cabins/furniture, see [DF-20261116](dev-findings/DF-20261116-painted-seated-card-low-in-cabin.md)). This is a style-fit norm rather than a hard ban — choose the pattern that fits the shot:
+- **A camera line per shot (Requirement).** Name mode, setup, yaw to set, camera pose/target, eye, lens/projection and shot-local start/key/end frames. A held camera records why and keeps its fixed pose and lens. Hero shots include the full numeric world-space contract and link their proof under [lock before move](sequence-workflow.md#lock-before-move).
+- **Characters square to the lens (Default).** Name the [2.5D body view](#painted-2-5d-acting) per character per shot. Keep it on hero rows unless the changing viewpoint requires the cues below.
+- <a id="view-cues"></a>**Hero-only orbits and high/low cameras (Default).** Where a hero needs an orbit beyond ±40° from its mid-shot lens, specify world `facing` in `paintFigureAt`; name and test the required `quarterFollow`, `backQuarter` or `pitchCue` settings and the view transitions. Do not change shared cue defaults or retrofit earlier episodes.
+- <a id="painted-3d-interaction"></a>**Character interaction with 3D objects (D25-08, Requirement).** Outside hero shots use pattern 2 or 3 only: reframe, crop, use the foreground part of the prop to hide expensive contact, or cut to an insert that shows the necessary evidence. The hidden contact must still agree with seat/foot/grip anchors and the adjoining cuts. Pattern 1 (projected legs or full-figure world-target reach) is an option only on a qualifying hero, after grey proof. This does not ban the existing close-hand/POV kit. Revalidate relevant findings for the specific lens and pose: [DF-20261116](dev-findings/DF-20261116-painted-seated-card-low-in-cabin.md) and [DF-20261128](dev-findings/DF-20261128-paintfigureat-seated-arm-targets.md). Choose the pattern:
   1. **2.5D split limbs / world reach + depth sandwich (`kit/interact-3d.ts`):** best fit for full-body, medium-wide, oblique (`0–90°`), or arcing/dollying shots where the character sits on, steps onto, kneels beside, or reaches for a 3D object. Split the 3D prop into `back → actor → front` (`paintSandwich`, `splitSides`) and draw the character with `paintInteractFigureAt` using 3D-projected legs (`seatedLegs3D`, `stepLegs3D`, `kneelLegs3D`) and/or 3D world-target arm IK (`reachR` / `reachL`).
   2. **Flat card + depth sandwich on front / medium / close-up (`±0–25°`):** good fit when the frame crops above the knees or a table/dashboard hides the lower body — keeps the simpler 2D card while preserving real foreground/background occlusion.
   3. **Flat card + depth sandwich in side profile (`80–90°`):** good fit for side-on shots where the standard pose-sheet silhouette (e.g. L-shaped `P31` sit) already matches the 3D seat depth.
   - **Not a good fit:** an unsorted 3D seat/prop with a single flat 2D card at `35–65°` showing full legs, or orbiting around a seated flat card without `interact-3d.ts`.
-- **Test before look frames (Default).** Camera ideas can be tried in the kit test set TESTSET-CROSSROADS (`kit/test-sets.ts`, spikes `SET45-*`); it is never painted in a delivered shot.
+  - **Status (D25-08):** Approved for the painted camera default (user, 5 Dec 2026).
+- **Test before hero polish.** Follow [lock before move](sequence-workflow.md#lock-before-move). Use TESTSET-CROSSROADS (`kit/test-sets.ts`) or a shot-specific grey proxy with the required anchors; neither is a delivery plate.
 
 ## Technical BA for 2D and Three.js
 

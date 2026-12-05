@@ -254,6 +254,9 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** Film's medium/look decision, a new shared asset, a renderer capability, or recording a blocker.
 
+- Research: [2.5D main, 3D accent](research/2026-12-05-2-5d-main-3d-accent.md) (hero-shot share in studio films, hero test, layer spec, lock-before-move, 12 proposed rules; 2026-12-05)
+- Decision: [2.5D main, painted 3D accent](reviews/2026-12-05-2-5d-main-proposal.md) (approved D25-01–D25-10, 5 Dec 2026; K25 kit gaps are not built)
+
 - Docs: [film-visual-brief-workflow](film-visual-brief-workflow.md), [boss-asset-workflow](boss-asset-workflow.md) ([QA before push](boss-asset-workflow.md#visual-and-runtime-qa-before-push), [preview labels](boss-asset-workflow.md#preview-labels)), [asset-engineering-principles](archive/asset-engineering-principles.md), [planned-visual-components](planned-visual-components.md), [dev-findings index](dev-findings.md) and [entries](dev-findings/DF-20261031-render-speed.md), [animation studio research](research/animation-studio-pipeline.md); [user-taste](user-taste.md) (read with the [viewer check](sequence-workflow.md#viewer-check) and [look thumbnails](sequence-workflow.md#look-thumbnails))
 
 ## Covers and thumbnails
