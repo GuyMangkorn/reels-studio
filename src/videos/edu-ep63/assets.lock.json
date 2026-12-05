@@ -1,0 +1,126 @@
+{
+  "public/sfx/bed/bed_aerobics-synthpop-gated-128_01.wav": {
+    "store": "library/sound/music/bed/bed_aerobics-synthpop-gated-128_01.wav",
+    "sha256": "0358675d666bed94afc710f0ec28b27b88554ffa34f79ea56d67e4370c7456d2"
+  },
+  "public/sfx/bed/bed_science-vamp-pizz-glock-100_01.wav": {
+    "store": "library/sound/music/bed/bed_science-vamp-pizz-glock-100_01.wav",
+    "sha256": "33822a884027c1a0ecdc4726e17f99e2c9d7001b392df381f8faa951d59981b7"
+  },
+  "public/sfx/bed/bed_synth-pad-warm-still_01.wav": {
+    "store": "library/sound/music/bed/bed_synth-pad-warm-still_01.wav",
+    "sha256": "4812533c4f453dc18a299bcca06e12c5eda690e74760ef38f8394d47a75bc32d"
+  },
+  "public/sfx/bed/bed_tuba-sad-walk-76_01.wav": {
+    "store": "library/sound/music/bed/bed_tuba-sad-walk-76_01.wav",
+    "sha256": "59aa52b2c0ac6d6c556fb21a3de1f9b15ac2014426aa761752fe662218a7e48f"
+  },
+  "public/sfx/comedy/comedy_balloon-inflate-squeak_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_balloon-inflate-squeak_01.wav",
+    "sha256": "4f16896f3b9180d9a4fed342ee8186569ac75bea1b9b4b8dcfef5ea5cfc46c49"
+  },
+  "public/sfx/comedy/comedy_balloon-inflate-squeak_02.wav": {
+    "store": "library/sound/sfx/comedy/comedy_balloon-inflate-squeak_02.wav",
+    "sha256": "8aef66ffd2f833d22261cb9825c8ae57cc8be637148f30fea757918495a8038d"
+  },
+  "public/sfx/comedy/comedy_cork-pok_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_cork-pok_01.wav",
+    "sha256": "bf86f878a5156d2687b31e310653f63f95c93279f334008832744df1da60c391"
+  },
+  "public/sfx/comedy/comedy_googly-boing-ostrich_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+    "sha256": "0d6d6453fe0509c4ac583d021666b7b551da4b24a94bde95e6b4616ea1533628"
+  },
+  "public/sfx/comedy/comedy_rimshot-ba-dum-tss_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_rimshot-ba-dum-tss_01.wav",
+    "sha256": "fa4ada2f0c6878d84fb920c78c68d315438d21acb96a4f5cdba2663198beabdd"
+  },
+  "public/sfx/comedy/comedy_rubber-chicken-squeak_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+    "sha256": "4335b6df63490aed0af884e2ed0bad5b562afdd58b78119fb740490838d44467"
+  },
+  "public/sfx/comedy/comedy_toy-siren-wobble_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_toy-siren-wobble_01.wav",
+    "sha256": "d6a1ffd159570be6e12f19bfaab6fb0dd2ace1c346eae601c5870d3cabda86f8"
+  },
+  "public/sfx/comedy/comedy_trombone-sad-held-note_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_trombone-sad-held-note_01.wav",
+    "sha256": "c4766161f96672ec4007bf42dd9f14708c0fe1b211f459c7214a576f0ee678d6"
+  },
+  "public/sfx/foley/foley_calendar-page-tear_01.wav": {
+    "store": "library/sound/sfx/foley/foley_calendar-page-tear_01.wav",
+    "sha256": "735dc8b6b192576e3361e1312f25fd305e045831792faed9e72c889d78e5083a"
+  },
+  "public/sfx/foley/foley_door-hinge-creak-knee_01.wav": {
+    "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+    "sha256": "4951dd917a4c17398c140ea94e93063271d3f23fb6fc598e7dec3a7de4013cd3"
+  },
+  "public/sfx/foley/foley_nylon-rope-creak-regrip_01.wav": {
+    "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+    "sha256": "81dca2ddc1fa19cd0573620f943d84b2eed3e075a91903a3612a8aae0f5beae9"
+  },
+  "public/sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav": {
+    "store": "library/sound/sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav",
+    "sha256": "cb771043cd3c66ef325e2a9d12d4a465033d2edd1644f299663b1edd689dd8cb"
+  },
+  "public/sfx/foley/foley_phone-murmur-warm_01.wav": {
+    "store": "library/sound/sfx/foley/foley_phone-murmur-warm_01.wav",
+    "sha256": "44576e1f8b29fdde36e534773f501463e28fd91fd9165b9b92b153dec92dd4fc"
+  },
+  "public/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+    "sha256": "2dee1354ee05a19c852eefe0e40f03f945e301c099409e99db28cc1ec3022843"
+  },
+  "public/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav": {
+    "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+    "sha256": "43206277c3054d6af9291d5241f8fa04efbd03c546eb8a065fa08aa397e70338"
+  },
+  "public/sfx/foley/foley_suitcase-zip-tiny_01.wav": {
+    "store": "library/sound/sfx/foley/foley_suitcase-zip-tiny_01.wav",
+    "sha256": "277c54e33c8da6e2d5566466baa6f880a859d76f70608ed1f225e78ecbbb8bf2"
+  },
+  "public/sfx/foley/foley_tape-pull-short_01.wav": {
+    "store": "library/sound/sfx/foley/foley_tape-pull-short_01.wav",
+    "sha256": "3f5e79987ef9c8d6564a390037e321cc9e704e69c24138b36b031f212e99da29"
+  },
+  "public/sfx/foley/foley_thread-snap-ping_01.wav": {
+    "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+    "sha256": "dcb2e0be4ab7c2a4c93e49c1507871ce5c747241ac562a2d3f522d5aa39740ad"
+  },
+  "public/sfx/foley/foley_toy-cart-wheels-plastic_01.wav": {
+    "store": "library/sound/sfx/foley/foley_toy-cart-wheels-plastic_01.wav",
+    "sha256": "12fcaa340301378de30d6a4e9b081dae818b8bacc1222b1ce68f05fae9be005e"
+  },
+  "public/sfx/room/room_bath-tile-fan-hush_01.wav": {
+    "store": "library/sound/ambience/room/room_bath-tile-fan-hush_01.wav",
+    "sha256": "8e1253ad1848f9e4a536377c7405c393a5c4dcfea848dd2c62eb31434531562c"
+  },
+  "public/sfx/room/room_body-warm-hum-inside_01.wav": {
+    "store": "library/sound/ambience/room/room_body-warm-hum-inside_01.wav",
+    "sha256": "a0599695608b39aa074d113dccfe66cfb0fd99e8665440d03dfd37e36a681295"
+  },
+  "public/sfx/room/room_gym-aircon-replay-thin_01.wav": {
+    "store": "library/sound/ambience/room/room_gym-aircon-replay-thin_01.wav",
+    "sha256": "d7ea213043019c02b51a82b4119e3e16686073458a58655e5db7d3b2f88acabf"
+  },
+  "public/sfx/room/room_gym-aircon-treadmill_01.wav": {
+    "store": "library/sound/ambience/room/room_gym-aircon-treadmill_01.wav",
+    "sha256": "19ee89d765101e629c23adae574aceb3487dafa65e65c963ddf2a927c33c9bfd"
+  },
+  "public/sfx/room/room_stairwell-concrete-traffic_01.wav": {
+    "store": "library/sound/ambience/room/room_stairwell-concrete-traffic_01.wav",
+    "sha256": "cd1be353a9a54eb928103980d31b903d6d2d78baa6c5ddc08f57e6d8a1dfb74c"
+  },
+  "public/sfx/stinger/stinger_muted-brass-tada-tiny_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_muted-brass-tada-tiny_01.wav",
+    "sha256": "40720d81477e3f6034c4c514af382b5108a561436182088f43126505940e8ac2"
+  },
+  "public/sfx/water/water_drip-tiny-plink_01.wav": {
+    "store": "library/sound/sfx/water/water_drip-tiny-plink_01.wav",
+    "sha256": "8ab3255e44b6faa5a8d883c5e26eecbe2d7df55a5aaa93abbe1db33afc0b2364"
+  },
+  "public/sfx/weather/weather_thunder-comic-stairwell_01.wav": {
+    "store": "library/sound/sfx/weather/weather_thunder-comic-stairwell_01.wav",
+    "sha256": "5dd6e7cbf8ccfa0e4c1547651794624d4c4e8ab127f800cdbadbb3fab06e963e"
+  }
+}
