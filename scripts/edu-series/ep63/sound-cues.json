@@ -1,0 +1,2056 @@
+{
+ "deliverable": "EDU-EP63-SHORT",
+ "sceneSheets": "EDU-EP63-BOARD-R3",
+ "voiceLock": "EDU-EP63-VOICE-R1",
+ "video": "src/videos/edu-ep63",
+ "sources": [
+  "src/videos/edu-ep63",
+  "scripts/edu-series/ep63/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1636,
+ "frameClock": "frame = composition frame (one scene, offset 0); shotFrame = shot-local; src relative to public/. gainDb are starting values from each master (momentary maximum of the clip zero-padded to 2 s for one-shots, against the voice momentary speech level -15.9 LUFS; integrated for beds, ambience and long clips, against the voice integrated -16.1 LUFS) with the voice at unity; targetDv = wanted LU under the voice (0 = a hit at the voice level). gainRamps = [composition frame, dB re gainDb], linear between points. segments are [from,to); loop only inside them. playFrames = play only the first N frames of the file. Sync offsets are baked: do not trim file heads. Voice track measured is EDU-EP63-SHORT-narration-v1.wav (R1, 54.52 s).",
+ "listened": "no (measured picks only; nobody has heard any sound)",
+ "pending": "Film amended BOARD-R3 (C1, C2) on 2026-12-05 and may amend B03-SH02, B05-SH01 and B01-SH01 again (ranges, not total length): cues tied to them are B01-SH01-drip, B01-SH01-knee-1, every B03-SH02 STEP/KNEE/phone cue, MUS-tuba, BED-STAIRS and every B05-SH01 STEP/KNEE cue. Re-run scripts/edu-series/ep63/short/sound-cues-build.py after an amendment; cue IDs stay stable.",
+ "cues": [
+  {
+   "cue": "B01-SH01-drip",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "one cold drop from the basin tap into a little water, bright, short, close",
+   "id": "water_drip-tiny-plink_01",
+   "origin": "library",
+   "fit": "Library (EDU-EP31 family): 0.14 s tiny bright plink, onset at the file head, centroid 3.1 kHz; the brief asks for one short close drop (0.3 s): the shorter file is the drop itself.",
+   "src": "sfx/water/water_drip-tiny-plink_01.wav",
+   "store": "library/sound/sfx/water/water_drip-tiny-plink_01.wav",
+   "gainDb": -11.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "Frame 0, before the first word (voice from 0.03 s).",
+   "listened": "no"
+  },
+  {
+   "cue": "BED-BATH",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "small hard tiled bathroom, faint exhaust-fan hum, pre-dawn hush",
+   "id": "room_bath-tile-fan-hush_01",
+   "origin": "generated",
+   "src": "sfx/room/room_bath-tile-fan-hush_01.wav",
+   "store": "library/sound/ambience/room/room_bath-tile-fan-hush_01.wav",
+   "gainDb": -26.4,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 285,
+   "segments": [
+    [
+     0,
+     173
+    ],
+    [
+     512,
+     606
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     0,
+     0
+    ]
+   ],
+   "note": "B01 and B03-SH01 only; file 9.5 s loop (crossfaded). Out for B02 (gym).",
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH01-knee-creak-1",
+   "shot": "B01-SH01",
+   "frame": 10,
+   "shotFrame": 10,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH02-boing",
+   "shot": "B01-SH02",
+   "frame": 77,
+   "shotFrame": 21,
+   "brief": "small springy cartoon boing, rubbery, short (0.4 s), dry: the failed landing",
+   "id": "comedy_googly-boing-ostrich_01",
+   "origin": "library",
+   "fit": "Library: 0.38 s boing, attack at the head, one decaying spring (centroid 1.3 kHz); the brief names this file as a candidate and the length matches (0.4 s asked).",
+   "src": "sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_googly-boing-ostrich_01.wav",
+   "gainDb": -14.0,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 12,
+   "note": "On \"ไม่ถึง\" (2.58 s); over speech, short.",
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH02-knee-creak-1",
+   "shot": "B01-SH02",
+   "frame": 78,
+   "shotFrame": 22,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH03-knee-creak-1",
+   "shot": "B01-SH03",
+   "frame": 112,
+   "shotFrame": 3,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-phone",
+   "shot": "B02-SH01",
+   "frame": 173,
+   "shotFrame": 0,
+   "brief": "warm muffled aunty chatter from a phone, low, continuous, no words",
+   "id": "foley_phone-murmur-warm_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_phone-murmur-warm_01.wav",
+   "store": "library/sound/sfx/foley/foley_phone-murmur-warm_01.wav",
+   "gainDb": -29.5,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 228,
+   "segments": [
+    [
+     173,
+     271
+    ]
+   ],
+   "gainRamps": [
+    [
+     173,
+     -30
+    ],
+    [
+     182,
+     0
+    ],
+    [
+     262,
+     0
+    ],
+    [
+     271,
+     -30
+    ]
+   ],
+   "note": "Under Jae Muay in the mirror two-shot; 0.3 s fades.",
+   "listened": "no"
+  },
+  {
+   "cue": "BED-GYM",
+   "shot": "B02-SH01",
+   "frame": 173,
+   "shotFrame": 0,
+   "brief": "mid-size hard-floored gym room tone, air-con hum, treadmill far off",
+   "id": "room_gym-aircon-treadmill_01",
+   "origin": "generated",
+   "src": "sfx/room/room_gym-aircon-treadmill_01.wav",
+   "store": "library/sound/ambience/room/room_gym-aircon-treadmill_01.wav",
+   "gainDb": -24.6,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 285,
+   "segments": [
+    [
+     173,
+     512
+    ],
+    [
+     1414,
+     1636
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     173,
+     0
+    ],
+    [
+     512,
+     0
+    ],
+    [
+     1414,
+     0
+    ],
+    [
+     1566,
+     0
+    ],
+    [
+     1572,
+     -24
+    ]
+   ],
+   "note": "B02 and B05-SH02. Nearly out (-24 dB) from the end of L16 (f1572) so the held ending note stands alone; file 9.5 s loop.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-aerobic-gym",
+   "shot": "B02-SH01",
+   "frame": 173,
+   "shotFrame": 0,
+   "brief": "cheesy 80s aerobics synth-pop, 128 BPM, gated drums, slap bass, bright",
+   "id": "bed_aerobics-synthpop-gated-128_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_aerobics-synthpop-gated-128_01.wav",
+   "store": "library/sound/music/bed/bed_aerobics-synthpop-gated-128_01.wav",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 450,
+   "segments": [
+    [
+     173,
+     512
+    ]
+   ],
+   "gainRamps": [
+    [
+     173,
+     0
+    ],
+    [
+     421,
+     0
+    ],
+    [
+     427,
+     -4
+    ],
+    [
+     512,
+     -4
+    ]
+   ],
+   "note": "In on the cut at f173 (drums from the first beat), lower under L05 (ducked 4 dB at f427); ends dead at the cut f512 (hard cut, no fade). File is 15 s (450 f), 128 BPM.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-1",
+   "shot": "B02-SH01",
+   "frame": 181,
+   "shotFrame": 8,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-2",
+   "shot": "B02-SH01",
+   "frame": 196,
+   "shotFrame": 23,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-3",
+   "shot": "B02-SH01",
+   "frame": 211,
+   "shotFrame": 38,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-4",
+   "shot": "B02-SH01",
+   "frame": 226,
+   "shotFrame": 53,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-5",
+   "shot": "B02-SH01",
+   "frame": 241,
+   "shotFrame": 68,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-chicken-squeak-6",
+   "shot": "B02-SH01",
+   "frame": 256,
+   "shotFrame": 83,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH02-chicken-squeak-1",
+   "shot": "B02-SH02",
+   "frame": 281,
+   "shotFrame": 10,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH02-chicken-squeak-2",
+   "shot": "B02-SH02",
+   "frame": 299,
+   "shotFrame": 28,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH02-horn",
+   "shot": "B02-SH02",
+   "frame": 414,
+   "shotFrame": 143,
+   "brief": "small brassy ta-da, pompous and tiny, dry; trimmed to 10 f so it ends before \"จ้า\" (f424)",
+   "id": "stinger_muted-brass-tada-tiny_01",
+   "origin": "library",
+   "fit": "Library: muted tiny brass ta-da, first note onset 0.04 s, centroid 1.6 kHz. The first note and its decay sit inside the first 0.33 s (measured envelope), so the 10 f trim keeps the \"ta\" and drops the \"da\": the brief trim, not a new sound.",
+   "src": "sfx/stinger/stinger_muted-brass-tada-tiny_01.wav",
+   "store": "library/sound/sfx/stinger/stinger_muted-brass-tada-tiny_01.wav",
+   "gainDb": -7.1,
+   "targetDv": 0,
+   "layer": "accent",
+   "durationFrames": 30,
+   "playFrames": 10,
+   "note": "In the 0.32 s gap after L04 (ends 13.81 s) before L05 (14.13 s): play the first 10 f only (playFrames), 3 f fade-out, so it ends at f424. Gap accent, EP08b peak row.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH03-phone",
+   "shot": "B02-SH03",
+   "frame": 421,
+   "shotFrame": 0,
+   "brief": "warm muffled aunty chatter from a phone, low, continuous, no words",
+   "id": "foley_phone-murmur-warm_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_phone-murmur-warm_01.wav",
+   "store": "library/sound/sfx/foley/foley_phone-murmur-warm_01.wav",
+   "gainDb": -31.5,
+   "targetDv": 24,
+   "layer": "texture",
+   "durationFrames": 228,
+   "segments": [
+    [
+     421,
+     512
+    ]
+   ],
+   "gainRamps": [
+    [
+     421,
+     -30
+    ],
+    [
+     430,
+     0
+    ],
+    [
+     503,
+     0
+    ],
+    [
+     512,
+     -30
+    ]
+   ],
+   "note": "Soft under L05 (her line); 0.3 s fades.",
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH03-chicken-squeak-1",
+   "shot": "B02-SH03",
+   "frame": 490,
+   "shotFrame": 69,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-1",
+   "shot": "B03-SH01",
+   "frame": 514,
+   "shotFrame": 2,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-2",
+   "shot": "B03-SH01",
+   "frame": 524,
+   "shotFrame": 12,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-knee-creak-1",
+   "shot": "B03-SH01",
+   "frame": 532,
+   "shotFrame": 20,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-3",
+   "shot": "B03-SH01",
+   "frame": 534,
+   "shotFrame": 22,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-4",
+   "shot": "B03-SH01",
+   "frame": 544,
+   "shotFrame": 32,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-5",
+   "shot": "B03-SH01",
+   "frame": 554,
+   "shotFrame": 42,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-6",
+   "shot": "B03-SH01",
+   "frame": 564,
+   "shotFrame": 52,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-7",
+   "shot": "B03-SH01",
+   "frame": 574,
+   "shotFrame": 62,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-8",
+   "shot": "B03-SH01",
+   "frame": 584,
+   "shotFrame": 72,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH01-rope-creak-9",
+   "shot": "B03-SH01",
+   "frame": 594,
+   "shotFrame": 82,
+   "brief": "stiff nylon rope stretching and creaking against a metal handle, tight, close, 0.3 s",
+   "id": "foley_nylon-rope-creak-regrip_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "store": "library/sound/sfx/foley/foley_nylon-rope-creak-regrip_01.wav",
+   "gainDb": -15.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "BED-STAIRS",
+   "shot": "B03-SH02",
+   "frame": 606,
+   "shotFrame": 0,
+   "brief": "concrete stairwell, long echo, distant traffic through a slit window",
+   "id": "room_stairwell-concrete-traffic_01",
+   "origin": "generated",
+   "src": "sfx/room/room_stairwell-concrete-traffic_01.wav",
+   "store": "library/sound/ambience/room/room_stairwell-concrete-traffic_01.wav",
+   "gainDb": -21.5,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 285,
+   "segments": [
+    [
+     606,
+     762
+    ],
+    [
+     1283,
+     1414
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     606,
+     0
+    ]
+   ],
+   "note": "B03-SH02/SH03 and B05-SH01; file 9.5 s loop. Tied to B03-SH02 and B05-SH01 ranges.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-tuba",
+   "shot": "B03-SH02",
+   "frame": 606,
+   "shotFrame": 0,
+   "brief": "slow sad tuba walking bass, about 76 BPM",
+   "id": "bed_tuba-sad-walk-76_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_tuba-sad-walk-76_01.wav",
+   "store": "library/sound/music/bed/bed_tuba-sad-walk-76_01.wav",
+   "gainDb": -21.2,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 150,
+   "segments": [
+    [
+     606,
+     736
+    ]
+   ],
+   "gainRamps": [
+    [
+     606,
+     0
+    ]
+   ],
+   "note": "In at B03-SH02 local 0; stops at B03-SH03 local 51 (f736) before the thunder (file 5 s, cut at 130 f, no fade beyond the file own 20 ms). About 76 BPM (one beat 23.7 f) against Pong steps every 21 f: Editor may shift the start a few frames to put a note on a step; tied to B03-SH02.",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-knee-creak-1",
+   "shot": "B03-SH02",
+   "frame": 609,
+   "shotFrame": 3,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-1",
+   "shot": "B03-SH02",
+   "frame": 610,
+   "shotFrame": 4,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-2",
+   "shot": "B03-SH02",
+   "frame": 620,
+   "shotFrame": 14,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-knee-creak-2",
+   "shot": "B03-SH02",
+   "frame": 630,
+   "shotFrame": 24,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-phone",
+   "shot": "B03-SH02",
+   "frame": 630,
+   "shotFrame": 24,
+   "brief": "warm muffled aunty chatter from a phone, low, continuous, no words",
+   "id": "foley_phone-murmur-warm_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_phone-murmur-warm_01.wav",
+   "store": "library/sound/sfx/foley/foley_phone-murmur-warm_01.wav",
+   "gainDb": -29.5,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 228,
+   "segments": [
+    [
+     630,
+     666
+    ]
+   ],
+   "gainRamps": [
+    [
+     630,
+     -12
+    ],
+    [
+     648,
+     0
+    ],
+    [
+     666,
+     -12
+    ]
+   ],
+   "note": "Passing: loudest at f646 (local 40), fades at f666; file head at f630. Tied to B03-SH02.",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-3",
+   "shot": "B03-SH02",
+   "frame": 630,
+   "shotFrame": 24,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-4",
+   "shot": "B03-SH02",
+   "frame": 640,
+   "shotFrame": 34,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-5",
+   "shot": "B03-SH02",
+   "frame": 650,
+   "shotFrame": 44,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-knee-creak-3",
+   "shot": "B03-SH02",
+   "frame": 651,
+   "shotFrame": 45,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-6",
+   "shot": "B03-SH02",
+   "frame": 660,
+   "shotFrame": 54,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-7",
+   "shot": "B03-SH02",
+   "frame": 670,
+   "shotFrame": 64,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-knee-creak-4",
+   "shot": "B03-SH02",
+   "frame": 672,
+   "shotFrame": 66,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -25.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-step-sneaker-8",
+   "shot": "B03-SH02",
+   "frame": 680,
+   "shotFrame": 74,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Brisk trot, 10 f steps (tied to the B03-SH02 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH03-thunder",
+   "shot": "B03-SH03",
+   "frame": 738,
+   "shotFrame": 53,
+   "brief": "small rolling thunder rumble, cartoon-sized, distant in the stairwell, 0.8 s (24 f) so it ends at the cut f762",
+   "id": "weather_thunder-comic-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/weather/weather_thunder-comic-stairwell_01.wav",
+   "store": "library/sound/sfx/weather/weather_thunder-comic-stairwell_01.wav",
+   "gainDb": -17.6,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 24,
+   "note": "Ends at the cut f762 (24 f file): nothing under L09.",
+   "listened": "no"
+  },
+  {
+   "cue": "BED-GYM-REPLAY",
+   "shot": "B04-SH01",
+   "frame": 762,
+   "shotFrame": 0,
+   "brief": "the gym room tone filtered and thinned (replay grade)",
+   "id": "room_gym-aircon-replay-thin_01",
+   "origin": "generated",
+   "src": "sfx/room/room_gym-aircon-replay-thin_01.wav",
+   "store": "library/sound/ambience/room/room_gym-aircon-replay-thin_01.wav",
+   "gainDb": -27.3,
+   "targetDv": 26,
+   "layer": "ambience",
+   "durationFrames": 285,
+   "segments": [
+    [
+     762,
+     853
+    ],
+    [
+     971,
+     1070
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     762,
+     0
+    ],
+    [
+     853,
+     0
+    ],
+    [
+     971,
+     -6
+    ],
+    [
+     1070,
+     -6
+    ]
+   ],
+   "note": "B04-SH01 and B04-SH03 (very low under L11); file 9.5 s loop.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-pad",
+   "shot": "B04-SH01",
+   "frame": 762,
+   "shotFrame": 0,
+   "brief": "warm clean still synth pad under the lead fact, no comedy cue",
+   "id": "bed_synth-pad-warm-still_01",
+   "origin": "library",
+   "fit": "Library (EDU-EP62): 6.03 s sustained warm synth pad, no melody (centroid 393 Hz), longest need 3.3 s: the same warm flat chord a new generation would give.",
+   "src": "sfx/bed/bed_synth-pad-warm-still_01.wav",
+   "store": "library/sound/music/bed/bed_synth-pad-warm-still_01.wav",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 181,
+   "segments": [
+    [
+     762,
+     853
+    ],
+    [
+     971,
+     1070
+    ]
+   ],
+   "gainRamps": [
+    [
+     762,
+     -30
+    ],
+    [
+     770,
+     0
+    ],
+    [
+     845,
+     0
+    ],
+    [
+     853,
+     -30
+    ],
+    [
+     971,
+     -30
+    ],
+    [
+     979,
+     0
+    ],
+    [
+     1062,
+     0
+    ],
+    [
+     1070,
+     -30
+    ]
+   ],
+   "note": "B04-SH01 (after \"AEROBIC\" is gone) and B04-SH03 (alone under L11); 8 f fade in and out per segment; file 6 s.",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH01-blob-pop",
+   "shot": "B04-SH01",
+   "frame": 778,
+   "shotFrame": 16,
+   "brief": "tiny soft cork pop, 0.15 s",
+   "id": "comedy_cork-pok_01",
+   "origin": "library",
+   "fit": "Library: 0.10 s single soft cork pop, one burst, centroid 1.9 kHz; the brief names this file and the length is as asked.",
+   "src": "sfx/comedy/comedy_cork-pok_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cork-pok_01.wav",
+   "gainDb": -5.9,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 3,
+   "note": "Before \"มันหมดตั้งแต่วันแรกแล้ว\": no comedy cue under that line.",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH01-zip",
+   "shot": "B04-SH01",
+   "frame": 807,
+   "shotFrame": 45,
+   "brief": "tiny suitcase zip, 0.2 s",
+   "id": "foley_suitcase-zip-tiny_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_suitcase-zip-tiny_01.wav",
+   "store": "library/sound/sfx/foley/foley_suitcase-zip-tiny_01.wav",
+   "gainDb": -20.5,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 7,
+   "note": "Before the lead line.",
+   "listened": "no"
+  },
+  {
+   "cue": "BED-THIGH",
+   "shot": "B04-SH02",
+   "frame": 853,
+   "shotFrame": 0,
+   "brief": "soft warm low hum like being inside something alive, very quiet, no heartbeat",
+   "id": "room_body-warm-hum-inside_01",
+   "origin": "generated",
+   "src": "sfx/room/room_body-warm-hum-inside_01.wav",
+   "store": "library/sound/ambience/room/room_body-warm-hum-inside_01.wav",
+   "gainDb": -28.9,
+   "targetDv": 26,
+   "layer": "ambience",
+   "durationFrames": 240,
+   "segments": [
+    [
+     853,
+     971
+    ],
+    [
+     1070,
+     1283
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     853,
+     0
+    ]
+   ],
+   "note": "B04-SH02, SH04, SH05; quiet, no pulse; file 8 s loop.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-vamp",
+   "shot": "B04-SH02",
+   "frame": 853,
+   "shotFrame": 0,
+   "brief": "light curious pizzicato and glockenspiel science-show vamp, about 100 BPM",
+   "id": "bed_science-vamp-pizz-glock-100_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_science-vamp-pizz-glock-100_01.wav",
+   "store": "library/sound/music/bed/bed_science-vamp-pizz-glock-100_01.wav",
+   "gainDb": -21.1,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 216,
+   "segments": [
+    [
+     853,
+     971
+    ],
+    [
+     1070,
+     1283
+    ]
+   ],
+   "gainRamps": [
+    [
+     853,
+     0
+    ],
+    [
+     965,
+     0
+    ],
+    [
+     971,
+     -30
+    ],
+    [
+     1070,
+     0
+    ],
+    [
+     1191,
+     0
+    ],
+    [
+     1197,
+     -4
+    ],
+    [
+     1277,
+     -4
+    ],
+    [
+     1283,
+     -30
+    ]
+   ],
+   "note": "B04-SH02 (file head at f853, dips out at f971 before L11), back at f1070 (file head again) thinner (-4 dB) in B04-SH05; hard end at f1283. File 7.2 s (216 f), about 100 BPM.",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-thread-ping-1",
+   "shot": "B04-SH02",
+   "frame": 904,
+   "shotFrame": 51,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -11.9,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-thread-ping-2",
+   "shot": "B04-SH02",
+   "frame": 911,
+   "shotFrame": 58,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -11.9,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-thread-ping-3",
+   "shot": "B04-SH02",
+   "frame": 918,
+   "shotFrame": 65,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -11.9,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-thread-ping-4",
+   "shot": "B04-SH02",
+   "frame": 925,
+   "shotFrame": 72,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -11.9,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-thread-ping-5",
+   "shot": "B04-SH02",
+   "frame": 932,
+   "shotFrame": 79,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -11.9,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH03-thread-ping-1",
+   "shot": "B04-SH03",
+   "frame": 1001,
+   "shotFrame": 30,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -14.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "softer than B04-SH02 (3 dB)",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH03-thread-ping-2",
+   "shot": "B04-SH03",
+   "frame": 1009,
+   "shotFrame": 38,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -14.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "softer than B04-SH02 (3 dB)",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH03-thread-ping-3",
+   "shot": "B04-SH03",
+   "frame": 1017,
+   "shotFrame": 46,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -14.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "softer than B04-SH02 (3 dB)",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH03-thread-ping-4",
+   "shot": "B04-SH03",
+   "frame": 1024,
+   "shotFrame": 53,
+   "brief": "tiny taut thread snapping, bright ping, 0.1 s, close",
+   "id": "foley_thread-snap-ping_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_thread-snap-ping_01.wav",
+   "store": "library/sound/sfx/foley/foley_thread-snap-ping_01.wav",
+   "gainDb": -14.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "softer than B04-SH02 (3 dB)",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH04-cart",
+   "shot": "B04-SH04",
+   "frame": 1093,
+   "shotFrame": 23,
+   "brief": "small plastic toy-cart wheels rattling, 1.0 s",
+   "id": "foley_toy-cart-wheels-plastic_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-cart-wheels-plastic_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-cart-wheels-plastic_01.wav",
+   "gainDb": -18.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 30,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH04-siren",
+   "shot": "B04-SH04",
+   "frame": 1093,
+   "shotFrame": 23,
+   "brief": "tiny wind-up toy siren, thin, cute, wobbling pitch, 1.5 s, close: a cartoon toy, never a real ambulance (fact-check gap a)",
+   "id": "comedy_toy-siren-wobble_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_toy-siren-wobble_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_toy-siren-wobble_01.wav",
+   "gainDb": -18.9,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 45,
+   "note": "Cartoon toy only; thin and cute, never an ambulance (fact-check gap a). 1.5 s file.",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH04-tape-pull-1",
+   "shot": "B04-SH04",
+   "frame": 1108,
+   "shotFrame": 38,
+   "brief": "short tape pulled off a roll, 0.4 s",
+   "id": "foley_tape-pull-short_01",
+   "origin": "library",
+   "fit": "Library: 0.33 s tape pulled off a roll, rising rip, centroid 7.9 kHz, one action; the brief names this file and the length is close to the 0.4 s asked.",
+   "src": "sfx/foley/foley_tape-pull-short_01.wav",
+   "store": "library/sound/sfx/foley/foley_tape-pull-short_01.wav",
+   "gainDb": -22.0,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH04-tape-pull-2",
+   "shot": "B04-SH04",
+   "frame": 1118,
+   "shotFrame": 48,
+   "brief": "short tape pulled off a roll, 0.4 s",
+   "id": "foley_tape-pull-short_01",
+   "origin": "library",
+   "fit": "Library: 0.33 s tape pulled off a roll, rising rip, centroid 7.9 kHz, one action; the brief names this file and the length is close to the 0.4 s asked.",
+   "src": "sfx/foley/foley_tape-pull-short_01.wav",
+   "store": "library/sound/sfx/foley/foley_tape-pull-short_01.wav",
+   "gainDb": -22.0,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH04-inflate-squeak-1",
+   "shot": "B04-SH04",
+   "frame": 1129,
+   "shotFrame": 59,
+   "brief": "slow balloon squeak, rubbery, 1.5 s, swelling and a little uncomfortable",
+   "id": "comedy_balloon-inflate-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_balloon-inflate-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_balloon-inflate-squeak_01.wav",
+   "gainDb": -23.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 45,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH05-cal-flip-1",
+   "shot": "B04-SH05",
+   "frame": 1217,
+   "shotFrame": 26,
+   "brief": "a paper page torn off a pad, dry, 0.3 s: time passing",
+   "id": "foley_calendar-page-tear_01",
+   "origin": "library",
+   "fit": "Library (EDU-EP31): 0.43 s wall-calendar page torn off with one rip, close and dry, centroid 7.8 kHz; a new take (generated and measured, e63-calflip) gave the same single dry rip, so the filed file is used.",
+   "src": "sfx/foley/foley_calendar-page-tear_01.wav",
+   "store": "library/sound/sfx/foley/foley_calendar-page-tear_01.wav",
+   "gainDb": -16.6,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 13,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH05-inflate-squeak-1",
+   "shot": "B04-SH05",
+   "frame": 1217,
+   "shotFrame": 26,
+   "brief": "a small balloon puff squeak, 0.5 s",
+   "id": "comedy_balloon-inflate-squeak_02",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_balloon-inflate-squeak_02.wav",
+   "store": "library/sound/sfx/comedy/comedy_balloon-inflate-squeak_02.wav",
+   "gainDb": -23.1,
+   "targetDv": 21,
+   "layer": "texture",
+   "durationFrames": 15,
+   "note": "on each puff",
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH05-cal-flip-2",
+   "shot": "B04-SH05",
+   "frame": 1259,
+   "shotFrame": 68,
+   "brief": "a paper page torn off a pad, dry, 0.3 s: time passing",
+   "id": "foley_calendar-page-tear_01",
+   "origin": "library",
+   "fit": "Library (EDU-EP31): 0.43 s wall-calendar page torn off with one rip, close and dry, centroid 7.8 kHz; a new take (generated and measured, e63-calflip) gave the same single dry rip, so the filed file is used.",
+   "src": "sfx/foley/foley_calendar-page-tear_01.wav",
+   "store": "library/sound/sfx/foley/foley_calendar-page-tear_01.wav",
+   "gainDb": -16.6,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 13,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH05-inflate-squeak-2",
+   "shot": "B04-SH05",
+   "frame": 1259,
+   "shotFrame": 68,
+   "brief": "a small balloon puff squeak, 0.5 s",
+   "id": "comedy_balloon-inflate-squeak_02",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_balloon-inflate-squeak_02.wav",
+   "store": "library/sound/sfx/comedy/comedy_balloon-inflate-squeak_02.wav",
+   "gainDb": -23.1,
+   "targetDv": 21,
+   "layer": "texture",
+   "durationFrames": 15,
+   "note": "on each puff",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-1",
+   "shot": "B05-SH01",
+   "frame": 1286,
+   "shotFrame": 3,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Unhurried, soft tread step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-2",
+   "shot": "B05-SH01",
+   "frame": 1304,
+   "shotFrame": 21,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Unhurried, soft tread step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-3",
+   "shot": "B05-SH01",
+   "frame": 1322,
+   "shotFrame": 39,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Unhurried, soft tread step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-4",
+   "shot": "B05-SH01",
+   "frame": 1340,
+   "shotFrame": 57,
+   "brief": "light quick rubber-sole taps on concrete, crisp, echoing a little",
+   "id": "foley_sneaker-step-concrete-stairwell_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-stairwell_01.wav",
+   "gainDb": -14.8,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 8,
+   "note": "Unhurried, soft tread step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-knee-creak-1",
+   "shot": "B05-SH01",
+   "frame": 1342,
+   "shotFrame": 59,
+   "brief": "a slow old wooden door creaking, compressed to 0.6 s, dry, close: his knees as rusty hinges (far)",
+   "id": "foley_door-hinge-creak-knee_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "store": "library/sound/sfx/foley/foley_door-hinge-creak-knee_01.wav",
+   "gainDb": -29.3,
+   "targetDv": 24,
+   "layer": "texture",
+   "durationFrames": 18,
+   "note": "far: 4 dB under the near creaks",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-5",
+   "shot": "B05-SH01",
+   "frame": 1358,
+   "shotFrame": 75,
+   "brief": "flat slightly drier sneaker taps on the landing",
+   "id": "foley_sneaker-step-concrete-landing-dry_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "Flat drier landing step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-6",
+   "shot": "B05-SH01",
+   "frame": 1376,
+   "shotFrame": 93,
+   "brief": "flat slightly drier sneaker taps on the landing",
+   "id": "foley_sneaker-step-concrete-landing-dry_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "Flat drier landing step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-7",
+   "shot": "B05-SH01",
+   "frame": 1394,
+   "shotFrame": 111,
+   "brief": "flat slightly drier sneaker taps on the landing",
+   "id": "foley_sneaker-step-concrete-landing-dry_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "Flat drier landing step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH01-step-sneaker-8",
+   "shot": "B05-SH01",
+   "frame": 1412,
+   "shotFrame": 129,
+   "brief": "flat slightly drier sneaker taps on the landing",
+   "id": "foley_sneaker-step-concrete-landing-dry_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "store": "library/sound/sfx/foley/foley_sneaker-step-concrete-landing-dry_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 4,
+   "note": "Flat drier landing step (tied to the B05-SH01 range)",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-phone",
+   "shot": "B05-SH02",
+   "frame": 1414,
+   "shotFrame": 0,
+   "brief": "warm muffled aunty chatter from a phone, low, continuous, no words",
+   "id": "foley_phone-murmur-warm_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_phone-murmur-warm_01.wav",
+   "store": "library/sound/sfx/foley/foley_phone-murmur-warm_01.wav",
+   "gainDb": -29.5,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 228,
+   "segments": [
+    [
+     1414,
+     1571
+    ]
+   ],
+   "gainRamps": [
+    [
+     1414,
+     -30
+    ],
+    [
+     1423,
+     0
+    ],
+    [
+     1562,
+     0
+    ],
+    [
+     1571,
+     -30
+    ]
+   ],
+   "note": "Under Jae Muay and the week-later squats; ends with the music at f1571.",
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-aerobic-week",
+   "shot": "B05-SH02",
+   "frame": 1414,
+   "shotFrame": 0,
+   "brief": "cheesy 80s aerobics synth-pop, 128 BPM, gated drums, slap bass, bright",
+   "id": "bed_aerobics-synthpop-gated-128_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_aerobics-synthpop-gated-128_01.wav",
+   "store": "library/sound/music/bed/bed_aerobics-synthpop-gated-128_01.wav",
+   "gainDb": -21.0,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 450,
+   "segments": [
+    [
+     1414,
+     1571
+    ]
+   ],
+   "gainRamps": [
+    [
+     1414,
+     0
+    ]
+   ],
+   "note": "Bursts in at f1414 (file from its head), triumphant; stops dead at f1571, the end of L16 (hard cut, no fade). Silence f1571 to the held ending note (f1606).",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-chicken-squeak-1",
+   "shot": "B05-SH02",
+   "frame": 1422,
+   "shotFrame": 8,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-chicken-squeak-2",
+   "shot": "B05-SH02",
+   "frame": 1437,
+   "shotFrame": 23,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-chicken-squeak-3",
+   "shot": "B05-SH02",
+   "frame": 1452,
+   "shotFrame": 38,
+   "brief": "rubber-chicken squeeze, high and silly, short, dry",
+   "id": "comedy_rubber-chicken-squeak_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_rubber-chicken-squeak_01.wav",
+   "gainDb": -15.5,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 7,
+   "note": "Pong squat only; Jae Muay makes no sound.",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-slap-thigh-1",
+   "shot": "B05-SH02",
+   "frame": 1472,
+   "shotFrame": 58,
+   "brief": "two bright, dry palm-on-bare-thigh smacks through thin gym shorts, close and a little roomy (fitness room), about 4 f each, the second a touch louder: proud, cocky (one 0.14 s file, placed twice)",
+   "id": "foley_palm-slap-thigh-gym-shorts_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav",
+   "store": "library/sound/sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav",
+   "gainDb": -7.7,
+   "targetDv": 15,
+   "layer": "accent",
+   "durationFrames": 4,
+   "syncOnset": "file head",
+   "note": "First slap (BOARD-R4) on \"ไม่ปวด\"; Editor aligns the file head (onset at the head) to the rendered contact +-1 f.",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-slap-thigh-2",
+   "shot": "B05-SH02",
+   "frame": 1490,
+   "shotFrame": 76,
+   "brief": "two bright, dry palm-on-bare-thigh smacks through thin gym shorts, close and a little roomy (fitness room), about 4 f each, the second a touch louder: proud, cocky (one 0.14 s file, placed twice)",
+   "id": "foley_palm-slap-thigh-gym-shorts_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav",
+   "store": "library/sound/sfx/foley/foley_palm-slap-thigh-gym-shorts_01.wav",
+   "gainDb": -5.7,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 4,
+   "syncOnset": "file head",
+   "note": "Second slap, 2 dB louder than the first (BOARD-R4); frame f1490 is an estimate, Editor aligns the file head to the rendered contact +-1 f.",
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH03-sustain-end",
+   "shot": "B05-SH03",
+   "frame": 1606,
+   "shotFrame": 28,
+   "brief": "one lone muted sad-trombone note, held and slowly sagging, 1.0 s (30 f), faded out on the last 0.4 s so it ends clean at the last frame f1635 (R3 user note replaces the rimshot cymbal)",
+   "id": "comedy_trombone-sad-held-note_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_trombone-sad-held-note_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_trombone-sad-held-note_01.wav",
+   "gainDb": -16.4,
+   "targetDv": 8,
+   "layer": "accent",
+   "durationFrames": 30,
+   "note": "R3 user note (5 Dec 2026, replaces the rimshot cymbal): one held note from f1606 under \"อยู่ดี\" to the last frame f1635, 30 f (1.0 s) with a 0.4 s fade-out inside the file, so nothing runs past the video end; 8 LU under the voice. Prominent cue (ending); measured, not listened.",
+   "listened": "no"
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/edu/EDU-EP63-SHORT-draft-stem-v1.wav",
+   "reason": "Editor mix output: the cue sheet's sounds baked to one stem (scripts/edu-series/ep63/short/sound-mix.py)"
+  }
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/edu63/stems/voice.wav",
+   "bed": "out/edu63/stems/bed.wav",
+   "ambience": "out/edu63/stems/ambience.wav",
+   "texture": "out/edu63/stems/texture.wav",
+   "accent": "out/edu63/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.0,
+    "toSec": 5.77
+   },
+   {
+    "beat": "B01",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 0.0,
+    "toSec": 5.77,
+    "warnAbove": 27
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 0.0,
+    "toSec": 5.77,
+    "min": 18
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 0.0,
+    "toSec": 5.77,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 5.77,
+    "toSec": 17.07
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 5.77,
+    "toSec": 17.07,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 5.77,
+    "toSec": 17.07,
+    "warnAbove": 27
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 5.77,
+    "toSec": 17.07,
+    "min": 18
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 5.77,
+    "toSec": 17.07,
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 17.07,
+    "toSec": 25.4
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 17.07,
+    "toSec": 25.4,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B03",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 17.07,
+    "toSec": 25.4,
+    "warnAbove": 27
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 17.07,
+    "toSec": 25.4,
+    "min": 18
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 17.07,
+    "toSec": 25.4,
+    "min": 12
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 25.4,
+    "toSec": 42.77
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 25.4,
+    "toSec": 42.77,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B04",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 25.4,
+    "toSec": 42.77,
+    "warnAbove": 27
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 25.4,
+    "toSec": 42.77,
+    "min": 18
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 25.4,
+    "toSec": 42.77,
+    "min": 12
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 42.77,
+    "toSec": 53.5
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "fromSec": 42.77,
+    "toSec": 53.5,
+    "warnAbove": 20
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "fromSec": 42.77,
+    "toSec": 53.5,
+    "warnAbove": 27
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "fromSec": 42.77,
+    "toSec": 53.5,
+    "min": 18
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 42.77,
+    "toSec": 53.5,
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "peak",
+    "min": -6,
+    "max": 3,
+    "fromSec": 13.7,
+    "toSec": 14.15,
+    "anchor": "HORN-cocky sits in the 0.32 s gap after L04 (EP08b accent in a gap)"
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "min": 6,
+    "fromSec": 53.6,
+    "toSec": 54.4,
+    "exception": "R3 user note: SUSTAIN-end is a held ending note under the last word \"อยู่ดี\" (no gap for it), kept 6 LU or more under the voice so the word stays clear"
+   }
+  ]
+ },
+ "cueCount": {
+  "cueEntries": 87,
+  "uniqueSounds": 30,
+  "generatedSounds": 23,
+  "librarySounds": 7
+ }
+}

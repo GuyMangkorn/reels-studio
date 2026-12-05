@@ -1,0 +1,940 @@
+{
+ "deliverable": "EDU-EP63-SHORT",
+ "script": "EDU-EP63-SCRIPT-R1",
+ "revision": "EDU-EP63-VOICE-R1",
+ "timingStatus": "audio-measured on the assembled x1.00 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-tts model gemini-3.8-flash-tts), \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\"; x1.00 (RV pick 2026-12-05), no atempo; no script trim",
+ "casting": {
+  "NARR": "Kore, L01 L03 L06 L07 L09 L10 L11 L12 L13 L15 L17 (one call, narr-t1)",
+  "PONG": "Puck, L02 L04 L08 L16",
+  "JAE": "Gacrux, L05 L14"
+ },
+ "picks": {
+  "L02": "L02_Puck_t1",
+  "L04": "L04_Puck_t1",
+  "L05": "L05_Gacrux_t1",
+  "L08": "L08_Puck_t1",
+  "L14": "L14_Gacrux_t1",
+  "L16": "L16_Puck_t1"
+ },
+ "narratorTake": "narr-t1.wav",
+ "lineGainDb": {
+  "L01": 0.0,
+  "L02": -0.2,
+  "L03": 0.0,
+  "L04": -0.4,
+  "L05": 0.1,
+  "L06": 0.0,
+  "L07": 0.0,
+  "L08": 2.3,
+  "L09": 0.0,
+  "L10": 0.0,
+  "L11": 0.0,
+  "L12": 0.0,
+  "L13": 0.0,
+  "L14": 0.1,
+  "L15": 0.0,
+  "L16": 0.4,
+  "L17": 0.0
+ },
+ "track": {
+  "file": "public/narration/EDU-EP63-SHORT-narration-v1.wav",
+  "store": "projects/edu/EDU/voice/ep63/",
+  "build": "scripts/edu-series/ep63/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gaps": {
+   "between lines": 0.26,
+   "end hold": 0.0
+  },
+  "innerPausesShortenedSec": {
+   "L01": [
+    [
+     1.75,
+     0.36,
+     0.22
+    ]
+   ],
+   "L02": [
+    [
+     0.12,
+     0.69,
+     0.3
+    ]
+   ],
+   "L03": [
+    [
+     0.69,
+     0.31,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     0.86,
+     0.48,
+     0.3
+    ]
+   ],
+   "L06": [
+    [
+     0.64,
+     0.36,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     1.18,
+     0.35,
+     0.22
+    ]
+   ],
+   "L10": [
+    [
+     0.92,
+     0.31,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     1.6,
+     0.39,
+     0.22
+    ]
+   ],
+   "L13": [
+    [
+     1.2,
+     0.44,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     1.59,
+     0.52,
+     0.3
+    ]
+   ],
+   "L16": [
+    [
+     1.8,
+     0.49,
+     0.3
+    ]
+   ]
+  },
+  "speechEndSec": 54.49,
+  "totalSec": 54.52,
+  "narratorSpeechSec": 29.88,
+  "characterSpeechSec": 19.46,
+  "samplePeak": 0.832,
+  "loudness": {
+   "integratedLUFS": -16.1,
+   "LRA": 1.8,
+   "truePeakDBFS": -1.6
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 4.08,
+  "characterSyllablesPerSec": 2.88,
+  "basis": "script syllable counts over line spans in the final x1.00 track (inner pauses included)"
+ },
+ "speakingShare": {
+  "characterShareOfSpeech": 0.394,
+  "method": "sum of line lengths, gaps excluded"
+ },
+ "firstCharacterLine": {
+  "line": "L02",
+  "startSec": 3.73
+ },
+ "lengthCheck": {
+  "totalSec": 54.52,
+  "target": "about 50-60 s",
+  "limit": "63.0 s",
+  "underLimit": true
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "activeRmsDbX100": -12.7,
+   "start": 0.03,
+   "end": 3.41,
+   "length": 3.38,
+   "pausesTrackSec": [
+    [
+     0.16,
+     0.31
+    ],
+    [
+     1.14,
+     1.25
+    ],
+    [
+     1.75,
+     1.97
+    ],
+    [
+     2.05,
+     2.2
+    ],
+    [
+     2.49,
+     2.57
+    ]
+   ]
+  },
+  "L02": {
+   "who": "PONG",
+   "activeRmsDbX100": -13.8,
+   "start": 3.73,
+   "end": 5.54,
+   "length": 1.81,
+   "pausesTrackSec": [
+    [
+     3.82,
+     4.12
+    ],
+    [
+     4.22,
+     4.4
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.9,
+   "start": 5.86,
+   "end": 8.81,
+   "length": 2.95,
+   "pausesTrackSec": [
+    [
+     6.52,
+     6.74
+    ],
+    [
+     7.05,
+     7.18
+    ],
+    [
+     8.47,
+     8.57
+    ]
+   ]
+  },
+  "L04": {
+   "who": "PONG",
+   "activeRmsDbX100": -13.8,
+   "start": 9.13,
+   "end": 13.81,
+   "length": 4.68,
+   "pausesTrackSec": [
+    [
+     9.54,
+     9.65
+    ],
+    [
+     9.9,
+     10.25
+    ],
+    [
+     10.35,
+     10.52
+    ],
+    [
+     10.93,
+     11.01
+    ],
+    [
+     11.39,
+     11.74
+    ],
+    [
+     11.86,
+     11.99
+    ],
+    [
+     12.11,
+     12.24
+    ],
+    [
+     12.33,
+     12.46
+    ],
+    [
+     12.69,
+     12.93
+    ]
+   ]
+  },
+  "L05": {
+   "who": "JAE",
+   "activeRmsDbX100": -13.8,
+   "start": 14.13,
+   "end": 16.86,
+   "length": 2.73,
+   "pausesTrackSec": [
+    [
+     14.96,
+     15.26
+    ]
+   ]
+  },
+  "L06": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.5,
+   "start": 17.18,
+   "end": 19.97,
+   "length": 2.79,
+   "pausesTrackSec": [
+    [
+     17.79,
+     18.01
+    ],
+    [
+     18.52,
+     18.63
+    ],
+    [
+     18.86,
+     19.05
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.8,
+   "start": 20.29,
+   "end": 22.61,
+   "length": 2.32,
+   "pausesTrackSec": [
+    [
+     21.09,
+     21.32
+    ]
+   ]
+  },
+  "L08": {
+   "who": "PONG",
+   "activeRmsDbX100": -14.2,
+   "start": 22.93,
+   "end": 25.19,
+   "length": 2.26,
+   "pausesTrackSec": [
+    [
+     23.79,
+     23.95
+    ],
+    [
+     24.29,
+     24.43
+    ],
+    [
+     24.51,
+     24.67
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.8,
+   "start": 25.51,
+   "end": 28.2,
+   "length": 2.69,
+   "pausesTrackSec": [
+    [
+     26.21,
+     26.35
+    ],
+    [
+     26.43,
+     26.52
+    ],
+    [
+     26.66,
+     26.88
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.6,
+   "start": 28.52,
+   "end": 32.13,
+   "length": 3.61,
+   "pausesTrackSec": [
+    [
+     29.41,
+     29.63
+    ],
+    [
+     29.86,
+     29.97
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.3,
+   "start": 32.45,
+   "end": 35.43,
+   "length": 2.98,
+   "pausesTrackSec": [
+    [
+     32.68,
+     32.77
+    ],
+    [
+     32.99,
+     33.09
+    ],
+    [
+     34.19,
+     34.4
+    ]
+   ]
+  },
+  "L12": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.0,
+   "start": 35.75,
+   "end": 39.47,
+   "length": 3.72,
+   "pausesTrackSec": [
+    [
+     37.32,
+     37.54
+    ],
+    [
+     39.22,
+     39.3
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.8,
+   "start": 39.79,
+   "end": 42.56,
+   "length": 2.77,
+   "pausesTrackSec": [
+    [
+     40.69,
+     40.77
+    ],
+    [
+     40.96,
+     41.18
+    ]
+   ]
+  },
+  "L14": {
+   "who": "JAE",
+   "activeRmsDbX100": -13.8,
+   "start": 42.88,
+   "end": 46.92,
+   "length": 4.04,
+   "pausesTrackSec": [
+    [
+     44.44,
+     44.74
+    ],
+    [
+     45.42,
+     45.55
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.7,
+   "start": 47.24,
+   "end": 48.11,
+   "length": 0.87,
+   "pausesTrackSec": [
+    [
+     47.46,
+     47.57
+    ]
+   ]
+  },
+  "L16": {
+   "who": "PONG",
+   "activeRmsDbX100": -13.9,
+   "start": 48.43,
+   "end": 52.37,
+   "length": 3.94,
+   "pausesTrackSec": [
+    [
+     49.18,
+     49.28
+    ],
+    [
+     49.42,
+     49.59
+    ],
+    [
+     50.2,
+     50.5
+    ],
+    [
+     50.6,
+     50.69
+    ],
+    [
+     50.81,
+     50.98
+    ],
+    [
+     51.07,
+     51.31
+    ]
+   ]
+  },
+  "L17": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.6,
+   "start": 52.69,
+   "end": 54.49,
+   "length": 1.8,
+   "pausesTrackSec": [
+    [
+     53.67,
+     53.8
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "ชักโครก",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "แค่คืบ",
+    "onsetSec": 0.8,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ก้น",
+    "onsetSec": 2.02,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ไม่ถึง",
+    "onsetSec": 2.58,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "โอ๊ย",
+    "onsetSec": 3.73,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "เมื่อวาน",
+    "onsetSec": 3.97,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ไม่ปวด",
+    "onsetSec": 4.78,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L03",
+    "word": "เมื่อวาน",
+    "onsetSec": 5.86,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ป๋อง",
+    "onsetSec": 6.26,
+    "match": 0.75
+   },
+   {
+    "line": "L03",
+    "word": "เจ๊หมวย",
+    "onsetSec": 7.53,
+    "match": 0.57
+   },
+   {
+    "line": "L03",
+    "word": "หกสิบ",
+    "onsetSec": 8.21,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ร้อยที",
+    "onsetSec": 9.13,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ไม่ปวด",
+    "onsetSec": 9.84,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "กรดแลคติก",
+    "onsetSec": 11.3,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ผมไม่มี",
+    "onsetSec": 12.32,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "จ้า",
+    "onsetSec": 14.13,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "พรุ่งนี้",
+    "onsetSec": 14.89,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ลูก",
+    "onsetSec": 16.34,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L06",
+    "word": "เช้านี้",
+    "onsetSec": 17.18,
+    "match": 1.0
+   },
+   {
+    "line": "L06",
+    "word": "ชักโครก",
+    "onsetSec": 18.15,
+    "match": 0.43
+   },
+   {
+    "line": "L06",
+    "word": "โหนเชือก",
+    "onsetSec": 19.12,
+    "match": 0.88
+   },
+   {
+    "line": "L07",
+    "word": "วันที่สาม",
+    "onsetSec": 20.29,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ถอยหลัง",
+    "onsetSec": 21.52,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "บันได",
+    "onsetSec": 22.08,
+    "match": 0.8
+   },
+   {
+    "line": "L08",
+    "word": "โอ๊ย",
+    "onsetSec": 22.93,
+    "match": 0.75
+   },
+   {
+    "line": "L08",
+    "word": "กรดแลคติก",
+    "onsetSec": 23.82,
+    "match": 0.56
+   },
+   {
+    "line": "L08",
+    "word": "ตีกลับ",
+    "onsetSec": 24.54,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L09",
+    "word": "ไม่ใช่",
+    "onsetSec": 25.56,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "กรดแลคติก",
+    "onsetSec": 25.92,
+    "match": 0.89
+   },
+   {
+    "line": "L09",
+    "word": "หมด",
+    "onsetSec": 26.9,
+    "match": 0.67
+   },
+   {
+    "line": "L09",
+    "word": "วันแรก",
+    "onsetSec": 27.38,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ท่าที่ไม่คุ้น",
+    "onsetSec": 28.52,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "เสียหาย",
+    "onsetSec": 30.13,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "เส้นใย",
+    "onsetSec": 31.43,
+    "match": 0.83
+   },
+   {
+    "line": "L11",
+    "word": "โดยเฉพาะ",
+    "onsetSec": 32.45,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ย่อลง",
+    "onsetSec": 33.61,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ดันขึ้น",
+    "onsetSec": 34.74,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ร่างกาย",
+    "onsetSec": 35.75,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ทีมซ่อม",
+    "onsetSec": 36.44,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "บวม",
+    "onsetSec": 37.64,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "เจ็บ",
+    "onsetSec": 39.2,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "กว่าจะ",
+    "onsetSec": 39.79,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "เจ็บสุด",
+    "onsetSec": 40.46,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "โน่น",
+    "onsetSec": 42.18,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L14",
+    "word": "ครั้งแรก",
+    "onsetSec": 42.88,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ลูก",
+    "onsetSec": 44.21,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "น้อยลง",
+    "onsetSec": 45.73,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "อาทิตย์",
+    "onsetSec": 47.24,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ต่อมา",
+    "onsetSec": 47.55,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ร้อยที",
+    "onsetSec": 48.43,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "ไม่ปวด",
+    "onsetSec": 49.08,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "กลัวผม",
+    "onsetSec": 51.08,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "ซึ่ง",
+    "onsetSec": 52.69,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "ไม่ใช่",
+    "onsetSec": 53.08,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "อยู่ดี",
+    "onsetSec": 53.88,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "ชักโครกอยู่แค่คืบ แต่ก้นไปไม่ถึง",
+   "whisper": "ชักโครกอยู่แค่คืบแต่ก้นไปไม่ถึง",
+   "ratio": 1.0
+  },
+  "L02": {
+   "expected": "โอ๊ย เมื่อวานยังไม่ปวดเลย",
+   "whisper": "โอ๊ยเมื่อวานยังไม่ปวดเลย",
+   "ratio": 1.0
+  },
+  "L03": {
+   "expected": "เมื่อวาน ป๋องสควอตข้างเจ๊หมวยวัยหกสิบ",
+   "whisper": "เมื่อวานปองสควอตขั้งเจมส์หมวยวัยหกสิบ",
+   "ratio": 0.9
+  },
+  "L04": {
+   "expected": "ร้อยทีไม่ปวดเลยเจ๊ กรดแลคติกผมไม่มี",
+   "whisper": "ร้อยทีไม่ปวดเลยเจ๊กรดแลคติกผมไม่มี",
+   "ratio": 1.0
+  },
+  "L05": {
+   "expected": "จ้า พรุ่งนี้มาเล่าใหม่นะลูก",
+   "whisper": "จ้าพรุ่งนี้มาเล่าใหม่นะลูก",
+   "ratio": 1.0
+  },
+  "L06": {
+   "expected": "เช้านี้ ป๋องนั่งชักโครกต้องโหนเชือก",
+   "whisper": "เช้านี้ป๋องนั่งจะโคกต้องหนเชือก",
+   "ratio": 0.89
+  },
+  "L07": {
+   "expected": "วันที่สาม เดินถอยหลังลงบันได",
+   "whisper": "วันที่สามเดินถอยหลังลงมันได",
+   "ratio": 0.96
+  },
+  "L08": {
+   "expected": "โอ๊ย กรดแลคติกตีกลับ",
+   "whisper": "โอ้ยโกรธเล็กติดตีกลับ",
+   "ratio": 0.7
+  },
+  "L09": {
+   "expected": "ไม่ใช่กรดแลคติกหรอก มันหมดตั้งแต่วันแรกแล้ว",
+   "whisper": "ไม่ใช่โกรธแลคติกหรอกมันหมวดตั้งแต่วันแรกแล้ว",
+   "ratio": 0.95
+  },
+  "L10": {
+   "expected": "ท่าที่ไม่คุ้น ทำให้กล้ามเสียหายจิ๋ว ๆ ระดับเส้นใย",
+   "whisper": "ท่าที่ไม่คุ้นทำให้กล้ามเสียหายจิ๋วๆระดับเส้นใหญ่",
+   "ratio": 0.96
+  },
+  "L11": {
+   "expected": "โดยเฉพาะตอนค่อย ๆ ย่อลง ไม่ใช่ตอนดันขึ้น",
+   "whisper": "โดยเฉพาะตอนค่อยๆย่อลงไม่ใช่ตอนดันขึ้น",
+   "ratio": 1.0
+  },
+  "L12": {
+   "expected": "ร่างกายส่งทีมซ่อมมา แล้วบวมกับอักเสบเบา ๆ ก็ทำให้เจ็บ",
+   "whisper": "ร่างกายส่งทีมซ่อมมาแล้วบวมกับอักเสบเบาๆก็ทำให้เจ็บ",
+   "ratio": 1.0
+  },
+  "L13": {
+   "expected": "กว่าจะบวมจนเจ็บสุด ก็วันที่สองสามโน่น",
+   "whisper": "กว่าจะบวมจนเจ็บสุดก็วันที่2-3โน่น",
+   "ratio": 0.87
+  },
+  "L14": {
+   "expected": "ครั้งแรกก็งี้แหละลูก รอบหน้าปวดน้อยลงเยอะ",
+   "whisper": "ครั้งแรกก็งี้ล่ะลูกรอบหน้าปวดน้อยลงเยอะ",
+   "ratio": 0.96
+  },
+  "L15": {
+   "expected": "อาทิตย์ต่อมา",
+   "whisper": "อาทิตย์ต่อมา",
+   "ratio": 1.0
+  },
+  "L16": {
+   "expected": "ร้อยทีไม่ปวดเลย กรดแลคติกกลัวผมแล้ว",
+   "whisper": "ร้อยทีไม่ปวดเลยกดแลคติกกลัวผมแล้ว",
+   "ratio": 0.99
+  },
+  "L17": {
+   "expected": "ซึ่ง ก็ยังไม่ใช่กรดแลคติกอยู่ดี",
+   "whisper": "ซึ่งก็ยังไม่ใช่โกรธLacticอยู่ดี",
+   "ratio": 0.75
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -30 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1. The track ends on the last word (no hold; cut on \"อยู่ดี\")."
+}

@@ -1,6 +1,7 @@
 import {coversVideo} from '../cover-overlay';
 import type {EpisodeVideos} from '../types';
 import {EDU62_COVER_STYLE, EDU62_COVERS, EDU62_PICS} from './edu-ep62';
+import {EDU63_COVER_STYLE, EDU63_PICS} from './edu-ep63';
 import {EDU57_COVER_STYLE, EDU57_COVERS, EDU57_PICS} from './edu-ep57';
 import {EDU56_COVER_STYLE, EDU56_COVERS} from './edu-ep56';
 import {EDU1_COVER_STYLE, EDU1_COVERS, EDU1_COVERS_V2} from './edu-ep01';
@@ -133,6 +134,9 @@ const covers: EpisodeVideos = {
     {...coversVideo('EDU-EP57-SHORT', EDU57_COVERS, EDU57_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
     {...coversVideo('EDU-EP62-SHORT-PIC', EDU62_PICS, EDU62_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
     {...coversVideo('EDU-EP62-SHORT', EDU62_COVERS, EDU62_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    {...coversVideo('EDU-EP63-SHORT-PIC', EDU63_PICS, EDU63_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    // User-requested NAT-EP02 style try (D1 sticker, D2 comic, D3 ink), not the edu pick 2: edu-ep63-nat-style.tsx
+    {id: 'EDU-EP63-SHORT-NATSTYLE-COVERS', format: 'short', timeline: Array.from({length: 6}, () => ({durationSec: 1, bg: 'none' as const, actors: [], subtitle: ''})), ending: 'A_fade', endHoldSec: 0, endFadeSec: 0, overlay: 'edu63-cover-styles', chrome: {channelLabel: '', progressBar: false}},
   ],
 };
 export default covers;
