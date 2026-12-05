@@ -131,9 +131,10 @@ document.addEventListener('keydown', (e) => e.key === 'Escape' && $('lb').classL
 
 // People cards.
 const lookChips = (l) => !l ? '' : [l.eye + ' eyes', l.nose + ' nose', l.brow + ' brow', (l.mouth ?? 'bare') + ' mouth'].map((c) => `<span class="chip">${esc(c)}</span>`).join('');
+const nameRows = (n) => !n ? '' : `<p style="font-size:12px;margin:4px 0 6px"><strong>TH:</strong> ${n.th.map((x) => esc(x.thai)).join(' · ')}<br><strong>EN:</strong> ${n.en.map((x) => `${esc(x.latin)} (${esc(x.thai)})`).join(' · ')}</p>`;
 $('people').innerHTML = DATA.people.map((p) => `<div class="card">
   <img data-img="KIT-PERSON-${p.id}" src="${thumb('KIT-PERSON-' + p.id)}" loading="lazy" alt="${esc(p.id)}">
-  <div class="body"><div class="id">${esc(p.id)}</div><p>${esc(p.description)}</p>
+  <div class="body"><div class="id">${esc(p.id)}</div><p>${esc(p.description)}</p>${nameRows(p.names)}
   <div class="chips"><span class="chip">${esc(p.group)}</span><span class="chip">${esc(p.gender)}</span><span class="chip">~${p.age}</span>${lookChips(p.look)}</div></div></div>`).join('');
 
 // Casting line builder: person [+ outfit] [, pose] [, expression].

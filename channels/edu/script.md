@@ -42,7 +42,7 @@ The episode is one funny story, told by a friend who cannot wait to tell it. The
   1. **One idea per sentence**, sayable in one breath.
   2. **Who is clear**: "เขา", "มัน" and "นั่น" point at the last named thing; otherwise the name is repeated.
   3. **No missing step**: each line follows from the one before without knowledge only the writer has.
-  4. **Ear-safe words**: a foreign name or a number is said once and rounded ("เกือบสองพัน", not "1,947"); a word that sounds like another word in the same sentence is replaced.
+  4. **Ear-safe words and character names**: a foreign name or a number is said once and rounded ("เกือบสองพัน", not "1,947"); a word that sounds like another word in the same sentence is replaced. Fictional human character names come from the matching compcard's TTS-safe `th` nickname pool in [compcard-names.md](../../docs/compcard-names.md#name-table) (the `en` pool is for English-narrated channels; never invent names that collide with Thai interjections or common words and cause Gemini TTS to slur).
   5. **Narration stands alone**: a line that only makes sense with the picture names what the picture shows.
   6. **Thai first, never translated**: the research is often in English, so Preaw takes the idea from the source and says it the way a Thai friend would at a table, never the source sentence word for word. Signs of a translated line: passive "ถูก…โดย…", "มันเป็น…ที่…", "ทำการ…", "มีความ…", "ในการที่จะ…", "หนึ่งใน…ที่…ที่สุด", a chain of "การ…ของ…", a pronoun subject repeated in every sentence, and an English idiom carried over word for word. Before: "มันถูกใช้โดยชาวโรมันในการทำความสะอาดเสื้อผ้า". After: "ชาวโรมันเอามันมาซักผ้า".
 

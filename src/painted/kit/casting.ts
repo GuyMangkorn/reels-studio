@@ -1,5 +1,5 @@
 import {EXPRESSION_IDS, type ExpressionId} from './expressions';
-import {PEOPLE_INFO, PERSON_IDS, type PersonGroup, type PersonId} from './people';
+import {PEOPLE_INFO, PERSON_IDS, type PersonGroup, type PersonId, type SpokenName} from './people';
 import {ALL_POSE_IDS, type AnyPoseId} from './poses';
 import type {CastMember} from './shot-templates';
 import {OUTFIT_IDS, type OutfitId} from './wardrobe';
@@ -61,6 +61,28 @@ const GROUP_LABEL: Record<PersonGroup, string> = {'working-age': 'Working-age ad
 export const roleLabel = (id: PersonId): string => {
   const i = PEOPLE_INFO[id];
   return `${GROUP_LABEL[i.group]}, ${i.gender}, about ${i.age}`;
+};
+
+export type NameLang = 'th' | 'en';
+
+/**
+ * Picks one TTS-safe name from a compcard's 3-name pool (`th` for Thai-narrated channels, `en` for English-narrated channels).
+ * Pass a non-negative integer `seed` (e.g. episode number) for deterministic rotation across the 3 names,
+ * or omit `seed` to pick randomly.
+ */
+export const pickCharacterName = (id: PersonId, lang: NameLang, seed?: number): SpokenName => {
+  const pool = PEOPLE_INFO[id].names[lang];
+  const idx = seed === undefined ? Math.floor(Math.random() * pool.length) : ((Math.trunc(seed) % pool.length) + pool.length) % pool.length;
+  return pool[idx];
+};
+
+/** One-line Thai and English name pool strings for casting cards and catalog tables. */
+export const formatPersonNames = (id: PersonId): {th: string; en: string} => {
+  const {th, en} = PEOPLE_INFO[id].names;
+  return {
+    th: th.map((x) => x.thai).join(' · '),
+    en: en.map((x) => `${x.latin} (${x.thai})`).join(' · '),
+  };
 };
 
 /**

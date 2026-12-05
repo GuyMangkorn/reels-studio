@@ -22,6 +22,18 @@ import type {CastDef} from './cast';
 // - Seeds 710-890 are reserved for this library; give two figures of one plate different `seed` args if you draw one id twice.
 
 export type PersonGroup = 'working-age' | 'child' | 'teen' | 'older';
+export type SpokenName = {
+  /** Thai-script form used verbatim in Thai narration, Gemini TTS input and captions. */
+  thai: string;
+  /** Latin form used in English notes, speaker tags and scene sheets. */
+  latin: string;
+};
+export type PersonNames = {
+  /** 3 TTS-safe Thai names for Thai-narrated channels (docs/compcard-names.md). */
+  th: readonly [SpokenName, SpokenName, SpokenName];
+  /** 3 TTS-safe English names for English-narrated channels (`.latin` in EN TTS; `.thai` if ever cited in Thai). */
+  en: readonly [SpokenName, SpokenName, SpokenName];
+};
 export type PersonInfo = {
   group: PersonGroup;
   gender: 'female' | 'male';
@@ -29,6 +41,8 @@ export type PersonInfo = {
   age: number;
   /** One line for agents choosing a template: age group, gender, hair, outfit. */
   description: string;
+  /** Fixed per-compcard name pool (3 Thai + 3 English), vetted against Gemini TTS slurring and word collisions. */
+  names: PersonNames;
 };
 
 const person = (def: CastDef): CastDef => def;
@@ -118,24 +132,159 @@ export const PEOPLE = {
 export type PersonId = keyof typeof PEOPLE;
 export const PERSON_IDS = Object.keys(PEOPLE) as PersonId[];
 
+const n = (thai: string, latin: string): SpokenName => ({thai, latin});
+
 export const PEOPLE_INFO: Record<PersonId, PersonInfo> = {
-  'man-crop': {group: 'working-age', gender: 'male', age: 34, description: 'Working-age man, 1.76 m: short black crop, tan skin; grey-blue short-sleeve work shirt, dark trousers.'},
-  'man-parted': {group: 'working-age', gender: 'male', age: 42, description: 'Working-age man, 1.80 m: side-parted brown hair, pale skin; navy blazer over white shirt, dark trousers.'},
-  'man-spiky': {group: 'working-age', gender: 'male', age: 24, description: 'Young man, 1.72 m: messy spiky black hair, deep brown skin; rust jacket over cream tee, jeans, white sneakers.'},
-  'man-buzz': {group: 'working-age', gender: 'male', age: 38, description: 'Working-age man, 1.78 m, broad: buzz cut and full beard, medium-brown skin; olive tee, brown work apron, boots.'},
-  'woman-ponytail': {group: 'working-age', gender: 'female', age: 25, description: 'Young woman, 1.66 m: dark ponytail with red tie, pale skin; teal jacket over white top, dark trousers, white sneakers.'},
-  'woman-curly': {group: 'working-age', gender: 'female', age: 45, description: 'Middle-aged woman, 1.62 m: voluminous curly dark hair, deep brown skin; mustard blouse, plum skirt.'},
-  'woman-pixie': {group: 'working-age', gender: 'female', age: 38, description: 'Middle-aged woman, 1.60 m: chestnut pixie cut, round glasses; sage knit top, cream trousers.'},
-  'boy-school': {group: 'child', gender: 'male', age: 9, description: 'Schoolboy about 9, 1.30 m: black bowl cut; white short-sleeve shirt, navy vest and trousers, white shoes.'},
-  'girl-school': {group: 'child', gender: 'female', age: 8, description: 'Schoolgirl about 8, 1.24 m: black pigtails with red ties; white blouse, navy vest and pleated skirt.'},
-  'man-elder': {group: 'older', gender: 'male', age: 72, description: 'Older man, 1.64 m: bald crown with grey side hair, grey moustache, age lines; brown cardigan over tan shirt.'},
-  'woman-elder': {group: 'older', gender: 'female', age: 70, description: 'Older woman, 1.52 m: short white permed hair, glasses, age lines; lavender cardigan, grey skirt.'},
-  'woman-long': {group: 'working-age', gender: 'female', age: 28, description: 'Young woman, 1.64 m: long straight black hair past the shoulders, light tan skin; blush long-sleeve blouse, navy skirt.'},
-  'woman-bob': {group: 'working-age', gender: 'female', age: 21, description: 'Young woman (student age), 1.58 m: black chin-length bob, fair skin; coral cardigan over white top, slate trousers, white sneakers.'},
-  'man-shaved': {group: 'working-age', gender: 'male', age: 52, description: 'Middle-aged man, 1.74 m, broad: clean-shaved head, round glasses, medium skin; teal polo, khaki trousers.'},
-  'woman-blonde': {group: 'working-age', gender: 'female', age: 30, description: 'Working-age woman, 1.68 m: long straight blonde hair, fair skin, blue eyes; denim jacket over white top, black trousers, tan boots.'},
-  'man-ginger': {group: 'working-age', gender: 'male', age: 29, description: 'Young man, 1.83 m, tall: short red crop, clean-shaven, pale skin, green eyes; forest-green long-sleeve top, blue jeans, white sneakers.'},
-  'woman-tied': {group: 'working-age', gender: 'female', age: 33, description: 'Working-age woman, 1.55 m: black hair tied back in a bun, warm brown skin; maroon long-sleeve blouse, charcoal skirt.'},
-  'boy-m2': {group: 'teen', gender: 'male', age: 14, description: 'Teen boy about 14 (Mattayom 2), 1.58 m, thin: black bowl cut; white short-sleeve shirt, navy vest and trousers, white shoes.'},
-  'girl-m2': {group: 'teen', gender: 'female', age: 14, description: 'Teen girl about 14 (Mattayom 2), 1.55 m: black ponytail with navy tie; white blouse, navy vest and pleated skirt.'},
+  'man-crop': {
+    group: 'working-age', gender: 'male', age: 34,
+    description: 'Working-age man, 1.76 m: short black crop, tan skin; grey-blue short-sleeve work shirt, dark trousers.',
+    names: {
+      th: [n('เต้', 'Tae'), n('ตั้ม', 'Tum'), n('โปเต้', 'Pote')],
+      en: [n('มาร์ติน', 'Martin'), n('ลูคัส', 'Lucas'), n('คาร์ลอส', 'Carlos')],
+    },
+  },
+  'man-parted': {
+    group: 'working-age', gender: 'male', age: 42,
+    description: 'Working-age man, 1.80 m: side-parted brown hair, pale skin; navy blazer over white shirt, dark trousers.',
+    names: {
+      th: [n('ต้อม', 'Tom'), n('โต้ง', 'Tong'), n('จิมมี่', 'Jimmi')],
+      en: [n('วินเซนต์', 'Vincent'), n('ไซมอน', 'Simon'), n('ริชาร์ด', 'Richard')],
+    },
+  },
+  'man-spiky': {
+    group: 'working-age', gender: 'male', age: 24,
+    description: 'Young man, 1.72 m: messy spiky black hair, deep brown skin; rust jacket over cream tee, jeans, white sneakers.',
+    names: {
+      th: [n('ตูน', 'Toon'), n('บาส', 'Bas'), n('นาโน', 'Nano')],
+      en: [n('ดีแลน', 'Dylan'), n('ไทเลอร์', 'Tyler'), n('นาธาน', 'Nathan')],
+    },
+  },
+  'man-buzz': {
+    group: 'working-age', gender: 'male', age: 38,
+    description: 'Working-age man, 1.78 m, broad: buzz cut and full beard, medium-brown skin; olive tee, brown work apron, boots.',
+    names: {
+      th: [n('ป๊อก', 'Pok'), n('จัมโบ้', 'Jambo'), n('ร็อกกี้', 'Rokki')],
+      en: [n('มาร์คัส', 'Marcus'), n('บรูโน่', 'Bruno'), n('เทรเวอร์', 'Trevor')],
+    },
+  },
+  'woman-ponytail': {
+    group: 'working-age', gender: 'female', age: 25,
+    description: 'Young woman, 1.66 m: dark ponytail with red tie, pale skin; teal jacket over white top, dark trousers, white sneakers.',
+    names: {
+      th: [n('มิว', 'Mew'), n('ปูเป้', 'Pupe'), n('แพรวา', 'Phraewa')],
+      en: [n('เมแกน', 'Megan'), n('โคลอี้', 'Chloe'), n('ราเชล', 'Rachel')],
+    },
+  },
+  'woman-curly': {
+    group: 'working-age', gender: 'female', age: 45,
+    description: 'Middle-aged woman, 1.62 m: voluminous curly dark hair, deep brown skin; mustard blouse, plum skirt.',
+    names: {
+      th: [n('จุ๋ม', 'Chum'), n('ชมพู่', 'Chomphu'), n('ลูกเกด', 'Lukket')],
+      en: [n('เบรนด้า', 'Brenda'), n('แซนดร้า', 'Sandra'), n('โมนิก้า', 'Monica')],
+    },
+  },
+  'woman-pixie': {
+    group: 'working-age', gender: 'female', age: 38,
+    description: 'Middle-aged woman, 1.60 m: chestnut pixie cut, round glasses; sage knit top, cream trousers.',
+    names: {
+      th: [n('เปิ้ล', 'Poen'), n('ใบเตย', 'Baitoei'), n('มะปราง', 'Maprang')],
+      en: [n('คลาร่า', 'Clara'), n('แฮนน่า', 'Hannah'), n('นาเดีย', 'Nadia')],
+    },
+  },
+  'boy-school': {
+    group: 'child', gender: 'male', age: 9,
+    description: 'Schoolboy about 9, 1.30 m: black bowl cut; white short-sleeve shirt, navy vest and trousers, white shoes.',
+    names: {
+      th: [n('ปันปัน', 'Panpan'), n('จีโน่', 'Gino'), n('ข้าวปั้น', 'Khaopan')],
+      en: [n('โทบี้', 'Toby'), n('ริกกี้', 'Ricky'), n('โคดี้', 'Cody')],
+    },
+  },
+  'girl-school': {
+    group: 'child', gender: 'female', age: 8,
+    description: 'Schoolgirl about 8, 1.24 m: black pigtails with red ties; white blouse, navy vest and pleated skirt.',
+    names: {
+      th: [n('มิลิน', 'Milin'), n('ตังเม', 'Tangme'), n('ขนมผิง', 'Khanomphing')],
+      en: [n('ลูซี่', 'Lucy'), n('เบลล่า', 'Bella'), n('เอมิลี่', 'Emily')],
+    },
+  },
+  'man-elder': {
+    group: 'older', gender: 'male', age: 72,
+    description: 'Older man, 1.64 m: bald crown with grey side hair, grey moustache, age lines; brown cardigan over tan shirt.',
+    names: {
+      th: [n('ต๋อย', 'Toi'), n('บุญชู', 'Bunchu'), n('สำรวย', 'Samruai')],
+      en: [n('อาร์เธอร์', 'Arthur'), n('วอลเตอร์', 'Walter'), n('แฮโรลด์', 'Harold')],
+    },
+  },
+  'woman-elder': {
+    group: 'older', gender: 'female', age: 70,
+    description: 'Older woman, 1.52 m: short white permed hair, glasses, age lines; lavender cardigan, grey skirt.',
+    names: {
+      th: [n('ติ๋ม', 'Tim'), n('แหวว', 'Waew'), n('ลำดวน', 'Lamduan')],
+      en: [n('มาร์ธา', 'Martha'), n('โดโรธี', 'Dorothy'), n('เอเวลิน', 'Evelyn')],
+    },
+  },
+  'woman-long': {
+    group: 'working-age', gender: 'female', age: 28,
+    description: 'Young woman, 1.64 m: long straight black hair past the shoulders, light tan skin; blush long-sleeve blouse, navy skirt.',
+    names: {
+      th: [n('เจน', 'Chen'), n('ปริม', 'Prim'), n('สายไหม', 'Saimai')],
+      en: [n('โซเฟีย', 'Sophia'), n('ลอเรน', 'Lauren'), n('นาตาลี', 'Natalie')],
+    },
+  },
+  'woman-bob': {
+    group: 'working-age', gender: 'female', age: 21,
+    description: 'Young woman (student age), 1.58 m: black chin-length bob, fair skin; coral cardigan over white top, slate trousers, white sneakers.',
+    names: {
+      th: [n('เบล', 'Bel'), n('แพม', 'Phaem'), n('โมจิ', 'Moji')],
+      en: [n('จีน่า', 'Gina'), n('มอลลี่', 'Molly'), n('ลิเดีย', 'Lydia')],
+    },
+  },
+  'man-shaved': {
+    group: 'working-age', gender: 'male', age: 52,
+    description: 'Middle-aged man, 1.74 m, broad: clean-shaved head, round glasses, medium skin; teal polo, khaki trousers.',
+    names: {
+      th: [n('หนุ่ย', 'Nui'), n('ตุ้ย', 'Tui'), n('สมปอง', 'Sompong')],
+      en: [n('กอร์ดอน', 'Gordon'), n('ฮาวเวิร์ด', 'Howard'), n('เรย์มอนด์', 'Raymond')],
+    },
+  },
+  'woman-blonde': {
+    group: 'working-age', gender: 'female', age: 30,
+    description: 'Working-age woman, 1.68 m: long straight blonde hair, fair skin, blue eyes; denim jacket over white top, black trousers, tan boots.',
+    names: {
+      th: [n('เชอรี่', 'Choeri'), n('แองจี้', 'Aengji'), n('พิ้งกี้', 'Phingki')],
+      en: [n('เฟรย่า', 'Freya'), n('คามิลล่า', 'Camila'), n('ฟิโอน่า', 'Fiona')],
+    },
+  },
+  'man-ginger': {
+    group: 'working-age', gender: 'male', age: 29,
+    description: 'Young man, 1.83 m, tall: short red crop, clean-shaven, pale skin, green eyes; forest-green long-sleeve top, blue jeans, white sneakers.',
+    names: {
+      th: [n('เคน', 'Ken'), n('พีท', 'Pete'), n('เจเจ', 'Jeje')],
+      en: [n('คอนเนอร์', 'Connor'), n('โรแนน', 'Ronan'), n('โลแกน', 'Logan')],
+    },
+  },
+  'woman-tied': {
+    group: 'working-age', gender: 'female', age: 33,
+    description: 'Working-age woman, 1.55 m: black hair tied back in a bun, warm brown skin; maroon long-sleeve blouse, charcoal skirt.',
+    names: {
+      th: [n('ปุ๊ก', 'Puk'), n('จิ๊บ', 'Chip'), n('ลูกตาล', 'Luktan')],
+      en: [n('วาเนสซ่า', 'Vanessa'), n('รีเบคก้า', 'Rebecca'), n('อแมนด้า', 'Amanda')],
+    },
+  },
+  'boy-m2': {
+    group: 'teen', gender: 'male', age: 14,
+    description: 'Teen boy about 14 (Mattayom 2), 1.58 m, thin: black bowl cut; white short-sleeve shirt, navy vest and trousers, white shoes.',
+    names: {
+      th: [n('ภีม', 'Phim'), n('นัท', 'Nat'), n('อั่งเปา', 'Angpao')],
+      en: [n('โนแลน', 'Nolan'), n('เควิน', 'Kevin'), n('เจคอบ', 'Jacob')],
+    },
+  },
+  'girl-m2': {
+    group: 'teen', gender: 'female', age: 14,
+    description: 'Teen girl about 14 (Mattayom 2), 1.55 m: black ponytail with navy tie; white blouse, navy vest and pleated skirt.',
+    names: {
+      th: [n('นุ่น', 'Nun'), n('แบมแบม', 'Bambam'), n('ข้าวหอม', 'Khaohom')],
+      en: [n('ไลล่า', 'Layla'), n('เทสซ่า', 'Tessa'), n('สเตลล่า', 'Stella')],
+    },
+  },
 };
