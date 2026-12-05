@@ -1,6 +1,6 @@
 ---
 name: render
-description: "Video and still renders: render.mjs scene by scene, the stage order draft cut → final (the delivery render itself), review renders through the scene cache, stills on one Chrome. Use before any video render, review clip, range check or still (render, ทำคลิป)."
+description: "Video and still renders (Film, Boss, Editor, Cover): render.mjs scene by scene, stage order draft cut → final, review renders through the scene cache, stills on one Chrome. Use ONLY in a pass that will actually run render.mjs, stills.mjs, or clips.mjs (render, ทำคลิป). Do NOT use for text/script/code-only passes that do not render, or when the coordinator is delegating a render to a role agent."
 ---
 
 # Render

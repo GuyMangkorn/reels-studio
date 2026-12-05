@@ -1,6 +1,6 @@
 ---
 name: codex
-description: "Offload heavy coding, build and log-reading work to Codex (`codex exec`) from Claude Code: model and effort, sandbox, isolated worktrees, completion notice, live log tail and the usage-limit fallback. Use when the user asks to send a task to Codex or to save Claude quota."
+description: "Offload heavy coding, build and log-reading work to Codex (`codex exec`) from Claude Code: model and effort, sandbox, isolated worktrees, completion notice, live log tail and usage-limit fallback. Use ONLY when about to invoke `codex exec` because the user asked to offload to Codex or save Claude quota. Do NOT use for ordinary tasks that stay in the current agent."
 ---
 
 # Codex offload

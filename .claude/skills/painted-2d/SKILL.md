@@ -1,6 +1,6 @@
 ---
 name: painted-2d
-description: Paint hand-made 2D animation (watercolour washes, boiling ink lines) with p5.brush inside Remotion, as a pure function of the frame. Use when the delivery record's visual engine is Painted 2D (p5.brush) or a mix that includes it, or when the user asks for a painted / watercolour / ink / p5 / "ภาพวาดสีน้ำ" / "ลายเส้นมือ" look. Covers the BrushCanvas contract, seeding, art direction, the brush character rig, the review loop and known gotchas.
+description: "Hand-made 2D watercolour/ink animation with p5.brush inside Remotion (Film, Boss, Editor): BrushCanvas contract, seeding, art direction, brush character rig, review loop and gotchas. Use ONLY when writing/editing Painted 2D code or diagnosing painted frame look/stroke/wash defects (ภาพวาดสีน้ำ, ลายเส้นมือ). Do NOT use for script, fact-check, sound, cover, publishing, or when the coordinator is delegating Painted 2D work to Film/Boss/Editor."
 ---
 
 # Painted 2D (p5.brush in Remotion)

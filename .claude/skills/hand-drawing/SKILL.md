@@ -1,6 +1,6 @@
 ---
 name: hand-drawing
-description: Hands and arm-to-hand rigging without flipped thumbs or swapped arms: character side vs screen side, universal thumb rule, palm/back face table, 3D five-finger vs mitten scale, gesture/POV/close-shot kits, and arm-to-wrist rigging rules. Use when drawing, posing, reviewing or fixing any hand, gesture or wrist/arm attachment (มือ, นิ้วโป้ง, แบมือ, หลังมือ, แขนหลุด).
+description: "Hands and arm-to-hand rigging without flipped thumbs or swapped arms (Film, Boss, Editor): character vs screen side, universal thumb rule, palm/back face table, 3D five-finger vs mitten scale, gesture/POV/close-shot kits, and arm-to-wrist rigging. Use ONLY when drawing, posing, rigging, or fixing a visible hand, gesture, grip, POV hand, or wrist/arm attachment (มือ, นิ้วโป้ง, แบมือ, หลังมือ, แขนหลุด). Do NOT use for wide shots without hand detail, unchanged kit poses with relaxed hanging arms, text-only passes, or when the coordinator is delegating."
 ---
 
 # Hand drawing

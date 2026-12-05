@@ -1,6 +1,6 @@
 ---
 name: sound-generation
-description: "Sound effects, ambience and music from the local audio-studio MCP, filed into the shared sound library. Use when making the sound for a cue, when checking whether a library sound fits a cue, or when processing or filing generated audio."
+description: "Sound effects, ambience and music from the local audio-studio MCP, filed into the shared sound library (Ton role). Use ONLY inside Ton passes generating, vetting, processing or filing audio and writing the cue sheet. Do NOT use when writing script/scene-sheet sound notes (Preaw/Film), mixing an existing cue sheet (Editor), or when the coordinator is delegating to Ton."
 ---
 
 # Sound generation

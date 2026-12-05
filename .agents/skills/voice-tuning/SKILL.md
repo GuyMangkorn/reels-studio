@@ -1,6 +1,6 @@
 ---
 name: voice-tuning
-description: "Thai character voices from the two Edge TTS voices (Premwadee, Niwat): child, elderly and alternate-adult registers, per-line rate, and short-line generation. Use when a line needs a voice other than the narrator, a rate other than the default, or a separately generated short line."
+description: "Thai character voices from Edge TTS (Premwadee, Niwat; Editor voice lock): child, elderly and alternate-adult registers, per-line rate, short-line generation. Use ONLY during voice lock when a line needs a non-narrator register, custom rate, or separate short-line generation. Do NOT use for default narrator lines, during scriptwriting, or when the coordinator is delegating voice lock to Editor."
 ---
 
 # Voice tuning

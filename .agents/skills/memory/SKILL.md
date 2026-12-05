@@ -1,6 +1,6 @@
 ---
 name: memory
-description: "Shared memory in docs/memory/: one Git-tracked file per durable fact, read by every harness. Use when the user says to remember, forget or stop re-asking something (จำไว้, อย่าลืม, ต่อไปให้...), corrects how you work, gives an approval or a standing preference, or when a task may depend on one given earlier."
+description: "Shared memory in docs/memory/: one Git-tracked file per durable fact, read by every harness. Use ONLY when the user asks to remember, forget or stop re-asking something (จำไว้, อย่าลืม, ต่อไปให้...), corrects how you work, gives a standing preference, or when starting a task whose area matches an entry in docs/memory/README.md. Do NOT use on routine mid-task steps unrelated to user preferences."
 ---
 
 # Memory
