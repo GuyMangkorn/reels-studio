@@ -147,6 +147,11 @@ Choose a clock in the schema: composition-global captions use `sceneStartFrame +
 
 `createTikTokStyleCaptions()` groups existing timestamped tokens; it does not discover Thai word boundaries. Highlighting individual words requires reviewed word timings. Export SRT from a Node helper under `scripts/`, while the composition renders the same cue data. Keep committed cue JSON separate from ignored audio. Continue using the existing RMS amplitude JSON for `mouthAt`; adding captions does not change lip-flap sampling.
 
+**Keyword highlight and pop (`existing-integrated`, [Subtitles.tsx](../src/scenes/Subtitles.tsx), [UT19](user-taste.md#ut-subtitle-pop)):** for every new Short/Reel and waiting episode, highlight 1–2 key words per caption (numbers, danger, hooks, twists—never every word) without breaking plain-text cues:
+- **Level 1 (markup + card-entry pop):** wrap keywords in `*accent*` (gold `#FFD166`) or `**danger**` (coral `#FF5A5F`) inside `subtitle` / `subtitleCues[].text`. Highlighted spans punch `1.0 → popScale → 1.04` over 9 frames (`zIndex: 2`; brief ~0.1 s peak overlap with adjacent glyphs is expected).
+- **Level 2 (word-synced pop / karaoke):** supply optional `words: readonly SubtitleWord[]` (`{text, atSec, emphasis?: 'accent' | 'danger'}` in cue-local seconds; end a word with `\n` for a line break) on `SubtitleCue`. `SceneRenderer` passes `cueFrame` and `words` via `subtitleCueAt` (`timeline.ts`).
+- **`CaptionStyle` options (`types.ts`, `media.ts`):** `highlightColor` (default `#FFD166`), `dangerColor` (default `#FF5A5F`), `popScale` (`1..1.5`, default `1.16`; `1` disables pop), `karaoke` (`false` = Hormozi full-brightness pop; `true` = Ali Abdaal 45% dim for unspoken words).
+
 ## 8. Scene transitions: transitions
 
 Use [TransitionSeries](https://www.remotion.dev/docs/transitions/transitionseries), `linearTiming` / `springTiming` and presentations such as `fade()` or `wipe()` when the scene handoff calls for them. A hard cut remains a valid shot boundary.
