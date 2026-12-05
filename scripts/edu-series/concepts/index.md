@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C214**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C220**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -174,5 +174,11 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C211 | ทำไมแอร์ออฟฟิศหนาวจนต้องห่มผ้า: สงครามแย่งรีโมท (CAT01) | picked | EDU-EP60-SHORT | R36 | [C211.md](C211.md) |
 | C212 | ทำไมหมุนรอบไม้กวาดสิบรอบ แล้ววิ่งไม่ตรง: กีฬาสี ครูพละปะทะเด็กบัลเลต์ (CAT01) | picked | EDU-EP61-SHORT | R36 | [C212.md](C212.md) |
 | C213 | ทำไมยุงกัดแต่ลุง: "เลือดหวาน" ไม่มีจริง (wild card) (CAT01) | pitched | - | R36 | [C213.md](C213.md) |
+| C214 | แปรงข้างบันไดเลื่อน ไม่ได้มีไว้ขัดรองเท้า: เด็กมหาลัยปะทะลุงยาม BTS (CAT01) | picked | EDU-EP67-SHORT | R37 | [C214.md](C214.md) |
+| C215 | ทำไมเข้ายิมวันแรกไม่ปวด แต่วันที่สองนั่งชักโครกไม่ลง: ป๋องปะทะเจ๊หมวยแอโรบิก (CAT01) | picked | EDU-EP63-SHORT | R37 | [C215.md](C215.md) |
+| C216 | ทำไมหมอผ่าตัดใส่ชุดสีเขียว: โรงพยาบาลสีขาวที่ห้องผ่าตัดมีผี (CAT01) | picked | EDU-EP64-SHORT | R37 | [C216.md](C216.md) |
+| C217 | ทำไมใส่ถุงมือกดจอมือถือไม่ติด แต่ไส้กรอกกดได้: ไรเดอร์กลางฝน (CAT01) | picked | EDU-EP65-SHORT | R37 | [C217.md](C217.md) |
+| C218 | หม้อหุงข้าวรุ่นยายไม่มีชิปสักตัว แต่รู้ว่าข้าวสุก: หม้ออัจฉริยะปะทะหม้อยาย (CAT01) | pitched | - | R37 | [C218.md](C218.md) |
+| C219 | QR ร้านป้าโดนหมากัดแหว่ง แต่ยังสแกนจ่ายเงินได้ (wild card) (CAT01) | picked | EDU-EP66-SHORT | R37 | [C219.md](C219.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
