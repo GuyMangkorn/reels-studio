@@ -1,4 +1,6 @@
 node_modules
+# Claude Code worktrees inside the main checkout (each a full copy of the repo, with its own out/ and node_modules)
+.claude/worktrees/
 .remotion/
 out/
 .DS_Store

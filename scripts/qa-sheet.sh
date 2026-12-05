@@ -13,7 +13,7 @@ while [ $# -gt 0 ]; do
     *) break ;;
   esac
 done
-[ $# -gt 0 ] || { echo "usage: $0 OUT.png [--cols N] [--width PX] FRAME.png..." >&2; exit 2; }
+[ $# -gt 0 ] || { echo "usage: $0 OUT.png [--cols N] [--width PX] [--landscape] FRAME.png...   (4 columns, 270 px 9:16 tiles; one frame = plain downscale)" >&2; exit 2; }
 n=$#
 [ "$n" -lt "$cols" ] && cols=$n
 rows=$(( (n + cols - 1) / cols ))
