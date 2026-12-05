@@ -151,6 +151,7 @@ Choose a clock in the schema: composition-global captions use `sceneStartFrame +
 - **Level 1 (markup + card-entry pop):** wrap keywords in `*accent*` (gold `#FFD166`) or `**danger**` (coral `#FF5A5F`) inside `subtitle` / `subtitleCues[].text`. Highlighted spans punch `1.0 → popScale → 1.04` over 9 frames (`zIndex: 2`; brief ~0.1 s peak overlap with adjacent glyphs is expected).
 - **Level 2 (word-synced pop / karaoke):** supply optional `words: readonly SubtitleWord[]` (`{text, atSec, emphasis?: 'accent' | 'danger'}` in cue-local seconds; end a word with `\n` for a line break) on `SubtitleCue`. `SceneRenderer` passes `cueFrame` and `words` via `subtitleCueAt` (`timeline.ts`).
 - **`CaptionStyle` options (`types.ts`, `media.ts`):** `highlightColor` (default `#FFD166`), `dangerColor` (default `#FF5A5F`), `popScale` (`1..1.5`, default `1.16`; `1` disables pop), `karaoke` (`false` = Hormozi full-brightness pop; `true` = Ali Abdaal 45% dim for unspoken words).
+- **Chunking & font size for Shorts/Reels:** keep portrait base size at `scale: 1.4` (71.4 px, inside the 60–75 px sweet spot; popped words hit ~83–87 px). Chunk into **1–2 short lines of 3–5 Thai words (~14–18 base chars/line, 1.2–2.2 s per card)** split at natural phrase pauses, never 3 lines or single-word rapid-fire over animation. Run `node scripts/caption-breaks.mjs <cue JSON> --scale <scale>` (strips `*...*` markup before Thai word segmentation and scales the per-line base-char limit automatically, e.g. 18 at `scale 1.4`).
 
 ## 8. Scene transitions: transitions
 
