@@ -5,7 +5,7 @@ at the right file instead of searching for it (lookup audit, 5 Dec 2026).
   python3 -I scripts/where.py <episode>      e.g. EP62, ep62, EDU-EP62, EDU-EP62-SHORT, NAT-EP02
 
 Prints, for each matching record folder (EP01 matches both EDU and NAT): the record files and the task's Now line, each
-deliverable folder's key files, the usage comment of each render-*.sh there, the episode's entry in docs/context-map-episodes.md (line range), its code folders,
+deliverable folder's key files, the usage comment of each render-*.sh there, the episode's card in docs/context-map-episodes.md (line range and its bullets), its code folders,
 cover sources, tests, and per deliverable the store renders and the publish folder. Paths only; read what you need
 with sed -n. Exit 2 when nothing matches.
 """
@@ -69,7 +69,8 @@ def submap(p, n):
     for k, i in enumerate(heads):
         if pat.search(lines[i]):
             end = heads[k + 1] if k + 1 < len(heads) else len(lines)
-            return f'docs/context-map-episodes.md:{i + 1}-{end}  {lines[i][3:][:90]}'
+            card = [f'     {l[2:][:300]}' for l in lines[i + 1:end] if l.startswith('- ')][:6]
+            return '\n'.join([f'docs/context-map-episodes.md:{i + 1}-{end}  {lines[i][3:][:90]}'] + card)
     hits = []
     for f in ('docs/context-map-episodes.md', 'docs/context-map.md'):
         hits += [f'{f}:{i + 1}' for i, l in enumerate(open(os.path.join(ROOT, f), encoding='utf-8')) if pat.search(l)][:3]

@@ -6,7 +6,7 @@
 
 **Keep it current:** a change that adds, moves or removes a doc, script, source module, skill, test or composition updates the matching entry in the same commit. `python3 -I scripts/context-map.py` (also run by `npm test`) fails on a dead link or anchor and on a new module that no entry mentions. Paths on an unmerged branch go on a `- Pending` line as code spans; turn them into links once they land.
 
-Episode-specific files are in the [episodes map](context-map-episodes.md); this file holds the shared topics.
+Each episode has a short card (its folders and the files outside them) in the [episodes map](context-map-episodes.md); this file holds the shared topics.
 
 ## Characters and cast
 
@@ -325,7 +325,7 @@ Episode-specific files are in the [episodes map](context-map-episodes.md); this 
 
 **Read when:** working on one episode. Episode entries live in their own file, one `## <ID>` heading per episode: [context-map-episodes.md](context-map-episodes.md).
 
-`grep -n '^## ' docs/context-map-episodes.md | cut -c1-80` lists episodes; `sed -n '/^## EDU-EP26/,/^## /p' docs/context-map-episodes.md` prints one.
+`python3 -I scripts/where.py EP62` prints one episode's card; `grep -n '^## ' docs/context-map-episodes.md | cut -c1-80` lists episodes.
 
 ## Not mapped on purpose
 
