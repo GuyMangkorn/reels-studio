@@ -1,11 +1,11 @@
 ---
 name: painted-palette-60-30-10
-description: "Film uses 60-30-10 Deep Rich + Luminous (1) and Teal & Golden Split (3) p5 palettes from the next EP onward, including unstarted concept EPs (user, 5 Dec 2026)"
+description: "Film uses 60-30-10 Deep Rich + Luminous (1), Warm Cream Editorial (2) and Teal & Golden Split (3) p5 palettes from the next EP onward, including unstarted concept EPs (user, 5 Dec 2026)"
 type: project
 updated: 2026-12-05
 ---
 
-After comparing 100% p5 lighting and 60-30-10 color palettes, the user picked **Palette 1 (Deep Rich + Luminous)** and **Palette 3 (Teal & Golden Split)** as the new default color/lighting direction for Film: "ผมชอบ 1 3 นะ ... เอาอันนี้เข้าไปใช้ตั้งแต่ ep หน้า รวมถึง ep ที่มี concept แล้วแต่ยังไม่เริ่มทำด้วย". Full specification recorded in [docs/user-taste.md](../user-taste.md#ut-palette-60-30-10) (`UT18`).
+After comparing 100% p5 lighting and 60-30-10 color palettes, the user picked **Palette 1 (Deep Rich + Luminous)**, **Palette 2 (Warm Cream Editorial)**, and **Palette 3 (Teal & Golden Split)** as the default color/lighting direction for Film (originally 1 and 3, then added Warm Cream Editorial the same day: "เราเพิ่ม Warm Cream Editorial ลงไปใน 60/30/10 ของเราด้วยนะเผื่อใช้เล่าได้กับบางส่วนได้ดี"). Full specification recorded in [docs/user-taste.md](../user-taste.md#ut-palette-60-30-10) (`UT18`).
 
 **Why:** To make painted 2.5D/3D frames more vibrant, sticky and comfortable to watch on mobile feeds (strong 60-30-10 figure-ground contrast and warm-cool lighting) while staying on the existing 100% p5 engine.
 

@@ -6,7 +6,7 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 
 ## How a new round is filed
 
-1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C220**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
+1. Preaw writes one file per concept, `C61.md` onward (next free ID: **C224**), with the pitch (its Thai [mini script](../../../docs/delivery-workflow.md#mini-script) right under the opening line) and the [ER08](../../../channels/edu/script.md) pitch check, inside the round's picked [category](../../../channels/edu/categories.md#category-pick), and adds a row here with status `pitched` and the round ID (`R11`, ...).
 2. Film adds a `## Film annotation (W0.2)` section to each concept file of the round.
 3. After the user picks, the coordinator sets each row: `picked` (with the episode ID), `dropped`, or leaves `pitched`. Write the round's pick note (user's words, date) in `../delivery.md`.
 4. When the episode is published, set the row to `made`.
@@ -180,5 +180,9 @@ One row per concept the channel has made. Each concept has its own file `C<nn>.m
 | C217 | ทำไมใส่ถุงมือกดจอมือถือไม่ติด แต่ไส้กรอกกดได้: ไรเดอร์กลางฝน (CAT01) | picked | EDU-EP65-SHORT | R37 | [C217.md](C217.md) |
 | C218 | หม้อหุงข้าวรุ่นยายไม่มีชิปสักตัว แต่รู้ว่าข้าวสุก: หม้ออัจฉริยะปะทะหม้อยาย (CAT01) | pitched | - | R37 | [C218.md](C218.md) |
 | C219 | QR ร้านป้าโดนหมากัดแหว่ง แต่ยังสแกนจ่ายเงินได้ (wild card) (CAT01) | picked | EDU-EP66-SHORT | R37 | [C219.md](C219.md) |
+| C220 | ระบบภูมิคุ้มกันไม่รู้ว่าคุณมีลูกตา และถ้ามันรู้คุณจะตาบอดทันที (CAT01) | pitched | - | R38 | [C220.md](C220.md) |
+| C221 | จ้องหน้าตัวเองในกระจกห้องมืดแค่ 1 นาที ทำไมหน้าเริ่มกลายร่างเป็นปีศาจ (CAT04) | pitched | - | R38 | [C221.md](C221.md) |
+| C222 | ถ้าคุณถูกขังในห้องที่เงียบที่สุดในโลก 45 นาที สมองคุณจะเริ่มหลอนอะไรบ้าง (CAT01/CAT03) | pitched | - | R38 | [C222.md](C222.md) |
+| C223 | ตึกระฟ้า 59 ชั้นกลางนิวยอร์กที่เกือบถล่มใส่คนทั้งเมือง แต่รอดเพราะนักศึกษาคนเดียวโทรไปถามการบ้าน (CAT05/CAT02) | pitched | - | R38 | [C223.md](C223.md) |
 
 Pitch lessons from past rounds: [lessons.md](lessons.md). Long-list ideas kept for later rounds: [long-list.md](long-list.md).
