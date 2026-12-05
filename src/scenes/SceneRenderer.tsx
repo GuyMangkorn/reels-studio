@@ -6,7 +6,7 @@ import {Background} from '../assets/Background';
 import {SceneProp} from '../assets/Props';
 import {Character, Cat, Dog, type PoseName} from '../rig';
 import {Subtitles} from './Subtitles';
-import {actorIdentity, actorPoseTrack, actorPosition, layoutActor, layoutSceneProp, pictureMoveAt, poseAt, propVisibleAt, sceneFrames, subtitleAt, validateTimeline} from './timeline';
+import {actorIdentity, actorPoseTrack, actorPosition, layoutActor, layoutSceneProp, pictureMoveAt, poseAt, propVisibleAt, sceneFrames, subtitleCueAt, validateTimeline} from './timeline';
 import {layoutWorldActor, layoutWorldProp, orthographicViewAt, worldPositionAt, worldPropPositionAt} from './projection';
 import {mouthAt} from '../rig/drivers';
 import {DEFAULT_LOOP_BLEND_FRAMES, endingState, loopBlendOpacity, type Ending, type EndingOptions} from './endings';
@@ -129,7 +129,7 @@ const SceneView = ({scene, index, total, previous, start, narration, ending, end
       {scene.title && <div style={{fontFamily: 'Noto Sans Thai, sans-serif', fontSize: portrait ? 105 : 76, lineHeight: 1.13, fontWeight: 800, letterSpacing: -4, whiteSpace: 'pre-line', marginTop: 24}}>{scene.title}</div>}
       <div style={{width: 65, height: 7, borderRadius: 8, background: night ? '#ffdba4' : '#e5a08c', marginTop: 25}}/>
     </div>}
-    {(!entering || captionOpacity < 1) && <Subtitles text={subtitleAt(scene, sceneFrame, fps)} style={captionStyle} opacity={captionOpacity}/>}
+    {(!entering || captionOpacity < 1) && (() => { const cue = subtitleCueAt(scene, sceneFrame, fps); return <Subtitles text={cue.text} cueFrame={cue.cueFrame} words={cue.words} style={captionStyle} opacity={captionOpacity}/>; })()}
     {!entering && <div style={{position: 'absolute', bottom: portrait ? 53 : 24, left: width * .075, right: width * .075, display: 'flex', alignItems: 'center', gap: 12}}>
       {chrome.progressBar && Array.from({length: total}, (_, i) => <div key={i} style={{height: 4, flex: 1, borderRadius: 8, background: night ? '#ffffff25' : '#49445c20', overflow: 'hidden'}}><div style={{height: '100%', width: `${i < index ? 100 : i === index ? (frame + 1) / duration * 100 : 0}%`, background: night ? '#ffe0a8' : '#77718f'}}/></div>)}
       {!portrait && chrome.channelLabel !== false && <span lang="th" style={{fontSize: 19, color: ink, marginLeft: chrome.progressBar ? 12 : 'auto'}}>{chrome.channelLabel}</span>}
