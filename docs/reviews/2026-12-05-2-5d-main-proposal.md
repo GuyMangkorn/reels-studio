@@ -1,6 +1,6 @@
 # Proposal — 2.5D main, painted 3D accent
 
-Status: **applied (user, 5 Dec 2026; PR pending)** · 2026-12-05 · Film / Boss / Editor / coordinator · [DP01–DP04](../contributing.md#tools-and-document-improvements)
+Status: **applied (user, 5 Dec 2026; [PR #495](https://github.com/GuyMangkorn/reels-studio/pull/495))** · 2026-12-05 · Film / Boss / Editor / coordinator · [DP01–DP04](../contributing.md#tools-and-document-improvements)
 
 ## Decision summary
 
