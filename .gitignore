@@ -32,3 +32,5 @@ public/kit-plates/
 public/look-cards3d/
 # EEVEE shot videos (scripts/cards-blender.mjs; kept ones come from the asset store)
 public/blender/
+# EDU-EP62 cover source pictures: rebuilt from the built shots by scripts/edu-series/ep62/short/cover/render.sh plates
+public/covers/edu-ep62/

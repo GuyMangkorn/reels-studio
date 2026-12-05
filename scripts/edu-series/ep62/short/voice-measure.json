@@ -1,0 +1,904 @@
+{
+ "deliverable": "EDU-EP62-SHORT",
+ "script": "EDU-EP62-SCRIPT-R2",
+ "revision": "EDU-EP62-VOICE-R3",
+ "timingStatus": "audio-measured on the assembled x0.95 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\"; atempo 0.95 on the whole assembled track (RV pick, 2026-12-04); no script trim",
+ "casting": {
+  "NARR": "Kore, L01 L03 L05 L07 L08 L10 L11 L14 L15 L16 (one call, narr-t1), L19 (own short call, TTS text \"มาย, ใส่รองเท้าแตะ\", take t6)",
+  "MILD": "Leda, L02 L04 L06 L09 L13 L18",
+  "AUTO": "Puck, L12",
+  "KID": "Gemini Zephyr + child style, L17 (r2 take t2; R1 was Edge child-boy)"
+ },
+ "picks": {
+  "L02": "L02_Leda_t1",
+  "L04": "L04_Leda_t1",
+  "L06": "L06_Leda_t1",
+  "L09": "L09_Leda_t1",
+  "L12": "L12_Puck_t1",
+  "L13": "L13_Leda_t1",
+  "L17": "L17_Zephyr_t2",
+  "L18": "L18_Leda_t1",
+  "L19": "L19_Kore_t6"
+ },
+ "narratorTake": "narr-t1.wav (L01-L16); L19: L19_Kore_t6 (9 takes, r2/)",
+ "lineGainDb": {
+  "L01": 0.0,
+  "L02": -0.4,
+  "L03": 0.0,
+  "L04": 0.5,
+  "L05": 0.0,
+  "L06": 1.0,
+  "L07": 0.0,
+  "L08": 0.0,
+  "L09": -0.1,
+  "L10": 0.0,
+  "L11": 0.0,
+  "L12": 0.3,
+  "L13": 0.5,
+  "L14": 0.0,
+  "L15": 0.0,
+  "L16": 0.0,
+  "L17": 1.1,
+  "L18": 0.2,
+  "L19": 0.2
+ },
+ "track": {
+  "file": "public/narration/EDU-EP62-SHORT-narration-v3.wav",
+  "store": "projects/edu/EDU/voice/ep62/",
+  "build": "scripts/edu-series/ep62/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 0.95,
+  "gaps": {
+   "between lines (heard)": 0.27,
+   "end hold": 0.0
+  },
+  "innerPausesShortenedAtX100SourceSec": {
+   "L01": [
+    [
+     0.91,
+     0.43,
+     0.22
+    ]
+   ],
+   "L03": [
+    [
+     1.18,
+     0.34,
+     0.22
+    ]
+   ],
+   "L05": [
+    [
+     1.96,
+     0.44,
+     0.22
+    ]
+   ],
+   "L08": [
+    [
+     1.27,
+     0.37,
+     0.22
+    ],
+    [
+     2.27,
+     0.38,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     0.25,
+     0.43,
+     0.3
+    ]
+   ],
+   "L14": [
+    [
+     0.84,
+     0.34,
+     0.22
+    ]
+   ],
+   "L15": [
+    [
+     1.57,
+     0.55,
+     0.35
+    ],
+    [
+     3.03,
+     0.46,
+     0.35
+    ]
+   ],
+   "L16": [
+    [
+     1.31,
+     0.49,
+     0.22
+    ]
+   ],
+   "L18": [
+    [
+     0.43,
+     0.43,
+     0.3
+    ]
+   ]
+  },
+  "speechEndSec": 53.46,
+  "totalSec": 53.47,
+  "narratorSpeechSec": 29.15,
+  "characterSpeechSec": 18.24,
+  "samplePeak": 0.815,
+  "loudness": {
+   "integratedLUFS": -15.7,
+   "LRA": 2.0,
+   "truePeakDBFS": -1.8
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 4.12,
+  "characterSyllablesPerSec": 3.13,
+  "basis": "script syllable counts over line spans in the final x0.95 track (inner pauses included)"
+ },
+ "speakingShare": {
+  "characterShareOfSpeech": 0.385,
+  "method": "sum of line lengths, gaps excluded"
+ },
+ "firstCharacterLine": {
+  "line": "L02",
+  "startSec": 2.66
+ },
+ "lengthCheck": {
+  "totalSec": 53.47,
+  "target": "about 50-60 s",
+  "limit": "63.0 s",
+  "underLimit": true,
+  "note": "over limit accepted by the user at RV (2026-12-04)"
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.0,
+   "start": 0.03,
+   "end": 2.33,
+   "length": 2.3,
+   "pausesTrackSec": [
+    [
+     0.96,
+     1.19
+    ]
+   ]
+  },
+  "L02": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.5,
+   "start": 2.66,
+   "end": 4.5,
+   "length": 1.84,
+   "pausesTrackSec": [
+    [
+     2.78,
+     2.91
+    ],
+    [
+     3.08,
+     3.51
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.5,
+   "start": 4.84,
+   "end": 7.16,
+   "length": 2.32,
+   "pausesTrackSec": [
+    [
+     5.34,
+     5.44
+    ],
+    [
+     5.55,
+     5.64
+    ],
+    [
+     5.76,
+     5.87
+    ],
+    [
+     6.05,
+     6.28
+    ]
+   ]
+  },
+  "L04": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.7,
+   "start": 7.5,
+   "end": 10.23,
+   "length": 2.73,
+   "pausesTrackSec": [
+    [
+     8.78,
+     9.04
+    ],
+    [
+     9.35,
+     9.45
+    ],
+    [
+     9.55,
+     9.68
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "activeRmsDbX100": -15.0,
+   "start": 10.56,
+   "end": 15.25,
+   "length": 4.69,
+   "pausesTrackSec": [
+    [
+     11.54,
+     11.75
+    ],
+    [
+     12.6,
+     12.83
+    ],
+    [
+     13.42,
+     13.71
+    ],
+    [
+     13.8,
+     13.92
+    ]
+   ]
+  },
+  "L06": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.7,
+   "start": 15.58,
+   "end": 17.66,
+   "length": 2.08,
+   "pausesTrackSec": []
+  },
+  "L07": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.7,
+   "start": 18.0,
+   "end": 20.32,
+   "length": 2.32,
+   "pausesTrackSec": []
+  },
+  "L08": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.4,
+   "start": 20.66,
+   "end": 24.22,
+   "length": 3.56,
+   "pausesTrackSec": [
+    [
+     21.96,
+     22.19
+    ],
+    [
+     22.86,
+     23.09
+    ]
+   ]
+  },
+  "L09": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.6,
+   "start": 24.56,
+   "end": 26.7,
+   "length": 2.14,
+   "pausesTrackSec": [
+    [
+     24.79,
+     25.1
+    ],
+    [
+     25.83,
+     25.93
+    ]
+   ]
+  },
+  "L10": {
+   "who": "NARR",
+   "activeRmsDbX100": -14.0,
+   "start": 27.03,
+   "end": 29.5,
+   "length": 2.47,
+   "pausesTrackSec": []
+  },
+  "L11": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.8,
+   "start": 29.83,
+   "end": 31.26,
+   "length": 1.43,
+   "pausesTrackSec": [
+    [
+     30.89,
+     30.97
+    ]
+   ]
+  },
+  "L12": {
+   "who": "AUTO",
+   "activeRmsDbX100": -13.6,
+   "start": 31.6,
+   "end": 34.45,
+   "length": 2.85,
+   "pausesTrackSec": [
+    [
+     32.44,
+     32.75
+    ],
+    [
+     33.06,
+     33.15
+    ],
+    [
+     33.44,
+     33.77
+    ]
+   ]
+  },
+  "L13": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.7,
+   "start": 34.79,
+   "end": 37.3,
+   "length": 2.51,
+   "pausesTrackSec": [
+    [
+     35.39,
+     35.75
+    ]
+   ]
+  },
+  "L14": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.6,
+   "start": 37.63,
+   "end": 39.77,
+   "length": 2.14,
+   "pausesTrackSec": [
+    [
+     38.48,
+     38.72
+    ]
+   ]
+  },
+  "L15": {
+   "who": "NARR",
+   "activeRmsDbX100": -12.8,
+   "start": 40.1,
+   "end": 43.91,
+   "length": 3.81,
+   "pausesTrackSec": [
+    [
+     41.73,
+     42.09
+    ],
+    [
+     43.05,
+     43.42
+    ]
+   ]
+  },
+  "L16": {
+   "who": "NARR",
+   "activeRmsDbX100": -12.2,
+   "start": 44.24,
+   "end": 46.55,
+   "length": 2.31,
+   "pausesTrackSec": [
+    [
+     44.6,
+     44.76
+    ],
+    [
+     45.59,
+     45.82
+    ]
+   ]
+  },
+  "L17": {
+   "who": "KID",
+   "activeRmsDbX100": -13.7,
+   "start": 46.89,
+   "end": 49.17,
+   "length": 2.28,
+   "pausesTrackSec": [
+    [
+     47.33,
+     47.71
+    ],
+    [
+     48.05,
+     48.15
+    ]
+   ]
+  },
+  "L18": {
+   "who": "MILD",
+   "activeRmsDbX100": -13.7,
+   "start": 49.51,
+   "end": 51.32,
+   "length": 1.81,
+   "pausesTrackSec": [
+    [
+     49.93,
+     50.25
+    ]
+   ]
+  },
+  "L19": {
+   "who": "NARR",
+   "activeRmsDbX100": -13.6,
+   "start": 51.66,
+   "end": 53.46,
+   "length": 1.8,
+   "pausesTrackSec": [
+    [
+     52.12,
+     52.47
+    ],
+    [
+     53.08,
+     53.19
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "บันไดเลื่อน",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ทำไม",
+    "onsetSec": 1.26,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ขาวูบ",
+    "onsetSec": 1.56,
+    "match": 0.8
+   },
+   {
+    "line": "L02",
+    "word": "ว้าย",
+    "onsetSec": 2.69,
+    "match": 0.5
+   },
+   {
+    "line": "L02",
+    "word": "ใครผลัก",
+    "onsetSec": 3.69,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ไม่มีใคร",
+    "onsetSec": 4.95,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "บันได",
+    "onsetSec": 6.17,
+    "match": 0.8
+   },
+   {
+    "line": "L03",
+    "word": "นิ่งสนิท",
+    "onsetSec": 6.55,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ตัวล่าง",
+    "onsetSec": 7.5,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ไม่เซ",
+    "onsetSec": 8.27,
+    "match": 0.8
+   },
+   {
+    "line": "L04",
+    "word": "ดับแท้",
+    "onsetSec": 9.31,
+    "match": 1.0
+   }
+  ],
+  "B02": [
+   {
+    "line": "L05",
+    "word": "ขาวูบ",
+    "onsetSec": 10.56,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "มีชื่อ",
+    "onsetSec": 11.64,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ฝรั่ง",
+    "onsetSec": 12.71,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "บันไดเลื่อนเสีย",
+    "onsetSec": 14.11,
+    "match": 0.87
+   },
+   {
+    "line": "L06",
+    "word": "บันไดเสีย",
+    "onsetSec": 15.58,
+    "match": 0.78
+   },
+   {
+    "line": "L06",
+    "word": "ขาฉัน",
+    "onsetSec": 16.91,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L07",
+    "word": "นักวิจัย",
+    "onsetSec": 18.0,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "แท่นเลื่อน",
+    "onsetSec": 19.27,
+    "match": 0.8
+   },
+   {
+    "line": "L07",
+    "word": "ห้องแล็บ",
+    "onsetSec": 19.75,
+    "match": 0.75
+   },
+   {
+    "line": "L08",
+    "word": "แค่เดิน",
+    "onsetSec": 20.66,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "รอบสอง",
+    "onsetSec": 21.07,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ที่หยุด",
+    "onsetSec": 22.57,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "เซไป",
+    "onsetSec": 23.35,
+    "match": 0.5
+   },
+   {
+    "line": "L09",
+    "word": "เดี๋ยว",
+    "onsetSec": 24.56,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "เพิ่งลง",
+    "onsetSec": 25.27,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ที่วิ่ง",
+    "onsetSec": 26.03,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L10",
+    "word": "สมอง",
+    "onsetSec": 27.03,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "จูน",
+    "onsetSec": 27.6,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "ที่วิ่ง",
+    "onsetSec": 28.86,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ขาเลย",
+    "onsetSec": 29.83,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "โหมดออโต้",
+    "onsetSec": 30.42,
+    "match": 0.89
+   },
+   {
+    "line": "L12",
+    "word": "บันไดเลื่อน",
+    "onsetSec": 31.6,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "โน้มตัว",
+    "onsetSec": 32.57,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ก้าวไว",
+    "onsetSec": 33.42,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "มันดับ",
+    "onsetSec": 34.79,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "ตาฉัน",
+    "onsetSec": 35.57,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ต่อให้รู้",
+    "onsetSec": 37.63,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "มันหยุด",
+    "onsetSec": 38.13,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "เซอยู่ดี",
+    "onsetSec": 39.14,
+    "match": 0.75
+   },
+   {
+    "line": "L15",
+    "word": "ตัวเหมือน",
+    "onsetSec": 40.1,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "ไม่มีใครพา",
+    "onsetSec": 42.13,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "เลยวูบ",
+    "onsetSec": 43.12,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "เหมือนยก",
+    "onsetSec": 44.24,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "กล่อง",
+    "onsetSec": 44.59,
+    "match": 1.0
+   },
+   {
+    "line": "L16",
+    "word": "กล่องเปล่า",
+    "onsetSec": 45.87,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L17",
+    "word": "แม่",
+    "onsetSec": 46.89,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "พี่เขา",
+    "onsetSec": 47.43,
+    "match": 1.0
+   },
+   {
+    "line": "L17",
+    "word": "เต้น",
+    "onsetSec": 47.98,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "อุ๊ย",
+    "onsetSec": 49.51,
+    "match": 1.0
+   },
+   {
+    "line": "L18",
+    "word": "เชือก",
+    "onsetSec": 49.99,
+    "match": 0.8
+   },
+   {
+    "line": "L18",
+    "word": "หลุด",
+    "onsetSec": 50.88,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "มายด์",
+    "onsetSec": 51.66,
+    "match": 0.2
+   },
+   {
+    "line": "L19",
+    "word": "รองเท้า",
+    "onsetSec": 52.65,
+    "match": 1.0
+   },
+   {
+    "line": "L19",
+    "word": "แตะ",
+    "onsetSec": 52.97,
+    "match": 0.67
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "บันไดเลื่อนดับ แต่ทำไมขาวูบ",
+   "whisper": "บันไดเลื่อนดับแต่ทำไมขาววูบ",
+   "ratio": 0.98
+  },
+  "L02": {
+   "expected": "ว้าย เมื่อกี้ใครผลักเรา",
+   "whisper": "ไว้!เมื่อกี้ใครผลักเรา?",
+   "ratio": 0.93
+  },
+  "L03": {
+   "expected": "ไม่มีใครผลักหรอก บันไดนิ่งสนิท",
+   "whisper": "ไม่มีใครผลักหรอกมันได้นิ่งสนิท",
+   "ratio": 0.95
+  },
+  "L04": {
+   "expected": "ตัวล่างวิ่งยังไม่เซ ตัวนี้ดับแท้ ๆ",
+   "whisper": "ตัวล่างวิ่งยังไม่เสตัวนี้ดับแท้แท้",
+   "ratio": 0.92
+  },
+  "L05": {
+   "expected": "ขาวูบแบบนี้ มีชื่อจริง ๆ ฝรั่งเรียก อาการบันไดเลื่อนเสีย",
+   "whisper": "ขาวูบแบบนี้มีชื่อจริงๆฝรั่งเรียกอาการมันใดเลื่อนเสีย",
+   "ratio": 0.96
+  },
+  "L06": {
+   "expected": "บันไดเสีย ไม่ใช่ขาฉัน",
+   "whisper": "มันใดเสียไม่ใช่ขาฉัน",
+   "ratio": 0.9
+  },
+  "L07": {
+   "expected": "นักวิจัยให้คนเดินบนแท่นเลื่อนในห้องแล็บ",
+   "whisper": "นักวิจัยให้คนเดินบนแทนเลือดในห้องแลพ",
+   "ratio": 0.91
+  },
+  "L08": {
+   "expected": "แค่เดินรอบสองรอบ ขึ้นแท่นที่หยุด ตัวก็เซไปข้างหน้า",
+   "whisper": "แค่เดินรอบสองรอบขึ้นแทนที่หยุดตัวก็เสพไปข้างหน้า",
+   "ratio": 0.96
+  },
+  "L09": {
+   "expected": "เดี๋ยว ฉันเพิ่งลงจากตัวที่วิ่ง",
+   "whisper": "เดี๋ยวฉันเพิ่งลงจากตัวที่วิ่ง",
+   "ratio": 1.0
+  },
+  "L10": {
+   "expected": "สมองเพิ่งจูนท่าเดินตามบันไดที่วิ่ง",
+   "whisper": "สมองเพิ่งจูนท่าเดินตามบันไดที่วิ่ง",
+   "ratio": 1.0
+  },
+  "L11": {
+   "expected": "ขาเลยเข้าโหมดออโต้",
+   "whisper": "ขาเลยเข้าหมดออโต้",
+   "ratio": 0.97
+  },
+  "L12": {
+   "expected": "บันไดเลื่อน โน้มตัว ก้าวไว",
+   "whisper": "บันไดเลื่อนโน้มตัวก้าวไว",
+   "ratio": 1.0
+  },
+  "L13": {
+   "expected": "มันดับ ตาฉันเห็นอยู่",
+   "whisper": "มันดับตาฉันเห็นอยู่",
+   "ratio": 1.0
+  },
+  "L14": {
+   "expected": "ต่อให้รู้ว่ามันหยุด ตัวก็ยังเซอยู่ดี",
+   "whisper": "ต่อให้รู้ว่ามันหยุดตัวก็ยังเสียอยู่ดี",
+   "ratio": 0.94
+  },
+  "L15": {
+   "expected": "ตัวเหมือนรอบันไดพา แต่ไม่มีใครพา เลยวูบ",
+   "whisper": "ตัวเหมือนรอบันไดพาแต่ไม่มีใครพาเลยวูบ",
+   "ratio": 1.0
+  },
+  "L16": {
+   "expected": "เหมือนยกกล่องที่นึกว่าหนัก แต่กล่องเปล่า",
+   "whisper": "เหมือนยกกล่องที่นึกว่าหนักแต่กล่องเปล่า",
+   "ratio": 1.0
+  },
+  "L17": {
+   "expected": "แม่ พี่เขาเต้นอะไรอะ",
+   "whisper": "แม่พี่เขาเต้นอะไรอ่ะ",
+   "ratio": 0.97
+  },
+  "L18": {
+   "expected": "อุ๊ย เชือกรองเท้าหลุด",
+   "whisper": "อุ๊ยเสือกรองเท้าหลุด",
+   "ratio": 0.95
+  },
+  "L19": {
+   "expected": "มายด์ใส่รองเท้าแตะ",
+   "whisper": "ไม่ใส่รองเท้าแต่",
+   "ratio": 0.76
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed), divided by the atempo; pausesTrackSec are energy gaps >= 0.08 s below -30 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1. The track ends on the last word (no hold; cut on \"แตะ\")."
+}

@@ -1,0 +1,150 @@
+{
+  "public/sfx/bed/bed_marimba-pizz-groove-112_01.wav": {
+    "store": "library/sound/music/bed/bed_marimba-pizz-groove-112_01.wav",
+    "sha256": "281daf3b786d5a5fda6ee0f27ce02c7828c92be564afcdea6536c434169fa07b"
+  },
+  "public/sfx/bed/bed_science-vamp-pizz-glock-112_01.wav": {
+    "store": "library/sound/music/bed/bed_science-vamp-pizz-glock-112_01.wav",
+    "sha256": "ecba75d593800d51917aeded7f573100dccf9cff430954509e1e606ab2e4dad1"
+  },
+  "public/sfx/bed/bed_synth-pad-warm-still_01.wav": {
+    "store": "library/sound/music/bed/bed_synth-pad-warm-still_01.wav",
+    "sha256": "4812533c4f453dc18a299bcca06e12c5eda690e74760ef38f8394d47a75bc32d"
+  },
+  "public/sfx/bed/bed_toy-march-snare-tuba-112_01.wav": {
+    "store": "library/sound/music/bed/bed_toy-march-snare-tuba-112_01.wav",
+    "sha256": "f86af66e500e433466f1af6d8e88630140fe29f8a2a5519472d78c7f6516a74d"
+  },
+  "public/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+    "sha256": "b063b2e73b24e9c392915139bf4fac66877836ad587efae2d6df15b63e626d5f"
+  },
+  "public/sfx/comedy/comedy_freeze-tick-hush_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_freeze-tick-hush_01.wav",
+    "sha256": "dbfc3ad6835ad0c8ca5ff41af7fbf07999780ce9417df6d4edaa79525cf978a6"
+  },
+  "public/sfx/comedy/comedy_record-scratch-short_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_record-scratch-short_01.wav",
+    "sha256": "58b9a5eaef5576f7fd73e49d449aa3409f25e678aac7ce1cc76f03b82ee274a5"
+  },
+  "public/sfx/comedy/comedy_referee-whistle-blast_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_referee-whistle-blast_01.wav",
+    "sha256": "80f65e5f546462aaef8c9b49f905f2d8bec38bfebc36f64406256d62e0d08eb7"
+  },
+  "public/sfx/comedy/comedy_toy-deflate-soft_01.wav": {
+    "store": "library/sound/sfx/comedy/comedy_toy-deflate-soft_01.wav",
+    "sha256": "bc7fbdcb078c2cb846ea7ceb9cce99bfd400a086f38b51d9a90d1aa01cc90a2e"
+  },
+  "public/sfx/crowd/crowd_shoppers-murmur-giggle_01.wav": {
+    "store": "library/sound/sfx/crowd/crowd_shoppers-murmur-giggle_01.wav",
+    "sha256": "c9c03e7d3df17194b0633240619720e400d531875c70e5ca8a2f2e3903d58134"
+  },
+  "public/sfx/foley/foley_cardboard-box-fwump_01.wav": {
+    "store": "library/sound/sfx/foley/foley_cardboard-box-fwump_01.wav",
+    "sha256": "47a368fc55a95b97bd12e9b32e426acb3f23d54eb1988ed0d1ba322f7a8b0599"
+  },
+  "public/sfx/foley/foley_flipflop-slap-steel_01.wav": {
+    "store": "library/sound/sfx/foley/foley_flipflop-slap-steel_01.wav",
+    "sha256": "9a9973dc0e521a5f9b8d1ee6d32ce81c174b66e612260c8ee51efee24f19e303"
+  },
+  "public/sfx/foley/foley_flipflop-stamp-steel_01.wav": {
+    "store": "library/sound/sfx/foley/foley_flipflop-stamp-steel_01.wav",
+    "sha256": "d325a9d1c9062ca85426393eee5d040163f574e29c04ae3f5d816e75c6d1e933"
+  },
+  "public/sfx/foley/foley_flipflop-step-moving-steel_01.wav": {
+    "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+    "sha256": "ece71efc41a3cd7736f5ddef1d04cfa9d8f92817046532df11fcdac24aefa441"
+  },
+  "public/sfx/foley/foley_handrail-palm-squeak_01.wav": {
+    "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_01.wav",
+    "sha256": "3b2c0f5e0032688813916b0631ef58b40f05f7baca42dacde129bd50e2f7e428"
+  },
+  "public/sfx/foley/foley_handrail-palm-squeak_02.wav": {
+    "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_02.wav",
+    "sha256": "855c0a777a7793e9a2dd46f4e818f727aa601beeb113dd1410fabb0710dd638c"
+  },
+  "public/sfx/foley/foley_knee-cotton-thud_01.wav": {
+    "store": "library/sound/sfx/foley/foley_knee-cotton-thud_01.wav",
+    "sha256": "87c5e5414b1b4ed50116c0f0989ffc1c97ebc14599b475c82e3928b68819cd5b"
+  },
+  "public/sfx/foley/foley_toy-boot-stomp-steel_01.wav": {
+    "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+    "sha256": "dd69c5d2b0694c5f04048de4efeac78d7e1fa1d0775c253c212804ef3524dc88"
+  },
+  "public/sfx/mechanical/mechanical_escalator-hum-clacks_01.wav": {
+    "store": "library/sound/ambience/mechanical/mechanical_escalator-hum-clacks_01.wav",
+    "sha256": "e212c03b0e98a24a666b03b135a97398e193fec49ed90ca52eb3e73c8551bbfa"
+  },
+  "public/sfx/mechanical/mechanical_rocker-switch-clack_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_rocker-switch-clack_01.wav",
+    "sha256": "ddf5228ee173e411609e872776dcc31c3f908f99e5fd27cb2988f37eeee2b16d"
+  },
+  "public/sfx/mechanical/mechanical_sled-brake-clunk_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_sled-brake-clunk_01.wav",
+    "sha256": "a2c7577cebdeed8d6517fb3f3e534d6bfc093e8095466b1dc50190397205ece7"
+  },
+  "public/sfx/mechanical/mechanical_sled-motor-whir_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_sled-motor-whir_01.wav",
+    "sha256": "fb68a03f567389e6079efd6fd98c6f3e76bdbc6b092a16439902d0c7c7d147d2"
+  },
+  "public/sfx/mechanical/mechanical_sled-motor-whir_02.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_sled-motor-whir_02.wav",
+    "sha256": "fab5859ee3ec5032905d533a8e85029d9f765b8273a2f6946ca7e1e872b7d751"
+  },
+  "public/sfx/mechanical/mechanical_tally-counter-click_01.wav": {
+    "store": "library/sound/sfx/mechanical/mechanical_tally-counter-click_01.wav",
+    "sha256": "c76f763999212257b1f223d9faa1292da416aa2d53d8adedb21efb3d3b467b7e"
+  },
+  "public/sfx/room/room_hush-empty-hall_01.wav": {
+    "store": "library/sound/ambience/room/room_hush-empty-hall_01.wav",
+    "sha256": "70e60eeb7f110a2068d5fa1648b64522b089e91f54810e3b1694cb20423e1903"
+  },
+  "public/sfx/room/room_lab-fluorescent-motor_01.wav": {
+    "store": "library/sound/ambience/room/room_lab-fluorescent-motor_01.wav",
+    "sha256": "4757b632494efc2d0b2999ff4f250239a8ecea2cf34182d322f893659189756e"
+  },
+  "public/sfx/room/room_mall-atrium-bed_01.wav": {
+    "store": "library/sound/ambience/room/room_mall-atrium-bed_01.wav",
+    "sha256": "a61084d8d4c440aa4801917a4b8e4e54fb365f715ca4f565f134461f0f5968b6"
+  },
+  "public/sfx/room/room_mall-atrium-memory_01.wav": {
+    "store": "library/sound/ambience/room/room_mall-atrium-memory_01.wav",
+    "sha256": "2faa04e5282d06bc566b3899e32310e0c6bba54b4a99fcd9b00161e469a740cc"
+  },
+  "public/sfx/room/room_mall-atrium-replay-airy_01.wav": {
+    "store": "library/sound/ambience/room/room_mall-atrium-replay-airy_01.wav",
+    "sha256": "67997e550571807f907698fe28defd1041dd658eae57d046df4b09c8c2bbc8d8"
+  },
+  "public/sfx/stinger/stinger_horn-two-note-proud_01.wav": {
+    "store": "library/sound/sfx/stinger/stinger_horn-two-note-proud_01.wav",
+    "sha256": "dee252168c9c7e0c6b6779ff761323ac5e8a09296080a58f11a8e977a5460edd"
+  },
+  "public/sfx/ui/ui_chime-pair-two-note_01.wav": {
+    "store": "library/sound/sfx/ui/ui_chime-pair-two-note_01.wav",
+    "sha256": "08b0112b9246fd2d7e6206f4b331f901fbab66513322cdbbda6b99e06d21ea85"
+  },
+  "public/sfx/ui/ui_dial-lock-shimmer_01.wav": {
+    "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_01.wav",
+    "sha256": "2c0f47b82e49b140f18321e3c1783ad10841c2567115d1177206afa1c7f9dde2"
+  },
+  "public/sfx/ui/ui_dial-lock-shimmer_02.wav": {
+    "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_02.wav",
+    "sha256": "8989654f7afa0587a3e123ab9a6b6c3dba305b990d67dc096e64606c3253fcca"
+  },
+  "public/sfx/ui/ui_dial-lock-shimmer_03.wav": {
+    "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_03.wav",
+    "sha256": "770f61d7f4f797bb5439cd73a3a65d0bac33777629b8f84a0100e4265912ad00"
+  },
+  "public/sfx/ui/ui_highlight-ding-clean_01.wav": {
+    "store": "library/sound/sfx/ui/ui_highlight-ding-clean_01.wav",
+    "sha256": "c9a862053e222c511d5d716994bda8d239ddca33d33ddb1e774721d749c6e81f"
+  },
+  "public/sfx/whoosh/whoosh_ghost-sparkle-rise_01.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_ghost-sparkle-rise_01.wav",
+    "sha256": "1da03f1b707aa01d6819bb6e9e6f44c663582ca4836ff683b24af82404af78b7"
+  },
+  "public/sfx/whoosh/whoosh_ghost-sparkle-rise_02.wav": {
+    "store": "library/sound/sfx/whoosh/whoosh_ghost-sparkle-rise_02.wav",
+    "sha256": "5005fa4dcbda78b8e073584b5c17431602ec0848d6322f463b1e51334b0395b8"
+  }
+}
