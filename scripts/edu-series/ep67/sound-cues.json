@@ -1,0 +1,608 @@
+{
+ "deliverable": "EDU-EP67-SHORT",
+ "sceneSheets": "EDU-EP67-BOARD-R2",
+ "video": "src/videos/edu-ep67",
+ "fps": 30,
+ "durationFrames": 1530,
+ "sources": [
+  "src/videos/edu-ep67",
+  "scripts/edu-series/ep67/short/sound-mix.py"
+ ],
+ "cues": [
+  {
+   "cue": "BED-STATION-AM-1",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "brief": "Escalator motor hum with soft comb ticks in a bright station hall, steady, no music (mid level).",
+   "id": "mechanical_station-escalator-bed_01",
+   "origin": "generated",
+   "durationFrames": 558,
+   "note": "Loop (12.5 s, 1.5 s blend). To G 558; out over 6 f into BED-SECTION."
+  },
+  {
+   "cue": "SCRUB-sneaker",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "brief": "Stiff nylon bristles dragged over a canvas-and-rubber sneaker side, dry scratchy brush with a small squeak at each turn, close, dry, 1.3 s; the satisfying shoe-shine itch.",
+   "id": "foley_sneaker-scrub-squeaks_01",
+   "origin": "generated",
+   "durationFrames": 38,
+   "note": "Squeaks at file 0.13/0.37/0.63/0.87/1.13 s approx; Film listed f 4, 11, 19, 26, 34 (measured shape only; Editor may shift by <=2 f)."
+  },
+  {
+   "cue": "SCRUB-sneaker-b",
+   "shot": "B01-SH02",
+   "frame": 38,
+   "brief": "Same scrub continuing under the crane, fading to about -12 dB by f 30 and out by f 42.",
+   "id": "foley_sneaker-scrub-squeaks_01",
+   "origin": "generated",
+   "durationFrames": 43,
+   "note": "Second play of the same file from G 38; fade out G 68-80."
+  },
+  {
+   "cue": "WHISTLE-guard",
+   "shot": "B01-SH03",
+   "frame": 81,
+   "brief": "Short sharp brass pea whistle blown by a bored man, blast body <= 0.28 s, ends before L02 at G 90; here we go again.",
+   "id": "comedy_pea-whistle-blast_01",
+   "origin": "generated",
+   "durationFrames": 9,
+   "note": "0.28 s blast, 40 ms fade, no tail in the file; any room echo added in the mix is ducked >= 15 dB under L02. Onset at file 10 ms."
+  },
+  {
+   "cue": "UKE-COMMUTE-1",
+   "shot": "B01-SH04",
+   "frame": 169,
+   "brief": "Ukulele commute loop about 112 BPM, mid energy, enters on \"บอส\"; stops dead at G 487.",
+   "id": "bed_uke-commute-112_01",
+   "origin": "generated",
+   "durationFrames": 318,
+   "note": "Loop 17.0 s; plays from the head (beat 1 on G 169). Dead stop at G 487 (D10): no fade."
+  },
+  {
+   "cue": "SCRUB-steady",
+   "shot": "B01-SH04",
+   "frame": 169,
+   "brief": "Brush streaming past a still shoe: continuous dry brushing, no turn squeaks, softer and steady.",
+   "id": "foley_brush-scrub-steady_01",
+   "origin": "generated",
+   "durationFrames": 150,
+   "note": "G 169-319 under B01-SH04 and B01-SH05; loop (3.7 s, 0.3 s blend); soft under the line."
+  },
+  {
+   "cue": "SPARKLE-ting",
+   "shot": "B01-SH04",
+   "frame": 255,
+   "brief": "Tiny bright glass ting with a soft shimmer, cartoon shine.",
+   "id": "stinger_glass-ting-tiny_01",
+   "origin": "generated",
+   "durationFrames": 9,
+   "note": "0.28 s (Film asked 0.4 s); over the tail of L03 so it must be 12 LU under the voice."
+  },
+  {
+   "cue": "EEK-1",
+   "shot": "B02-SH01",
+   "frame": 381,
+   "brief": "Rubber-on-bristle polish squeak, short and bright, middle pitch, 0.3 s, on \"ขาว\".",
+   "id": "comedy_polish-squeak-step1_01",
+   "origin": "generated",
+   "durationFrames": 10
+  },
+  {
+   "cue": "EEK-2",
+   "shot": "B02-SH02",
+   "frame": 398,
+   "brief": "The same squeak one step higher, on \"วันอังคาร\".",
+   "id": "comedy_polish-squeak-step2_01",
+   "origin": "generated",
+   "durationFrames": 9,
+   "note": "+2 semitones of EEK-1."
+  },
+  {
+   "cue": "SPARKLE-shine",
+   "shot": "B02-SH02",
+   "frame": 413,
+   "brief": "Bright cartoon glint, a quick shimmer rising, about 0.6 s, on \"วิ้ง\" (est.).",
+   "id": "stinger_coin-glint-shimmer_01",
+   "origin": "library",
+   "durationFrames": 26,
+   "fit": "Measured 0.97 s file, 0.84 s active, energy rises from 0.02 s to a peak at about 0.3 s then a shimmer decay, centroid very bright (zcr 13 kHz): matches \"quick shimmer up\" better than the new ting candidates, which all start at peak and decay (0.40-0.46 s). Not a coin-like impact. Film named it as a candidate; Editor may trim the tail to 0.6 s with a fade."
+  },
+  {
+   "cue": "EEK-3",
+   "shot": "B02-SH03",
+   "frame": 430,
+   "brief": "The squeak one step higher again, cut short, on \"วันพุธ\".",
+   "id": "comedy_polish-squeak-step3_01",
+   "origin": "generated",
+   "durationFrames": 8,
+   "note": "+4 semitones of EEK-1, cut at 0.24 s."
+  },
+  {
+   "cue": "SQUISH-clog",
+   "shot": "B02-SH03",
+   "frame": 468,
+   "brief": "Soft wet rubber squish, 0.4 s, on \"นิ่ม\" (est. +-5 f).",
+   "id": "comedy_clog-squish-soft_01",
+   "origin": "generated",
+   "durationFrames": 13,
+   "note": "Library comedy_rubber-squish-soft_01 is 0.10 s, a pop, not tested further (near match: generated new)."
+  },
+  {
+   "cue": "SMEAR-rubber",
+   "shot": "B02-SH04",
+   "frame": 487,
+   "brief": "Soft rubber squealing and dragging on brushed steel, a rising rubbery squeak, close, 0.47 s; music is stopped.",
+   "id": "foley_rubber-steel-drag-squeal_01",
+   "origin": "generated",
+   "durationFrames": 10,
+   "note": "14 f file; played G 487-497 with a 3 f fade so it ends before \"เฮ้ย!\" (FX04)."
+  },
+  {
+   "cue": "RUMBLE-riser",
+   "shot": "B02-SH04",
+   "frame": 487,
+   "brief": "Low soft rumble swelling from nothing, stopping dead on the yank at f 15; not a machine stop, not an alarm.",
+   "id": "tension_soft-rumble-swell-stop_01",
+   "origin": "generated",
+   "durationFrames": 10,
+   "note": "15 f file (0.5 s swell, fade-in 0.45 s, hard stop at the file end), played 1.5x so the swell fits G 487-497 and stops dead on the cut to \"เฮ้ย!\" (onset G 497; FX04). Editor's mix does the speed-up (atempo 1.5); the filed file is unchanged."
+  },
+  {
+   "cue": "YELP-hop",
+   "shot": "B02-SH05",
+   "frame": 512,
+   "brief": "Quick cartoon hop whoosh with a soft rubber-clog scuff on the landing.",
+   "id": "comedy_fright-hop-whoosh-scuff_01",
+   "origin": "generated",
+   "durationFrames": 24,
+   "note": "Whoosh at file 0, scuff at file 0.40 s = G 524 (f 14); 0.8 s. Whoosh is under speech \"ทำไมมัน...\": 12 LU."
+  },
+  {
+   "cue": "BED-SECTION",
+   "shot": "B03-SH01",
+   "frame": 558,
+   "brief": "Very low damped drone of steps moving in a tight service gap, constant, no music.",
+   "id": "mechanical_service-gap-drone_01",
+   "origin": "generated",
+   "durationFrames": 218,
+   "note": "G 558-776; 6 f crossfade from BED-STATION-AM; loop 12.5 s."
+  },
+  {
+   "cue": "PLUCK-CURIOUS",
+   "shot": "B03-SH01",
+   "frame": 558,
+   "brief": "Soft low pizzicato and marimba pulse, curious, low energy, no comedy.",
+   "id": "bed_pluck-curious-96_01",
+   "origin": "generated",
+   "durationFrames": 238,
+   "note": "G 558 to 796: fades out G 780-796 under the slide whistle. From the file head; 19.9 s covers it."
+  },
+  {
+   "cue": "TICK-steps",
+   "shot": "B03-SH01",
+   "frame": 558,
+   "brief": "Small dry tick of a step edge passing a comb, 0.1 s, on every step edge crossing the frame centre (about every 28 f).",
+   "id": "mechanical_step-comb-tick_01",
+   "origin": "generated",
+   "durationFrames": 218,
+   "note": "Repeat about every 28 f from G 558 to 776 (phase from the plate; Boss/Editor give it), quieter from G 670 (B03-SH02). File is 0.2 s."
+  },
+  {
+   "cue": "SMEAR-rubber-b",
+   "shot": "B03-SH02",
+   "frame": 714,
+   "brief": "The same rubber-on-steel drag, softer and shorter, on \"ถูผนัง\".",
+   "id": "foley_rubber-steel-drag-squeal_01",
+   "origin": "generated",
+   "durationFrames": 12,
+   "note": "Same file as B02-SH04; Editor plays it about 6 dB lower and fades the last 5 f to read 0.4 s."
+  },
+  {
+   "cue": "SLIDE-whistle-down",
+   "shot": "B03-SH03",
+   "frame": 780,
+   "brief": "Sad cartoon slide whistle falling about an octave, 0.9 s, on \"ศักดิ์ศรี\".",
+   "id": "comedy_slide-whistle-sad-fall_01",
+   "origin": "generated",
+   "durationFrames": 27
+  },
+  {
+   "cue": "BED-STATION-AM-2",
+   "shot": "B03-SH03",
+   "frame": 776,
+   "brief": "Station bed back after the section bed (6 f crossfade).",
+   "id": "mechanical_station-escalator-bed_01",
+   "origin": "generated",
+   "durationFrames": 46
+  },
+  {
+   "cue": "BED-SHELF",
+   "shot": "B03-SH04",
+   "frame": 822,
+   "brief": "Near-silent soft room tone; station bed out over 6 f.",
+   "id": "room_quiet-shelf-tone_01",
+   "origin": "generated",
+   "durationFrames": 128,
+   "note": "G 822-950; loop 10.5 s covers 128 f (4.3 s) with no loop."
+  },
+  {
+   "cue": "UKE-COMMUTE-2",
+   "shot": "B03-SH04",
+   "frame": 822,
+   "brief": "Ukulele commute back, quieter.",
+   "id": "bed_uke-commute-112_01",
+   "origin": "generated",
+   "durationFrames": 208,
+   "note": "G 822-1030, from the loop head (beat 1 at G 822), quiet."
+  },
+  {
+   "cue": "BED-STATION-AM-3",
+   "shot": "B03-SH05",
+   "frame": 950,
+   "brief": "Station bed back, to the last frame (every SET-ESC shot).",
+   "id": "mechanical_station-escalator-bed_01",
+   "origin": "generated",
+   "durationFrames": 580,
+   "note": "G 950-1530; loops about 1.4 times; no change at the cuts; only the ta-da is on top at the end."
+  },
+  {
+   "cue": "GULP-small",
+   "shot": "B03-SH05",
+   "frame": 1020,
+   "brief": "Small dry nervous throat gulp, 0.25 s, after the line.",
+   "id": "foley_throat-gulp-dry_01",
+   "origin": "generated",
+   "durationFrames": 9,
+   "note": "Library water_gulp-quick_01 (0.24 s, wet drinking gulp, water category) is a near match for a dry throat gulp: generated new."
+  },
+  {
+   "cue": "PAD-FACT",
+   "shot": "B04-SH01",
+   "frame": 1030,
+   "brief": "Warm clean pad, no comedy; UKE-COMMUTE out over 8 f.",
+   "id": "bed_pad-fact-warm_01",
+   "origin": "generated",
+   "durationFrames": 98,
+   "note": "G 1030-1128; Editor fades in 8 f and out into UKE at G 1128."
+  },
+  {
+   "cue": "SWISH-bristle",
+   "shot": "B04-SH01",
+   "frame": 1064,
+   "brief": "Soft feathery bristle swish over rubber, 0.4 s.",
+   "id": "foley_bristle-swish-soft_01",
+   "origin": "generated",
+   "durationFrames": 14
+  },
+  {
+   "cue": "UKE-COMMUTE-3",
+   "shot": "B04-SH02",
+   "frame": 1128,
+   "brief": "Ukulele commute back at \"เอ็ง\", mid; brighter from G 1252; dead stop at G 1404.",
+   "id": "bed_uke-commute-112_01",
+   "origin": "generated",
+   "durationFrames": 276,
+   "note": "G 1128-1404 from the loop head (276 f = 9.2 s, one pass); B05-SH01 \"a notch brighter\": the same file with +2 dB at the top (the loop has its own glockenspiel); no octave-up version was generated. Duck under the whistle G 1317-1326. Dead stop on \"ลุง!\" G 1404, no fade."
+  },
+  {
+   "cue": "TOOT-flat",
+   "shot": "B04-SH02",
+   "frame": 1244,
+   "brief": "One short flat deadpan whistle toot, the guard whistle blown limply, 0.2 s.",
+   "id": "comedy_pea-whistle-toot-flat_01",
+   "origin": "generated",
+   "durationFrames": 8,
+   "note": "Generated in the same session as WHISTLE-guard, same prompt family (not the same file; flat and limp as briefed). 0.28 s with a 50 ms fade."
+  },
+  {
+   "cue": "WHISTLE-bank",
+   "shot": "B05-SH02",
+   "frame": 1317,
+   "brief": "The same pea whistle as WHISTLE-guard, same pitch, blast <= 0.28 s, ends before L14 at G 1326.",
+   "id": "comedy_pea-whistle-blast_01",
+   "origin": "generated",
+   "durationFrames": 9,
+   "note": "Same file as WHISTLE-guard. UKE ducked under it."
+  },
+  {
+   "cue": "SCRUB-flipflop",
+   "shot": "B05-SH03",
+   "frame": 1404,
+   "brief": "Lighter rubbery brush scratch on flip-flop rubber, no squeak, softer, under the line.",
+   "id": "foley_flipflop-brush-scratch_01",
+   "origin": "generated",
+   "durationFrames": 66,
+   "note": "G 1404-1470, 2.4 s; softer than SCRUB-steady."
+  },
+  {
+   "cue": "TADA-tiny",
+   "shot": "B05-SH04",
+   "frame": 1490,
+   "brief": "Tiny muted-brass ta-da, two notes, small and proud, about 1.0 s, dry; ends by f 50; nothing after it.",
+   "id": "stinger_muted-brass-tada-tiny_01",
+   "origin": "generated",
+   "durationFrames": 30,
+   "note": "G 1490-1520 (1.0 s file, 300 ms fade); the station bed runs on to G 1529; no music. Library stinger_warm-tada-brass-bells_01 (1.16 s, warm bells) and stinger_brass-ta-da-pompous_01 are near matches (brass+bells, pompous): generated new."
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {
+   "src": "audio/edu/EDU-EP67-SHORT-draft-stem-v1.wav",
+   "reason": "Editor mix output: the cue sheet's sounds baked to one stem (scripts/edu-series/ep67/short/sound-mix.py)"
+  }
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/stems/voice.wav",
+   "bed": "out/stems/bed.wav",
+   "texture": "out/stems/texture.wav",
+   "accent": "out/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.0,
+    "toSec": 12.2
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.0,
+    "toSec": 12.2
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 0.0,
+    "toSec": 12.2
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 12.2,
+    "toSec": 18.6
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 12.2,
+    "toSec": 18.6
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 12.2,
+    "toSec": 18.6
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 18.6,
+    "toSec": 34.33
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 18.6,
+    "toSec": 34.33
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 18.6,
+    "toSec": 34.33
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 34.33,
+    "toSec": 41.73
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 34.33,
+    "toSec": 41.73
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 34.33,
+    "toSec": 41.73
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 41.73,
+    "toSec": 49.0
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 41.73,
+    "toSec": 49.0
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 41.73,
+    "toSec": 49.0
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 2.7,
+    "toSec": 3.2,
+    "note": "WHISTLE-guard G 81-90 in the L01-L02 gap",
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 8.5,
+    "toSec": 8.9,
+    "note": "SPARKLE-ting G 255 over the end of L03",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 12.7,
+    "toSec": 13.1,
+    "note": "EEK-1 on \"ขาว\", cue <= 2 s",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 13.27,
+    "toSec": 13.6,
+    "note": "EEK-2 on \"วันอังคาร\"",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 13.7,
+    "toSec": 14.3,
+    "note": "SPARKLE-shine on \"วิ้ง\"",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 14.33,
+    "toSec": 14.6,
+    "note": "EEK-3 on \"วันพุธ\"",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 15.6,
+    "toSec": 16.1,
+    "note": "SQUISH-clog on \"นิ่ม\"",
+    "min": 12
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 16.23,
+    "toSec": 16.75,
+    "note": "SMEAR + RUMBLE G 487-501 in the music silence before \"เฮ้ย!\"",
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 17.07,
+    "toSec": 17.87,
+    "note": "YELP-hop whoosh under \"ทำไมมัน...\"",
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 26.0,
+    "toSec": 26.9,
+    "note": "SLIDE-whistle on \"ศักดิ์ศรี\" G 780, 0.9 s",
+    "min": 12
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 34.0,
+    "toSec": 34.3,
+    "note": "GULP-small G 1020 after L10",
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "fromSec": 35.5,
+    "toSec": 36.0,
+    "note": "SWISH-bristle G 1064 under L11",
+    "min": 12
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 41.45,
+    "toSec": 41.75,
+    "note": "TOOT-flat G 1244 after the line",
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 43.85,
+    "toSec": 44.2,
+    "note": "WHISTLE-bank G 1317-1326 in the L13-L14 gap",
+    "min": -6,
+    "max": 3
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 49.6,
+    "toSec": 50.7,
+    "note": "TADA-tiny G 1490, after the speech ends (48.96 s)",
+    "min": -6,
+    "max": 3
+   }
+  ],
+  "layers": "bed = UKE-COMMUTE, PLUCK-CURIOUS, PAD-FACT and the ambience beds (BED-STATION-AM, BED-SECTION, BED-SHELF); texture = SCRUB-*, TICK-steps; accent = whistles, squeaks, ting/shine, squish, smear, rumble, hop, slide whistle, gulp, swish, ta-da. background = bed + texture + accent."
+ }
+}

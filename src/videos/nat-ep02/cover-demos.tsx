@@ -23,9 +23,9 @@ if (typeof document !== 'undefined') {
   loadFont({family: 'Kodchasan', url: staticFile('fonts/Kodchasan-Bold.ttf'), weight: '700'});
   loadFont({family: 'Sriracha', url: staticFile('fonts/Sriracha-Regular.ttf'), weight: '400'});
 }
-const INK = '#1a1208';
+export const INK = '#1a1208';
 
-const Defs = () => <svg width={0} height={0} style={{position: 'absolute'}}>
+export const Defs = () => <svg width={0} height={0} style={{position: 'absolute'}}>
   <defs>
     {/* Round die-cut sticker: blurred-alpha threshold gives a round dilation (feMorphology is square), white rim, thin ink rim, hard offset shadow. */}
     <filter id="stk" filterUnits="userSpaceOnUse" x={-200} y={-200} width={1500} height={2300} colorInterpolationFilters="sRGB">
@@ -81,8 +81,8 @@ const Defs = () => <svg width={0} height={0} style={{position: 'absolute'}}>
   </defs>
 </svg>;
 
-const full: CSSProperties = {position: 'absolute', inset: 0};
-const Tilt = ({deg, at, filter, children}: {deg: number; at: [number, number]; filter?: string; children: ReactNode}) =>
+export const full: CSSProperties = {position: 'absolute', inset: 0};
+export const Tilt = ({deg, at, filter, children}: {deg: number; at: [number, number]; filter?: string; children: ReactNode}) =>
   <div style={{...full, transform: `rotate(${deg}deg)`, transformOrigin: `${at[0]}px ${at[1]}px`}}><div style={{...full, filter}}>{children}</div></div>;
 
 /** Cube centred at (cx, cy), width w. */
@@ -180,11 +180,11 @@ const D3 = () => {
   </AbsoluteFill>;
 };
 
-type TextProps = {t: string; x: number; y: number; size: number; family: string; weight: number; rot?: number};
-const Txt = ({t, x, y, size, family, weight, rot = 0, fill, stroke, sw = 0, dx = 0, dy = 0, filter}: TextProps & {fill: string; stroke?: string; sw?: number; dx?: number; dy?: number; filter?: string}) =>
+export type TextProps = {t: string; x: number; y: number; size: number; family: string; weight: number; rot?: number};
+export const Txt = ({t, x, y, size, family, weight, rot = 0, fill, stroke, sw = 0, dx = 0, dy = 0, filter}: TextProps & {fill: string; stroke?: string; sw?: number; dx?: number; dy?: number; filter?: string}) =>
   <text x={x + dx} y={y + dy} fontSize={size} textAnchor="middle" transform={`rotate(${rot} ${x} ${y})`} fill={fill} stroke={stroke} strokeWidth={sw} strokeLinejoin="round" filter={filter}
     style={{fontFamily: family, fontWeight: weight}} lang="th">{t}</text>;
-const HeadSvg = ({children}: {children: ReactNode}) => <svg style={{...full, pointerEvents: 'none'}} width={SHOT.w} height={SHOT.h} viewBox={`0 0 ${SHOT.w} ${SHOT.h}`}>{children}</svg>;
+export const HeadSvg = ({children}: {children: ReactNode}) => <svg style={{...full, pointerEvents: 'none'}} width={SHOT.w} height={SHOT.h} viewBox={`0 0 ${SHOT.w} ${SHOT.h}`}>{children}</svg>;
 
 /** D1: Mali Bold, chunky rounded; each word its own die-cut sticker (ink rim, white rim, hard shadow), tilted opposite ways. */
 const Head1 = () => {

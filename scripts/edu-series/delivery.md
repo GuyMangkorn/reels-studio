@@ -330,3 +330,8 @@
 ## EDU-EP57…EP61-SHORT (R36, C208–C212)
 
 - Round R36 pick, 2026-12-03 (user, structured question): picked C208 เผ็ด+น้ำเปล่า, C209 ส้วมนั่งยอง, C210 เฮือกน้ำแข็ง, C211 แอร์ออฟฟิศ, C212 หมุนไม้กวาด → EDU-EP57, EP58, EP59, EP60, EP61-SHORT. C213 ยุง (L, wild card) not picked, stays `pitched`. Ending hold: "ข้ามได้หมด" — R36 scripts cut on the last word and skip the ER03 ~2 s hold; the reason is [EP44 lesson 6](../../docs/memory/ep44-pineapple-lessons.md); ER03 itself is unchanged. Concepts: [index](concepts/index.md).
+
+## EDU-EP67-SHORT (R37 C214) and EDU-EP63…EP66-SHORT (R37 C215–C217, C219)
+
+- Round R37 pick, 2026-12-04 (user, structured question): picked C214 แปรงบันไดเลื่อน, C215 ยิมวันที่สอง, C216 หมอชุดเขียว, C217 ถุงมือกับไส้กรอก, C219 QR โดนหมากัด (wild card) → EDU-EP67 (C214), EP63, EP64, EP65, EP66-SHORT (C215, C216, C217, C219). EP62 was already taken by C191 (another worktree, hub list); C214 moved to EP67 (user, 2026-12-04). C218 หม้อหุงข้าว left `pitched`.
+- Open before Boat research: C219 QR image (broken decorative vs harmless Thai line) and pixel-art look test (Film size L); C216 white frame after red needs a caption-zone exception and photosensitivity check; C217 keep store brand out of narration; Preaw's ER03 2 s hold question (EP44 data). Boat flags: C219 error-correction level, C216 1914 green-scrubs story, C217 2010 Korean sausage lead.

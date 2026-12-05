@@ -1,0 +1,815 @@
+{
+ "deliverable": "EDU-EP67-SHORT",
+ "script": "EDU-EP67-SCRIPT-R1",
+ "revision": "EDU-EP67-VOICE-R3",
+ "timingStatus": "audio-measured on the assembled x1.00 track; by-ear check NOT done; not user-approved",
+ "voice": "Gemini TTS Kore (gemini-3.8-flash-tts), \"warm, friendly, smiling storyteller, speaking at a natural, lively pace\"; x1.00, no atempo (user pick at RV, 2026-12-05); no script trim; 2 s hold kept",
+ "casting": {
+  "NARR": "Kore, L01 L03 L05 L07 L08 L09 L11 L13 (one call)",
+  "LUNG": "Charon (Gemini), L02 L12",
+  "BOSS": "Puck (Gemini), L04 L06 L10 L14",
+  "KID": "Edge Niwat -10% + Praat child-boy, lighter shift (F0 295, formant 1.22, range 1.0, dur 1.05; voice-gen.py --r2) with its \"วิ้ง\" syllable (ว low-class + ไม้โท = high tone, rising) replaced by the BOSS L04 Puck syllable through the same Praat family (F0 335, formant 1.22; voice-gen-r3.py), L15 take t3c"
+ },
+ "picks": {
+  "L02": "L02_Charon_t1",
+  "L04": "L04_Puck_t1",
+  "L06": "L06_Puck_t1",
+  "L10": "L10_Puck_t1",
+  "L12": "L12_Charon_t1",
+  "L14": "L14_Puck_t1",
+  "L15": "L15_child-boy_t3c"
+ },
+ "narratorTake": "narr-t1.wav (first and only take)",
+ "lineGainDb": {
+  "L01": 0.0,
+  "L02": 0.0,
+  "L03": 0.0,
+  "L04": 0.0,
+  "L05": 0.0,
+  "L06": 0.7,
+  "L07": 0.0,
+  "L08": 0.0,
+  "L09": 0.0,
+  "L10": 0.6,
+  "L11": 0.0,
+  "L12": 0.0,
+  "L13": 0.0,
+  "L14": 0.6,
+  "L15": -0.2
+ },
+ "track": {
+  "file": "public/narration/EDU-EP67-SHORT-narration-v3.wav",
+  "store": "projects/edu/EDU/voice/ep67/",
+  "build": "scripts/edu-series/ep67/short/voice-lock-build.py",
+  "sampleRate": 48000,
+  "tempo": 1.0,
+  "gaps": {
+   "between lines": 0.26,
+   "end hold (not in file)": 2.0
+  },
+  "innerPausesShortenedSourceSec": {
+   "L02": [
+    [
+     0.72,
+     0.52,
+     0.3
+    ]
+   ],
+   "L03": [
+    [
+     2.08,
+     0.32,
+     0.22
+    ]
+   ],
+   "L04": [
+    [
+     0.59,
+     0.74,
+     0.3
+    ]
+   ],
+   "L05": [
+    [
+     1.95,
+     0.39,
+     0.22
+    ],
+    [
+     2.7,
+     0.32,
+     0.22
+    ]
+   ],
+   "L07": [
+    [
+     1.59,
+     0.46,
+     0.22
+    ]
+   ],
+   "L08": [
+    [
+     3.35,
+     0.37,
+     0.22
+    ]
+   ],
+   "L09": [
+    [
+     2.41,
+     0.39,
+     0.22
+    ]
+   ],
+   "L12": [
+    [
+     1.97,
+     0.52,
+     0.3
+    ]
+   ],
+   "L13": [
+    [
+     0.69,
+     0.33,
+     0.22
+    ]
+   ],
+   "L14": [
+    [
+     0.59,
+     0.76,
+     0.3
+    ]
+   ]
+  },
+  "speechEndSec": 48.96,
+  "totalSec": 48.99,
+  "totalWithHoldSec": 50.99,
+  "narratorSpeechSec": 27.02,
+  "characterSpeechSec": 17.43,
+  "samplePeak": 0.754,
+  "loudness": {
+   "integratedLUFS": -16.5,
+   "LRA": 1.8,
+   "truePeakDBFS": -2.2
+  }
+ },
+ "rates": {
+  "narratorSyllablesPerSec": 4.15,
+  "characterSyllablesPerSec": 3.1,
+  "basis": "script syllable counts over line spans (inner pauses included)"
+ },
+ "speakingShare": {
+  "characterShareOfSpeech": 0.392,
+  "method": "sum of line lengths, gaps excluded"
+ },
+ "firstCharacterLine": {
+  "line": "L02",
+  "startSec": 3.01
+ },
+ "lengthCheck": {
+  "totalWithHoldSec": 50.99,
+  "target": "about 50-60 s",
+  "limit": "63.0 s",
+  "underLimit": true
+ },
+ "lines_trackSec": {
+  "L01": {
+   "who": "NARR",
+   "start": 0.03,
+   "end": 2.69,
+   "length": 2.66,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     1.18,
+     1.28
+    ]
+   ]
+  },
+  "L02": {
+   "who": "LUNG",
+   "start": 3.01,
+   "end": 5.31,
+   "length": 2.3,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     3.7,
+     4.0
+    ],
+    [
+     4.11,
+     4.2
+    ],
+    [
+     4.75,
+     4.87
+    ]
+   ]
+  },
+  "L03": {
+   "who": "NARR",
+   "start": 5.63,
+   "end": 8.74,
+   "length": 3.12,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     6.51,
+     6.65
+    ],
+    [
+     6.91,
+     7.01
+    ],
+    [
+     7.12,
+     7.26
+    ],
+    [
+     7.68,
+     7.9
+    ],
+    [
+     8.35,
+     8.49
+    ]
+   ]
+  },
+  "L04": {
+   "who": "BOSS",
+   "start": 9.06,
+   "end": 11.88,
+   "length": 2.82,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     9.62,
+     9.92
+    ]
+   ]
+  },
+  "L05": {
+   "who": "NARR",
+   "start": 12.2,
+   "end": 16.24,
+   "length": 4.04,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     13.14,
+     13.27
+    ],
+    [
+     14.12,
+     14.34
+    ],
+    [
+     14.7,
+     14.92
+    ]
+   ]
+  },
+  "L06": {
+   "who": "BOSS",
+   "start": 16.56,
+   "end": 18.28,
+   "length": 1.72,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     16.81,
+     16.95
+    ],
+    [
+     16.97,
+     17.08
+    ]
+   ]
+  },
+  "L07": {
+   "who": "NARR",
+   "start": 18.6,
+   "end": 22.0,
+   "length": 3.4,
+   "activeRmsDb": -13.7,
+   "pausesTrackSec": [
+    [
+     18.74,
+     18.82
+    ],
+    [
+     20.16,
+     20.38
+    ],
+    [
+     21.16,
+     21.28
+    ]
+   ]
+  },
+  "L08": {
+   "who": "NARR",
+   "start": 22.32,
+   "end": 27.07,
+   "length": 4.74,
+   "activeRmsDb": -14.3,
+   "pausesTrackSec": [
+    [
+     23.22,
+     23.35
+    ],
+    [
+     24.26,
+     24.39
+    ],
+    [
+     25.64,
+     25.86
+    ]
+   ]
+  },
+  "L09": {
+   "who": "NARR",
+   "start": 27.39,
+   "end": 31.35,
+   "length": 3.96,
+   "activeRmsDb": -13.2,
+   "pausesTrackSec": [
+    [
+     27.78,
+     27.86
+    ],
+    [
+     28.15,
+     28.41
+    ],
+    [
+     29.77,
+     29.99
+    ],
+    [
+     30.46,
+     30.57
+    ]
+   ]
+  },
+  "L10": {
+   "who": "BOSS",
+   "start": 31.67,
+   "end": 34.0,
+   "length": 2.33,
+   "activeRmsDb": -13.9,
+   "pausesTrackSec": [
+    [
+     31.87,
+     31.96
+    ],
+    [
+     32.16,
+     32.29
+    ]
+   ]
+  },
+  "L11": {
+   "who": "NARR",
+   "start": 34.32,
+   "end": 37.27,
+   "length": 2.95,
+   "activeRmsDb": -14.5,
+   "pausesTrackSec": [
+    [
+     34.84,
+     35.08
+    ],
+    [
+     35.36,
+     35.48
+    ]
+   ]
+  },
+  "L12": {
+   "who": "LUNG",
+   "start": 37.59,
+   "end": 41.4,
+   "length": 3.82,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     37.86,
+     37.94
+    ],
+    [
+     38.0,
+     38.08
+    ],
+    [
+     38.8,
+     38.93
+    ],
+    [
+     39.53,
+     39.83
+    ],
+    [
+     40.46,
+     40.55
+    ]
+   ]
+  },
+  "L13": {
+   "who": "NARR",
+   "start": 41.72,
+   "end": 43.87,
+   "length": 2.15,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     42.38,
+     42.6
+    ],
+    [
+     42.88,
+     43.03
+    ]
+   ]
+  },
+  "L14": {
+   "who": "BOSS",
+   "start": 44.19,
+   "end": 46.49,
+   "length": 2.29,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     44.75,
+     45.05
+    ],
+    [
+     45.16,
+     45.26
+    ],
+    [
+     45.84,
+     45.96
+    ]
+   ]
+  },
+  "L15": {
+   "who": "KID",
+   "start": 46.81,
+   "end": 48.96,
+   "length": 2.15,
+   "activeRmsDb": -13.8,
+   "pausesTrackSec": [
+    [
+     47.15,
+     47.4
+    ]
+   ]
+  }
+ },
+ "anchorsTrackSec": {
+  "B01": [
+   {
+    "line": "L01",
+    "word": "แปรง",
+    "onsetSec": 0.03,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ไม่ได้มี",
+    "onsetSec": 1.19,
+    "match": 1.0
+   },
+   {
+    "line": "L01",
+    "word": "ขัดรองเท้า",
+    "onsetSec": 1.82,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "ไอ้หนู",
+    "onsetSec": 3.01,
+    "match": 0.83
+   },
+   {
+    "line": "L02",
+    "word": "เอาเท้า",
+    "onsetSec": 3.75,
+    "match": 1.0
+   },
+   {
+    "line": "L02",
+    "word": "แปรง",
+    "onsetSec": 4.74,
+    "match": 0.5
+   },
+   {
+    "line": "L03",
+    "word": "บอส",
+    "onsetSec": 5.63,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ทุกเช้า",
+    "onsetSec": 6.82,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "ไม่มีใคร",
+    "onsetSec": 7.73,
+    "match": 1.0
+   },
+   {
+    "line": "L03",
+    "word": "เก็บตังค์",
+    "onsetSec": 8.18,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ลุง",
+    "onsetSec": 9.06,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "ผมต้อง",
+    "onsetSec": 9.6,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "วิ้ง",
+    "onsetSec": 10.23,
+    "match": 1.0
+   },
+   {
+    "line": "L04",
+    "word": "น้องเขา",
+    "onsetSec": 10.99,
+    "match": 0.86
+   }
+  ],
+  "B02": [
+   {
+    "line": "L05",
+    "word": "วันจันทร์",
+    "onsetSec": 12.2,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "วันอังคาร",
+    "onsetSec": 13.16,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "วันพุธ",
+    "onsetSec": 14.18,
+    "match": 1.0
+   },
+   {
+    "line": "L05",
+    "word": "ยางนิ่ม",
+    "onsetSec": 15.37,
+    "match": 0.86
+   },
+   {
+    "line": "L06",
+    "word": "เฮ้ย",
+    "onsetSec": 17.58,
+    "match": 0.5
+   },
+   {
+    "line": "L06",
+    "word": "ดูดรองเท้า",
+    "onsetSec": 17.37,
+    "match": 1.0
+   }
+  ],
+  "B03": [
+   {
+    "line": "L07",
+    "word": "เพราะ",
+    "onsetSec": 18.6,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ซอก",
+    "onsetSec": 19.67,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ขั้นมันเลื่อน",
+    "onsetSec": 20.28,
+    "match": 1.0
+   },
+   {
+    "line": "L07",
+    "word": "ผนังมันนิ่ง",
+    "onsetSec": 21.18,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ยางนิ่ม",
+    "onsetSec": 22.32,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ลากไป",
+    "onsetSec": 24.67,
+    "match": 1.0
+   },
+   {
+    "line": "L08",
+    "word": "ศักดิ์ศรี",
+    "onsetSec": 25.99,
+    "match": 0.78
+   },
+   {
+    "line": "L09",
+    "word": "ที่อเมริกา",
+    "onsetSec": 27.39,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "ติดบันไดเลื่อน",
+    "onsetSec": 28.92,
+    "match": 1.0
+   },
+   {
+    "line": "L09",
+    "word": "เกือบทั้งหมด",
+    "onsetSec": 29.79,
+    "match": 1.0
+   },
+   {
+    "line": "L10",
+    "word": "คู่ที่ผม",
+    "onsetSec": 31.82,
+    "match": 0.75
+   },
+   {
+    "line": "L10",
+    "word": "ใส่อยู่",
+    "onsetSec": 32.3,
+    "match": 1.0
+   }
+  ],
+  "B04": [
+   {
+    "line": "L11",
+    "word": "แปรงนี่",
+    "onsetSec": 34.32,
+    "match": 0.71
+   },
+   {
+    "line": "L11",
+    "word": "เตือน",
+    "onsetSec": 35.39,
+    "match": 1.0
+   },
+   {
+    "line": "L11",
+    "word": "ต่างหาก",
+    "onsetSec": 36.83,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "เอ็งถู",
+    "onsetSec": 37.59,
+    "match": 0.5
+   },
+   {
+    "line": "L12",
+    "word": "ทุกเช้า",
+    "onsetSec": 38.64,
+    "match": 1.0
+   },
+   {
+    "line": "L12",
+    "word": "ข้าเชียร์",
+    "onsetSec": 40.2,
+    "match": 1.0
+   }
+  ],
+  "B05": [
+   {
+    "line": "L13",
+    "word": "ตั้งแต่วันนั้น",
+    "onsetSec": 41.72,
+    "match": 1.0
+   },
+   {
+    "line": "L13",
+    "word": "กลางขั้น",
+    "onsetSec": 43.19,
+    "match": 1.0
+   },
+   {
+    "line": "L14",
+    "word": "ไอ้หนู",
+    "onsetSec": 44.19,
+    "match": 0.67
+   },
+   {
+    "line": "L14",
+    "word": "แปรง",
+    "onsetSec": 45.84,
+    "match": 0.75
+   },
+   {
+    "line": "L15",
+    "word": "ลุง",
+    "onsetSec": 46.81,
+    "match": 1.0
+   },
+   {
+    "line": "L15",
+    "word": "วิ้ง",
+    "onsetSec": 47.44,
+    "match": 0.5
+   },
+   {
+    "line": "L15",
+    "word": "น้องเขา",
+    "onsetSec": 48.35,
+    "match": 1.0
+   }
+  ]
+ },
+ "transcriptCheck": {
+  "L01": {
+   "expected": "แปรงข้างบันไดเลื่อน ไม่ได้มีไว้ขัดรองเท้า",
+   "whisper": "แปรงข้างบนในเลื่อนไม่ได้มีไว้ขัดรองเท้า",
+   "ratio": 0.94
+  },
+  "L02": {
+   "expected": "ไอ้หนู! เอาเท้าออกจากแปรง!",
+   "whisper": "ไอหนูเอาเท้าออกจากเปลง",
+   "ratio": 0.89
+  },
+  "L03": {
+   "expected": "บอสขัดรองเท้ากับแปรงทุกเช้า ไม่มีใครเก็บตังค์",
+   "whisper": "บอสขัดรองเท้ากระแปรงทุกเช้าไม่มีใครเก็บตังค์",
+   "ratio": 0.95
+  },
+  "L04": {
+   "expected": "ลุง! ผมต้องวิ้งก่อนเจอน้องเขา!",
+   "whisper": "ลุงผมต้องวิ้งก่อนเจอร้องเขา",
+   "ratio": 0.96
+  },
+  "L05": {
+   "expected": "วันจันทร์ ขาว วันอังคาร วิ้ง วันพุธ เป็นรองเท้ายางนิ่ม ๆ",
+   "whisper": "วันจันทร์ขาววันอังคารวิ้งวันพุธเป็นรองเท้าย่างนิ่มๆ",
+   "ratio": 0.99
+  },
+  "L06": {
+   "expected": "เฮ้ย! ทำไมมันดูดรองเท้าผม!",
+   "whisper": "ทำไมมันดูดรองเท้าผม",
+   "ratio": 0.9
+  },
+  "L07": {
+   "expected": "เพราะข้างขั้นบันไดมีซอก ขั้นมันเลื่อน ผนังมันนิ่ง",
+   "whisper": "เพราะข้างขั้นบันไดมีซอกขั้นมันเลื่อนผนังมันนิ่ง",
+   "ratio": 1.0
+  },
+  "L08": {
+   "expected": "ยางนิ่ม ๆ ฝืด ๆ ถูผนัง เลยโดนลากไปทางซอก พร้อมศักดิ์ศรีของบอส",
+   "whisper": "ยางนิ่มๆฝืดๆถูผนังเลยโดนลากไปทางซอกพร้อมศักดิ์สีของบอส",
+   "ratio": 0.97
+  },
+  "L09": {
+   "expected": "ที่อเมริกา เคสรองเท้าติดบันไดเลื่อน เกือบทั้งหมดเป็นยางนิ่ม ๆ",
+   "whisper": "ที่อเมริกาเคสรองเท้าติดบันไดเลื่อนเกือบทั้งหมดเป็นอย่างนิ่มๆ",
+   "ratio": 0.98
+  },
+  "L10": {
+   "expected": "คู่ที่ผมใส่อยู่เลย!",
+   "whisper": "ฮู้ที่ผมใส่อยู่เลย",
+   "ratio": 0.89
+  },
+  "L11": {
+   "expected": "แปรงนี่มีไว้เตือนให้เท้าอยู่ห่างซอกต่างหาก",
+   "whisper": "แปลงนี้มีไว้เตือนให้เท้าอยู่ห่างซอกต่างหาก",
+   "ratio": 0.95
+  },
+  "L12": {
+   "expected": "เอ็งถูมันทุกเช้า นึกว่าข้าเชียร์เหรอ",
+   "whisper": "อิงโถมันทุกเช้านึกว่าข้าเชียร์ล่ะ",
+   "ratio": 0.82
+  },
+  "L13": {
+   "expected": "ตั้งแต่วันนั้น บอสยืนกลางขั้น",
+   "whisper": "ตั้งแต่วันนั้นบอสยืนกลางขั้น",
+   "ratio": 1.0
+  },
+  "L14": {
+   "expected": "ไอ้หนู! เอาเท้าออกจากแปรง!",
+   "whisper": "เอาหนูเอาเท้าออกจากแปลง",
+   "ratio": 0.87
+  },
+  "L15": {
+   "expected": "ลุง! ผมต้องวิ้งก่อนเจอน้องเขา!",
+   "whisper": "ลุงผมต้องกินก่อนเจอน้องเขา",
+   "ratio": 0.91
+  }
+ },
+ "method": "line start/end from the assembly (30 ms pad removed); pausesTrackSec are energy gaps >= 0.08 s below -30 dB; anchor onsets are faster-whisper large-v3 character-interpolated times per line clip (+-0.2 s; match < 0.6 is a guess); frames = round(s*30) are Film's job at W5.1. The track ends on the last word (the 2 s hold is picture, not in the file)."
+}

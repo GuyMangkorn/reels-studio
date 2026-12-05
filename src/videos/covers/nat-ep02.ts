@@ -33,7 +33,7 @@ const small = (text: string, y: number): CoverElement[] => [
   {kind: 'text', text, x: 120, y, size: 22, fill: '#2a1b0e', stroke: '#2a1b0e', sw: 6},
   {kind: 'text', text, x: 120, y, size: 22, fill: '#f4efe6'},
 ];
-const mark: CoverElement[] = small('NG Story', 151);
+export const mark: CoverElement[] = small('NG Story', 151);
 const ring = (cx: number, cy: number, rx: number, ry: number): CoverElement[] => [
   {kind: 'ellipse', cx, cy, rx, ry, fill: 'none', stroke: '#2a1410', sw: 28},
   {kind: 'ellipse', cx, cy, rx, ry, fill: 'none', stroke: '#ff3b30', sw: 14},
@@ -70,7 +70,7 @@ export const NAT02_COVERS: Cover[] = [
  */
 const INK = '#1a1208';
 /** Hand-drawn loop: a seeded wobbly ellipse, a bit more than one turn (a marker circle that overshoots). */
-const loop = (cx: number, cy: number, rx: number, ry: number, seed = 1, turns = 1.12): string => {
+export const loop = (cx: number, cy: number, rx: number, ry: number, seed = 1, turns = 1.12): string => {
   const pts: string[] = [];
   const n = 90;
   for (let i = 0; i <= n; i++) {
@@ -80,7 +80,7 @@ const loop = (cx: number, cy: number, rx: number, ry: number, seed = 1, turns = 
   }
   return pts.join(' ');
 };
-const marker = (d: string, sw: number, color: string): CoverElement[] => [
+export const marker = (d: string, sw: number, color: string): CoverElement[] => [
   {kind: 'path', d, stroke: INK, sw: sw + 14, linecap: 'round'},
   {kind: 'path', d, stroke: color, sw, linecap: 'round'},
 ];
