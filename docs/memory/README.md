@@ -27,7 +27,7 @@
 - [Nature front view and talking mouth](nature-front-view-talking.md) — animals can face the viewer and talk (TalkingMouth kit demo); NAT-EP01 stays narrator-only (user, 3 Dec 2026)
 - [Nature one species, talking](nature-one-species-talking.md) — one main species per Short (side animals ok), animals may talk when it tells the story better; R3 picks C12 wombat, C16 vampire bat (user, 3 Dec 2026)
 - [Plate-tickets trial ended](plate-tickets-trial-ended.md) — one Sonnet Boss pass per ticket cost ~3x on EDU-EP30; Boss builds in beat batches (user, 20 Nov 2026)
-- [Painted palette 60-30-10 (UT18)](painted-palette-60-30-10.md) — Film uses Deep Rich + Luminous (1) and Teal & Golden Split (3) on 100% p5 from the next EP onward, including unstarted concept EPs (user, 5 Dec 2026)
+- [Painted palette 60-30-10 (UT18)](painted-palette-60-30-10.md) — Film uses Deep Rich + Luminous (1), Warm Cream Editorial (2) and Teal & Golden Split (3) on 100% p5 from the next EP onward, including unstarted concept EPs (user, 5 Dec 2026)
 - [Subtitle keyword pop (UT19)](subtitle-keyword-pop.md) — Editor highlights and pops 1–2 key subtitle words (`*accent*` / `**danger**` or Level 2 `words`) from the next EP onward, including waiting EPs (user, 5 Dec 2026)
 - [Cover D1 sticker default](cover-d1-sticker-default.md) — Cover starts Short/Reel covers from NAT-EP02 Variant 1 (D1 sticker) across channels, with a flexible per-episode flat base colour (not locked to teal/blue) (user, 5 Dec 2026)
 
