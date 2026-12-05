@@ -1,6 +1,7 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
 import {existsSync, readdirSync, readFileSync, realpathSync} from 'node:fs';
+import {spawnSync} from 'node:child_process';
 
 const roles = readdirSync('.claude/agents').filter(file => file.endsWith('.md')).map(file => file.replace(/\.md$/, ''));
 
@@ -23,6 +24,16 @@ test('every role exists for Claude Code and Codex', () => {
 
 test('Claude and Codex role instructions are identical', () => {
   for (const role of roles) assert.deepEqual(readClaude(role), readCodex(role), role);
+});
+
+test('child configs carry their parent paragraphs (python3 -I scripts/agent-inherit.py)', () => {
+  const r = spawnSync('python3', ['-I', 'scripts/agent-inherit.py', '--check'], {encoding: 'utf8'});
+  assert.equal(r.status, 0, r.stdout + r.stderr);
+  for (const child of ['film-apply', 'boss-apply']) {
+    const text = readFileSync(`.claude/agents/${child}.md`, 'utf8');
+    assert.match(text, /<!-- inherit [\w-]+: .+ -->\n[\s\S]+?<!-- end inherit -->/, `${child} has an inherit block`);
+    assert.doesNotMatch(text, /Read \.claude\/agents\/\w+\.md first/, `${child} does not send the run to its parent's file`);
+  }
 });
 
 test('OpenCode role agents match Claude (python3 -I scripts/opencode-agents.py)', () => {
