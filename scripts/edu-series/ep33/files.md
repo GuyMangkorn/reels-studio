@@ -1,0 +1,23 @@
+# File history: scripts/edu-series/ep33
+
+> Per-pass file lists for this episode, moved from [the episodes map](../../../docs/context-map-episodes.md) on 5 Dec 2026. New passes record their files in the build notes; this list is history and is not extended.
+
+## EDU EP33 guilty-face dog
+- Cover W6c.1: [pick 1 composition data](../../../src/videos/covers/edu-ep33.ts) (`EDU-EP33-SHORT-PIC-COVERS`), [registration](../../../src/videos/covers/index.ts), and [picture scores and evidence](cover/notes.md).
+
+- Scripts: [ep33/](delivery.md), [task](task.md), pitch [C120](../concepts/C120.md), [research](research.md), [hook options](short/hook-options.md), [script](short/script.md) and [script notes](short/script-notes.md) (EDU-EP33-SCRIPT-R1). W1.3 Boat fact-check next (21 Nov 2026).
+- Film W2.1/W2.2 (2026-11-21, SCRIPT-R2): [Film brief](short/film-brief.md) (`EDU-EP33-BRIEF-R2`, VD33-01–VD33-24, Spaces L/B/S), [storyboard](short/storyboard.md) (`EDU-EP33-BOARD-R2`, 27 shots untimed, build classes), [review rows](short/review-rows.json) (`EDU-EP33-ROWS-R2`); fact-check [fact-check.md](short/fact-check.md).
+- Film W5.1 (2026-11-22, SCRIPT-R3, voice r3): [timed scene sheet](short/timed-sheet.md) (`EDU-EP33-SS-R1`, 25 shots, 2380 f, B06-SH03/SH04 retired), [timed projections](short/timed-projection.ts) (kit `camPoint` for every camera key; `node --import tsx`)
+- Boss W3 round 1, LF-FACE and LF-ROOM: [gate entry](../../../src/painted/edu33/look-index.ts), [gate compositions and overlays](../../../src/painted/edu33/look.tsx), [Space L](../../../src/painted/edu33/room.ts), [Khaotu and Som casting](../../../src/painted/edu33/cast.ts), [build notes](build-notes.md).
+
+- Boss W3 round 2, LF-STUDY and LF-CCTV: [gate compositions](../../../src/painted/edu33/gates.tsx), [Space S, study cast and props](../../../src/painted/edu33/study.ts), [gate entry](../../../src/painted/edu33/look-index.ts), [CCTV preset](../../../src/painted/kit/cctv.tsx).
+- Boss W5.2 (EDU-EP33-SS-R1): [episode registry](../../../src/videos/edu-ep33/index.ts), [picture inventory](../../../src/painted/shots/edu33.tsx), [shot timing](../../../src/painted/edu33/timing.ts), [QA captions](../../../src/videos/edu-ep33/captions.ts), [QA chrome](../../../src/videos/edu-ep33/chrome.tsx), [verification](build-notes.md#ep33-w52-boss).
+- Editor W5.3 (2026-11-22, draft cut 1): composition `EDU-EP33-SHORT` in the [episode registry](../../../src/videos/edu-ep33/index.ts), [sound mix](short/sound-mix.py) (bakes the 76 cues into the draft stem and writes the per-layer stems), [build notes](build-notes.md#ep33-w53-editor).
+- W5.2 episode asset modules: [bedroom](../../../src/painted/edu33/bedroom.ts), [cctv-plate](../../../src/painted/edu33/cctv-plate.tsx), [panel](../../../src/painted/edu33/panel.ts), [pet-actions](../../../src/painted/edu33/pet-actions.ts), [plate](../../../src/painted/edu33/plate.ts), [room-acting](../../../src/painted/edu33/room-acting.ts), [room-props](../../../src/painted/edu33/room-props.ts), [study-acting](../../../src/painted/edu33/study-acting.ts), [study-props](../../../src/painted/edu33/study-props.tsx).
+- W5.2 beat B01: [b01-sh01](../../../src/painted/edu33/shots/B01-SH01.ts), [b01-sh02](../../../src/painted/edu33/shots/B01-SH02.ts).
+- W5.2 beat B02: [b02-sh01](../../../src/painted/edu33/shots/B02-SH01.ts), [b02-sh02](../../../src/painted/edu33/shots/B02-SH02.ts), [b02-sh03](../../../src/painted/edu33/shots/B02-SH03.ts), [b02-sh04](../../../src/painted/edu33/shots/B02-SH04.ts).
+- W5.2 beat B03: [b03-sh01](../../../src/painted/edu33/shots/B03-SH01.ts), [b03-sh02](../../../src/painted/edu33/shots/B03-SH02.ts), [b03-sh03](../../../src/painted/edu33/shots/B03-SH03.ts), [b03-sh04](../../../src/painted/edu33/shots/B03-SH04.ts), [b03-sh05](../../../src/painted/edu33/shots/B03-SH05.ts).
+- W5.2 beat B04: [b04-sh01](../../../src/painted/edu33/shots/B04-SH01.ts), [b04-sh02](../../../src/painted/edu33/shots/B04-SH02.ts), [b04-sh03](../../../src/painted/edu33/shots/B04-SH03.ts).
+- W5.2 beat B05: [b05-sh01](../../../src/painted/edu33/shots/B05-SH01.ts), [b05-sh02](../../../src/painted/edu33/shots/B05-SH02.ts), [b05-sh03](../../../src/painted/edu33/shots/B05-SH03.ts).
+- W5.2 beat B06: [b06-sh01](../../../src/painted/edu33/shots/B06-SH01.ts), [b06-sh02](../../../src/painted/edu33/shots/B06-SH02.ts).
+- W5.2 beat B07: [b07-sh01](../../../src/painted/edu33/shots/B07-SH01.ts), [b07-sh02](../../../src/painted/edu33/shots/B07-SH02.ts), [b07-sh03](../../../src/painted/edu33/shots/B07-SH03.ts), [b07-sh04](../../../src/painted/edu33/shots/B07-SH04.ts), [b07-sh05](../../../src/painted/edu33/shots/B07-SH05.ts), [b07-sh06](../../../src/painted/edu33/shots/B07-SH06.ts).

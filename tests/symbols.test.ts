@@ -1,6 +1,6 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {codeSymbols, keysOf, markdownSymbols, pythonSymbols} from '../scripts/symbols.mjs';
+import {codeSymbols, keysOf, markdownSymbols, pythonSymbols, showSymbols} from '../scripts/symbols.mjs';
 
 const SRC = `// header
 export type Pose = {
@@ -58,4 +58,24 @@ test('python top-level defs and classes span to the next one', () => {
     ['a', 'def', 2, 4],
     ['B', 'class', 5, 7],
   ]);
+});
+
+test('show prints the named symbols numbered, and only those', () => {
+  const rows = showSymbols('x.ts', SRC, ['Pose', 'run']);
+  assert.deepEqual(rows, [
+    'x.ts:2-4  type Pose',
+    '    2  export type Pose = {',
+    '    3    a: number;',
+    '    4  };',
+    'x.ts:16-16  function run',
+    '   16  export function run() {}',
+  ]);
+  assert.deepEqual(showSymbols('x.ts', SRC, ['nope']), []);
+});
+
+test('show caps a long symbol at 80 lines and says how to read the rest', () => {
+  const long = 'export const T = [\n' + '  1,\n'.repeat(100) + '];\n';
+  const rows = showSymbols('t.ts', long, ['T']);
+  assert.equal(rows.length, 1 + 80 + 1);
+  assert.equal(rows.at(-1), "  ... 22 more lines: sed -n '81,102p' t.ts");
 });

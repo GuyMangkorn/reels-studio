@@ -49,7 +49,7 @@ def overlay(path, out_dir, y0, y1, box=BOX):
 
 
 def main():
-    ap = argparse.ArgumentParser()
+    ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('frames', nargs='+')
     ap.add_argument('--band', default='860:1248', help='caption band rows y0:y1 (the scene sheet records the band)')
     ap.add_argument('--x', default=f'0:{W}', help='measured columns x0:x1 (default the full width; use the central text width when the shade is feathered sideways)')

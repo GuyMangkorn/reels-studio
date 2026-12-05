@@ -4,6 +4,7 @@
 //   node scripts/symbols.mjs <file>...            top-level symbols with line ranges
 //   node scripts/symbols.mjs <file> --keys NAME   first-level keys of the object or array NAME
 //   node scripts/symbols.mjs <file> --match RE    only symbols whose name matches RE
+//   node scripts/symbols.mjs <file|dir> --show A,B  the source of symbols A and B, numbered (a dir: every file in it)
 //   node scripts/symbols.mjs <dir>                one line per file: lines, symbol count, header comment
 //
 // .ts/.tsx/.mjs/.js are parsed with the TypeScript compiler; .md lists headings (to ###);
@@ -123,6 +124,23 @@ export const symbolsOf = (file, text) => {
   return null;
 };
 
+const SHOW_CAP = 80;
+
+/** Source of the named symbols in one file, numbered, at most SHOW_CAP lines each (AGENTS.md CB01 range cap). */
+export const showSymbols = (file, text, names) => {
+  const syms = symbolsOf(file, text) ?? [];
+  const lines = text.split('\n');
+  const out = [];
+  for (const s of syms) {
+    if (!names.includes(s.name)) continue;
+    const to = Math.min(s.to, s.from + SHOW_CAP - 1);
+    out.push(`${file}:${s.from}-${s.to}  ${s.kind ?? ''} ${s.name}`);
+    for (let i = s.from; i <= to; i++) out.push(`${String(i).padStart(5)}  ${lines[i - 1]}`);
+    if (to < s.to) out.push(`  ... ${s.to - to} more lines: sed -n '${to + 1},${s.to}p' ${file}`);
+  }
+  return out;
+};
+
 const range = (s) => (s.from === s.to ? `${s.from}` : `${s.from}-${s.to}`);
 const fmt = (s) => `  ${range(s).padEnd(11)}${(s.kind ?? '').padEnd(12)}${s.name}${s.exported === false ? '  (local)' : ''}`;
 
@@ -142,9 +160,33 @@ const main = () => {
   };
   const keys = opt('--keys');
   const match = opt('--match');
+  const show = opt('--show');
   if (args.length === 0) {
-    console.error('usage: node scripts/symbols.mjs <file|dir>... [--keys NAME] [--match RE]');
+    console.error('usage: node scripts/symbols.mjs <file|dir>... [--keys NAME] [--match RE] [--show NAME[,NAME]]');
     process.exit(2);
+  }
+  if (show) {
+    const names = show.split(',').map((n) => n.trim()).filter(Boolean);
+    const found = new Set();
+    for (const target of args) {
+      const files = statSync(target).isDirectory()
+        ? readdirSync(target).sort().map((n) => path.join(target, n)).filter((f) => statSync(f).isFile())
+        : [target];
+      for (const file of files) {
+        const rows = showSymbols(file, readFileSync(file, 'utf8'), names);
+        for (const r of rows) {
+          const m = /^\S+:\d+-\d+ +\S* (\S+)$/.exec(r);
+          if (m) found.add(m[1]);
+          console.log(r);
+        }
+      }
+    }
+    const missing = names.filter((n) => !found.has(n));
+    if (missing.length) {
+      console.log(`not found: ${missing.join(', ')}`);
+      process.exitCode = 1;
+    }
+    return;
   }
   for (const target of args) {
     if (statSync(target).isDirectory()) {
