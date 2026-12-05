@@ -1,6 +1,6 @@
 ---
 name: publishing-copy
-description: "Titles, cover subtitles, platform descriptions and hashtags for publishing NG Story (YouTube Shorts, long-form, IG/FB Reels, TikTok). Use when writing title, description, caption, hashtag, ชื่อคลิป, คำบรรยาย, แคปชัน, or publishing copy after a script is ready."
+description: "Titles, cover subtitles, platform descriptions and hashtags for publishing NG Story (Cover role, W6d; YouTube Shorts, long-form, IG/FB Reels, TikTok). Use ONLY when writing publishing copy (ชื่อคลิป, คำบรรยาย, แคปชัน, hashtag) at W6d. Do NOT use during script, visual or editing stages, or when the coordinator is delegating W6d to Cover."
 ---
 
 # Publishing copy for NG Story

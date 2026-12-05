@@ -1,6 +1,6 @@
 ---
 name: cover-design
-description: "Cover and title in two picks: five clickbait pictures without text (plate frames or new cover paintings), the user picks one, then five text versions on that picture plus five titles, the user picks a cover and a title. Covers the hook, legitbait limits, framing, copy, title formulas, layout, render, small-size check and score. Use when making, redoing or reviewing a cover, thumbnail or video title (ปกคลิป, ชื่อคลิป)."
+description: "Cover and title in two picks (Cover role, W6c): five clickbait pictures without text, then five text versions and five titles on the chosen picture, scored and checked small (ปกคลิป, ชื่อคลิป). Use ONLY when executing or reviewing W6c cover/title work inside the Cover role. Do NOT use before the draft cut passes, or when the coordinator is delegating cover work to Cover."
 ---
 
 # Cover and title design

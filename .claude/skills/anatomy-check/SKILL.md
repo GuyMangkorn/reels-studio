@@ -1,6 +1,6 @@
 ---
 name: anatomy-check
-description: Body and pose check on rendered frames before handoff: action line, blind read, silhouette/line of action, and fault list AN01–AN15 (proportions, chains, joint limits, contact, effort, balance, forearm turn, arm at rest, round joins), plus conditional checks for mouth/face/seated/animals. Use when posing, animating, reviewing or fixing any character action (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ).
+description: "Body and pose check on rendered frames before handoff (Film, Boss, Editor): action line, blind read, silhouette/line of action, fault list AN01–AN15, and mouth/face/seated/animal checks. Use ONLY when coding/adjusting a character or animal pose/motion or checking rendered frames of a posed figure (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ). Do NOT use for text-only passes (ideation, brief, untimed storyboard, re-timing, review-rows without frames), figureless/prop/background/camera/lighting/audio edits, or when the coordinator is delegating to Film/Boss/Editor."
 ---
 
 # Anatomy check

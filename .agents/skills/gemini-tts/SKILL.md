@@ -1,6 +1,6 @@
 ---
 name: gemini-tts
-description: "Thai speech with real emotion and character voices from Gemini TTS: excited, sad, whispered, angry delivery; laughs, sighs, sobs; designed voices by age and gender. Use when a line needs an emotion or a character that Edge TTS cannot act."
+description: "Thai speech with acted emotion and character voices via Gemini TTS (Editor voice lock): excited, sad, whispered, angry delivery; laughs, sighs, sobs; designed voices. Use ONLY during voice lock when generating a line whose emotion or character Edge TTS cannot act. Do NOT use when standard Edge TTS fits, during scriptwriting, or when the coordinator is delegating voice lock to Editor."
 ---
 
 # Gemini TTS

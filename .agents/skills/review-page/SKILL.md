@@ -1,6 +1,6 @@
 ---
 name: review-page
-description: "The user's storyboard review page (สตอรีบอร์ด, Draft, Final tabs): Film's review-rows.json, build.py, publishing the page as a Claude Artifact (serve.py as the fallback), reading verdicts from its db with verdicts.py, review rounds, recording the URL. Use when writing review rows, publishing or republishing the page, or reading the user's verdicts."
+description: "Storyboard review page (สตอรีบอร์ด, Draft, Final tabs): Film's review-rows.json, build.py, publishing as a Claude Artifact (serve.py fallback), verdicts.py. Use ONLY when Film writes review-rows.json (read only the Rows section) or the coordinator builds/publishes the page or reads verdicts. Do NOT use for briefs, scene sheets, frame checks, or Boss/Editor/Preaw/Boat passes."
 ---
 
 <a id="user-storyboard-review-page"></a>

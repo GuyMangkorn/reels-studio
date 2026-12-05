@@ -1,6 +1,6 @@
 ---
 name: editorial
-description: "Research packet, script pack and fact-check: Boat researches, Preaw writes, Boat checks every claim, finding severity, clarity pass, handoff to Film. Use when researching, writing, revising or fact-checking a script (บท, เขียนบท, fact-check)."
+description: "Research packet, script pack and fact-check (Preaw and Boat): Boat researches, Preaw writes, Boat checks every claim, finding severity, clarity pass, handoff to Film (บท, เขียนบท, fact-check). Use ONLY inside Preaw/Boat passes that research, write, revise or fact-check a script. Do NOT use after the script is locked (Film/Boss/Ton/Editor/Cover) or when the coordinator is delegating to Preaw/Boat."
 ---
 
 <a id="แพรว-preaw--โบ็ต-boat-ก่อนส่งบทให้-film-และ-mark"></a>
