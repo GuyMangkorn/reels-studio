@@ -15,7 +15,7 @@ Usage:
   python3 -I scripts/store.py archive --path DIR --project P --kind K   # takes, previews, samples -> projects/<channel>/P/K/
   python3 -I scripts/store.py prune PATH... [--delete]       # free gitignored folders: drop stored copies and scratch
   python3 -I scripts/store.py publish ID [--video STORE_PATH] [--cover PATH] [--posted DATE] [--title T] --reason R
-                                                             # publish/<PROJECT>/<ID>/: the one MP4 + cover the user posts
+                                                             # publish/<channel>/<PROJECT>/<ID>/: the one MP4 + cover the user posts
 
 $REELS_STORE sets the store root (default ~/ReelsStore). STORE_PATH is relative to it, for example
 library/sound/sfx/water/water_pool-splash-small_01.wav or projects/legacy/WFOG/renders/... . A sidecar FILE.json or
@@ -542,7 +542,7 @@ def main():
     p.set_defaults(fn=archive)
     p = sub.add_parser('prune'); p.add_argument('paths', nargs='+', help='gitignored folders, e.g. out/')
     p.add_argument('--delete', action='store_true', help='actually delete (default: dry run)'); p.set_defaults(fn=prune)
-    p = sub.add_parser('publish', help='set the MP4/cover the user posts: publish/<PROJECT>/<ID>/')
+    p = sub.add_parser('publish', help='set the MP4/cover the user posts: publish/<channel>/<PROJECT>/<ID>/')
     p.add_argument('id', help='composition ID'); p.add_argument('--video', help='stored delivery render (default: the newest)')
     p.add_argument('--cover', help='store path or local file of the picked cover'); p.add_argument('--posted', metavar='YYYY-MM-DD')
     p.add_argument('--copy', help='the episode publish copy (scripts/<episode>/publish-copy.md, task step W6d)')
