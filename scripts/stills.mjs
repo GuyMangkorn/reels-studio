@@ -51,7 +51,15 @@ if (isMain) {
   const path = await import('node:path');
   const fs = await import('node:fs');
   const [source, ...rest] = process.argv.slice(2);
-  if (!source) throw new Error('usage: printf "ID FRAME OUTPUT\\n" | node scripts/stills.mjs <bundleDir|entry.ts> [--props=<json>] [--gl=angle]');
+  const USAGE = [
+    'usage: printf "ID FRAME OUTPUT.png\\n..." | node scripts/stills.mjs <bundleDir|entry.ts> [--props=<json>] [--gl=angle]',
+    'Renders each stdin line (composition ID, frame, output PNG) with one Chrome, grouped per composition; prints each path',
+    'as it is written, plus LOOK<nn>/SHOT<nn> anchor lines the modules log. Video and review renders go through render.mjs.',
+  ].join('\n');
+  if (!source || source === '--help' || source === '-h') {
+    console.log(USAGE);
+    process.exit(source ? 0 : 2);
+  }
   const opt = Object.fromEntries(rest.map((a) => a.replace(/^--/, '')).map((a) => [a.split('=')[0], a.slice(a.indexOf('=') + 1)]));
   const inputProps = JSON.parse(opt.props ?? '{}');
   const chromiumOptions = {gl: opt.gl ?? 'angle'};

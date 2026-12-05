@@ -5,7 +5,7 @@ at the right file instead of searching for it (lookup audit, 5 Dec 2026).
   python3 -I scripts/where.py <episode>      e.g. EP62, ep62, EDU-EP62, EDU-EP62-SHORT, NAT-EP02
 
 Prints, for each matching record folder (EP01 matches both EDU and NAT): the record files and the task's Now line, each
-deliverable folder's key files, the episode's entry in docs/context-map-episodes.md (line range), its code folders,
+deliverable folder's key files, the usage comment of each render-*.sh there, the episode's entry in docs/context-map-episodes.md (line range), its code folders,
 cover sources, tests, and per deliverable the store renders and the publish folder. Paths only; read what you need
 with sed -n. Exit 2 when nothing matches.
 """
@@ -29,6 +29,18 @@ def rel(p):
 def ls(d, limit=12):
     names = sorted(n + ('/' if os.path.isdir(os.path.join(d, n)) else '') for n in os.listdir(d) if not n.startswith('.'))
     return ', '.join(names[:limit]) + (f', … (+{len(names) - limit})' if len(names) > limit else '')
+
+
+def render_usage(folder):
+    """Header comment lines (after the shebang, at most 4) of each render-*.sh in folder, so its usage needs no cat."""
+    out = []
+    for f in sorted(glob.glob(os.path.join(folder, 'render-*.sh'))):
+        head = []
+        for l in open(f, encoding='utf-8', errors='replace').read().split('\n')[1:5]:
+            if not l.startswith('#'): break
+            head.append('     ' + l.lstrip('# ').rstrip()[:200])
+        out.append(f'   {rel(f)}:' + ('\n' + '\n'.join(head) if head else ' (no usage comment)'))
+    return out
 
 
 def parse(arg):
@@ -87,11 +99,13 @@ def main(argv):
         if os.path.exists(task):
             now = next((l for l in open(task, encoding='utf-8') if l.startswith('**Now:**')), '').strip()
             if now: print(f'   now: {now[:180]}')
+        for line in render_usage(d): print(line)
         for sub in sorted(x for x in os.listdir(d) if os.path.isdir(os.path.join(d, x)) and x in ('short', 'long', 'reel')):
             sd = os.path.join(d, sub); keys = [k for k in KEY_FILES if os.path.exists(os.path.join(sd, k))]
             extra = [f'{x}/ ({len(os.listdir(os.path.join(sd, x)))})' for x in ('shots', 'cover') if os.path.isdir(os.path.join(sd, x))]
             print(f'   {rel(sd)}/: ' + ', '.join(keys + extra))
             if os.path.isdir(os.path.join(sd, 'cover')): print(f'   cover work: {rel(os.path.join(sd, "cover"))}/: {ls(os.path.join(sd, "cover"))}')
+            for line in render_usage(sd): print(line)
         print(f'   map: {submap(p, n)}')
         code = [c for c in (f'src/videos/{low}-ep{n:02d}', f'src/painted/{low}{n:02d}', f'src/painted/{low}-ep{n:02d}')
                 if os.path.isdir(os.path.join(ROOT, c))]
