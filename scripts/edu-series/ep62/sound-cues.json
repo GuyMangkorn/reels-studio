@@ -1,0 +1,1642 @@
+{
+ "deliverable": "EDU-EP62-SHORT",
+ "sceneSheets": "EDU-EP62-BOARD-R3",
+ "voiceLock": "EDU-EP62-VOICE-R2",
+ "video": "src/videos/edu-ep62",
+ "sources": [
+  "src/videos/edu-ep62",
+  "scripts/edu-series/ep62/short/sound-mix.py"
+ ],
+ "fps": 30,
+ "durationFrames": 1602,
+ "frameClock": "frame = composition frame (one scene, offset 0); shotFrame = shot-local; src relative to public/. gainDb are starting values from each master (momentary maximum of the clip zero-padded to 2 s for one-shots, against a -13 LUFS momentary voice; integrated for beds and loops, against the R2 voice at -15.7 LUFS integrated) with the voice at unity; targetDv = wanted LU under the voice. gainRamps = [composition frame, dB re gainDb], linear between points. segments are [from,to); loop only inside them. Sync offsets are baked: do not trim file heads. Voice track measured is EDU-EP62-SHORT-narration-v2.wav (R2, 53.41 s); voice-measure.json now holds R3, which is not user-approved and changes L19 timing by 0.05 s: re-time the end cues if R3 is locked.",
+ "listened": "no (measured picks only; nobody has heard any sound)",
+ "cueCount": {
+  "cueEntries": 70,
+  "uniqueSounds": 37,
+  "generatedSounds": 32,
+  "librarySounds": 5
+ },
+ "cues": [
+  {
+   "cue": "B01-SH01-slap",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "flat rubber flip-flop slapping hard onto ribbed steel, sharp bright transient with a tiny steel ring, close, dry; contact on frame 0",
+   "id": "foley_flipflop-slap-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-slap-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-slap-steel_01.wav",
+   "gainDb": -4.8,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no",
+   "note": "Frame 0, the hook (prominent cue). File starts at the attack."
+  },
+  {
+   "cue": "BED-MALL",
+   "shot": "B01-SH01",
+   "frame": 0,
+   "shotFrame": 0,
+   "brief": "big bright mall atrium: distant chatter, footsteps on stone, escalator hum far behind, reverberant",
+   "id": "room_mall-atrium-bed_01",
+   "origin": "generated",
+   "src": "sfx/room/room_mall-atrium-bed_01.wav",
+   "store": "library/sound/ambience/room/room_mall-atrium-bed_01.wav",
+   "gainDb": -25.7,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 351,
+   "listened": "no",
+   "segments": [
+    [
+     0,
+     222
+    ],
+    [
+     268,
+     537
+    ],
+    [
+     734,
+     808
+    ],
+    [
+     892,
+     1324
+    ],
+    [
+     1404,
+     1602
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     0,
+     0
+    ],
+    [
+     314,
+     0
+    ],
+    [
+     323,
+     -18
+    ],
+    [
+     464,
+     -18
+    ],
+    [
+     470,
+     0
+    ],
+    [
+     1126,
+     0
+    ],
+    [
+     1132,
+     -6
+    ],
+    [
+     1200,
+     -6
+    ],
+    [
+     1206,
+     0
+    ]
+   ],
+   "note": "Hush during the B02-SH01 freeze (-18 dB over 314-464), back at the cut (464). Out under the memory (222-268), the lab (537-734) and the replay (808-892) and the imagined box (1324-1404). Low under B03-SH04 (734-808). Low under L14 (-6 dB). Continues to the last frame; the hard cut at 1602 ends it."
+  },
+  {
+   "cue": "B01-SH01-whoop",
+   "shot": "B01-SH01",
+   "frame": 2,
+   "shotFrame": 2,
+   "brief": "cartoon slide-whistle whoop rising fast as she pitches forward, 0.5 s, light and silly",
+   "id": "comedy_cartoon-whoop-lurch_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "gainDb": -16.6,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no",
+   "note": "The series sound for every lurch; ends by local 17."
+  },
+  {
+   "cue": "B01-SH02-squeak",
+   "shot": "B01-SH02",
+   "frame": 35,
+   "shotFrame": 2,
+   "brief": "palm squeaking on the black rubber handrail, short, close",
+   "id": "foley_handrail-palm-squeak_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "gainDb": -12.9,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH02-whoop",
+   "shot": "B01-SH02",
+   "frame": 53,
+   "shotFrame": 20,
+   "brief": "small reprise of the whoop on \"วูบ\"",
+   "id": "comedy_cartoon-whoop-lurch_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "gainDb": -20.6,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-groove",
+   "shot": "B01-SH03",
+   "frame": 80,
+   "shotFrame": 3,
+   "brief": "bouncy slightly clumsy marimba and pizzicato groove, 112 BPM, low under the voices",
+   "id": "bed_marimba-pizz-groove-112_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_marimba-pizz-groove-112_01.wav",
+   "store": "library/sound/music/bed/bed_marimba-pizz-groove-112_01.wav",
+   "gainDb": -20.6,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 511,
+   "listened": "no",
+   "segments": [
+    [
+     80,
+     182
+    ],
+    [
+     188,
+     405
+    ],
+    [
+     411,
+     537
+    ],
+    [
+     808,
+     938
+    ],
+    [
+     1200,
+     1369
+    ],
+    [
+     1376,
+     1520
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     80,
+     0
+    ],
+    [
+     314,
+     0
+    ],
+    [
+     320,
+     -3
+    ],
+    [
+     464,
+     -3
+    ],
+    [
+     470,
+     0
+    ],
+    [
+     808,
+     -10
+    ],
+    [
+     938,
+     -10
+    ],
+    [
+     1200,
+     -2
+    ],
+    [
+     1404,
+     -2
+    ],
+    [
+     1410,
+     -4
+    ],
+    [
+     1520,
+     -4
+    ]
+   ],
+   "note": "Enters low on L02 (B01-SH03 local 3). Half-beat gaps 182-188 (B01-SH04 local 40-46 before \"นิ่งสนิท\") and 405-411 (B02-SH01 local 91-97 before \"อาการบันไดเลื่อนเสีย\"). B02-SH01 a notch lighter (-3 dB, 314-470). Out 537-808 (vamp, scratch, silence). B04-SH01 very low (-10 dB) to 938 where MARCH enters. Out 938-1200 (march, then PAD alone under L14, none under L14). Back small 1200 (B04-SH06), out 1369-1376 (B04-SH07 local 45-51 before \"แต่\"), small under L17 from 1404, cut at 1520 (B05-SH02 local 38 with the knee). No music from 1520 to the end."
+  },
+  {
+   "cue": "B01-SH03-squeak",
+   "shot": "B01-SH03",
+   "frame": 83,
+   "shotFrame": 6,
+   "brief": "small squeak on the pivot",
+   "id": "foley_handrail-palm-squeak_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "gainDb": -17.9,
+   "targetDv": 18,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH03-chime",
+   "shot": "B01-SH03",
+   "frame": 127,
+   "shotFrame": 50,
+   "brief": "soft two-note mall PA chime, far, reverberant",
+   "id": "ui_chime-pair-two-note_01",
+   "origin": "library",
+   "fit": "Library: 0.5 s two-note rising glassy chime, no brand sound (peak -ish 1 burst, centroid 1.9 kHz); exactly a polite far PA chime. Distance comes from -18 dB and the room tail of BED-MALL.",
+   "src": "sfx/ui/ui_chime-pair-two-note_01.wav",
+   "store": "library/sound/sfx/ui/ui_chime-pair-two-note_01.wav",
+   "gainDb": -18.9,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no"
+  },
+  {
+   "cue": "BED-MALL-MEMORY",
+   "shot": "B01-SH05",
+   "frame": 222,
+   "shotFrame": 0,
+   "brief": "the mall bed filtered and softer, flashback grade",
+   "id": "room_mall-atrium-memory_01",
+   "origin": "generated",
+   "src": "sfx/room/room_mall-atrium-memory_01.wav",
+   "store": "library/sound/ambience/room/room_mall-atrium-memory_01.wav",
+   "gainDb": -25.7,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 351,
+   "listened": "no",
+   "segments": [
+    [
+     222,
+     268
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "ESC-hum-memory",
+   "shot": "B01-SH05",
+   "frame": 222,
+   "shotFrame": 0,
+   "brief": "running escalator motor hum with soft step clacks, close, under the memory",
+   "id": "mechanical_escalator-hum-clacks_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "store": "library/sound/ambience/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "gainDb": -23.8,
+   "targetDv": 22,
+   "layer": "ambience",
+   "durationFrames": 261,
+   "listened": "no",
+   "segments": [
+    [
+     222,
+     268
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "STEP-mem-1",
+   "shot": "B01-SH05",
+   "frame": 226,
+   "shotFrame": 4,
+   "brief": "flip-flop footfall on the moving flight, lighter than frame 0",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -14.7,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-mem-2",
+   "shot": "B01-SH05",
+   "frame": 237,
+   "shotFrame": 15,
+   "brief": "flip-flop footfall on the moving flight, lighter than frame 0",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -14.7,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-mem-3",
+   "shot": "B01-SH05",
+   "frame": 248,
+   "shotFrame": 26,
+   "brief": "flip-flop footfall on the moving flight, lighter than frame 0",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -14.7,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-mem-4",
+   "shot": "B01-SH05",
+   "frame": 259,
+   "shotFrame": 37,
+   "brief": "flip-flop footfall on the moving flight, lighter than frame 0",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -14.7,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "B01-SH06-stamp",
+   "shot": "B01-SH06",
+   "frame": 284,
+   "shotFrame": 16,
+   "brief": "flip-flop stamped flat on steel, dull rubber smack with a short metal ring",
+   "id": "foley_flipflop-stamp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-stamp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-stamp-steel_01.wav",
+   "gainDb": -2.3,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-freeze",
+   "shot": "B02-SH01",
+   "frame": 314,
+   "shotFrame": 0,
+   "brief": "short glassy tick with the bed sucked out to a hush over 0.3 s",
+   "id": "comedy_freeze-tick-hush_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_freeze-tick-hush_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_freeze-tick-hush_01.wav",
+   "gainDb": -6.0,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 30,
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH01-ding",
+   "shot": "B02-SH01",
+   "frame": 353,
+   "shotFrame": 39,
+   "brief": "small bright ding of surprise on \"มีชื่อจริง ๆ\" (f353)",
+   "id": "ui_highlight-ding-clean_01",
+   "origin": "library",
+   "fit": "Library: one crisp clean highlight ding, no low wash, 0.82 s: the small bright surprise the shot asks for; the tail is trimmed by BED-MALL hush in the mix.",
+   "src": "sfx/ui/ui_highlight-ding-clean_01.wav",
+   "store": "library/sound/sfx/ui/ui_highlight-ding-clean_01.wav",
+   "gainDb": -13.0,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 25,
+   "listened": "no"
+  },
+  {
+   "cue": "B02-SH02-horn",
+   "shot": "B02-SH02",
+   "frame": 530,
+   "shotFrame": 66,
+   "brief": "proud little two-note horn ta-da, bright, short, just after \"ไม่ใช่ขาฉัน!\"",
+   "id": "stinger_horn-two-note-proud_01",
+   "origin": "generated",
+   "src": "sfx/stinger/stinger_horn-two-note-proud_01.wav",
+   "store": "library/sound/sfx/stinger/stinger_horn-two-note-proud_01.wav",
+   "gainDb": -0.5,
+   "targetDv": 0,
+   "layer": "accent",
+   "durationFrames": 21,
+   "listened": "no",
+   "note": "Gap accent after the line ends (f530); tail may ring 4 f into the lab."
+  },
+  {
+   "cue": "BED-LAB",
+   "shot": "B03-SH01",
+   "frame": 537,
+   "shotFrame": 0,
+   "brief": "fluorescent hum, small room, sled motor idle",
+   "id": "room_lab-fluorescent-motor_01",
+   "origin": "generated",
+   "src": "sfx/room/room_lab-fluorescent-motor_01.wav",
+   "store": "library/sound/ambience/room/room_lab-fluorescent-motor_01.wav",
+   "gainDb": -25.9,
+   "targetDv": 24,
+   "layer": "ambience",
+   "durationFrames": 303,
+   "listened": "no",
+   "segments": [
+    [
+     537,
+     734
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "MUS-vamp",
+   "shot": "B03-SH01",
+   "frame": 537,
+   "shotFrame": 0,
+   "brief": "tidy ticking science-show vamp in the lab: pizzicato and glockenspiel",
+   "id": "bed_science-vamp-pizz-glock-112_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_science-vamp-pizz-glock-112_01.wav",
+   "store": "library/sound/music/bed/bed_science-vamp-pizz-glock-112_01.wav",
+   "gainDb": -19.9,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 204,
+   "listened": "no",
+   "segments": [
+    [
+     537,
+     734
+    ]
+   ],
+   "note": "Runs B03-SH01 local 0 to the scratch (734); the file is 6.8 s (204 f), hard stop at 734 under the record scratch; do not fade."
+  },
+  {
+   "cue": "B03-SH01-whir",
+   "shot": "B03-SH01",
+   "frame": 575,
+   "shotFrame": 38,
+   "brief": "electric motor winding up as the sled glides, smooth, mid-pitched, 2 s",
+   "id": "mechanical_sled-motor-whir_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_sled-motor-whir_01.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_sled-motor-whir_01.wav",
+   "gainDb": -22.3,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 60,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-tally1",
+   "shot": "B03-SH02",
+   "frame": 632,
+   "shotFrame": 15,
+   "brief": "small mechanical counter click, very close",
+   "id": "mechanical_tally-counter-click_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_tally-counter-click_01.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_tally-counter-click_01.wav",
+   "gainDb": -0.4,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-whir",
+   "shot": "B03-SH02",
+   "frame": 635,
+   "shotFrame": 18,
+   "brief": "sled motor whir, shorter (1 s)",
+   "id": "mechanical_sled-motor-whir_02",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_sled-motor-whir_02.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_sled-motor-whir_02.wav",
+   "gainDb": -22.8,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 30,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH02-tally2",
+   "shot": "B03-SH02",
+   "frame": 650,
+   "shotFrame": 33,
+   "brief": "second tally click",
+   "id": "mechanical_tally-counter-click_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_tally-counter-click_01.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_tally-counter-click_01.wav",
+   "gainDb": -0.4,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 4,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH03-switch",
+   "shot": "B03-SH03",
+   "frame": 665,
+   "shotFrame": 2,
+   "brief": "chunky plastic rocker clack, close",
+   "id": "mechanical_rocker-switch-clack_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_rocker-switch-clack_01.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_rocker-switch-clack_01.wav",
+   "gainDb": -1.5,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 6,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH03-clunk",
+   "shot": "B03-SH03",
+   "frame": 668,
+   "shotFrame": 5,
+   "brief": "hard mechanical clunk of a brake locking",
+   "id": "mechanical_sled-brake-clunk_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_sled-brake-clunk_01.wav",
+   "store": "library/sound/sfx/mechanical/mechanical_sled-brake-clunk_01.wav",
+   "gainDb": -9.9,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 12,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH03-whoop",
+   "shot": "B03-SH03",
+   "frame": 700,
+   "shotFrame": 37,
+   "brief": "the same whoop as B01-SH01 on \"เซ\" so the ear links the two lurches",
+   "id": "comedy_cartoon-whoop-lurch_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "gainDb": -17.6,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no"
+  },
+  {
+   "cue": "B03-SH04-scratch",
+   "shot": "B03-SH04",
+   "frame": 734,
+   "shotFrame": 0,
+   "brief": "short vinyl scratch that kills the vamp",
+   "id": "comedy_record-scratch-short_01",
+   "origin": "library",
+   "fit": "Library: very short abrupt record scratch that stops the music dead, 0.26 s (8 f), attack at file start; the cue needs a 0.4 s scratch that kills the vamp: the tail is not needed.",
+   "src": "sfx/comedy/comedy_record-scratch-short_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_record-scratch-short_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no"
+  },
+  {
+   "cue": "ESC-hum-ots",
+   "shot": "B03-SH05",
+   "frame": 750,
+   "shotFrame": 0,
+   "brief": "running flight in focus: steady hum and soft clacks, distant, reverberant",
+   "id": "mechanical_escalator-hum-clacks_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "store": "library/sound/ambience/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "gainDb": -26.8,
+   "targetDv": 25,
+   "layer": "ambience",
+   "durationFrames": 261,
+   "listened": "no",
+   "segments": [
+    [
+     750,
+     808
+    ]
+   ],
+   "loop": true,
+   "gainRamps": [
+    [
+     750,
+     -30
+    ],
+    [
+     760,
+     0
+    ],
+    [
+     808,
+     0
+    ]
+   ],
+   "note": "Up from local 0 over 10 f."
+  },
+  {
+   "cue": "BED-REPLAY",
+   "shot": "B04-SH01",
+   "frame": 808,
+   "shotFrame": 0,
+   "brief": "bed nearly gone, low and airy, replay",
+   "id": "room_mall-atrium-replay-airy_01",
+   "origin": "generated",
+   "src": "sfx/room/room_mall-atrium-replay-airy_01.wav",
+   "store": "library/sound/ambience/room/room_mall-atrium-replay-airy_01.wav",
+   "gainDb": -27.7,
+   "targetDv": 26,
+   "layer": "ambience",
+   "durationFrames": 351,
+   "listened": "no",
+   "segments": [
+    [
+     808,
+     892
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "STEP-replay-1",
+   "shot": "B04-SH01",
+   "frame": 817,
+   "shotFrame": 9,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-2",
+   "shot": "B04-SH01",
+   "frame": 828,
+   "shotFrame": 20,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "TUNE-lock-1",
+   "shot": "B04-SH01",
+   "frame": 828,
+   "shotFrame": 20,
+   "brief": "soft glassy click-shimmer like a dial snapping in, rising a step each time",
+   "id": "ui_dial-lock-shimmer_01",
+   "origin": "generated",
+   "src": "sfx/ui/ui_dial-lock-shimmer_01.wav",
+   "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_01.wav",
+   "gainDb": -4.1,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-3",
+   "shot": "B04-SH01",
+   "frame": 839,
+   "shotFrame": 31,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-4",
+   "shot": "B04-SH01",
+   "frame": 850,
+   "shotFrame": 42,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "TUNE-lock-2",
+   "shot": "B04-SH01",
+   "frame": 850,
+   "shotFrame": 42,
+   "brief": "soft glassy click-shimmer like a dial snapping in, rising a step each time",
+   "id": "ui_dial-lock-shimmer_02",
+   "origin": "generated",
+   "src": "sfx/ui/ui_dial-lock-shimmer_02.wav",
+   "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_02.wav",
+   "gainDb": -5.8,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-5",
+   "shot": "B04-SH01",
+   "frame": 860,
+   "shotFrame": 52,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-6",
+   "shot": "B04-SH01",
+   "frame": 871,
+   "shotFrame": 63,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "TUNE-lock-3",
+   "shot": "B04-SH01",
+   "frame": 871,
+   "shotFrame": 63,
+   "brief": "soft glassy click-shimmer like a dial snapping in, rising a step each time",
+   "id": "ui_dial-lock-shimmer_03",
+   "origin": "generated",
+   "src": "sfx/ui/ui_dial-lock-shimmer_03.wav",
+   "store": "library/sound/sfx/ui/ui_dial-lock-shimmer_03.wav",
+   "gainDb": -7.1,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STEP-replay-7",
+   "shot": "B04-SH01",
+   "frame": 882,
+   "shotFrame": 74,
+   "brief": "softened footfall on her strut in the replay",
+   "id": "foley_flipflop-step-moving-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-step-moving-steel_01.wav",
+   "gainDb": -19.7,
+   "targetDv": 22,
+   "layer": "texture",
+   "durationFrames": 10,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH02-ghost",
+   "shot": "B04-SH02",
+   "frame": 919,
+   "shotFrame": 27,
+   "brief": "airy rising whoosh with a soft sparkle tail as AUTO steps out",
+   "id": "whoosh_ghost-sparkle-rise_01",
+   "origin": "generated",
+   "src": "sfx/whoosh/whoosh_ghost-sparkle-rise_01.wav",
+   "store": "library/sound/sfx/whoosh/whoosh_ghost-sparkle-rise_01.wav",
+   "gainDb": -13.9,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-march",
+   "shot": "B04-SH02",
+   "frame": 938,
+   "shotFrame": 46,
+   "brief": "cheeky toy march, snare and tuba, same tempo as the groove",
+   "id": "bed_toy-march-snare-tuba-112_01",
+   "origin": "generated",
+   "src": "sfx/bed/bed_toy-march-snare-tuba-112_01.wav",
+   "store": "library/sound/music/bed/bed_toy-march-snare-tuba-112_01.wav",
+   "gainDb": -20.6,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 111,
+   "listened": "no",
+   "segments": [
+    [
+     938,
+     1044
+    ]
+   ],
+   "note": "Enters 938 at the end of L11, full to B04-SH04 local 3 (1044) where it stops dead on \"มันดับ!\" (hard cut, no fade; the file ends dead). 111 f in the file."
+  },
+  {
+   "cue": "WHISTLE-1",
+   "shot": "B04-SH03",
+   "frame": 948,
+   "shotFrame": 3,
+   "brief": "referee whistle, sharp and shrill, short",
+   "id": "comedy_referee-whistle-blast_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "gainDb": -16.1,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-1",
+   "shot": "B04-SH03",
+   "frame": 954,
+   "shotFrame": 9,
+   "brief": "toy-like boot stomp on steel, cartoon-heavy, in time with the march",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -6.4,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "WHISTLE-2",
+   "shot": "B04-SH03",
+   "frame": 977,
+   "shotFrame": 32,
+   "brief": "referee whistle, sharp and shrill, short",
+   "id": "comedy_referee-whistle-blast_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "gainDb": -16.1,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-2",
+   "shot": "B04-SH03",
+   "frame": 983,
+   "shotFrame": 38,
+   "brief": "toy-like boot stomp on steel, cartoon-heavy, in time with the march",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -6.4,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH03-squeak",
+   "shot": "B04-SH03",
+   "frame": 1003,
+   "shotFrame": 58,
+   "brief": "long squeak as Mild's hands slide up the rail (0.5 s)",
+   "id": "foley_handrail-palm-squeak_02",
+   "origin": "generated",
+   "src": "sfx/foley/foley_handrail-palm-squeak_02.wav",
+   "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_02.wav",
+   "gainDb": -14.0,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no"
+  },
+  {
+   "cue": "WHISTLE-3",
+   "shot": "B04-SH03",
+   "frame": 1003,
+   "shotFrame": 58,
+   "brief": "referee whistle, sharp and shrill, short",
+   "id": "comedy_referee-whistle-blast_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_referee-whistle-blast_01.wav",
+   "gainDb": -16.1,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-3",
+   "shot": "B04-SH03",
+   "frame": 1009,
+   "shotFrame": 64,
+   "brief": "toy-like boot stomp on steel, cartoon-heavy, in time with the march",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -6.4,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-4",
+   "shot": "B04-SH03",
+   "frame": 1027,
+   "shotFrame": 82,
+   "brief": "toy-like boot stomp on steel, cartoon-heavy, in time with the march",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -6.4,
+   "targetDv": 14,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-1",
+   "shot": "B04-SH04",
+   "frame": 1044,
+   "shotFrame": 3,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-2",
+   "shot": "B04-SH04",
+   "frame": 1054,
+   "shotFrame": 13,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-3",
+   "shot": "B04-SH04",
+   "frame": 1064,
+   "shotFrame": 23,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-4",
+   "shot": "B04-SH04",
+   "frame": 1074,
+   "shotFrame": 33,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-5",
+   "shot": "B04-SH04",
+   "frame": 1084,
+   "shotFrame": 43,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-6",
+   "shot": "B04-SH04",
+   "frame": 1094,
+   "shotFrame": 53,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-7",
+   "shot": "B04-SH04",
+   "frame": 1104,
+   "shotFrame": 63,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-8",
+   "shot": "B04-SH04",
+   "frame": 1114,
+   "shotFrame": 73,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "STOMP-soft-9",
+   "shot": "B04-SH04",
+   "frame": 1124,
+   "shotFrame": 83,
+   "brief": "AUTO's stomps continue every 10 f, unbothered, softer",
+   "id": "foley_toy-boot-stomp-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_toy-boot-stomp-steel_01.wav",
+   "gainDb": -14.4,
+   "targetDv": 20,
+   "layer": "texture",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "MUS-pad",
+   "shot": "B04-SH05",
+   "frame": 1126,
+   "shotFrame": 0,
+   "brief": "warm clean sustained pad under the lead fact, no comedy cue, no music",
+   "id": "bed_synth-pad-warm-still_01",
+   "origin": "library",
+   "fit": "Library pad: 6 s sustained warm synth pad with no melody (centroid 331 Hz, 10 swell bursts), a flat warm chord under a 2.5 s line; a new generation would give the same thing. Fade in over 8 f, out over 10 f at 1200.",
+   "src": "sfx/bed/bed_synth-pad-warm-still_01.wav",
+   "store": "library/sound/music/bed/bed_synth-pad-warm-still_01.wav",
+   "gainDb": -20.6,
+   "targetDv": 19,
+   "layer": "bed",
+   "durationFrames": 181,
+   "listened": "no",
+   "segments": [
+    [
+     1126,
+     1200
+    ]
+   ],
+   "gainRamps": [
+    [
+     1126,
+     -30
+    ],
+    [
+     1134,
+     0
+    ],
+    [
+     1190,
+     0
+    ],
+    [
+     1200,
+     -30
+    ]
+   ],
+   "note": "Only sound under L14 besides BED-MALL (low). Fades at the cut to B04-SH06."
+  },
+  {
+   "cue": "B04-SH06-deflate",
+   "shot": "B04-SH06",
+   "frame": 1263,
+   "shotFrame": 63,
+   "brief": "soft deflating \"wah\" of a toy, comic and sad, on \"แต่ไม่มีใครพา\"",
+   "id": "comedy_toy-deflate-soft_01",
+   "origin": "library",
+   "fit": "Library: soft rubber toy losing air, falling sigh, 0.95 s: the deflating wah the shot describes (0.8 s asked); one burst, centroid 4.6 kHz.",
+   "src": "sfx/comedy/comedy_toy-deflate-soft_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_toy-deflate-soft_01.wav",
+   "gainDb": -17.3,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 28,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH06-whoop",
+   "shot": "B04-SH06",
+   "frame": 1306,
+   "shotFrame": 106,
+   "brief": "the series whoop, third time, on \"เลยวูบ\"",
+   "id": "comedy_cartoon-whoop-lurch_01",
+   "origin": "generated",
+   "src": "sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "store": "library/sound/sfx/comedy/comedy_cartoon-whoop-lurch_01.wav",
+   "gainDb": -16.6,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 15,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH06-squeak",
+   "shot": "B04-SH06",
+   "frame": 1308,
+   "shotFrame": 108,
+   "brief": "both hands clamp the rail",
+   "id": "foley_handrail-palm-squeak_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "store": "library/sound/sfx/foley/foley_handrail-palm-squeak_01.wav",
+   "gainDb": -12.9,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 9,
+   "listened": "no"
+  },
+  {
+   "cue": "B04-SH06-ghostrev",
+   "shot": "B04-SH06",
+   "frame": 1310,
+   "shotFrame": 110,
+   "brief": "ghost whoosh reversed and small as AUTO pops back",
+   "id": "whoosh_ghost-sparkle-rise_02",
+   "origin": "generated",
+   "src": "sfx/whoosh/whoosh_ghost-sparkle-rise_02.wav",
+   "store": "library/sound/sfx/whoosh/whoosh_ghost-sparkle-rise_02.wav",
+   "gainDb": -17.1,
+   "targetDv": 16,
+   "layer": "accent",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "BED-IMAGINE",
+   "shot": "B04-SH07",
+   "frame": 1324,
+   "shotFrame": 0,
+   "brief": "near silence, soft room tone",
+   "id": "room_hush-empty-hall_01",
+   "origin": "generated",
+   "src": "sfx/room/room_hush-empty-hall_01.wav",
+   "store": "library/sound/ambience/room/room_hush-empty-hall_01.wav",
+   "gainDb": -27.9,
+   "targetDv": 26,
+   "layer": "ambience",
+   "durationFrames": 171,
+   "listened": "no",
+   "segments": [
+    [
+     1324,
+     1404
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "B04-SH07-fwump",
+   "shot": "B04-SH07",
+   "frame": 1375,
+   "shotFrame": 51,
+   "brief": "light hollow cardboard whoosh and flap as the empty box flies up",
+   "id": "foley_cardboard-box-fwump_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_cardboard-box-fwump_01.wav",
+   "store": "library/sound/sfx/foley/foley_cardboard-box-fwump_01.wav",
+   "gainDb": -9.7,
+   "targetDv": 13,
+   "layer": "accent",
+   "durationFrames": 18,
+   "listened": "no"
+  },
+  {
+   "cue": "ESC-hum-queue",
+   "shot": "B05-SH01",
+   "frame": 1404,
+   "shotFrame": 0,
+   "brief": "escalator hum behind the queue",
+   "id": "mechanical_escalator-hum-clacks_01",
+   "origin": "generated",
+   "src": "sfx/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "store": "library/sound/ambience/mechanical/mechanical_escalator-hum-clacks_01.wav",
+   "gainDb": -27.8,
+   "targetDv": 26,
+   "layer": "ambience",
+   "durationFrames": 261,
+   "listened": "no",
+   "segments": [
+    [
+     1404,
+     1482
+    ]
+   ],
+   "loop": true
+  },
+  {
+   "cue": "B05-SH01-murmur",
+   "shot": "B05-SH01",
+   "frame": 1414,
+   "shotFrame": 10,
+   "brief": "small crowd murmur swelling and one stifled giggle, mall atrium",
+   "id": "crowd_shoppers-murmur-giggle_01",
+   "origin": "generated",
+   "src": "sfx/crowd/crowd_shoppers-murmur-giggle_01.wav",
+   "store": "library/sound/sfx/crowd/crowd_shoppers-murmur-giggle_01.wav",
+   "gainDb": -20.2,
+   "targetDv": 19,
+   "layer": "texture",
+   "durationFrames": 78,
+   "listened": "no"
+  },
+  {
+   "cue": "B05-SH02-knee",
+   "shot": "B05-SH02",
+   "frame": 1520,
+   "shotFrame": 38,
+   "brief": "knee landing on a steel step through cotton, soft and dull, close",
+   "id": "foley_knee-cotton-thud_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_knee-cotton-thud_01.wav",
+   "store": "library/sound/sfx/foley/foley_knee-cotton-thud_01.wav",
+   "gainDb": -3.8,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 7,
+   "listened": "no"
+  },
+  {
+   "cue": "END-slap",
+   "shot": "B05-SH03",
+   "frame": 1592,
+   "shotFrame": 45,
+   "brief": "one rubber flip-flop slap as she shifts her LEFT foot, smaller than frame 0, close, dry; then hard cut to silence at 1602",
+   "id": "foley_flipflop-slap-steel_01",
+   "origin": "generated",
+   "src": "sfx/foley/foley_flipflop-slap-steel_01.wav",
+   "store": "library/sound/sfx/foley/foley_flipflop-slap-steel_01.wav",
+   "gainDb": -8.8,
+   "targetDv": 12,
+   "layer": "accent",
+   "durationFrames": 8,
+   "listened": "no",
+   "note": "Frame 1592 under \"แตะ\". The same recording as frame 0 at -4 dB so the ear closes the loop (prominent cue: ending). No sound after it: the picture and all layers cut at 1602, no tail, no stinger. Check that the file (0.25 s = 8 f) is cut at 1602 (the 10 f left is enough)."
+  }
+ ],
+ "swaps": [],
+ "exempt": [
+  {"src": "audio/edu/EDU-EP62-SHORT-draft-stem-v1.wav", "reason": "Editor mix output: the cue sheet's sounds baked to one stem (scripts/edu-series/ep62/short/sound-mix.py)"}
+ ],
+ "levels": {
+  "stems": {
+   "voice": "out/edu62/stems/voice.wav",
+   "bed": "out/edu62/stems/bed.wav",
+   "ambience": "out/edu62/stems/ambience.wav",
+   "texture": "out/edu62/stems/texture.wav",
+   "accent": "out/edu62/stems/accent.wav"
+  },
+  "checks": [
+   {
+    "beat": "B01",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 0.0,
+    "toSec": 10.47
+   },
+   {
+    "beat": "B01",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 0.0,
+    "toSec": 10.47
+   },
+   {
+    "beat": "B01",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 27,
+    "fromSec": 0.0,
+    "toSec": 10.47
+   },
+   {
+    "beat": "B01",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 0.0,
+    "toSec": 10.47
+   },
+   {
+    "beat": "B01",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 0.0,
+    "toSec": 10.47
+   },
+   {
+    "beat": "B02",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 10.47,
+    "toSec": 17.9
+   },
+   {
+    "beat": "B02",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 10.47,
+    "toSec": 17.9
+   },
+   {
+    "beat": "B02",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 27,
+    "fromSec": 10.47,
+    "toSec": 17.9
+   },
+   {
+    "beat": "B02",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 10.47,
+    "toSec": 17.9
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 10.47,
+    "toSec": 17.9
+   },
+   {
+    "beat": "B03",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 17.9,
+    "toSec": 26.93
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 17.9,
+    "toSec": 26.93
+   },
+   {
+    "beat": "B03",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 27,
+    "fromSec": 17.9,
+    "toSec": 26.93
+   },
+   {
+    "beat": "B03",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 17.9,
+    "toSec": 26.93
+   },
+   {
+    "beat": "B03",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 17.9,
+    "toSec": 26.93
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 26.93,
+    "toSec": 46.8
+   },
+   {
+    "beat": "B04",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 26.93,
+    "toSec": 46.8
+   },
+   {
+    "beat": "B04",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 27,
+    "fromSec": 26.93,
+    "toSec": 46.8
+   },
+   {
+    "beat": "B04",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 26.93,
+    "toSec": 46.8
+   },
+   {
+    "beat": "B04",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 26.93,
+    "toSec": 46.8
+   },
+   {
+    "beat": "B05",
+    "layer": "background",
+    "when": "speech",
+    "min": 15,
+    "fromSec": 46.8,
+    "toSec": 53.4
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "speech",
+    "warnAbove": 20,
+    "fromSec": 46.8,
+    "toSec": 53.4
+   },
+   {
+    "beat": "B05",
+    "layer": "ambience",
+    "when": "speech",
+    "warnAbove": 27,
+    "fromSec": 46.8,
+    "toSec": 53.4
+   },
+   {
+    "beat": "B05",
+    "layer": "texture",
+    "when": "speech",
+    "min": 18,
+    "fromSec": 46.8,
+    "toSec": 53.4
+   },
+   {
+    "beat": "B05",
+    "layer": "accent",
+    "when": "speech",
+    "min": 12,
+    "fromSec": 46.8,
+    "toSec": 53.4
+   },
+   {
+    "beat": "B04",
+    "layer": "background",
+    "when": "speech",
+    "min": 20,
+    "fromSec": 37.53,
+    "toSec": 40.0,
+    "anchor": "L14, the lead fact (B04-SH05): pad and low mall bed only"
+   },
+   {
+    "beat": "B03",
+    "layer": "bed",
+    "when": "drop",
+    "min": 30,
+    "fromSec": 24.9,
+    "toSec": 26.8,
+    "anchor": "after the record scratch: no music from 734 to 808 (B03-SH04 and B03-SH05)"
+   },
+   {
+    "beat": "B05",
+    "layer": "bed",
+    "when": "drop",
+    "min": 30,
+    "fromSec": 50.9,
+    "toSec": 53.3,
+    "anchor": "music dead from the kneel (1520): no music to the end"
+   },
+   {
+    "beat": "B02",
+    "layer": "accent",
+    "when": "peak",
+    "fromSec": 17.4,
+    "toSec": 18.0,
+    "min": -6,
+    "max": 3,
+    "anchor": "horn button just after L06 (f530), a gap accent"
+   }
+  ]
+ }
+}

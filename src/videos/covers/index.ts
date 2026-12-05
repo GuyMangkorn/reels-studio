@@ -1,5 +1,6 @@
 import {coversVideo} from '../cover-overlay';
 import type {EpisodeVideos} from '../types';
+import {EDU62_COVER_STYLE, EDU62_COVERS, EDU62_PICS} from './edu-ep62';
 import {EDU57_COVER_STYLE, EDU57_COVERS, EDU57_PICS} from './edu-ep57';
 import {EDU56_COVER_STYLE, EDU56_COVERS} from './edu-ep56';
 import {EDU1_COVER_STYLE, EDU1_COVERS, EDU1_COVERS_V2} from './edu-ep01';
@@ -130,6 +131,8 @@ const covers: EpisodeVideos = {
     {...coversVideo('EDU-EP51-SHORT', EDU51_COVERS, EDU51_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
     {...coversVideo('EDU-EP57-SHORT-PIC', EDU57_PICS, EDU57_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
     {...coversVideo('EDU-EP57-SHORT', EDU57_COVERS, EDU57_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    {...coversVideo('EDU-EP62-SHORT-PIC', EDU62_PICS, EDU62_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
+    {...coversVideo('EDU-EP62-SHORT', EDU62_COVERS, EDU62_COVER_STYLE), chrome: {channelLabel: '', progressBar: false}},
   ],
 };
 export default covers;
