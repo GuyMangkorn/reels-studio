@@ -308,15 +308,18 @@ export const CUE_FRAME_SLACK = 0.01;
 /** First scene-local frame on which a cue at `atSec` shows: frame-exact for frame-clock onsets, `ceil` otherwise. */
 export const cueStartFrame = (atSec: number, fps: number) => Math.max(0, Math.ceil(atSec * fps - CUE_FRAME_SLACK));
 /** Subtitle cues use scene-local seconds and hold until the next cue; each cue starts on `cueStartFrame`. */
-export function subtitleAt(scene: Scene, frame: number, fps: number) {
-  if (!scene.subtitleCues?.length) return scene.subtitle;
+export function subtitleCueAt(scene: Scene, frame: number, fps: number) {
   const local = Math.max(0, frame);
-  let text = scene.subtitleCues[0].text;
+  if (!scene.subtitleCues?.length) return {text: scene.subtitle, cueFrame: local, words: undefined};
+  let active = scene.subtitleCues[0];
   for (const cue of scene.subtitleCues) {
     if (local < cueStartFrame(cue.atSec, fps)) break;
-    text = cue.text;
+    active = cue;
   }
-  return text;
+  return {text: active.text, cueFrame: Math.max(0, local - cueStartFrame(active.atSec, fps)), words: active.words};
+}
+export function subtitleAt(scene: Scene, frame: number, fps: number) {
+  return subtitleCueAt(scene, frame, fps).text;
 }
 /** Optional visibility interval for cards and other scene-local prop cues. */
 export function propVisibleAt(prop: {startSec?: number; endSec?: number}, frame: number, fps: number, durationSec: number) {

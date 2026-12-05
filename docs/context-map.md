@@ -195,7 +195,7 @@ Each episode has a short card (its folders and the files outside them) in the [e
 
 - Docs: [runtime-contract](runtime-contract.md), [README timeline data](../README.md#timeline-data), [videos and parallel work](../README.md#videos-and-parallel-work), [remotion-toolkit](remotion-toolkit.md); [scene cue assembly](reviews/2026-11-01-scene-cue-assembly.md)
 - Code: [Root.tsx](../src/Root.tsx), [index.ts](../src/index.ts), [videos/registry.ts](../src/videos/registry.ts), [videos/types.ts](../src/videos/types.ts), [scenes/timeline.ts](../src/scenes/timeline.ts), [scenes/types.ts](../src/scenes/types.ts), [scenes/assemble.ts](../src/scenes/assemble.ts), [scenes/SceneRenderer.tsx](../src/scenes/SceneRenderer.tsx), [scenes/MediaLayers.tsx](../src/scenes/MediaLayers.tsx), [scenes/media.ts](../src/scenes/media.ts), [scenes/endings.ts](../src/scenes/endings.ts)
-- Tests: [scene-assembly](../tests/scene-assembly.test.ts), [videos](../tests/videos.test.ts), [media](../tests/media.test.ts)
+- Tests: [scene-assembly](../tests/scene-assembly.test.ts), [videos](../tests/videos.test.ts), [media](../tests/media.test.ts), [subtitles-highlight](../tests/subtitles-highlight.test.ts)
 
 ## Scene sheets and storyboard
 
