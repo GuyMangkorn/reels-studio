@@ -65,7 +65,7 @@ Each picture: one subject, the highest-contrast region on a low-detail ground (C
 
 Check at 270 px and 120 px (section 6), score the picture rows, hand back (section 7). The coordinator asks the user to pick one picture. Done when the user has picked. Under the [fast lane](../../../docs/delivery-workflow.md#fast-lane) the highest-scoring picture is taken without the question, and pick 2 is asked with the Final verdict (R4), showing the sheet of the other four pictures.
 
-**Nature channel (user, 4 Dec 2026):** photo-kit covers use one of three tested art-and-lettering styles, D1 sticker, D2 comic, D3 ink on paper; see [nature-cover-styles](references/nature-cover-styles.md). Offer them in pick 1.
+**D1 sticker cover style (Default across channels; user, 5 Dec 2026):** start Short/Reel covers (both `nature` photo-kit cutouts and `edu` painted plate crops, as in `NAT-EP02` and `EDU-EP63`) from the **D1 sticker** treatment in [nature-cover-styles](references/nature-cover-styles.md): flat saturated background colour, tilted subject/crop with white die-cut outline + ink rim + hard drop shadow, high-contrast prop/focal cue (marker loop/arrow), and Mali Bold die-cut word stickers inside the `y 340–1460`, `x 72–1008` universal safe zone. **The flat base colour is NOT locked to teal/blue**—pick a per-episode base colour that best contrasts with the subject, white die-cut rim and accent word at 120 px. Offer D2 comic and D3 ink on paper as alternatives when relevant.
 
 ## 3. Pick 2: five texts on the picked picture
 

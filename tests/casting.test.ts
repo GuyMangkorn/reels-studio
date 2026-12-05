@@ -1,8 +1,8 @@
 import {test} from 'node:test';
 import assert from 'node:assert/strict';
-import {CARD_EXPRESSIONS, CARD_POSES, CASTING_FORMAT, formatCasting, parseCasting, roleLabel} from '../src/painted/kit/casting';
+import {CARD_EXPRESSIONS, CARD_POSES, CASTING_FORMAT, formatCasting, formatPersonNames, parseCasting, pickCharacterName, roleLabel} from '../src/painted/kit/casting';
 import {EXPRESSION_IDS} from '../src/painted/kit/expressions';
-import {PERSON_IDS} from '../src/painted/kit/people';
+import {PEOPLE_INFO, PERSON_IDS} from '../src/painted/kit/people';
 import {ALL_POSE_IDS, POSE_INFO, hasView} from '../src/painted/kit/poses';
 import {OUTFIT_IDS} from '../src/painted/kit/wardrobe';
 
@@ -84,4 +84,19 @@ test('role labels name the age group, gender and age of each person', () => {
   assert.equal(roleLabel('woman-elder'), 'Older adult, female, about 70');
   assert.equal(roleLabel('man-parted'), 'Working-age adult, male, about 42');
   for (const id of PERSON_IDS) assert.ok(roleLabel(id).length > 10, id);
+});
+
+test('pickCharacterName rotates deterministically across 3 Thai/English names and supports random picks', () => {
+  for (const id of PERSON_IDS) {
+    for (const lang of ['th', 'en'] as const) {
+      const pool = PEOPLE_INFO[id].names[lang];
+      assert.deepEqual([0, 1, 2, 3].map((s) => pickCharacterName(id, lang, s)), [pool[0], pool[1], pool[2], pool[0]]);
+      assert.deepEqual(pickCharacterName(id, lang, -1), pool[2]);
+      const rand = pickCharacterName(id, lang);
+      assert.ok(pool.some((x) => x.thai === rand.thai && x.latin === rand.latin), `${id} ${lang} random in pool`);
+    }
+    const fmt = formatPersonNames(id);
+    for (const x of PEOPLE_INFO[id].names.th) assert.ok(fmt.th.includes(x.thai), `${id} format th`);
+    for (const x of PEOPLE_INFO[id].names.en) assert.ok(fmt.en.includes(x.latin) && fmt.en.includes(x.thai), `${id} format en`);
+  }
 });

@@ -145,3 +145,50 @@ test('KIT-PEOPLE-TALK is a registered, valid 3.5 s painted clip', () => {
 test('every PEOPLE head carries a face look (the bare round-eye face is for episode casts only)', () => {
   for (const id of PERSON_IDS) assert.ok(PEOPLE[id].head.look, `${id} has no head.look`);
 });
+
+test('every compcard carries 3 Thai and 3 English TTS-safe names, globally unique and synced with docs/compcard-names.md', () => {
+  const BLOCKED = new Set([
+    'โอม', 'ฟ้า', 'เปา', 'ต้น', 'น้ำ', 'บีม', 'เล็ก', 'ดา', 'มาร์ค', 'เบน', 'แดน', 'ทอม', 'เมย์', 'จูน', 'แอน',
+    'มีนา', 'กันยา', 'ตุลา', 'ธันวา', 'ไมโล', 'ปีเตอร์', 'สิริ', 'แพรว', 'โบ็ต', 'ฟิล์ม', 'บอส', 'นารี', 'ดารา',
+  ]);
+  const BLOCKED_EN = new Set([
+    'victor', 'justin', 'mason', 'mark', 'may', 'june', 'april', 'bill', 'will', 'pat', 'art',
+    'grace', 'hope', 'joy', 'penny', 'frank', 'grant', 'chase', 'rich', 'sue', 'bob', 'rob',
+  ]);
+  const BAD_PREFIX = /^(โอ|เอ๊ะ|อ้า|อ๋อ|อุ๊|เฮ้|แหม|อี)/;
+  const seenThai = new Set<string>();
+  const seenLatin = new Set<string>();
+  const doc = readFileSync(new URL('../docs/compcard-names.md', import.meta.url), 'utf8');
+
+  for (const id of PERSON_IDS) {
+    const {th, en} = PEOPLE_INFO[id].names;
+    assert.equal(th.length, 3, `${id} has 3 Thai names`);
+    assert.equal(en.length, 3, `${id} has 3 English names`);
+
+    for (const [lang, list] of [['th', th], ['en', en]] as const) {
+      for (const entry of list) {
+        assert.match(entry.thai, /^[\u0E00-\u0E7F]{3,}$/, `${id} ${lang} "${entry.thai}" Thai script >= 3 chars`);
+        assert.match(entry.latin, /^[A-Z][a-z]+$/, `${id} ${lang} "${entry.latin}" clean Latin`);
+        assert.ok(!BLOCKED.has(entry.thai), `${id} "${entry.thai}" not in Thai TTS blocklist`);
+        if (lang === 'en') assert.ok(!BLOCKED_EN.has(entry.latin.toLowerCase()), `${id} "${entry.latin}" not in English TTS blocklist`);
+        assert.doesNotMatch(entry.thai, BAD_PREFIX, `${id} "${entry.thai}" avoids risky Thai prefix`);
+        assert.ok(!entry.thai.endsWith('นี่'), `${id} "${entry.thai}" avoids -นี่ suffix`);
+        assert.ok(!entry.thai.includes('ฤ'), `${id} "${entry.thai}" avoids ambiguous ฤ`);
+        if (lang === 'th') assert.ok(!entry.thai.includes('์'), `${id} "${entry.thai}" avoids การันต์ in Thai pool`);
+        assert.ok(!seenThai.has(entry.thai), `duplicate Thai name "${entry.thai}"`);
+        assert.ok(!seenLatin.has(entry.latin.toLowerCase()), `duplicate Latin name "${entry.latin}"`);
+        seenThai.add(entry.thai);
+        seenLatin.add(entry.latin.toLowerCase());
+      }
+    }
+
+    const fmt = (list: readonly {thai: string; latin: string}[]) => list.map((x) => `${x.thai} (\`${x.latin}\`)`).join(', ');
+    const expectedCells = `| \`${id}\` |`;
+    const row = doc.split('\n').find((line) => line.startsWith(expectedCells));
+    assert.ok(row, `docs/compcard-names.md lists ${id}`);
+    assert.ok(row.includes(`| ${fmt(th)} |`), `docs/compcard-names.md Thai names match ${id}`);
+    assert.ok(row.includes(`| ${fmt(en)} |`), `docs/compcard-names.md English names match ${id}`);
+  }
+  assert.equal(seenThai.size, PERSON_IDS.length * 6);
+  assert.equal(seenLatin.size, PERSON_IDS.length * 6);
+});

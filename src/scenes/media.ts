@@ -107,8 +107,10 @@ export function validateVideoStyle(video: {audio?: unknown; captionStyle?: unkno
     if (style.color !== undefined && typeof style.color !== 'string') fail('captionStyle.color', 'expected CSS color text');
     if (style.fadeOutWithLoop !== undefined && typeof style.fadeOutWithLoop !== 'boolean') fail('captionStyle.fadeOutWithLoop', 'expected boolean');
     if (style.strokeWidth !== undefined && (!finite(style.strokeWidth) || style.strokeWidth < 0 || style.strokeWidth > 16)) fail('captionStyle.strokeWidth', 'expected 0 to 16 px');
-    for (const key of ['strokeColor', 'textShadow']) if (style[key] !== undefined && typeof style[key] !== 'string') fail(`captionStyle.${key}`, 'expected CSS text');
+    for (const key of ['strokeColor', 'textShadow', 'highlightColor', 'dangerColor']) if (style[key] !== undefined && typeof style[key] !== 'string') fail(`captionStyle.${key}`, 'expected CSS text');
     if (style.scale !== undefined && (!finite(style.scale) || style.scale < 0.5 || style.scale > 2)) fail('captionStyle.scale', 'expected 0.5 to 2');
+    if (style.popScale !== undefined && (!finite(style.popScale) || style.popScale < 1 || style.popScale > 1.5)) fail('captionStyle.popScale', 'expected 1 to 1.5');
+    if (style.karaoke !== undefined && typeof style.karaoke !== 'boolean') fail('captionStyle.karaoke', 'expected boolean');
   }
   if (video.loopBlendFrames !== undefined && (!finite(video.loopBlendFrames) || !Number.isInteger(video.loopBlendFrames) || video.loopBlendFrames < 0)) fail('loopBlendFrames', 'expected a non-negative integer frame count');
   for (const key of ['endHoldSec', 'endFadeSec'] as const) {
@@ -179,7 +181,7 @@ export const outlineLook = (style?: CaptionStyle) => {
   const {strokeWidth = CAPTION_OUTLINE.strokeWidth, strokeColor = CAPTION_OUTLINE.strokeColor, textShadow = CAPTION_OUTLINE.textShadow} = style ?? {};
   return {WebkitTextStroke: `${strokeWidth}px ${strokeColor}`, paintOrder: 'stroke fill', textShadow};
 };
-export const defaultCaptionStyle: Required<Omit<CaptionStyle, 'color' | 'bottomEdgeY' | 'centerY' | 'fadeOutWithLoop' | 'strokeWidth' | 'strokeColor' | 'textShadow'>> & {color: string; bottomEdgeY?: number; centerY?: number} = {preset: 'outline', position: 'bottom', color: '#fff', scale: 1};
+export const defaultCaptionStyle: Required<Omit<CaptionStyle, 'color' | 'bottomEdgeY' | 'centerY' | 'fadeOutWithLoop' | 'strokeWidth' | 'strokeColor' | 'textShadow' | 'highlightColor' | 'dangerColor' | 'popScale' | 'karaoke'>> & {color: string; bottomEdgeY?: number; centerY?: number} = {preset: 'outline', position: 'bottom', color: '#fff', scale: 1};
 export const defaultChrome: Required<ChromeStyle> = {channelLabel: 'NG Story', channelLabelStyle: 'ink', progressBar: false};
 /** Text look of the portrait channel mark (position and 22 px size are SceneRenderer's and never change). `ink`: the scene ink colour,
  * as every video before EDU-EP20. `outline`: light #fff1da fill, semibold, 6 px edu caption stroke (paint-order stroke fill, so 3 px

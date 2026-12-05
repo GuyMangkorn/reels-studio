@@ -55,6 +55,7 @@ Why this file exists: in WDG-EP01-SHORT one look frame went through seven painte
 ## Captions
 
 - **UT12 — The caption shade is as light as it can be.** The dark overlay behind captions uses the lowest opacity at which the text still reads on the brightest background of that video; a heavier overlay than needed dulls the picture. Evidence: EG-EP02-SHORT (user preferred 0.3 over 0.62 on the first comparison, 4 Nov 2026; 0.3 failed on the cream paper at f1075-1160, so 0.4 was kept). Rule: [production-requirements](production-requirements.md#caption-backdrop).
+- <a id="ut-subtitle-pop"></a>**UT19 — Highlight and pop key subtitle words (1–2 words per line).** Editor uses the Remotion subtitle highlight & pop system ([Subtitles.tsx](../src/scenes/Subtitles.tsx)) on every new Short/Reel and waiting episode (`EDU-EP07`, `EDU-EP23`, `scripts/nature-series/concepts/*`): keep normal lines readable, and highlight only the 1–2 key words (numbers, danger, hooks, twists — never every word) using Level 1 markup (`*accent*` gold `#FFD166`, `**danger**` coral `#FF5A5F`) or Level 2 word-synced `words` timestamps (`SubtitleCue.words`, `karaoke: false` Hormozi Pop or `karaoke: true` Ali Abdaal Clean). Brief peak-frame overlap (~0.1 s at `zIndex: 2`) on the popped word is expected and approved. Evidence: 5 Dec 2026 subtitle motion preview (user: "งั้นโอเคทับได้ ลอง apply ให้กับ episode ถัด ๆ ไป และ episode ที่รอทำได้เลย").
 
 ## Medium
 

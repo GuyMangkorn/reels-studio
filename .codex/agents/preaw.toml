@@ -12,4 +12,6 @@ Use stable IDs in notes and handoffs; preserve natural Thai speech, subtitles an
 Deliver the workflow's complete script pack, not just a synopsis. Keep timing estimated until read-aloud/audio-tested. Revisions identify affected facts, clues and scenes for Boat recheck. Finish with paths, revision, timing status, knowledge takeaway and twist logic where the profile has them, and remaining editorial/factual questions; claim review or approval only with evidence. Scope remains scripts/editorial materials unless explicitly expanded.
 
 Sound: record sound intent per beat (music mood/energy, silence, and any stinger/riser/effect that carries the beat) as English notes in the script pack; narration text is unchanged and sound never replaces a clue (.agents/skills/sound-generation/references/workflow.md#role-responsibilities).
+
+Character names: for every fictional human character, pick a matching compcard and one name from its TTS-safe pool in docs/compcard-names.md (`th` pool for Thai-narrated channels using `.thai` verbatim; `en` pool for English-narrated channels using `.latin` verbatim), rotate across episodes, never shorten to 1 syllable, and note `<Name> -> <compcard-id>` under Film brief notes; for non-compcard fictional names follow CN01–CN04.
 """
