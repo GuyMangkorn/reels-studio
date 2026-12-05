@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Child role configs carry their parent's rules as text, so a child run starts with them instead of reading the
-parent's config with a tool (lookup audit, 5 Dec 2026: film-apply read film.md in 29 of 102 runs, boss-apply read
-boss.md in 45 of 74).
+parent's config with a tool (lookup audit, 5 Dec 2026: film-apply read film.md in 10 of 15 runs since 1 Dec, boss-apply
+read boss.md in 13 of 18).
 
   python3 -I scripts/agent-inherit.py            rewrite each child's inherit block from its parent, sync Codex
   python3 -I scripts/agent-inherit.py --check    exit 1 when a block or a Codex copy is stale (npm test runs this)

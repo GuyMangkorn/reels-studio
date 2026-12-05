@@ -81,6 +81,15 @@ Selection is complete when the record identifies the selected deliverables and t
 
 **Default (user, 3 Nov 2026):** any number of deliverables may stay open; none is parked. When the coordinator proposes what to work on next, or the user asks, it proposes the open deliverable closest to W8 first, and its next-step questions name that one. A deliverable waiting on the user is listed with the one decision it waits on. Evidence: on 3 Nov 2026 eight deliverables were open at once while six had been posted.
 
+<a id="new-chat"></a>
+## New chat per stage
+
+**Default (user, 5 Dec 2026; usage audit).** Every reply re-sends the whole chat. From 1 to 5 Dec 2026 the 15 main chats, each run on one episode to the end, averaged 150–220K tokens per call (a fresh chat starts at about 80K) and were 32% of all usage; 15 breaks longer than the 1-hour cache made the next reply rewrite the whole context at twice the input price (4.7M weighted, 9% of main-chat usage).
+
+- **At a stage boundary** (a W-stage done, a user verdict recorded, a round handed to the user): check that `task.md`'s Now line and the delivery record carry the state, then offer a new chat in one line: `เปิด chat ใหม่แล้วพิมพ์ "ทำ EPnn ต่อ"`. Stay in the chat for a quick follow-up or when state is not written down yet.
+- **Resuming in a new chat:** run `python3 -I scripts/where.py EPnn`, read the Now line and the last row of the build-notes index, then continue. Do not ask the user to repeat earlier decisions; they are in the records.
+- **Hook:** [new-chat-hint.py](../scripts/hooks/new-chat-hint.py) (UserPromptSubmit and Stop, main chat only) prints a hint after a break of 60 minutes or more on a context of 100K or more, and when the context first passes 150K, 200K and 250K. It never blocks; the user decides. `REELS_NEW_CHAT_HINT=0` turns it off.
+
 <a id="agent-invocation"></a>
 ## Agent invocation (coordinator rules)
 
