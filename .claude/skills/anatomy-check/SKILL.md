@@ -1,76 +1,59 @@
 ---
 name: anatomy-check
-description: Body check for a character doing an action, on rendered frames before a frame is reported: the action line, the blind read, and the fault list AN01–AN12 (proportions against the cast card, arm and leg chains, joint direction, hand on the object, effort, balance, planted feet, motion between frames). Section 4a adds the forearm turn, the arm at rest and the knee and elbow join (AN13–AN15), a thing held in the mouth (AN16), anything on the face (AN17), seated legs (AN18) and four-legged animals (AQ01–AQ06), the last four in references/conditional-checks.md. Use when posing, animating, reviewing or fixing a character that holds, reaches, lifts, pushes, sits, walks or does any other action (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ).
+description: Body and pose check on rendered frames before handoff: action line, blind read, silhouette/line of action, and fault list AN01–AN15 (proportions, chains, joint limits, contact, effort, balance, forearm turn, arm at rest, round joins), plus conditional checks for mouth/face/seated/animals. Use when posing, animating, reviewing or fixing any character action (ท่าทาง, จับของ, แขนขา, สัดส่วน, ดูไม่เป็นธรรมชาติ).
 ---
 
 # Anatomy check
 
-**Requirement (user, 21 Nov 2026)** for whoever poses or moves a figure: Film on thumbnails and look frames, Boss on plates and kit poses, Editor on edits. It runs before the frame goes into a handoff or a reply; the [viewer check](../../../docs/sequence-workflow.md#viewer-check) stays the second pair of eyes ([UT17](../../../docs/user-taste.md#ut-body-action)).
-
-The maker knows what the pose was meant to be, so the maker's eye sees the intent and passes the frame. This check makes the picture speak first: write the **action line**, render, do a **blind read** of the frame, then walk the **fault list**.
+**Requirement** for Film (thumbnails, look frames), Boss (plates, kit poses) and Editor (edits) before a frame enters a handoff or reply ([UT17](../../../docs/user-taste.md#ut-body-action)). The maker sees intent, not the picture; this check makes the rendered frame speak first.
 
 ## 1. Action line (before posing)
 
-One line per character per action, in the scene sheet or handoff:
+Write one line per character per action in the scene sheet or handoff:
 
-`<character> <verb> <object>: weight on <both feet | R foot | L foot | seat | knees>, <RIGHT|LEFT> hand <grip> on <part of the object> at <height m>, other arm <what it does>, looks at <target>`
+`<character> <verb> <object>: weight on <both feet | R foot | L foot | seat | knees>, <RIGHT|LEFT> hand <grip> on <part> at <height m>, other arm <role>, looks at <target>`
 
-Example: `Marcus lifts the bucket: weight on both feet with knees bent, RIGHT hand grips the handle at 0.4 m, other arm out for balance, looks at the bucket`.
+Check reach before posing (`shoulder height + 2 × bone`). If the pose exceeds human reach or joint limits, restage the prop, figure or camera—never stretch a limb. Pick the kit pose/motion ([CP-P12](references/proportions.md#cp-p-pose-sheet)) and add a hand line for any visible hand ([hand-drawing §7](../hand-drawing/SKILL.md#7-thumb-check-before-reporting-a-frame-requirement)).
 
-Act it out from the feet up as a real body: what carries the weight, which part moves first, where the free arm goes. When the line needs a reach, a height or a bend a person cannot do, restage the prop, the figure or the camera until it can ([reach](../hand-drawing/SKILL.md#8-arm-chain-and-body-contact-requirement-user-19-nov-2026): shoulder height + 2 × bone). Then pick the pose or motion from the kit ([CP-P12](references/proportions.md#cp-p-pose-sheet)). A visible hand also gets its hand line ([hand-drawing section 7](../hand-drawing/SKILL.md#7-thumb-check-before-reporting-a-frame-requirement)).
+## 2. Render and blind read
 
-## 2. Frames
+Render stills ([render skill](../../../.agents/skills/render/SKILL.md)) of start, **contact frame** (hand meets object or weight shifts), end, and every 2–4 frames through motion. View as a `scripts/qa-sheet.sh` sheet, plus the contact frame at `--width 540` and a 2× crop on any bent elbow/knee.
 
-Render stills ([render skill](../../../.agents/skills/render/SKILL.md)) of each action's start, **contact frame** (the hand meets the object, or the weight shifts) and end, plus every 2–4 frames through the motion. View them as a `scripts/qa-sheet.sh` sheet, and the contact frame alone at `--width 540`.
+Looking only at the sheet, write the **blind read**:
 
-## 3. Blind read
+`<character> reads as <action>; silhouette <clear/unclear>; R arm: shoulder → elbow <dir> → hand <on what>; L arm: ...; R leg: hip → knee <dir> → foot <where>; L leg: ...; weight on <what>`
 
-Looking only at the sheet, write what the picture shows for each figure:
+Trace every limb chain joint to joint; an untraceable chain or any mismatch with the action line is a fault.
 
-`<character> reads as <action in plain words>; R arm: shoulder → elbow <direction> → hand <on what>; L arm: ...; R leg: hip → knee <direction> → foot <where>; L leg: ...; weight on <what>`
+<a id="4-fault-list-an01an12"></a>
+## 3. Fault list AN01–AN15
 
-Trace every chain joint to joint in the picture. A chain you cannot trace is a fault ([hidden limbs](../hand-drawing/SKILL.md#8-arm-chain-and-body-contact-requirement-user-19-nov-2026) keep their visible part continuous). Then compare the blind read with the action line: every difference is a fault.
+**Code-enforced first** (verify in code/logs, not by eye):
+- **AN04 Bone length:** every arm stays within `1.05 × armBones(def)` (`fitArms` in `src/painted/kit/fit-arms.ts`, never `BONE`) on every frame; thigh and shin stay constant so bending knees lowers the hips.
+- **AN06 Sides & thumb:** screen side matches [hand-drawing §1](../hand-drawing/SKILL.md#1-which-arm-is-where), far limb overlaps behind, and thumbs match `mittenThumbSide` / `handFacing` ([hand-drawing §2, §7](../hand-drawing/SKILL.md#7-thumb-check-before-reporting-a-frame-requirement)).
 
-## 4. Fault list AN01–AN12
-
-Answer every item for every posed figure on every frame of the sheet.
-
-| ID | Passes when |
-| --- | --- |
-| **Proportion** | |
-| AN01 Cast card | Head count and limb lengths equal the character's kit card and its other shots ([CP-A](references/proportions.md#cp-a-age-canon), [CP-L](references/proportions.md#cp-l-landmarks)). With an arm hanging, the wrist is at crotch height and the elbow at the waist. |
-| AN02 Pairs | Left and right arm are the same length, and so are the legs. A limb drawn shorter carries a foreshortening cue (it overlaps itself, the near end is larger; hand at most 1.3 × and smaller than the face, [CP-P09](references/proportions.md#cp-p-pose-sheet)). |
-| **Chains** | |
-| AN03 Attached | Segments meet at every joint: upper arm in the shoulder, wrist in the sleeve, thigh in the pelvis, ankle in the shoe. |
-| AN04 Bone length | Every segment keeps its length on every frame of the motion: arms within 1.05 × bone (the cast's own `armBones(def)`, kit `cast.ts`; never `BONE`), measured ([hand-drawing section 8](../hand-drawing/SKILL.md#8-arm-chain-and-body-contact-requirement-user-19-nov-2026)); thigh and shin constant, so bending the knees lowers the hips. |
-| AN05 Joint direction | The elbow folds the forearm toward the front of the body, the knee folds the shin toward the back, and both stop at straight. In a front view a bent elbow goes back behind the torso ([CP-P02](references/proportions.md#cp-p-arm-depth)) and a bent knee comes toward the lens, shortening the thigh. |
-| AN06 Sides | Each right limb is on the screen side its view gives ([hand-drawing section 1](../hand-drawing/SKILL.md#1-which-arm-is-where)), through a turn too, and the far limb is the overlapped one. |
-| **Contact** | |
-| AN07 Hand on the object | The palm overlaps the object at the part the action line names, with the thumb opposite the fingers on a grip. The object is the right size against the hand ([scale](../../../docs/scale-and-perspective-principles.md)) and travels with the hand on every frame. |
-| AN08 Effort | The whole body does the action: a heavy load sits close with bent elbows or two hands and the torso leans away from it; a push leans in with one foot back; a pull leans back; a pick-up bends knees and hips; a high reach lifts the shoulder and stretches the torso. |
-| **Balance and ground** | |
-| AN09 Weight | The pelvis is above the supporting foot, between the feet or on the seat. A lean past the feet has a hand, a wall or the next step catching it. |
-| AN10 Feet | Soles sit on the ground plane with a contact shadow. A planted foot stays on its spot while the body moves; steps alternate, with the opposite arm swinging. |
-| **Head and motion** | |
-| AN11 Head | The head sits on the neck above the shoulders, turns at most to the shoulder line, and the eyes are on the action line's target. |
-| AN12 Between frames | Each limb travels in an arc around the torso, the head and the prop, and neighbouring frames differ by a small step in position and none in length. |
-
-## 4a. Arm turn, arm at rest and animals (Requirement; user, 23 Nov 2026)
-
-Added after the user kept asking for arm checks by hand (forearm twisted on a pestle grip, arms "placed oddly", a cat's front leg). Answer AN13–AN15 for every person, AN16 for every person holding something in the mouth, AN17 for every person with something on the face, AN18 for every seated person, and AQ01–AQ06 for every four-legged animal, on the same sheet as section 4. Angles are working limits for a drawn figure, not measurements.
+**Eye-checked on the rendered sheet:**
 
 | ID | Passes when |
 | --- | --- |
-| **Arms (people)** | |
-| AN13 Forearm turn | Trace the thumb edge from the thumb to the elbow: it stays on one edge of the forearm and never crosses it. Against the elbow crease the palm turns at most half a turn (palm up to palm down); anything more is made by moving the elbow, so palm up or toward the face has the elbow down near the ribs, and palm down or pushing away has the elbow out or behind the wrist. The wrist bends at most about 70° forward or back and about 30° sideways; a sharper hand angle is fixed by moving the elbow. On a handle, stick or pestle the tool crosses the palm, the forearm lines up behind the knuckles along the push or strike, and the arm comes round from its own shoulder: the hand reaches across the chest no further than the opposite shoulder. |
-| AN14 Arm at rest | An arm with no action hangs from the shoulder along the side of the torso with the elbow slightly bent: wrist at crotch height, fingertips at mid-thigh ([CP-L](references/proportions.md#cp-l-landmarks)), hand beside or just in front of the hip, showing the face [hand-drawing section 3](../hand-drawing/SKILL.md#3-which-face-shows) gives for the view. The gap between arm and torso is at most one arm width unless the pose says otherwise (hand on hip, in a pocket). A seated or leaning figure's idle hand rests on something: the thigh, the table, the armrest. In a three-quarter view the far arm is partly overlapped by the torso and the two arms do not mirror each other. |
-| AN15 Knee and elbow join | On every bent knee and elbow, the outside of the bend is one round curve: no corner, notch, gap or line across the joint where the two segments meet, in every view and on every frame of a motion. Judge it on a 2x crop of the joint, not the 270 px sheet. The kit draws both round (elbow caps; knee disc and arc since 26 Nov 2026), so a fault there is a kit bug for Boss in `src/painted/kit/cast.ts` (or `back.ts` for the back view); an episode-built limb follows the same rule (user, 26 Nov 2026). |
-| **Mouth, face, seated, animals** | AN16 held in the teeth, AN17 on the face, AN18 seated legs and AQ01–AQ06 four-legged animals: [references/conditional-checks.md](references/conditional-checks.md). Read it when the figure holds something in the mouth, has something on the face, sits, or is an animal. |
+| **AN01 Cast card** | Head count and limb lengths match the cast card ([CP-A](references/proportions.md#cp-a-age-canon), [CP-L](references/proportions.md#cp-l-landmarks)). Hanging wrist sits at crotch, elbow at waist. |
+| **AN02 Pairs** | Left and right limbs match length; foreshortened limbs show overlap and larger near end (hand ≤ 1.3× and smaller than face, [CP-P09](references/proportions.md#cp-p-pose-sheet)). |
+| **AN03 Attached** | Every segment meets cleanly at shoulder, elbow, wrist/sleeve, hip and ankle. Hidden limbs stay continuous behind occluders with a visual cue (contact shadow, cloth, ripples). |
+| **AN05 Joint direction** | Elbows fold forward, knees fold back, both stop at straight. Front view: bent elbows go back behind the torso ([CP-P02](references/proportions.md#cp-p-arm-depth)), bent knees come forward shortening the thigh. |
+| **AN07 Hand contact** | Palm overlaps the named part of the object with thumb opposite fingers on a grip; object matches hand scale ([scale](../../../docs/scale-and-perspective-principles.md)) and moves with the hand every frame. |
+| **AN08 Effort & line of action** | Pose reads from its silhouette with a clear curve (not stiff/symmetrical unless deliberate). Heavy loads pull close with bent elbows; pushes lean in; pulls lean back; pick-ups bend knees and hips; high reaches lift the shoulder. |
+| **AN09 Weight** | Pelvis sits over the supporting foot, between feet, or on the seat. Any lean past the feet is caught by a hand, wall or next step. |
+| **AN10 Feet** | Soles sit on the ground plane with contact shadows; planted feet stay fixed while the body moves; steps alternate with opposite arm swing. |
+| **AN11 Head** | Head sits on the neck above shoulders, turns at most to the shoulder line, and eyes look at the action target. |
+| **AN12 Motion arcs** | Limbs travel in arcs around torso/head/props with smooth frame-to-frame steps and constant length. |
+| **AN13 Forearm & wrist limits** | Forearm turns at most ~180° (80–90° supination/pronation; radius crosses ulna when palm turns down, never twisting past 180°). Wrist bends ≤ 70–80° forward/back and ≤ 20–35° sideways; sharper angles move the elbow. Palm-up/toward-face keeps elbow near ribs; palm-down/push keeps elbow out or behind wrist. Tool grips cross the palm with forearm behind knuckles; reach across chest stops at the opposite shoulder. |
+| **AN14 Arm at rest** | Idle arm hangs with slight elbow bend, wrist at crotch, fingertips mid-thigh, gap ≤ 1 arm width, showing the view's face ([hand-drawing §3](../hand-drawing/SKILL.md#3-which-face-shows)). Seated/leaning idle hands rest on thigh, table or armrest. Three-quarter far arm partly overlaps behind torso and does not mirror the near arm. |
+| **AN15 Round joins** | Every bent elbow and knee forms one round outer curve with no corner, notch, gap or seam line, verified on a 2× crop. Kit bugs go to Boss (`cast.ts` / `back.ts`). |
 
-## 5. Fix and record
+**Conditional checks** — read [references/conditional-checks.md](references/conditional-checks.md) when the figure holds something in the mouth (**AN16**), has something on the face (**AN17**), sits (**AN18**), or is a four-legged animal (**AQ01–AQ06**).
 
-1. Send each fault to its owner: a kit pose or rig fault to the kit module (Boss), a staging fault to the shot. Restage before stretching a limb.
-2. Re-render and repeat sections 3 and 4 on the new sheet.
-3. Record one line per figure in the QA notes: `anatomy check: <shot> <character>: reads as <blind read>; AN01–AN12 ok; sheet <path>`. From 23 Nov 2026 the line also carries `AN13–AN14 ok` for a person (from 26 Nov 2026 `AN13–AN15 ok`, plus `AN16 ok` from 28 Nov 2026 when the figure holds something in the mouth) and `AQ01–AQ06 ok` for an animal (section 4a). An item left open is written `AN<nn> open: <what and why>` and travels in the handoff as a limitation.
+## 4. Fix and record
 
-Done when every figure posed or moved in every changed shot has that line, citing a sheet viewed after the last change, and the handoff returns the sheet paths.
+1. Route each fault to its owner: kit rig/pose bug to Boss, staging/camera issue to the shot. Re-render and re-check after fixing.
+2. Record one QA line per posed figure citing the final viewed sheet:
+   `anatomy check: <shot> <character>: reads as <blind read>; AN01–AN15 ok; sheet <path>` (append `AN16–AN18 ok` / `AQ01–AQ06 ok` when applicable, or `AN<nn> open: <reason>`).
